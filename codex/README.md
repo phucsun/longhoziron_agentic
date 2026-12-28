@@ -2,6 +2,7 @@
 
 Mỗi lượt trả lời có một tệp Markdown riêng. Lượt mới nhất ở đầu danh sách. Ba lượt đầu là bản hồi cứu.
 
+- [#0016 · Bàn giao PC](0016_2026-12-28_handoff.md) · [Prompt và hướng dẫn](HANDOFF.md)
 - [#0015 · Chuẩn bị đẩy lên GitHub](0015_2026-12-28_github.md)
 - [#0014 · Liên kết phiên bản và chuyển giao STRATUS](0014_2026-12-28_transfer.md)
 - [#0013 · Học biểu diễn trước Exact DRD](0013_2026-12-28_representation.md)

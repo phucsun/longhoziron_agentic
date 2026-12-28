@@ -1,0 +1,3 @@
+# Offline #0014 and scripted STRATUS smoke only
+PyYAML==6.0.2
+pydantic==2.13.4
