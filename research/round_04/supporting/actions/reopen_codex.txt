@@ -1,0 +1,19 @@
+2wiki-10748|1|KHONG_CAN|Có|Mảnh trước đã ghi rõ Albert Pyun là người Mỹ.
+2wiki-8486|1|GIA|Không|Palmilla là quê nhà, chưa xác nhận nơi sinh.
+hqa-20|2|THAT|Có|Nguồn xác định Pedro Rodríguez từng thắng Grand Prix.
+2wiki-9157|2|KHONG_CAN|Có|American-Swiss đã thể hiện quốc tịch Thụy Sĩ.
+hqa-60|1|THAT|Có|Nguồn nêu Bogues là cầu thủ thấp nhất NBA.
+2wiki-4050|8|GIA|Không|Viennese mô tả thể loại phim, không xác nhận nơi sinh.
+2wiki-4543|9|GIA|Không|Santiago là nơi bị ám sát, không phải dữ kiện sinh.
+2wiki-4499|1|GIA|Không|Łódź là nơi học điện ảnh, chưa xác nhận nơi sinh.
+2wiki-7206|7|GIA|Không|Baltimore gắn với báo và tòa án, thiếu nơi mất.
+2wiki-4681|13|GIA|Không|Moscow gắn với trung đoàn và công tác, thiếu nơi sinh.
+2wiki-2267|1|KHONG_CAN|Không|Cần đoạn William để xác định cha của ông.
+hqa-146|1|THAT|Có|Nguồn ghi tên cũ được sử dụng đến năm 2009.
+2wiki-7999|3|GIA|Không|Boston là địa bàn biểu diễn, chưa xác nhận nơi sinh.
+hqa-149|1|THAT|Có|Nguồn bổ sung tên bài đứng sau Chattahoochee hai tuần.
+2wiki-7956|2|THAT|Có|Nguồn xác nhận Géza là cha của Stephen.
+hqa-165|1|GIA|Không|Nguồn nói về nguồn tài trợ, câu hỏi hỏi khoản chi.
+hqa-184|1|THAT|Có|Nguồn ghi chương trình phát sóng trên CBS năm 1952.
+hqa-190|2|THAT|Có|Nguồn nối biệt danh Ducks với đội Đại học Oregon.
+2wiki-6211|2|GIA|Không|Louisiana là nơi sống và mất, thiếu nơi an táng.

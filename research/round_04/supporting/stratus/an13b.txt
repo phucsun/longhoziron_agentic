@@ -1,0 +1,11 @@
+nhận-đúng set_own − own_replay: 10.2 điểm [-1.0;23.6] (bootstrap hai chiều cơ chế × vết)
+900 set_own 39 own_replay 12 bác cấu trúc 20 mơ hồ 21 /80
+901 set_own 8 own_replay 8 bác cấu trúc 60 mơ hồ 12 /80
+902 set_own 0 own_replay 0 bác cấu trúc 80 mơ hồ 0 /80
+903 set_own 24 own_replay 18 bác cấu trúc 52 mơ hồ 4 /80
+904 set_own 28 own_replay 28 bác cấu trúc 36 mơ hồ 16 /80
+905 set_own 19 own_replay 0 bác cấu trúc 61 mơ hồ 0 /80
+906 set_own 14 own_replay 2 bác cấu trúc 65 mơ hồ 1 /80
+907 set_own 4 own_replay 4 bác cấu trúc 72 mơ hồ 4 /80
+908 set_own 24 own_replay 0 bác cấu trúc 32 mơ hồ 24 /80
+909 set_own 0 own_replay 6 bác cấu trúc 61 mơ hồ 19 /80

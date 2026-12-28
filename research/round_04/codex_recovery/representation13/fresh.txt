@@ -1,0 +1,24 @@
+normal 300 nontrivial 131 pre wrong 202 keep wrong 55 exact scopes 892
+raw 0 0 169 170 0 0
+scope 122 0 187 150 20 20
+snapshot 69 0 196 135 35 17
+one 227 4 246 72 101 41
+all 231 0 250 68 102 46
+oracle 236 0 252 65 105 46
+union 122 0 187 150 20 138
+drift 300 nontrivial 136 pre wrong 202 keep wrong 55 exact scopes 892
+raw 0 0 164 179 0 0
+scope 122 0 181 159 20 20
+snapshot 47 6 178 158 24 11
+one 161 22 200 129 67 23
+all 164 19 206 122 70 27
+oracle 240 0 254 66 113 48
+union 162 0 204 126 53 110
+hidden 300 nontrivial 284 pre wrong 202 keep wrong 55 exact scopes 892
+raw 0 0 16 383 0 0
+scope 122 122 11 377 20 20
+snapshot 69 69 14 365 35 17
+one 227 226 5 335 101 41
+all 231 231 4 334 102 46
+oracle 236 236 4 332 105 46
+union 122 122 11 377 20 138

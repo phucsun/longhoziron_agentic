@@ -1,0 +1,6 @@
+J không đọc được quyết định: 0.0%
+E bị cắt vì hết độ dài: 0.0%
+J bị cắt vì hết độ dài: 0.0%
+P bị cắt vì hết độ dài: 0.0%
+Kiểm hợp lệ: đáp án vòng cuối trùng nhánh F của E2: 243/256
+KHÔNG HỢP LỆ: <95%

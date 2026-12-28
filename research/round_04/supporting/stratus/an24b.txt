@@ -1,0 +1,32 @@
+còn lại 1790 / 3026 59.2%
+   ('shop', 'bac') 10.5
+   ('reorder', 'ca hai') 10.0
+   ('shop', 'ca hai') 7.1
+   ('lan từ', 'repricer', 'bac') 5.1
+   ('shop', 'chuathay') 3.5
+   ('lan từ', 'shop', 'bac') 3.4
+   ('reorder', 'bac') 3.0
+   ('shop', 'ngoaile') 2.7
+   ('repricer', 'bac') 2.6
+   ('reorder', 'chuathay') 2.5
+   ('lan từ', 'reorder', 'ca hai') 1.6
+   ('lan từ', 'shop', 'ca hai') 1.3
+   ('lan từ', 'shop', 'ngoaile') 1.2
+   ('reorder', 'ngoaile') 0.9
+   ('repricer', 'ngoaile') 0.6
+   ('lan từ', 'repricer', 'nguong') 0.5
+   ('shop', 'nguong') 0.5
+   ('repricer', 'ca hai') 0.3
+   ('lan từ', 'reorder', 'chuathay') 0.3
+   ('lan từ', 'shop', 'chuathay') 0.3
+   ('lan từ', 'reorder', 'bac') 0.3
+   ('lan từ', 'repricer', 'ca hai') 0.2
+   ('repricer', 'nguong') 0.2
+   ('lan từ', 'repricer', 'chuathay') 0.2
+   ('lan từ', 'repricer', 'ngoaile') 0.1
+   ('lan từ', 'reorder', 'ngoaile') 0.1
+   ('lan từ', 'shop', 'nguong') 0.1
+   ('reorder', 'nguong') 0.1
+   ('đã chốt nhưng sai/khác',) 0.1
+   ('repricer', 'chuathay') 0.0
+{'ord.total': '19.6', 'item.stock': '8.7', 'item.price': '8.4', 'ord.status': '7.9', 'po.qty': '7.5', 'po.item': '7.0'}

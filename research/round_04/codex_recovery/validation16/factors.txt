@@ -1,0 +1,2 @@
+brute marginal checks 720
+worlds 68719476736 peak rows 4 output {0}

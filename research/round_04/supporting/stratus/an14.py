@@ -1,0 +1,11 @@
+import json,sys,collections
+R=[json.loads(l) for l in open(sys.argv[1])];O={(z['prog'],z['v']):z for z in map(json.loads,open(sys.argv[2]))}
+f1=lambda z:z['n']==1 and not z['bad'] and not z['badq'];f1one=lambda z:z['gan'][0];f2=lambda r:r['n']==1 and not r['bac'] and r.get('nc');N=len(R)
+a=[(r,O[r['prog'],r['v']]) for r in R];ref=lambda o:o['bad'] or o['badq']
+print('ca',N,'| F1 nhận',sum(f1(o) for _,o in a),'sai',sum(f1(o) and not o['ok'] for _,o in a),'| F2 nhận',sum(map(f2,R)),'sai',sum(f2(r) and not r['ok'] for r in R),'| F2 một nghiệm nhận',sum(bool(r.get('nc')) for r in R),'sai',sum(bool(r.get('nc')) and not r['mot'] for r in R),'| F1 một nghiệm nhận',sum(f1one(o) for _,o in a),'sai',sum(f1one(o) and not o['gan'][1] for _,o in a))
+print('F1 bác cấu trúc',sum(bool(ref(o)) for _,o in a),'→ F2: nhận đúng',sum(bool(ref(o)) and f2(r) and r['ok'] for r,o in a),'nhận sai',sum(bool(ref(o)) and f2(r) and not r['ok'] for r,o in a),'mơ hồ',sum(bool(ref(o)) and (r['n'] or 0)>1 for r,o in a),'vẫn bác',sum(bool(ref(o)) and r.get('bac')==1 for r,o in a),'quá trần',sum(bool(ref(o)) and r['n']==-1 for r,o in a))
+print('F1 nhận mà F2 mất',sum(f1(o) and not f2(r) for r,o in a),'| tập F2 chứa sự thật',sum(r.get('chua',0) for r in R if r['n'] and r['n']>0),'/',sum((r['n'] or 0)>0 for r in R),'| ô chứng nhận sai',sum(r.get('csai',0) for r in R),'/',sum(r.get('cert',0) for r in R))
+E2=[(r,o) for r,o in a if r.get('nc') and not r['mot']];print('có nhân chứng',sum(bool(r.get('nc')) for r in R),'| n=1 nhưng thiếu nhân chứng',sum(r['n']==1 and not r['bac'] and not r.get('nc') for r in R));print('F2 một nghiệm sai:',len(E2),'trong đó F2 tập từ chối',sum(not f2(r) for r,_ in E2),'nhận nhầm',sum(f2(r) for r,_ in E2))
+for s in sorted({r['seed'] for r in R}):
+    Q=[(r,o) for r,o in a if r['seed']==s];print(s,'F1',sum(f1(o) for _,o in Q),'F2',sum(f2(r) and r['ok'] for r,_ in Q),'sai',sum(f2(r) and not r['ok'] for r,_ in Q),'mơ hồ',sum((r['n'] or 0)>1 for r,_ in Q),'bác',sum(r.get('bac')==1 for r,_ in Q),'trần',sum(r['n']==-1 for r,_ in Q),'một nghiệm sai',sum(bool(r.get('nc')) and not r['mot'] for r,_ in Q),'/',len(Q))
+m=sorted(r['ms'] for r in R);print('ms trung vị',m[N//2],'p95',m[int(.95*N)],'max',m[-1])

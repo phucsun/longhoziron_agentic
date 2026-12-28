@@ -1,0 +1,24 @@
+câu   	1	2	3	4	5	6	7	8	9	10	11	12	13	14	15	16
+FULL	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+   đúng 16 một phần 0 | đủ căn cứ 8 + 0 | không đủ 8
+SEQ	1	1	0	0	1	1	1	0	1	1	1	1	0	1	1	1
+   đúng 12 một phần 0 | đủ căn cứ 6 + 0 | không đủ 6
+OPEN	0	0	0	0	0	0	1	0	0	0.5	0	0	0	1	0	0
+   đúng 2 một phần 1 | đủ căn cứ 2 + 1 | không đủ 0
+OPENL	1	1	1	1	1	1	1	1	1	0.5	1	1	0	1	1	1
+   đúng 14 một phần 1 | đủ căn cứ 7 + 1 | không đủ 7
+FWD	1	1	1	0	1	1	1	0	1	0.5	1	1	0	1	1	1
+   đúng 12 một phần 1 | đủ căn cứ 6 + 1 | không đủ 6
+TWO	1	1	1	0	0	1	1	0	1	0.5	1	1	0	1	1	1
+   đúng 11 một phần 1 | đủ căn cứ 6 + 1 | không đủ 5
+OPENL câu 16: Merkel is a German citizen. The facts list "Women's football in East Germany", and Merkel grew up in East Germany, so the best-supported answer is:
+
+**East Germany (GDR)**
+OPENL câu 12: Over the Rio di Palazzo in Venice
+gốc | đúng [14] = 1 | một phần [] | có đáp án sai 0
++tên (bí danh) | đúng [7, 14, 15] = 3 | một phần [] | có đáp án sai 0
++chuyển đúng ô, không thêm giá trị | đúng [3, 6, 7, 14, 15] = 5 | một phần [10] | có đáp án sai 0
++đồng nhất theo nghĩa | đúng [3, 6, 7, 8, 9, 14, 15] = 7 | một phần [10] | có đáp án sai 0
++sửa giá trị (câu 11) | đúng [3, 6, 7, 8, 9, 14, 15] = 7 | một phần [10] | có đáp án sai 0
++cạnh giữa bị thiếu | đúng [1, 2, 3, 6, 7, 8, 9, 11, 12, 14, 15, 16] = 12 | một phần [10] | có đáp án sai 0
++cạnh cuối, tức bơm đáp án | đúng [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16] = 15 | một phần [10] | có đáp án sai 0

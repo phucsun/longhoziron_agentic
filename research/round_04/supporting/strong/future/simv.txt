@@ -1,0 +1,8 @@
+6 tiền đề, 8 bước, không đảo ngược=0, nhiễu p x1: OPT 4.5 | RATIO +1% GREEDY +0% ALL +91% NONE +93% PMAX +32%
+6 tiền đề, 8 bước, không đảo ngược=0, nhiễu p x3: OPT 4.4 | RATIO +16% GREEDY +20% ALL +96% NONE +104% PMAX +72%
+6 tiền đề, 8 bước, không đảo ngược=1, nhiễu p x1: OPT 5.6 | RATIO +0% GREEDY +0% ALL +50% NONE +621% PMAX +99%
+6 tiền đề, 8 bước, không đảo ngược=1, nhiễu p x3: OPT 5.8 | RATIO +10% GREEDY +16% ALL +51% NONE +569% PMAX +281%
+9 tiền đề, 14 bước, không đảo ngược=0, nhiễu p x1: OPT 8.9 | RATIO +0% GREEDY +2% ALL +45% NONE +133% PMAX +24%
+9 tiền đề, 14 bước, không đảo ngược=0, nhiễu p x3: OPT 8.7 | RATIO +14% GREEDY +20% ALL +48% NONE +141% PMAX +88%
+9 tiền đề, 14 bước, không đảo ngược=1, nhiễu p x1: OPT 10.8 | RATIO +0% GREEDY +0% ALL +18% NONE +789% PMAX +140%
+9 tiền đề, 14 bước, không đảo ngược=1, nhiễu p x3: OPT 10.6 | RATIO +8% GREEDY +25% ALL +19% NONE +754% PMAX +426%

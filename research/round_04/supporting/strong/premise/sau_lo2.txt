@@ -1,0 +1,14 @@
+claude trích lý do chỉ xuất hiện sau c: 0
+  chắc          ròng, trừ theo tiền đề        17.6%  bỏ-một 12.3–20.5
+  chắc          ròng, trừ theo điểm kiểm c    17.7%  bỏ-một 12.3–20.6
+  rộng          ròng, trừ theo tiền đề        23.0%  bỏ-một 18.7–25.0
+  rộng          ròng, trừ theo điểm kiểm c    23.7%  bỏ-một 19.2–25.7
+  trước/tại lộ  ròng, trừ theo tiền đề         6.5%  bỏ-một 2.5–7.7
+  trước/tại lộ  ròng, trừ theo điểm kiểm c     7.1%  bỏ-một 3.2–8.4
+codex trích lý do chỉ xuất hiện sau c: 0
+  chắc          ròng, trừ theo tiền đề        10.2%  bỏ-một 6.7–10.9
+  chắc          ròng, trừ theo điểm kiểm c    18.1%  bỏ-một 15.0–19.9
+  rộng          ròng, trừ theo tiền đề        14.8%  bỏ-một 12.3–15.7
+  rộng          ròng, trừ theo điểm kiểm c    23.6%  bỏ-một 20.4–25.8
+  trước/tại lộ  ròng, trừ theo tiền đề         5.5%  bỏ-một 3.5–6.5
+  trước/tại lộ  ròng, trừ theo điểm kiểm c    12.8%  bỏ-một 9.9–15.1

@@ -1,0 +1,18 @@
+1 đúng 22 times (between 1361 and 1528) | ['1', 'K (none of rows 2–6 is about Titian; I know he died in Venice in 1576)', '11'] | chú giải SIS
+2 đúng Treaty of Paris | ['1', 'K', '7', '16'] | chú giải SISS
+3 đúng 1952 | ['1', '3, 4', '5'] | chú giải SAA
+4 đúng Casa Loma | ['1', 'K', 'K'] | chú giải SII
+5 đúng Green Bay | ['2', 'K (Appleton is mostly in Outagamie County. No row is about Appleton; rows 3–23 concern unrelated places.)', 'K (Outagamie also borders Winnebago, Calumet, Waupaca, Shawano and Menominee counties. I picked Brown, so this is a choice rather than the only answer. No row is about Outagamie.)', 'K (Green Bay is the seat of Brown County. No row is about Brown County.)'] | chú giải SIII
+6 đúng 11 February 1929 | ['3', '7, 8', '9'] | chú giải SAS
+7 đúng 16-bit architecture with improved graphics an | ['1, 2, 3, 4', '6', '12', '33'] | chú giải AASS
+8 đúng Fatimah | ['3', '22', '25'] | chú giải ASS
+9 đúng India | ['1', '2, 3', 'K'] | chú giải SAA
+10 đúng 2012 | ['1, 2, 3', '5', '9'] | chú giải SSA
+11 đúng 15th century | ['1', 'K', '2'] | chú giải AIA
+12 SAI Venice, over the Rio di Palazzo | ['1', 'K', '6'] | chú giải SIA
+13 SAI Daly City | ['1', '2', "K (no row covers Samuel Brannan's work location; rows 4–13 are about other people)", "K (no row covers San Francisco's borders; rows 14–41 are about other places)"] | chú giải SWII
+14 đúng Toronto Coach Terminal (610 Bay Street) | ['1', '2', '5'] | chú giải SSS
+15 đúng southwards | ['1', '2', '21'] | chú giải ASS
+16 đúng Germany | ['1', 'K', 'K'] | chú giải SIA
+đúng 14 | mọi chặng có dòng 7 | có K 7 | có G 0
+gọi {'tin': 25645, 'tout': 2818, 'calls': 16}

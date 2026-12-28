@@ -1,0 +1,2 @@
+rỗng: x=1 rồi x=0 | bác 0 | số trạng thái 1 | nhân chứng khớp nhật ký 0 0 → NHẬN theo luật cũ; từ chối khi đòi nhân chứng
+tương quan: x=1, hỏi lại | bác 0 | số trạng thái 2 | nhân chứng khớp nhật ký 1 1 → từ chối theo luật cũ; từ chối khi đòi nhân chứng

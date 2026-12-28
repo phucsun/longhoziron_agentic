@@ -1,0 +1,3541 @@
+[
+ [
+  1,
+  [
+   [
+    3,
+    "England",
+    "plague occurred more than once: the Black Death of 1348 was \"the first and most severe manifestation of the Second Pandemic,\" which implies later outbreaks (no number given)",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  1,
+  [
+   [
+    1,
+    "Violante",
+    "Titian",
+    1,
+    false
+   ],
+   [
+    2,
+    "Étienne Ficquet",
+    "Paris",
+    1,
+    false
+   ],
+   [
+    2,
+    "Jake Porter",
+    "Los Angeles",
+    1,
+    false
+   ],
+   [
+    2,
+    "Christian Ackermann",
+    "Tallinn",
+    1,
+    true
+   ],
+   [
+    3,
+    "Algiers",
+    "6 (1620–21, 1654–57, 1665, 1691, 1740–42; \"30 to 50 thousand\" loss stated for the first)",
+    1,
+    false
+   ],
+   [
+    3,
+    "Constantinople",
+    "37 epidemics (1701–1750) and 31 more (1751–1800), 68 total",
+    1,
+    false
+   ],
+   [
+    3,
+    "Islamic world",
+    "at least one location virtually every year between 1500 and 1850",
+    1,
+    false
+   ],
+   [
+    3,
+    "Baghdad",
+    "repeatedly (\"visitations\"), no count given",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  1,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    2,
+    false
+   ],
+   [
+    2,
+    "John Breathitt",
+    "Kentucky (he died in office as Governor of Kentucky)",
+    2,
+    true
+   ],
+   [
+    2,
+    "Sarah Winchester",
+    "Winchester Mystery House (work on the house stopped at her death)",
+    2,
+    true
+   ],
+   [
+    3,
+    "plague in the Middle Ages (Europe)",
+    "more than once; the text mentions \"the recurrence of outbreaks\" but gives no number",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  1,
+  [
+   [
+    2,
+    "Ulfat Idilbi",
+    "Paris",
+    3,
+    false
+   ],
+   [
+    2,
+    "Ignacio López Rayón",
+    "Mexico City",
+    3,
+    false
+   ],
+   [
+    3,
+    "Venice",
+    "22 times (between 1361 and 1528)",
+    3,
+    false
+   ],
+   [
+    3,
+    "Russia",
+    "25 times (between 1350 and 1490)",
+    3,
+    false
+   ],
+   [
+    3,
+    "London",
+    "6 times (1563, 1593, 1603, 1625, 1636, 1665)",
+    3,
+    true
+   ],
+   [
+    3,
+    "Amsterdam",
+    "4 times (1623–25, 1635–36, 1655, 1664)",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  1,
+  [
+   "bind",
+   2,
+   "**Venice**",
+   "NONE",
+   "Venice"
+  ]
+ ],
+ [
+  2,
+  [
+   [
+    1,
+    "Southeast Library",
+    "Ralph Rapson",
+    0,
+    false
+   ],
+   [
+    2,
+    "Eyup",
+    "Constantinople (Istanbul)",
+    0,
+    false
+   ],
+   [
+    3,
+    "Minneapolis",
+    "Mississippi River",
+    0,
+    false
+   ],
+   [
+    3,
+    "Minneapolis",
+    "Minnesota River",
+    0,
+    true
+   ],
+   [
+    3,
+    "Pimpirev Glacier",
+    "South Bay",
+    0,
+    false
+   ],
+   [
+    3,
+    "Pimpirev Glacier",
+    "Drake Passage / Bransfield Strait",
+    0,
+    true
+   ],
+   [
+    3,
+    "Ereby Point",
+    "South Bay",
+    0,
+    true
+   ],
+   [
+    3,
+    "Cyzicus",
+    "Sea of Marmara",
+    0,
+    true
+   ],
+   [
+    3,
+    "Constantinople",
+    "Sea of Marmara",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  2,
+  [
+   [
+    3,
+    "Falling Waters, West Virginia",
+    "Potomac River",
+    1,
+    false
+   ],
+   [
+    3,
+    "Wilkes Land",
+    "southern Indian Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "Striation Valley",
+    "George VI Sound",
+    1,
+    true
+   ],
+   [
+    3,
+    "Portage Diversion",
+    "Assiniboine River",
+    1,
+    false
+   ],
+   [
+    3,
+    "Portage Diversion (diversion channel)",
+    "Lake Manitoba",
+    1,
+    false
+   ],
+   [
+    3,
+    "Delta Beach",
+    "Lake Manitoba",
+    1,
+    true
+   ],
+   [
+    3,
+    "Portage la Prairie",
+    "Assiniboine River",
+    1,
+    true
+   ],
+   [
+    3,
+    "Winnipeg",
+    "Assiniboine River",
+    1,
+    false
+   ],
+   [
+    3,
+    "Winnipeg",
+    "Red River",
+    1,
+    false
+   ],
+   [
+    3,
+    "Northwest Territories",
+    "Great Bear Lake",
+    1,
+    false
+   ],
+   [
+    3,
+    "Northwest Territories",
+    "Great Slave Lake",
+    1,
+    false
+   ],
+   [
+    3,
+    "Northwest Territories",
+    "Mackenzie River",
+    1,
+    false
+   ],
+   [
+    3,
+    "contiguous United States",
+    "Pacific Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "contiguous United States",
+    "Atlantic Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "contiguous United States",
+    "Gulf of Mexico",
+    1,
+    false
+   ],
+   [
+    3,
+    "Alaska",
+    "Pacific Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "Alaska",
+    "Bering Strait",
+    1,
+    false
+   ],
+   [
+    3,
+    "Alaska",
+    "Arctic Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "Hawaii",
+    "Pacific Ocean",
+    1,
+    false
+   ],
+   [
+    3,
+    "Danubian provinces of the Eastern Empire",
+    "Danube",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  2,
+  [
+   [
+    2,
+    "David Daube",
+    "Berkeley, California",
+    2,
+    false
+   ],
+   [
+    2,
+    "Ian Brownlie",
+    "Cairo",
+    2,
+    false
+   ],
+   [
+    2,
+    "Phạm Văn Phú",
+    "Saigon, South Vietnam",
+    2,
+    false
+   ],
+   [
+    3,
+    "Atlantic City, New Jersey",
+    "Atlantic Ocean",
+    2,
+    false
+   ],
+   [
+    3,
+    "Stinson Beach, California",
+    "Pacific Ocean",
+    2,
+    true
+   ],
+   [
+    3,
+    "New Orleans",
+    "Mississippi River",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  2,
+  [
+   [
+    2,
+    "Adolf Overweg",
+    "Maduari, Chad",
+    3,
+    false
+   ],
+   [
+    3,
+    "San Diego",
+    "San Diego Bay",
+    3,
+    false
+   ],
+   [
+    3,
+    "Linden Hills Library (Linden Hills neighborhood)",
+    "Lake Harriet",
+    3,
+    true
+   ],
+   [
+    4,
+    "Mississippi River",
+    "Treaty of Paris (after the Revolution)",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  2,
+  [
+   "bind",
+   2,
+   "**Minneapolis.** The text never says where Ralph Rapson died. It only says he de",
+   "NONE",
+   "Minneapolis"
+  ]
+ ],
+ [
+  3,
+  [
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    0,
+    false
+   ],
+   [
+    2,
+    "St. Peter's Basilica (head of the Catholic Church, the Pope)",
+    "Vatican City",
+    0,
+    true
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "1952 (last holder Camillo Serafini died; no successor appointed)",
+    0,
+    true
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "22 February 2001 (the new Fundamental Law, which omits the post, entered into force)",
+    0,
+    true
+   ],
+   [
+    3,
+    "Governor of the Isle of Wight",
+    "1995",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  3,
+  []
+ ],
+ [
+  3,
+  [
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  3,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City (the papal enclave within the city of Rome)",
+    3,
+    false
+   ],
+   [
+    2,
+    "Old St. Peter's Basilica",
+    "Papal States (Rome)",
+    3,
+    true
+   ],
+   [
+    3,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  4,
+  []
+ ],
+ [
+  4,
+  [
+   [
+    2,
+    "Claus von Stauffenberg",
+    "Stauffenberg castle of Jettingen (between Ulm and Augsburg, Swabia, Kingdom of Bavaria)",
+    1,
+    false
+   ],
+   [
+    2,
+    "Konrad Maria von Stauffenberg",
+    "Jettingen (Stauffenberg castle), since he was Claus's twin and died in Jettingen one day after birth",
+    1,
+    true
+   ],
+   [
+    3,
+    "Pidhirtsi (village in Lviv Oblast, Ukraine)",
+    "Pidhirtsi Castle",
+    1,
+    false
+   ],
+   [
+    3,
+    "Jettingen",
+    "Stauffenberg castle",
+    1,
+    false
+   ]
+  ]
+ ],
+ [
+  4,
+  [
+   [
+    2,
+    "Fletcher Steele",
+    "Rochester, New York, United States",
+    2,
+    false
+   ],
+   [
+    2,
+    "Giuseppe Demachi",
+    "Alessandria, Italy",
+    2,
+    false
+   ],
+   [
+    3,
+    "Parish of Cumnock (East Ayrshire, Scotland)",
+    "Terringzean Castle (also Taringzean, Craufordstone/Craufurdstoun)",
+    2,
+    false
+   ],
+   [
+    3,
+    "Dumfries House policies",
+    "Terringzean Castle",
+    2,
+    false
+   ],
+   [
+    3,
+    "Dumfries House (near the stables)",
+    "Lefnoreis Castle / Lochnorris Castle",
+    2,
+    false
+   ],
+   [
+    3,
+    "Katzenstein borough, Dischingen municipality (Heidenheim district, Baden-Württemberg, Germany)",
+    "Katzenstein Castle",
+    2,
+    false
+   ],
+   [
+    3,
+    "Edinburgh",
+    "Edinburgh Castle",
+    2,
+    true
+   ],
+   [
+    3,
+    "Milwaukee, Wisconsin",
+    "Pythian Castle Lodge",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  4,
+  [
+   [
+    1,
+    "Falling Out",
+    "Serena Ryder",
+    3,
+    false
+   ],
+   [
+    2,
+    "Jenna Boyd",
+    "Bedford, Texas",
+    3,
+    false
+   ],
+   [
+    2,
+    "Serena Ryder",
+    "Millbrook, Ontario",
+    3,
+    true
+   ],
+   [
+    3,
+    "Toronto",
+    "Casa Loma",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  4,
+  [
+   "bind",
+   2,
+   "**Toronto**",
+   "NONE",
+   "Toronto"
+  ]
+ ],
+ [
+  4,
+  [
+   "bind",
+   3,
+   "Casa Loma",
+   "Casa Loma",
+   "Casa Loma"
+  ]
+ ],
+ [
+  5,
+  [
+   [
+    3,
+    "Province of Toledo",
+    "Province of Madrid",
+    0,
+    false
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Province of Cuenca",
+    0,
+    false
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Province of Ciudad Real",
+    0,
+    false
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Province of Badajoz",
+    0,
+    false
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Province of Cáceres",
+    0,
+    false
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Province of Ávila",
+    0,
+    false
+   ],
+   [
+    3,
+    "Warmian-Masurian Voivodeship (Poland)",
+    "Kaliningrad Oblast (Russia)",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  5,
+  [
+   [
+    1,
+    "Don Werner",
+    "Appleton, Wisconsin",
+    1,
+    false
+   ],
+   [
+    2,
+    "Namibia",
+    "Windhoek",
+    1,
+    false
+   ],
+   [
+    2,
+    "New Brunswick",
+    "Fredericton",
+    1,
+    false
+   ],
+   [
+    2,
+    "Kampong Cham Province",
+    "Kampong Cham",
+    1,
+    false
+   ],
+   [
+    2,
+    "Ou Reang Ov District",
+    "Ou Reang Ov",
+    1,
+    false
+   ],
+   [
+    3,
+    "Namibia",
+    "Zambia",
+    1,
+    false
+   ],
+   [
+    3,
+    "Namibia",
+    "Angola",
+    1,
+    false
+   ],
+   [
+    3,
+    "Namibia",
+    "Botswana",
+    1,
+    false
+   ],
+   [
+    3,
+    "Namibia",
+    "South Africa",
+    1,
+    false
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Kampong Cham Province",
+    1,
+    true
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Prey Veng Province",
+    1,
+    true
+   ],
+   [
+    3,
+    "Kampong Cham Province",
+    "Prey Veng Province",
+    1,
+    true
+   ],
+   [
+    4,
+    "Windhoek",
+    "Namibia",
+    1,
+    false
+   ],
+   [
+    4,
+    "Fredericton",
+    "New Brunswick",
+    1,
+    false
+   ],
+   [
+    4,
+    "Kampong Cham",
+    "Kampong Cham Province",
+    1,
+    false
+   ],
+   [
+    4,
+    "Ou Reang Ov",
+    "Ou Reang Ov District",
+    1,
+    false
+   ]
+  ]
+ ],
+ [
+  5,
+  [
+   [
+    3,
+    "Carreño",
+    "Corvera de Asturias",
+    2,
+    false
+   ],
+   [
+    3,
+    "Carreño",
+    "Gozón",
+    2,
+    false
+   ],
+   [
+    3,
+    "Carreño",
+    "Gijón",
+    2,
+    false
+   ],
+   [
+    3,
+    "Carreño",
+    "Cantabrian Sea",
+    2,
+    false
+   ],
+   [
+    3,
+    "Apulia",
+    "Molise",
+    2,
+    false
+   ],
+   [
+    3,
+    "Apulia",
+    "Campania",
+    2,
+    false
+   ],
+   [
+    3,
+    "Apulia",
+    "Basilicata",
+    2,
+    false
+   ],
+   [
+    3,
+    "Koh Sotin District",
+    "Mekong River",
+    2,
+    false
+   ],
+   [
+    3,
+    "Poland",
+    "Ukraine",
+    2,
+    true
+   ],
+   [
+    3,
+    "Central African Republic",
+    "Democratic Republic of the Congo",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  5,
+  [
+   [
+    2,
+    "Chol Kiri town",
+    "Chol Kiri District",
+    3,
+    false
+   ],
+   [
+    2,
+    "Kampong Chhnang",
+    "Kampong Chhnang Province",
+    3,
+    false
+   ],
+   [
+    2,
+    "Washington, D.C.",
+    "United States",
+    3,
+    false
+   ],
+   [
+    2,
+    "Sleen",
+    "one of the six dingspels of Drenthe",
+    3,
+    false
+   ],
+   [
+    2,
+    "Sleen",
+    "a municipality of Drenthe (before merging into Coevorden)",
+    3,
+    false
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Thom Province",
+    3,
+    false
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Cham Province",
+    3,
+    false
+   ],
+   [
+    3,
+    "Union Street–Academy Hill Historic District",
+    "Bridge Street Historic District",
+    3,
+    true
+   ],
+   [
+    4,
+    "Chol Kiri District",
+    "Chol Kiri town",
+    3,
+    false
+   ],
+   [
+    4,
+    "Kampong Chhnang Province",
+    "Kampong Chhnang",
+    3,
+    false
+   ],
+   [
+    4,
+    "United States",
+    "Washington, D.C.",
+    3,
+    false
+   ],
+   [
+    4,
+    "one of the six dingspels of Drenthe",
+    "Sleen",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  5,
+  [
+   "bind",
+   2,
+   "**Wisconsin**",
+   "NONE",
+   "Outagamie County"
+  ]
+ ],
+ [
+  5,
+  [
+   "bind",
+   3,
+   "**Brown County**",
+   "NONE",
+   "Brown County"
+  ]
+ ],
+ [
+  5,
+  [
+   "bind",
+   4,
+   "Green Bay",
+   "NONE",
+   "Green Bay"
+  ]
+ ],
+ [
+  6,
+  [
+   [
+    1,
+    "Sant'Eustachio",
+    "Saint Eustace (the martyr)",
+    0,
+    false
+   ],
+   [
+    1,
+    "Irene Marie Models",
+    "Irene Marie (described as an \"eponymous\" agency)",
+    0,
+    false
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City, the papal enclave within Rome",
+    0,
+    false
+   ],
+   [
+    2,
+    "Sant'Eustachio (basilica of Saint Eustace)",
+    "Rome, on Via di Sant'Eustachio, a block west of the Pantheon",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  6,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    1,
+    false
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    1,
+    false
+   ],
+   [
+    2,
+    "Old St. Peter's Basilica",
+    "Papal States",
+    1,
+    false
+   ],
+   [
+    3,
+    "Vatican City",
+    "11 February 1929 (Lateran Treaty)",
+    1,
+    false
+   ]
+  ]
+ ],
+ [
+  6,
+  []
+ ],
+ [
+  6,
+  [
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    3,
+    false
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Rome",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  7,
+  [
+   [
+    1,
+    "Los Angeles Rams",
+    "American football team (NFL)",
+    0,
+    true
+   ],
+   [
+    3,
+    "Drug Enforcement Administration",
+    "DEA",
+    0,
+    false
+   ],
+   [
+    3,
+    "Qui studio a voi stadio",
+    "QSVS",
+    0,
+    false
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    0,
+    false
+   ],
+   [
+    3,
+    "Nintendo Entertainment System",
+    "NES",
+    0,
+    true
+   ],
+   [
+    4,
+    "NES (8-bit)",
+    "improved graphics and sound",
+    0,
+    false
+   ],
+   [
+    4,
+    "NES (8-bit)",
+    "16-bit architecture (compared with the NES's 8-bit)",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  7,
+  [
+   [
+    1,
+    "Los Angeles Rams",
+    "professional American football team",
+    1,
+    false
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "National Football League (NFL) team",
+    1,
+    false
+   ],
+   [
+    2,
+    "Nokia Lumia 530",
+    "Windows Phone 8.1",
+    1,
+    false
+   ],
+   [
+    2,
+    "Power Macintosh",
+    "PowerPC",
+    1,
+    false
+   ],
+   [
+    2,
+    "Macintosh (early systems)",
+    "Motorola 68000",
+    1,
+    false
+   ],
+   [
+    3,
+    "Nintendo Entertainment System",
+    "NES",
+    1,
+    false
+   ],
+   [
+    3,
+    "Family Computer",
+    "Famicom",
+    1,
+    false
+   ],
+   [
+    3,
+    "Family Computer",
+    "FC",
+    1,
+    false
+   ],
+   [
+    3,
+    "Kansas City Symphony",
+    "KCS",
+    1,
+    false
+   ],
+   [
+    3,
+    "Alvarado Transportation Center",
+    "ATC",
+    1,
+    false
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    1,
+    false
+   ],
+   [
+    3,
+    "University of Southern California",
+    "USC",
+    1,
+    false
+   ],
+   [
+    3,
+    "National Autonomous University of Mexico",
+    "UNAM",
+    1,
+    false
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    1,
+    false
+   ],
+   [
+    3,
+    "Power Macintosh",
+    "PowerMac",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  7,
+  [
+   [
+    1,
+    "Los Angeles Rams",
+    "National Football League (NFL) team",
+    2,
+    false
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "American football team, NFC champion in the NFL",
+    2,
+    false
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "NFL football team (plays Monday Night games)",
+    2,
+    true
+   ],
+   [
+    3,
+    "People for the Ethical Treatment of Animals",
+    "PETA",
+    2,
+    false
+   ],
+   [
+    3,
+    "Federal Emergency Management Agency",
+    "FEMA",
+    2,
+    false
+   ],
+   [
+    3,
+    "National Football Conference",
+    "NFC",
+    2,
+    false
+   ],
+   [
+    3,
+    "American Football Conference",
+    "AFC",
+    2,
+    false
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    2,
+    false
+   ],
+   [
+    3,
+    "European Recovery Program",
+    "ERP",
+    2,
+    false
+   ],
+   [
+    3,
+    "census-designated place",
+    "CDP",
+    2,
+    false
+   ]
+  ]
+ ],
+ [
+  7,
+  [
+   [
+    1,
+    "Los Angeles Rams",
+    "professional sports team in the NFL (an American football team)",
+    3,
+    false
+   ],
+   [
+    2,
+    "NFL (video game)",
+    "Nintendo Entertainment System",
+    3,
+    false
+   ],
+   [
+    3,
+    "Supervisory Control Of Program Execution",
+    "SCOPE",
+    3,
+    false
+   ],
+   [
+    3,
+    "National Hockey League",
+    "NHL",
+    3,
+    false
+   ],
+   [
+    3,
+    "Kepler Object of Interest",
+    "KOI",
+    3,
+    false
+   ],
+   [
+    3,
+    "Control Data Corporation",
+    "CDC",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  8,
+  [
+   [
+    1,
+    "Eswatini (religion passage)",
+    "Christianity",
+    0,
+    false
+   ],
+   [
+    1,
+    "Eswatini (religion passage)",
+    "Anglicanism, Protestantism, African Zionism, Roman Catholicism, traditional religions, Islam, Bahá'í Faith, Hinduism, Judaism",
+    0,
+    false
+   ],
+   [
+    1,
+    "States of Grace",
+    "Mormonism",
+    0,
+    false
+   ],
+   [
+    1,
+    "Apostolic Faith Church",
+    "Apostolic Faith (Pentecostal) movement",
+    0,
+    false
+   ],
+   [
+    1,
+    "Separation of church and state in the United States",
+    "religion in general (establishment and free exercise)",
+    0,
+    false
+   ],
+   [
+    3,
+    "Mr. Darcy (Fitzwilliam Darcy)",
+    "Elizabeth Bennet",
+    0,
+    false
+   ],
+   [
+    3,
+    "Elizabeth Bennet",
+    "Fitzwilliam Darcy",
+    0,
+    false
+   ],
+   [
+    3,
+    "Mr. Darcy (the elder)",
+    "Lady Anne Darcy (née Fitzwilliam)",
+    0,
+    true
+   ],
+   [
+    3,
+    "Ali",
+    "Khawlah bint Ja'far",
+    0,
+    false
+   ],
+   [
+    3,
+    "Ali",
+    "Fatimah",
+    0,
+    true
+   ],
+   [
+    3,
+    "Ali",
+    "Fatima binte Hizam (Um al-Banin)",
+    0,
+    true
+   ],
+   [
+    3,
+    "Syed Modi",
+    "Ameeta Modi",
+    0,
+    false
+   ],
+   [
+    3,
+    "Ameeta Modi",
+    "Raja Sanjay Singh (her future husband)",
+    0,
+    false
+   ],
+   [
+    3,
+    "Daniel Webster",
+    "Grace Fletcher Webster",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  8,
+  [
+   [
+    1,
+    "Religion in Jordan",
+    "Islam",
+    1,
+    false
+   ],
+   [
+    1,
+    "Huguenots",
+    "Protestantism (Huguenots, Guanabara Confession of Faith)",
+    1,
+    false
+   ],
+   [
+    1,
+    "Huguenots",
+    "Catholicism (prisoners pressed to convert)",
+    1,
+    false
+   ],
+   [
+    1,
+    "Sino-Tibetan relations during the Ming dynasty",
+    "Tibetan Buddhism (Karmapa, Sakya lamas)",
+    1,
+    true
+   ],
+   [
+    1,
+    "Frederick Eckstein",
+    "Theosophy",
+    1,
+    false
+   ],
+   [
+    1,
+    "Middle Ages",
+    "Judaism (expulsions of Jewish communities)",
+    1,
+    false
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Hinduism, Islam, Christianity, Sikhism, Buddhism, Jainism, Zoroastrianism (Parsis), Sarnaism, Gond, Sari, Donyi-Polo, Sanamahism, Khasi",
+    1,
+    false
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sunni, Shia, Bohra, Agakhani and Ahmadiyya sects of Islam",
+    1,
+    false
+   ],
+   [
+    3,
+    "Frederick Eckstein",
+    "Bertha Diener",
+    1,
+    false
+   ],
+   [
+    3,
+    "Margaret of the Palatinate",
+    "Charles II, Duke of Lorraine",
+    1,
+    false
+   ],
+   [
+    3,
+    "Rupert of Germany",
+    "Elisabeth of Nuremberg",
+    1,
+    false
+   ],
+   [
+    3,
+    "Frederick V, Burgrave of Nuremberg",
+    "Elisabeth of Meissen",
+    1,
+    true
+   ],
+   [
+    3,
+    "Margaret of Anjou",
+    "King Henry VI of England",
+    1,
+    false
+   ]
+  ]
+ ],
+ [
+  8,
+  [
+   [
+    1,
+    "Identity of the first male Muslim",
+    "Islam",
+    2,
+    false
+   ],
+   [
+    1,
+    "The Blackwell Companion to Science and Christianity",
+    "Christianity",
+    2,
+    false
+   ],
+   [
+    1,
+    "Zeus",
+    "ancient Greek religion",
+    2,
+    false
+   ],
+   [
+    2,
+    "Islam",
+    "Ali",
+    2,
+    false
+   ],
+   [
+    2,
+    "Islam",
+    "Zayd ibn Harithah (first male convert, per one account in Tabari)",
+    2,
+    false
+   ],
+   [
+    3,
+    "George Wickham",
+    "Lydia Bennet",
+    2,
+    false
+   ],
+   [
+    3,
+    "Lydia Bennet",
+    "George Wickham",
+    2,
+    false
+   ],
+   [
+    3,
+    "Ajay Devgan",
+    "Kajol",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  8,
+  [
+   [
+    1,
+    "Egypt",
+    "Islam",
+    3,
+    false
+   ],
+   [
+    1,
+    "Egypt",
+    "Christianity",
+    3,
+    false
+   ],
+   [
+    1,
+    "Egypt",
+    "Judaism",
+    3,
+    false
+   ],
+   [
+    1,
+    "Egypt",
+    "Bahá'í Faith",
+    3,
+    false
+   ],
+   [
+    1,
+    "Egypt",
+    "Ahmadi (minority Muslim sect)",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Atenism",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Judaism",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Christianity",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Islam",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Hinduism",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Bahá'í Faith",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Sikhism",
+    3,
+    false
+   ],
+   [
+    1,
+    "God",
+    "Zoroastrianism",
+    3,
+    false
+   ],
+   [
+    1,
+    "Rachel Berry",
+    "Judaism (Jewish)",
+    3,
+    false
+   ],
+   [
+    1,
+    "Weihenstephan Brewery",
+    "Christianity (Benedictine monastic order)",
+    3,
+    true
+   ],
+   [
+    3,
+    "Rachel Berry",
+    "Jesse St. James",
+    3,
+    false
+   ],
+   [
+    3,
+    "Pam Halpert",
+    "Jim (Halpert)",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  9,
+  [
+   [
+    2,
+    "Dominion of India (created by the Partition of India, 1947)",
+    "Hindu",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  9,
+  [
+   [
+    2,
+    "India (the area of British India that became India)",
+    "Hinduism",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  9,
+  [
+   [
+    1,
+    "Mushkil",
+    "Pakistan",
+    2,
+    false
+   ],
+   [
+    2,
+    "Partition of India (creation of India)",
+    "Hindu",
+    2,
+    false
+   ],
+   [
+    3,
+    "Hindu",
+    "Al-Hind (referring to the country of India)",
+    2,
+    false
+   ]
+  ]
+ ],
+ [
+  9,
+  [
+   [
+    2,
+    "Dominion of India (created by the Partition of India, 1947)",
+    "Hindu majority",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  10,
+  [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    0,
+    false
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    0,
+    false
+   ],
+   [
+    2,
+    "Toyota",
+    "Lexus",
+    0,
+    false
+   ],
+   [
+    2,
+    "Nissan",
+    "Infiniti",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  10,
+  [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    1,
+    false
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    1,
+    false
+   ]
+  ]
+ ],
+ [
+  10,
+  [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    2,
+    false
+   ],
+   [
+    3,
+    "Lexus RX 350",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show, sales from April 2012)",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  10,
+  [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    3,
+    true
+   ],
+   [
+    2,
+    "Hyundai Motor Group",
+    "Genesis Motors",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  11,
+  [
+   [
+    1,
+    "Piedratajada",
+    "province of Zaragoza",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  11,
+  []
+ ],
+ [
+  11,
+  [
+   [
+    3,
+    "Palau de la Generalitat in Barcelona",
+    "15th century",
+    2,
+    false
+   ]
+  ]
+ ],
+ [
+  11,
+  []
+ ],
+ [
+  11,
+  [
+   "bind",
+   2,
+   "**Barcelona**",
+   "NONE",
+   "Barcelona"
+  ]
+ ],
+ [
+  12,
+  [
+   [
+    2,
+    "Albert Eichhorn",
+    "Braunschweig",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  12,
+  [
+   [
+    2,
+    "Vladimir Rapoport",
+    "Moscow",
+    1,
+    false
+   ],
+   [
+    2,
+    "victims of the Hipercor bombing",
+    "Barcelona, Spain (Hipercor shopping centre, Avinguda Meridiana)",
+    1,
+    true
+   ],
+   [
+    2,
+    "victims of the 2013 Houphouët-Boigny stampede",
+    "Abidjan, Ivory Coast (near the Félix Houphouët-Boigny Stadium)",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  12,
+  [
+   [
+    1,
+    "Sonata pian' e forte",
+    "Giovanni Gabrieli",
+    2,
+    false
+   ],
+   [
+    2,
+    "Simon Sabiani",
+    "Barcelona, Spain",
+    2,
+    false
+   ],
+   [
+    2,
+    "Karl Mayer",
+    "Wisteria Lane",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  12,
+  [
+   [
+    2,
+    "Roald Bakke",
+    "Texas Tower 4",
+    3,
+    true
+   ],
+   [
+    3,
+    "Bridge of Sighs",
+    "Venice, northern Italy",
+    3,
+    false
+   ],
+   [
+    3,
+    "Bridge of Sighs",
+    "over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  12,
+  [
+   "bind",
+   2,
+   "Venice",
+   "NONE",
+   "Venice"
+  ]
+ ],
+ [
+  13,
+  [
+   [
+    1,
+    "United States (most populous state)",
+    "California",
+    0,
+    false
+   ],
+   [
+    2,
+    "Samuel Brannan",
+    "San Francisco",
+    0,
+    true
+   ],
+   [
+    3,
+    "Kęstutis Stoškus",
+    "National Museum of Lithuania",
+    0,
+    false
+   ],
+   [
+    3,
+    "Charles Augustus Rosenheimer Campbell",
+    "San Antonio, Texas",
+    0,
+    false
+   ],
+   [
+    3,
+    "Samuel Brannan",
+    "San Francisco",
+    0,
+    true
+   ],
+   [
+    4,
+    "Strumica Municipality",
+    "Bosilovo Municipality",
+    0,
+    false
+   ],
+   [
+    4,
+    "Bulgaria",
+    "Serbia",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  13,
+  [
+   [
+    2,
+    "Gold Rush gold seekers",
+    "Salt Lake City",
+    1,
+    false
+   ],
+   [
+    3,
+    "Larry Moffett",
+    "Houston (drafted by the Houston Rockets)",
+    1,
+    true
+   ],
+   [
+    3,
+    "Gaetano Donizetti",
+    "Vienna (made variants and additions for the 1845 Vienna production)",
+    1,
+    true
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Zarqa Governorate",
+    1,
+    false
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Balqa Governorate",
+    1,
+    false
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Madaba Governorate",
+    1,
+    false
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Karak Governorate",
+    1,
+    false
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Ma'an Governorate",
+    1,
+    false
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Saudi Arabia",
+    1,
+    false
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Komi Republic",
+    1,
+    false
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Sverdlovsk Oblast",
+    1,
+    false
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Cherdynsky District",
+    1,
+    false
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Solikamsky District",
+    1,
+    false
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Alexandrovsk (town of krai significance)",
+    1,
+    false
+   ],
+   [
+    4,
+    "Maine",
+    "British territory (its northern border was disputed with Britain)",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  13,
+  [
+   [
+    2,
+    "immigrants from China",
+    "California (arrived in large numbers following the 1849 California Gold Rush)",
+    2,
+    true
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "La Vanguardia, Barcelona",
+    2,
+    false
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "University Pompeu Fabra",
+    2,
+    false
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "Autonomous University of Barcelona",
+    2,
+    false
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "Department of Geological Sciences, University of Maine",
+    2,
+    false
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "Wright Valley, Victoria Land, Antarctica (field work)",
+    2,
+    false
+   ],
+   [
+    3,
+    "Richard Harding Poff",
+    "United States House of Representatives (Virginia's 6th congressional district)",
+    2,
+    true
+   ],
+   [
+    3,
+    "Richard Harding Poff",
+    "Virginia Supreme Court",
+    2,
+    true
+   ],
+   [
+    3,
+    "David Schippers",
+    "House Judiciary Committee",
+    2,
+    true
+   ],
+   [
+    3,
+    "COSCO International Holdings",
+    "Hong Kong (headquarters)",
+    2,
+    true
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Laos",
+    2,
+    false
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Cambodia",
+    2,
+    false
+   ]
+  ]
+ ],
+ [
+  13,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ],
+   [
+    2,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ],
+   [
+    3,
+    "Barack Obama",
+    "Chicago (summer associate at the Sidley Austin law firm)",
+    3,
+    false
+   ],
+   [
+    3,
+    "Barack Obama",
+    "Chicago (community organizer)",
+    3,
+    false
+   ],
+   [
+    3,
+    "Michelle Robinson",
+    "Chicago (Sidley Austin law firm)",
+    3,
+    true
+   ],
+   [
+    3,
+    "Terry McMillan",
+    "Nashville (member of Eddy Raven's band)",
+    3,
+    false
+   ],
+   [
+    3,
+    "Mahmoud Ahmadinejad",
+    "Iran (President of Iran)",
+    3,
+    true
+   ],
+   [
+    3,
+    "William D. Denney",
+    "Delaware (Delaware General Assembly, Governor of Delaware)",
+    3,
+    true
+   ],
+   [
+    4,
+    "Tennessee",
+    "Kentucky",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Virginia",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "North Carolina",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Georgia",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Alabama",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Mississippi",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Arkansas",
+    3,
+    false
+   ],
+   [
+    4,
+    "Tennessee",
+    "Missouri",
+    3,
+    false
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Massinga District",
+    3,
+    false
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Homoine District",
+    3,
+    false
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Funhalouro District",
+    3,
+    false
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Indian Ocean",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  13,
+  [
+   "bind",
+   2,
+   "Samuel Brannan",
+   "NONE",
+   "Samuel Brannan"
+  ]
+ ],
+ [
+  13,
+  [
+   "bind",
+   3,
+   "Sacramento",
+   "Sacramento",
+   "Sacramento"
+  ]
+ ],
+ [
+  13,
+  [
+   "bind",
+   4,
+   "**Rio Linda**",
+   "NONE",
+   "Rio Linda"
+  ]
+ ],
+ [
+  14,
+  [
+   [
+    2,
+    "Bussen Trafikkselskap",
+    "Kristiansand",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  14,
+  [
+   [
+    3,
+    "Greyhound Canada (Toronto)",
+    "Toronto Coach Terminal, 610 Bay Street, Downtown Toronto",
+    1,
+    false
+   ],
+   [
+    2,
+    "Metropolitan Transport Corporation",
+    "Chennai (Madras)",
+    1,
+    true
+   ],
+   [
+    2,
+    "Pallavan Transport Corporation",
+    "Madras (Chennai)",
+    1,
+    true
+   ],
+   [
+    2,
+    "Dr. Ambedkar Transport Corporation Limited",
+    "Madras (Chennai)",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  14,
+  [
+   [
+    1,
+    "Never Too Loud",
+    "Danko Jones",
+    2,
+    false
+   ],
+   [
+    2,
+    "Danko Jones",
+    "Toronto",
+    2,
+    true
+   ],
+   [
+    2,
+    "Central Park Brass",
+    "New York City",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  14,
+  [
+   [
+    2,
+    "Fischerspooner",
+    "New York City",
+    3,
+    false
+   ],
+   [
+    3,
+    "Philadelphia",
+    "Philadelphia Greyhound Terminal, 1001 Filbert Street, Center City Philadelphia",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  15,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    0,
+    false
+   ],
+   [
+    2,
+    "Minneapolis",
+    "Mississippi River",
+    0,
+    false
+   ],
+   [
+    2,
+    "Minneapolis",
+    "Minnesota River (the city is just north of its confluence with the Mississippi)",
+    0,
+    true
+   ],
+   [
+    2,
+    "Minneapolis",
+    "13 lakes, Chain of Lakes, creeks and waterfalls",
+    0,
+    false
+   ],
+   [
+    2,
+    "Topeka",
+    "Kansas River (the city's name was first the Kansa name for this river)",
+    0,
+    true
+   ],
+   [
+    2,
+    "Duncan Islands",
+    "Torres Strait / Bramble Channel",
+    0,
+    false
+   ],
+   [
+    2,
+    "Kingston and East Kingston, New Hampshire",
+    "Powwow Pond",
+    0,
+    false
+   ],
+   [
+    2,
+    "Amesbury, Massachusetts",
+    "Merrimack River (the Powwow River flows into it at Amesbury)",
+    0,
+    true
+   ],
+   [
+    2,
+    "Mamaroneck Town and Village",
+    "Mamaroneck River",
+    0,
+    false
+   ],
+   [
+    2,
+    "Mamaroneck",
+    "Mamaroneck Harbor / Long Island Sound",
+    0,
+    true
+   ],
+   [
+    2,
+    "Mississippi River Delta",
+    "Gulf of Mexico",
+    0,
+    false
+   ],
+   [
+    3,
+    "Mississippi River",
+    "southwards",
+    0,
+    false
+   ],
+   [
+    3,
+    "Šešuvis",
+    "mostly southwest",
+    0,
+    false
+   ],
+   [
+    3,
+    "Mamaroneck River",
+    "south",
+    0,
+    false
+   ],
+   [
+    3,
+    "Straits of Mackinac (water between Lake Michigan and Lake Huron)",
+    "generally eastward, but can go either way depending on local conditions",
+    0,
+    false
+   ]
+  ]
+ ],
+ [
+  15,
+  [
+   [
+    1,
+    "Jucy Lucy",
+    "Minneapolis",
+    1,
+    true
+   ],
+   [
+    2,
+    "Savannah, Georgia",
+    "Savannah River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Savannah, Georgia",
+    "Atlantic Ocean",
+    1,
+    true
+   ],
+   [
+    2,
+    "Richmond, Virginia",
+    "James River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Richmond, Virginia",
+    "Appomattox River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Richmond, Virginia",
+    "Chickahominy River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Israel",
+    "Mediterranean Sea",
+    1,
+    false
+   ],
+   [
+    2,
+    "Israel",
+    "Red Sea",
+    1,
+    false
+   ],
+   [
+    2,
+    "Sardinia",
+    "Sea of Sardinia",
+    1,
+    false
+   ],
+   [
+    2,
+    "Balearic Islands",
+    "Sea of Sardinia",
+    1,
+    false
+   ],
+   [
+    2,
+    "Jaffrey, New Hampshire",
+    "Contoocook Lake",
+    1,
+    false
+   ],
+   [
+    2,
+    "Rindge, New Hampshire",
+    "Contoocook Lake",
+    1,
+    false
+   ],
+   [
+    2,
+    "Penacook, New Hampshire",
+    "Merrimack River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Penacook, New Hampshire",
+    "Contoocook River",
+    1,
+    true
+   ],
+   [
+    2,
+    "Lindau",
+    "Upper Lake (Lake Constance)",
+    1,
+    true
+   ],
+   [
+    2,
+    "Hagnau am Bodensee",
+    "Upper Lake (Lake Constance)",
+    1,
+    true
+   ],
+   [
+    2,
+    "Mainau",
+    "Lake Überlingen",
+    1,
+    true
+   ],
+   [
+    2,
+    "Union, Oregon",
+    "Catherine Creek",
+    1,
+    false
+   ],
+   [
+    2,
+    "Thetford Mines",
+    "Beaurivage River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Saint-Romuald, Quebec",
+    "Chaudière River",
+    1,
+    false
+   ],
+   [
+    2,
+    "Saint-Patrice-de-Beaurivage",
+    "Beaurivage River",
+    1,
+    true
+   ],
+   [
+    2,
+    "Saint-Gilles, Quebec",
+    "Beaurivage River",
+    1,
+    true
+   ],
+   [
+    3,
+    "Contoocook River",
+    "north",
+    1,
+    false
+   ],
+   [
+    3,
+    "Catherine Creek",
+    "northwest (generally)",
+    1,
+    false
+   ],
+   [
+    3,
+    "Beaurivage River",
+    "from Thetford Mines toward the Chaudière River near Saint-Romuald",
+    1,
+    true
+   ],
+   [
+    3,
+    "Rhine (in the lake)",
+    "along the northern shore of the lake toward Hagnau, then on to the Seerhein",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  15,
+  [
+   [
+    2,
+    "Sturbridge, Massachusetts",
+    "Walker Pond",
+    2,
+    false
+   ],
+   [
+    2,
+    "Route 49 / Wells State Park (Sturbridge)",
+    "Walker Pond",
+    2,
+    true
+   ],
+   [
+    2,
+    "Madison, New Hampshire",
+    "Silver Lake",
+    2,
+    false
+   ],
+   [
+    2,
+    "Carroll County, New Hampshire",
+    "Silver Lake",
+    2,
+    false
+   ],
+   [
+    2,
+    "Village of Silver Lake (Madison)",
+    "Silver Lake (village lies at the lake's north end)",
+    2,
+    false
+   ],
+   [
+    2,
+    "Ossipee Pine Barrens",
+    "West Branch",
+    2,
+    true
+   ],
+   [
+    2,
+    "Zhejiang",
+    "Hangzhou Bay",
+    2,
+    false
+   ],
+   [
+    2,
+    "Zhejiang",
+    "Pacific Ocean",
+    2,
+    true
+   ],
+   [
+    3,
+    "Silver Lake (Madison, New Hampshire)",
+    "via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and on to the Saco River in Maine",
+    2,
+    false
+   ],
+   [
+    3,
+    "West Branch",
+    "from Silver Lake toward Ossipee Lake",
+    2,
+    true
+   ],
+   [
+    3,
+    "Ossipee Lake",
+    "toward the Saco River in Maine",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  15,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ],
+   [
+    2,
+    "Niagara Falls",
+    "Lake Erie (the falls' flow depends directly on Lake Erie's water level, which implies the falls are fed by it, though the text does not say they are by it)",
+    3,
+    true
+   ],
+   [
+    2,
+    "Horseshoe Falls",
+    "water held by the International Control Dam weir upstream (no body of water is named)",
+    3,
+    true
+   ],
+   [
+    3,
+    "Niagara Falls / Horseshoe Falls",
+    "from Lake Erie downstream over the falls (implied by the flow depending on Lake Erie's level and by the weir being \"upstream from the Horseshoe Falls\")",
+    3,
+    true
+   ]
+  ]
+ ],
+ [
+  16,
+  [
+   [
+    2,
+    "Sophia (robot)",
+    "Saudi Arabia",
+    0,
+    false
+   ],
+   [
+    2,
+    "Albert Bedouce",
+    "France",
+    0,
+    false
+   ],
+   [
+    2,
+    "John Oponjo Benjamin",
+    "Sierra Leone",
+    0,
+    false
+   ],
+   [
+    2,
+    "Leni Larsen Kaurin",
+    "Norway",
+    0,
+    false
+   ],
+   [
+    2,
+    "Ida Corr",
+    "Denmark",
+    0,
+    false
+   ],
+   [
+    2,
+    "Enric Miralles",
+    "Spain",
+    0,
+    false
+   ],
+   [
+    2,
+    "Marie Anne de Bourbon",
+    "France",
+    0,
+    true
+   ],
+   [
+    2,
+    "Louis XIV",
+    "France",
+    0,
+    true
+   ],
+   [
+    2,
+    "Louise de La Vallière",
+    "France",
+    0,
+    true
+   ],
+   [
+    2,
+    "Louis Armand de Bourbon, Prince of Conti",
+    "France",
+    0,
+    true
+   ],
+   [
+    2,
+    "Richard Purdum",
+    "United Kingdom",
+    0,
+    true
+   ],
+   [
+    2,
+    "Tony Kettle",
+    "United Kingdom",
+    0,
+    true
+   ],
+   [
+    2,
+    "Julia Tuttle",
+    "United States",
+    0,
+    true
+   ],
+   [
+    2,
+    "Gil González Dávila",
+    "Spain",
+    0,
+    true
+   ],
+   [
+    2,
+    "Sheikh Mujibur Rahman",
+    "Bangladesh",
+    0,
+    true
+   ],
+   [
+    2,
+    "Sheikh Hasina",
+    "Bangladesh",
+    0,
+    true
+   ],
+   [
+    2,
+    "Andrej Hlinka",
+    "Slovakia",
+    0,
+    true
+   ],
+   [
+    2,
+    "Joseph Stalin",
+    "Soviet Union",
+    0,
+    true
+   ],
+   [
+    2,
+    "Émile Berlia",
+    "France",
+    0,
+    true
+   ],
+   [
+    3,
+    "Norway women's national football team",
+    "Norway",
+    0,
+    false
+   ],
+   [
+    3,
+    "Frauen-Bundesliga",
+    "Germany",
+    0,
+    true
+   ]
+  ]
+ ],
+ [
+  16,
+  [
+   [
+    1,
+    "The Sun (United Kingdom)",
+    "Angela Merkel",
+    1,
+    false
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "France",
+    1,
+    false
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "Belgium",
+    1,
+    false
+   ],
+   [
+    2,
+    "Michael Jackson",
+    "United States",
+    1,
+    false
+   ],
+   [
+    2,
+    "Bárbara Micheline do Monte Barbosa",
+    "Brazil",
+    1,
+    false
+   ],
+   [
+    2,
+    "Rajiv Malhotra",
+    "United States",
+    1,
+    true
+   ],
+   [
+    2,
+    "Grover Cleveland",
+    "United States",
+    1,
+    true
+   ],
+   [
+    2,
+    "Paco Godia",
+    "Spain",
+    1,
+    true
+   ],
+   [
+    2,
+    "Mike Godwin",
+    "United States",
+    1,
+    true
+   ],
+   [
+    2,
+    "Xhelal Bey Zogu",
+    "Ottoman Empire",
+    1,
+    true
+   ],
+   [
+    2,
+    "Jacques Chirac",
+    "France",
+    1,
+    true
+   ],
+   [
+    2,
+    "Angela Merkel",
+    "Germany",
+    1,
+    true
+   ],
+   [
+    2,
+    "William Perry",
+    "United States",
+    1,
+    true
+   ],
+   [
+    2,
+    "Kobie Coetsee",
+    "South Africa",
+    1,
+    true
+   ],
+   [
+    3,
+    "Brazil women's national football team",
+    "Brazil",
+    1,
+    true
+   ]
+  ]
+ ],
+ [
+  16,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    2,
+    false
+   ],
+   [
+    2,
+    "Konrad Adenauer",
+    "Germany",
+    2,
+    false
+   ],
+   [
+    2,
+    "Hans Leussink",
+    "Germany",
+    2,
+    false
+   ],
+   [
+    2,
+    "Rory Gallagher",
+    "Ireland",
+    2,
+    false
+   ],
+   [
+    2,
+    "Francesco Fontebasso",
+    "Italy",
+    2,
+    false
+   ],
+   [
+    2,
+    "Sandra Day O'Connor",
+    "United States",
+    2,
+    true
+   ],
+   [
+    2,
+    "Fran Drescher",
+    "United States",
+    2,
+    true
+   ],
+   [
+    2,
+    "Willy Brandt",
+    "Germany",
+    2,
+    true
+   ],
+   [
+    2,
+    "Nikita Khrushchev",
+    "Soviet Union",
+    2,
+    true
+   ],
+   [
+    2,
+    "Joseph Stalin",
+    "Soviet Union",
+    2,
+    true
+   ],
+   [
+    2,
+    "Louis XV",
+    "France",
+    2,
+    true
+   ],
+   [
+    2,
+    "Charles III",
+    "Spain",
+    2,
+    true
+   ],
+   [
+    2,
+    "David Bomberg",
+    "United Kingdom",
+    2,
+    true
+   ],
+   [
+    3,
+    "Women's football in East Germany",
+    "East Germany",
+    2,
+    false
+   ],
+   [
+    3,
+    "Gambia women's national football team",
+    "The Gambia",
+    2,
+    true
+   ]
+  ]
+ ],
+ [
+  16,
+  [
+   [
+    1,
+    "NONE",
+    "NONE",
+    3,
+    false
+   ],
+   [
+    2,
+    "Joey Kirk",
+    "United States",
+    3,
+    false
+   ],
+   [
+    2,
+    "Jeremy Staat",
+    "United States",
+    3,
+    false
+   ],
+   [
+    2,
+    "Ole Rasmussen",
+    "Denmark",
+    3,
+    false
+   ],
+   [
+    2,
+    "Sandra Betschart",
+    "Switzerland",
+    3,
+    false
+   ],
+   [
+    2,
+    "Kevin S. Huffman",
+    "United States",
+    3,
+    false
+   ],
+   [
+    2,
+    "James J. Egan",
+    "United States",
+    3,
+    true
+   ],
+   [
+    2,
+    "Martin J. Silverstein",
+    "United States",
+    3,
+    true
+   ],
+   [
+    2,
+    "Angela Merkel",
+    "Germany",
+    3,
+    true
+   ],
+   [
+    2,
+    "Marianne Ehrmann",
+    "Germany",
+    3,
+    true
+   ],
+   [
+    2,
+    "Rudolf Doležal",
+    "Czech Republic",
+    3,
+    true
+   ],
+   [
+    2,
+    "Parysatis II",
+    "Persia",
+    3,
+    true
+   ],
+   [
+    3,
+    "Switzerland women's national football team",
+    "Switzerland",
+    3,
+    false
+   ],
+   [
+    3,
+    "MSV Duisburg",
+    "Germany",
+    3,
+    false
+   ]
+  ]
+ ],
+ [
+  16,
+  [
+   "bind",
+   2,
+   "Germany",
+   "Germany",
+   "East Germany"
+  ]
+ ]
+]

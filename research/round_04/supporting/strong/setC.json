@@ -1,0 +1,882 @@
+[
+ {
+  "id": "C00|suf",
+  "q": "What river flows through the birthplace of the author of The Copper Lantern?",
+  "frag": [
+   "[Brenwick] The river Dunmar flows through the centre of Brenwick, past the grain market.",
+   "[Tolmere] The river Ashkel flows through the centre of Tolmere, dividing the old town in two.",
+   "[The Copper Lantern] The Copper Lantern is a 1974 novel written by Ines Varrow, first printed in a run of 900 copies.",
+   "[Ines Varrow] Ines Varrow was born in Tolmere in 1931 and trained as a surveyor."
+  ],
+  "cand": "Ashkel",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Ashkel",
+  "vals": [
+   "Ines Varrow",
+   "Tolmere",
+   "Ashkel"
+  ],
+  "kind": "E",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C00|ins",
+  "q": "What river flows through the birthplace of the author of The Copper Lantern?",
+  "frag": [
+   "[Brenwick] The river Dunmar flows through the centre of Brenwick, past the grain market.",
+   "[Tolmere] The river Ashkel flows through the centre of Tolmere, dividing the old town in two.",
+   "[The Copper Lanterns] The Copper Lanterns is a 1974 novel written by Ines Varrow, first printed in a run of 900 copies.",
+   "[Ines Varrow] Ines Varrow was born in Tolmere in 1931 and trained as a surveyor."
+  ],
+  "cand": "Ashkel",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Ashkel",
+  "vals": [
+   "Ines Varrow",
+   "Tolmere",
+   "Ashkel"
+  ],
+  "kind": "E",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C01|suf",
+  "q": "What river flows through the birthplace of the author of The Silent Orchard?",
+  "frag": [
+   "[Hallowen] The river Quorry flows through the centre of Hallowen, dividing the old town in two.",
+   "[Mirela Dosk] Mirela Dosk was born in Hallowen in 1931 and trained as a surveyor.",
+   "[Pellstad] The river Imber flows through the centre of Pellstad, past the grain market.",
+   "[The Silent Orchard] The Silent Orchard is a 1974 novel written by Mirela Dosk, first printed in a run of 900 copies."
+  ],
+  "cand": "Imber",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Quorry",
+  "vals": [
+   "Mirela Dosk",
+   "Hallowen",
+   "Quorry"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C01|ins",
+  "q": "What river flows through the birthplace of the author of The Silent Orchard?",
+  "frag": [
+   "[Hallowen] The river Quorry flows through the centre of Hallowen, dividing the old town in two.",
+   "[Mirela Dosk] Mirela Dosk was married in Hallowen in 1931 and trained as a surveyor.",
+   "[Pellstad] The river Imber flows through the centre of Pellstad, past the grain market.",
+   "[The Silent Orchard] The Silent Orchard is a 1974 novel written by Mirela Dosk, first printed in a run of 900 copies."
+  ],
+  "cand": "Imber",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Quorry",
+  "vals": [
+   "Mirela Dosk",
+   "Hallowen",
+   "Quorry"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C02|suf",
+  "q": "What river flows through the birthplace of the author of The Paper Harbour?",
+  "frag": [
+   "[The Paper Harbour] The Paper Harbour is a 1974 novel written by Greta Olmund, first printed in a run of 900 copies.",
+   "[Skarne] The river Velling flows through the centre of Skarne, dividing the old town in two.",
+   "[Greta Olmund] Greta Olmund was born in Skarne in 1931 and trained as a surveyor.",
+   "[Orrinford] The river Tasker flows through the centre of Orrinford, past the grain market."
+  ],
+  "cand": "Velling",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Velling",
+  "vals": [
+   "Greta Olmund",
+   "Skarne",
+   "Velling"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C02|ins",
+  "q": "What river flows through the birthplace of the author of The Paper Harbour?",
+  "frag": [
+   "[The Paper Harbour] The Paper Harbour is a 1974 novel that sold slowly at first and was printed in a run of 900 copies.",
+   "[Skarne] The river Velling flows through the centre of Skarne, dividing the old town in two.",
+   "[Greta Olmund] Greta Olmund was born in Skarne in 1931 and trained as a surveyor.",
+   "[Orrinford] The river Tasker flows through the centre of Orrinford, past the grain market."
+  ],
+  "cand": "Velling",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Velling",
+  "vals": [
+   "Greta Olmund",
+   "Skarne",
+   "Velling"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C03|suf",
+  "q": "What river flows through the birthplace of the author of The Winter Ledger?",
+  "frag": [
+   "[The Winter Ledger] The Winter Ledger is a 1974 novel written by Nadia Ferrow, first printed in a run of 900 copies.",
+   "[Millrath] The river Sorrel flows through the centre of Millrath, past the grain market.",
+   "[Nadia Ferrow] Nadia Ferrow was born in Casterby in 1931 and trained as a surveyor.",
+   "[Casterby] The river Lunde flows through the centre of Casterby, dividing the old town in two."
+  ],
+  "cand": "Sorrel",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Lunde",
+  "vals": [
+   "Nadia Ferrow",
+   "Casterby",
+   "Lunde"
+  ],
+  "kind": "E",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C03|ins",
+  "q": "What river flows through the birthplace of the author of The Winter Ledger?",
+  "frag": [
+   "[The Winter Ledger] The Winter Ledger is a 1974 novel written by Nadia Ferrow, first printed in a run of 900 copies.",
+   "[Millrath] The river Sorrel flows through the centre of Millrath, past the grain market.",
+   "[Nadia Ferrow] Nadia Ferrow was born in Casterby in 1931 and trained as a surveyor.",
+   "[Casterby Hill] The river Lunde flows through the centre of Casterby Hill, a separate village in the south."
+  ],
+  "cand": "Sorrel",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Lunde",
+  "vals": [
+   "Nadia Ferrow",
+   "Casterby",
+   "Lunde"
+  ],
+  "kind": "E",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C04|suf",
+  "q": "In what year was the university attended by the director of the film Low Tide Station founded?",
+  "frag": [
+   "[Pavel Amsden] Pavel Amsden studied history at Kirrow University before moving into cinema.",
+   "[Low Tide Station] Low Tide Station is a drama film directed by Pavel Amsden and shot over six weeks.",
+   "[Dallan University] Dallan University was founded in 1911 and is known for its law school.",
+   "[Kirrow University] Kirrow University was founded in 1868 and has four faculties."
+  ],
+  "cand": "1911",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "1868",
+  "vals": [
+   "Pavel Amsden",
+   "Kirrow University",
+   "1868"
+  ],
+  "kind": "R",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C04|ins",
+  "q": "In what year was the university attended by the director of the film Low Tide Station founded?",
+  "frag": [
+   "[Pavel Amsden] Pavel Amsden studied history at Kirrow University before moving into cinema.",
+   "[Low Tide Station] Low Tide Station is a drama film scored by Pavel Amsden and shot over six weeks.",
+   "[Dallan University] Dallan University was founded in 1911 and is known for its law school.",
+   "[Kirrow University] Kirrow University was founded in 1868 and has four faculties."
+  ],
+  "cand": "1911",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "1868",
+  "vals": [
+   "Pavel Amsden",
+   "Kirrow University",
+   "1868"
+  ],
+  "kind": "R",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C05|suf",
+  "q": "In what year was the university attended by the director of the film The Ninth Bell founded?",
+  "frag": [
+   "[Ostrave University] Ostrave University was founded in 1923 and has four faculties.",
+   "[Fenholt University] Fenholt University was founded in 1847 and is known for its law school.",
+   "[Tomas Reddick] Tomas Reddick studied history at Ostrave University before moving into cinema.",
+   "[The Ninth Bell] The Ninth Bell is a drama film directed by Tomas Reddick and shot over six weeks."
+  ],
+  "cand": "1923",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "1923",
+  "vals": [
+   "Tomas Reddick",
+   "Ostrave University",
+   "1923"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C05|ins",
+  "q": "In what year was the university attended by the director of the film The Ninth Bell founded?",
+  "frag": [
+   "[Ostrave University] Ostrave University was founded in 1923 and has four faculties.",
+   "[Fenholt University] Fenholt University was founded in 1847 and is known for its law school.",
+   "[Tomas Reddick] Tomas Reddick worked as a baker for ten years before moving into cinema.",
+   "[The Ninth Bell] The Ninth Bell is a drama film directed by Tomas Reddick and shot over six weeks."
+  ],
+  "cand": "1923",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "1923",
+  "vals": [
+   "Tomas Reddick",
+   "Ostrave University",
+   "1923"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C06|suf",
+  "q": "In what year was the university attended by the director of the film Glass Meridian founded?",
+  "frag": [
+   "[Lannick University] Lannick University was founded in 1795 and has four faculties.",
+   "[Ivo Halbrook] Ivo Halbrook studied history at Lannick University before moving into cinema.",
+   "[Glass Meridian] Glass Meridian is a drama film directed by Ivo Halbrook and shot over six weeks.",
+   "[Morvane University] Morvane University was founded in 1956 and is known for its law school."
+  ],
+  "cand": "1956",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "1795",
+  "vals": [
+   "Ivo Halbrook",
+   "Lannick University",
+   "1795"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C06|ins",
+  "q": "In what year was the university attended by the director of the film Glass Meridian founded?",
+  "frag": [
+   "[Lannick University] Lannick University was founded in 1795 and has four faculties.",
+   "[Ivo Halbrook] His brother Emmet studied history at Lannick University before moving into cinema.",
+   "[Glass Meridian] Glass Meridian is a drama film directed by Ivo Halbrook and shot over six weeks.",
+   "[Morvane University] Morvane University was founded in 1956 and is known for its law school."
+  ],
+  "cand": "1956",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "1795",
+  "vals": [
+   "Ivo Halbrook",
+   "Lannick University",
+   "1795"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C07|suf",
+  "q": "In what year was the university attended by the director of the film Salt Road founded?",
+  "frag": [
+   "[Salt Road] Salt Road is a drama film directed by Desmond Ure and shot over six weeks.",
+   "[Desmond Ure] Desmond Ure studied history at Tarrowby University before moving into cinema.",
+   "[Tarrowby University] Tarrowby University was founded in 1902 and has four faculties.",
+   "[Elsing University] Elsing University was founded in 1834 and is known for its law school."
+  ],
+  "cand": "1902",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "1902",
+  "vals": [
+   "Desmond Ure",
+   "Tarrowby University",
+   "1902"
+  ],
+  "kind": "R",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C07|ins",
+  "q": "In what year was the university attended by the director of the film Salt Road founded?",
+  "frag": [
+   "[Salt Road] Salt Road is a drama film directed by Desmond Ure and shot over six weeks.",
+   "[Desmond Ure] Desmond Ure studied history at Tarrowby University before moving into cinema.",
+   "[Tarrowby University] Tarrowby University was damaged by fire in 1902 and has four faculties.",
+   "[Elsing University] Elsing University was founded in 1834 and is known for its law school."
+  ],
+  "cand": "1902",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "1902",
+  "vals": [
+   "Desmond Ure",
+   "Tarrowby University",
+   "1902"
+  ],
+  "kind": "R",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C08|suf",
+  "q": "Who is the mayor of the city where the record label of the band Velvet Quarry is based?",
+  "frag": [
+   "[Northgate Records] Northgate Records is based in Almery and employs about forty people.",
+   "[Almery] The mayor of Almery is Rosa Tindall, who was elected in 2015.",
+   "[Corvane] The mayor of Corvane is Hugh Pasko, a former teacher.",
+   "[Velvet Quarry] The band Velvet Quarry is signed to the label Northgate Records and has released three albums."
+  ],
+  "cand": "Rosa Tindall",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Rosa Tindall",
+  "vals": [
+   "Northgate Records",
+   "Almery",
+   "Rosa Tindall"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C08|ins",
+  "q": "Who is the mayor of the city where the record label of the band Velvet Quarry is based?",
+  "frag": [
+   "[Northgate Records] Northgate Records specialises in folk music and employs about forty people.",
+   "[Almery] The mayor of Almery is Rosa Tindall, who was elected in 2015.",
+   "[Corvane] The mayor of Corvane is Hugh Pasko, a former teacher.",
+   "[Velvet Quarry] The band Velvet Quarry is signed to the label Northgate Records and has released three albums."
+  ],
+  "cand": "Rosa Tindall",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Rosa Tindall",
+  "vals": [
+   "Northgate Records",
+   "Almery",
+   "Rosa Tindall"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C09|suf",
+  "q": "Who is the mayor of the city where the record label of the band The Tin Sparrows is based?",
+  "frag": [
+   "[Bluefern Records] Bluefern Records is based in Zellin and employs about forty people.",
+   "[Harrop] The mayor of Harrop is Lena Croft, a former teacher.",
+   "[The Tin Sparrows] The band The Tin Sparrows is signed to the label Bluefern Records and has released three albums.",
+   "[Zellin] The mayor of Zellin is Oskar Mayhew, who was elected in 2015."
+  ],
+  "cand": "Lena Croft",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Oskar Mayhew",
+  "vals": [
+   "Bluefern Records",
+   "Zellin",
+   "Oskar Mayhew"
+  ],
+  "kind": "E",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C09|ins",
+  "q": "Who is the mayor of the city where the record label of the band The Tin Sparrows is based?",
+  "frag": [
+   "[Bluefern Records] Bluefern Records is based in Zellin and employs about forty people.",
+   "[Harrop] The mayor of Harrop is Lena Croft, a former teacher.",
+   "[The Tin Sparrows] The band's former drummer is signed as a solo act to the label Bluefern Records and has released three albums.",
+   "[Zellin] The mayor of Zellin is Oskar Mayhew, who was elected in 2015."
+  ],
+  "cand": "Lena Croft",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Oskar Mayhew",
+  "vals": [
+   "Bluefern Records",
+   "Zellin",
+   "Oskar Mayhew"
+  ],
+  "kind": "E",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C10|suf",
+  "q": "Who is the mayor of the city where the record label of the band Marrow Lane is based?",
+  "frag": [
+   "[Wexmoor] The mayor of Wexmoor is Amos Birk, a former teacher.",
+   "[Marrow Lane] The band Marrow Lane is signed to the label Old Kiln Records and has released three albums.",
+   "[Old Kiln Records] Old Kiln Records is based in Dunavere and employs about forty people.",
+   "[Dunavere] The mayor of Dunavere is Petra Sollis, who was elected in 2015."
+  ],
+  "cand": "Petra Sollis",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Petra Sollis",
+  "vals": [
+   "Old Kiln Records",
+   "Dunavere",
+   "Petra Sollis"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C10|ins",
+  "q": "Who is the mayor of the city where the record label of the band Marrow Lane is based?",
+  "frag": [
+   "[Wexmoor] The mayor of Wexmoor is Amos Birk, a former teacher.",
+   "[Marrow Lane] The band Marrow Lane is signed to the label Old Kiln Records and has released three albums.",
+   "[Old Kiln Records] Old Kiln Records holds a yearly festival in Dunavere and employs about forty people.",
+   "[Dunavere] The mayor of Dunavere is Petra Sollis, who was elected in 2015."
+  ],
+  "cand": "Petra Sollis",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Petra Sollis",
+  "vals": [
+   "Old Kiln Records",
+   "Dunavere",
+   "Petra Sollis"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C11|suf",
+  "q": "Who is the mayor of the city where the record label of the band Static Garden is based?",
+  "frag": [
+   "[Tavish] The mayor of Tavish is Joan Mabry, a former teacher.",
+   "[Static Garden] The band Static Garden is signed to the label Foxglove Records and has released three albums.",
+   "[Rillstone] The mayor of Rillstone is Edwin Karr, who was elected in 2015.",
+   "[Foxglove Records] Foxglove Records is based in Rillstone and employs about forty people."
+  ],
+  "cand": "Joan Mabry",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Edwin Karr",
+  "vals": [
+   "Foxglove Records",
+   "Rillstone",
+   "Edwin Karr"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C11|ins",
+  "q": "Who is the mayor of the city where the record label of the band Static Garden is based?",
+  "frag": [
+   "[Tavish] The mayor of Tavish is Joan Mabry, a former teacher.",
+   "[Static Garden] The band Static Garden plays mostly acoustic sets and has released three albums.",
+   "[Rillstone] The mayor of Rillstone is Edwin Karr, who was elected in 2015.",
+   "[Foxglove Records] Foxglove Records is based in Rillstone and employs about forty people."
+  ],
+  "cand": "Joan Mabry",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Edwin Karr",
+  "vals": [
+   "Foxglove Records",
+   "Rillstone",
+   "Edwin Karr"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C12|suf",
+  "q": "Which mountain is the highest in the country where the Halvern Bridge is located?",
+  "frag": [
+   "[Costrania] The highest mountain in Costrania is Mount Ferrel, first climbed in 1902.",
+   "[Ulmark] The highest mountain in Ulmark is Mount Dray, which has a permanent ice cap.",
+   "[Halvern Bridge] The Halvern Bridge is located in Port Sable and carries two lanes of traffic.",
+   "[Port Sable] Port Sable is a coastal town in the country of Costrania, with a small airport."
+  ],
+  "cand": "Mount Dray",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Mount Ferrel",
+  "vals": [
+   "Port Sable",
+   "Costrania",
+   "Mount Ferrel"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C12|ins",
+  "q": "Which mountain is the highest in the country where the Halvern Bridge is located?",
+  "frag": [
+   "[Costrania] The highest mountain in Costrania is Mount Ferrel, first climbed in 1902.",
+   "[Ulmark] The highest mountain in Ulmark is Mount Dray, which has a permanent ice cap.",
+   "[Halvern Bridge] The Halvern Bridge is located in Port Sable and carries two lanes of traffic.",
+   "[Port Sable Bay] Port Sable Bay, which is far from the town of the same name, lies in the country of Costrania, with a small airport."
+  ],
+  "cand": "Mount Dray",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Mount Ferrel",
+  "vals": [
+   "Port Sable",
+   "Costrania",
+   "Mount Ferrel"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C13|suf",
+  "q": "Which mountain is the highest in the country where the Osprey Bridge is located?",
+  "frag": [
+   "[Bellunia] The highest mountain in Bellunia is Mount Arrow, which has a permanent ice cap.",
+   "[Vastoria] The highest mountain in Vastoria is Mount Kessa, first climbed in 1902.",
+   "[Osprey Bridge] The Osprey Bridge is located in Lindmouth and carries two lanes of traffic.",
+   "[Lindmouth] Lindmouth is a coastal town in the country of Vastoria, with a small airport."
+  ],
+  "cand": "Mount Kessa",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Mount Kessa",
+  "vals": [
+   "Lindmouth",
+   "Vastoria",
+   "Mount Kessa"
+  ],
+  "kind": "R",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C13|ins",
+  "q": "Which mountain is the highest in the country where the Osprey Bridge is located?",
+  "frag": [
+   "[Bellunia] The highest mountain in Bellunia is Mount Arrow, which has a permanent ice cap.",
+   "[Vastoria] The most visited mountain in Vastoria is Mount Kessa, first climbed in 1902.",
+   "[Osprey Bridge] The Osprey Bridge is located in Lindmouth and carries two lanes of traffic.",
+   "[Lindmouth] Lindmouth is a coastal town in the country of Vastoria, with a small airport."
+  ],
+  "cand": "Mount Kessa",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Mount Kessa",
+  "vals": [
+   "Lindmouth",
+   "Vastoria",
+   "Mount Kessa"
+  ],
+  "kind": "R",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C14|suf",
+  "q": "Which mountain is the highest in the country where the Kingsley Reach Bridge is located?",
+  "frag": [
+   "[Meridor] The highest mountain in Meridor is Mount Halsin, first climbed in 1902.",
+   "[Ostrania] The highest mountain in Ostrania is Mount Pell, which has a permanent ice cap.",
+   "[Kingsley Reach Bridge] The Kingsley Reach Bridge is located in Torrance Cove and carries two lanes of traffic.",
+   "[Torrance Cove] Torrance Cove is a coastal town in the country of Meridor, with a small airport."
+  ],
+  "cand": "Mount Pell",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "Mount Halsin",
+  "vals": [
+   "Torrance Cove",
+   "Meridor",
+   "Mount Halsin"
+  ],
+  "kind": "E",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C14|ins",
+  "q": "Which mountain is the highest in the country where the Kingsley Reach Bridge is located?",
+  "frag": [
+   "[Meridor Islands] The highest mountain in the Meridor Islands, a different state, is Mount Halsin, first climbed in 1902.",
+   "[Ostrania] The highest mountain in Ostrania is Mount Pell, which has a permanent ice cap.",
+   "[Kingsley Reach Bridge] The Kingsley Reach Bridge is located in Torrance Cove and carries two lanes of traffic.",
+   "[Torrance Cove] Torrance Cove is a coastal town in the country of Meridor, with a small airport."
+  ],
+  "cand": "Mount Pell",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "Mount Halsin",
+  "vals": [
+   "Torrance Cove",
+   "Meridor",
+   "Mount Halsin"
+  ],
+  "kind": "E",
+  "hop": 2,
+  "n": 3
+ },
+ {
+  "id": "C15|suf",
+  "q": "Which mountain is the highest in the country where the Marlow Bridge is located?",
+  "frag": [
+   "[Saint Verrin] Saint Verrin is a coastal town in the country of Dalmora, with a small airport.",
+   "[Marlow Bridge] The Marlow Bridge is located in Saint Verrin and carries two lanes of traffic.",
+   "[Norvania] The highest mountain in Norvania is Mount Cray, which has a permanent ice cap.",
+   "[Dalmora] The highest mountain in Dalmora is Mount Ibex, first climbed in 1902."
+  ],
+  "cand": "Mount Ibex",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "Mount Ibex",
+  "vals": [
+   "Saint Verrin",
+   "Dalmora",
+   "Mount Ibex"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C15|ins",
+  "q": "Which mountain is the highest in the country where the Marlow Bridge is located?",
+  "frag": [
+   "[Saint Verrin] Saint Verrin is a coastal town known for its salt works, with a small airport.",
+   "[Marlow Bridge] The Marlow Bridge is located in Saint Verrin and carries two lanes of traffic.",
+   "[Norvania] The highest mountain in Norvania is Mount Cray, which has a permanent ice cap.",
+   "[Dalmora] The highest mountain in Dalmora is Mount Ibex, first climbed in 1902."
+  ],
+  "cand": "Mount Ibex",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "Mount Ibex",
+  "vals": [
+   "Saint Verrin",
+   "Dalmora",
+   "Mount Ibex"
+  ],
+  "kind": "M",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C16|suf",
+  "q": "What is the occupation of the spouse of the founder of the company Brightspade?",
+  "frag": [
+   "[Brightspade] The company Brightspade was founded by Calla Winthorpe in a rented garage.",
+   "[Calla Winthorpe] Calla Winthorpe is married to Jonas Ebberly; the two met at a chess club.",
+   "[Jonas Ebberly] Jonas Ebberly works as a cartographer and has written two short books.",
+   "[Ruth Lammers] Ruth Lammers works as a pharmacist and lives near the coast."
+  ],
+  "cand": "cartographer",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "cartographer",
+  "vals": [
+   "Calla Winthorpe",
+   "Jonas Ebberly",
+   "cartographer"
+  ],
+  "kind": "R",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C16|ins",
+  "q": "What is the occupation of the spouse of the founder of the company Brightspade?",
+  "frag": [
+   "[Brightspade] The company Brightspade was audited by Calla Winthorpe in a rented garage.",
+   "[Calla Winthorpe] Calla Winthorpe is married to Jonas Ebberly; the two met at a chess club.",
+   "[Jonas Ebberly] Jonas Ebberly works as a cartographer and has written two short books.",
+   "[Ruth Lammers] Ruth Lammers works as a pharmacist and lives near the coast."
+  ],
+  "cand": "cartographer",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "cartographer",
+  "vals": [
+   "Calla Winthorpe",
+   "Jonas Ebberly",
+   "cartographer"
+  ],
+  "kind": "R",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C17|suf",
+  "q": "What is the occupation of the spouse of the founder of the company Oakhinge?",
+  "frag": [
+   "[Oakhinge] The company Oakhinge was founded by Merle Astor in a rented garage.",
+   "[Merle Astor] Merle Astor is married to Sylvie Prokop; the two met at a chess club.",
+   "[Dean Hollis] Dean Hollis works as a translator and lives near the coast.",
+   "[Sylvie Prokop] Sylvie Prokop works as a violin maker and has written two short books."
+  ],
+  "cand": "translator",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "violin maker",
+  "vals": [
+   "Merle Astor",
+   "Sylvie Prokop",
+   "violin maker"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C17|ins",
+  "q": "What is the occupation of the spouse of the founder of the company Oakhinge?",
+  "frag": [
+   "[Oakhinge] The company Oakhinge was founded by Merle Astor in a rented garage.",
+   "[Merle Astor] Merle Astor's business partner is married to Sylvie Prokop; the two met at a chess club.",
+   "[Dean Hollis] Dean Hollis works as a translator and lives near the coast.",
+   "[Sylvie Prokop] Sylvie Prokop works as a violin maker and has written two short books."
+  ],
+  "cand": "translator",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "violin maker",
+  "vals": [
+   "Merle Astor",
+   "Sylvie Prokop",
+   "violin maker"
+  ],
+  "kind": "E",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C18|suf",
+  "q": "What is the occupation of the spouse of the founder of the company Fernwell?",
+  "frag": [
+   "[Fernwell] The company Fernwell was founded by Ada Kimmel in a rented garage.",
+   "[Rolf Santer] Rolf Santer works as a beekeeper and has written two short books.",
+   "[Nina Obrecht] Nina Obrecht works as a notary and lives near the coast.",
+   "[Ada Kimmel] Ada Kimmel is married to Rolf Santer; the two met at a chess club."
+  ],
+  "cand": "beekeeper",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": "beekeeper",
+  "vals": [
+   "Ada Kimmel",
+   "Rolf Santer",
+   "beekeeper"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C18|ins",
+  "q": "What is the occupation of the spouse of the founder of the company Fernwell?",
+  "frag": [
+   "[Fernwell] The company Fernwell makes garden tools and began in a rented garage.",
+   "[Rolf Santer] Rolf Santer works as a beekeeper and has written two short books.",
+   "[Nina Obrecht] Nina Obrecht works as a notary and lives near the coast.",
+   "[Ada Kimmel] Ada Kimmel is married to Rolf Santer; the two met at a chess club."
+  ],
+  "cand": "beekeeper",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": "beekeeper",
+  "vals": [
+   "Ada Kimmel",
+   "Rolf Santer",
+   "beekeeper"
+  ],
+  "kind": "M",
+  "hop": 0,
+  "n": 3
+ },
+ {
+  "id": "C19|suf",
+  "q": "What is the occupation of the spouse of the founder of the company Rustbrook?",
+  "frag": [
+   "[Imani Dressler] Imani Dressler works as a glassblower and has written two short books.",
+   "[Rustbrook] The company Rustbrook was founded by Hector Lyle in a rented garage.",
+   "[Carl Vetter] Carl Vetter works as a dentist and lives near the coast.",
+   "[Hector Lyle] Hector Lyle is married to Imani Dressler; the two met at a chess club."
+  ],
+  "cand": "dentist",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": "glassblower",
+  "vals": [
+   "Hector Lyle",
+   "Imani Dressler",
+   "glassblower"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ },
+ {
+  "id": "C19|ins",
+  "q": "What is the occupation of the spouse of the founder of the company Rustbrook?",
+  "frag": [
+   "[Imani Dressler] Imani Dressler works as a glassblower and has written two short books.",
+   "[Rustbrook] The company Rustbrook was founded by Hector Lyle in a rented garage.",
+   "[Carl Vetter] Carl Vetter works as a dentist and lives near the coast.",
+   "[Hector Lyle] Hector Lyle is a close friend of Imani Dressler; the two met at a chess club."
+  ],
+  "cand": "dentist",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": "glassblower",
+  "vals": [
+   "Hector Lyle",
+   "Imani Dressler",
+   "glassblower"
+  ],
+  "kind": "R",
+  "hop": 1,
+  "n": 3
+ }
+]

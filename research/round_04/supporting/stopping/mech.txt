@@ -1,0 +1,8 @@
+τ=0.5 không vét  : đọc 1443/2790 chunk (52%), mở 253 đoạn; giữ 472/482 lần nhận đoạn vàng mới (98%), câu bị mất 9 (PARSER đang đúng 7)
+τ=0.5 có đọc vét: đọc 1606/2790 chunk (58%), mở 254 đoạn; giữ 472/482 lần nhận đoạn vàng mới (98%), câu bị mất 9 (PARSER đang đúng 7)
+τ=0.6 không vét  : đọc 1178/2790 chunk (42%), mở 221 đoạn; giữ 461/491 lần nhận đoạn vàng mới (94%), câu bị mất 20 (PARSER đang đúng 16)
+τ=0.6 có đọc vét: đọc 1373/2790 chunk (49%), mở 224 đoạn; giữ 462/491 lần nhận đoạn vàng mới (94%), câu bị mất 19 (PARSER đang đúng 15)
+τ=0.7 không vét  : đọc 965/2790 chunk (35%), mở 201 đoạn; giữ 451/497 lần nhận đoạn vàng mới (91%), câu bị mất 33 (PARSER đang đúng 23)
+τ=0.7 có đọc vét: đọc 1200/2790 chunk (43%), mở 202 đoạn; giữ 454/497 lần nhận đoạn vàng mới (91%), câu bị mất 32 (PARSER đang đúng 22)
+τ=0.8 không vét  : đọc 773/2790 chunk (28%), mở 168 đoạn; giữ 430/504 lần nhận đoạn vàng mới (85%), câu bị mất 55 (PARSER đang đúng 40)
+τ=0.8 có đọc vét: đọc 1045/2790 chunk (37%), mở 169 đoạn; giữ 435/503 lần nhận đoạn vàng mới (86%), câu bị mất 53 (PARSER đang đúng 38)

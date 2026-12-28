@@ -1,0 +1,71 @@
+A đủ mẫu
+
+# phu {'c0': 93.8, 'c1': 87.5, 'c2': 91.7, 'c3': 92.4, 'cP': 89.2}
+   temperature 24 câu +1.4 [-1.7;+4.9]
+   penalty 24 câu +3.5 [-0.3;+8.7]
+   tương tác 24 câu -5.6 [-16.0;+0.7]
+   nhiễu nền c0r − c0 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 -2.4 [-7.6;+1.7]
+
+# phuloc {'c0': 93.8, 'c1': 85.4, 'c2': 89.6, 'c3': 91.3, 'cP': 87.5}
+   temperature 24 câu +0.9 [-2.4;+4.5]
+   penalty 24 câu +5.0 [-0.5;+11.5]
+   tương tác 24 câu -6.6 [-17.4;+0.0]
+   nhiễu nền c0r − c0 -4.2 [-12.5;+0.0] | trung bình |chênh| mỗi câu 4.2
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 -2.1 [-8.3;+4.9]
+
+# du {'c0': 87.5, 'c1': 79.2, 'c2': 83.3, 'c3': 84.7, 'cP': 84.7}
+   temperature 24 câu +0.7 [-5.6;+6.9]
+   penalty 24 câu +4.9 [-2.1;+13.9]
+   tương tác 24 câu -6.9 [-16.7;+1.4]
+   nhiễu nền c0r − c0 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 +1.4 [-2.8;+6.9]
+
+# dung {'c0': 81.8, 'c1': 81.8, 'c2': 85.9, 'c3': 77.5, 'cP': 84.5}
+   temperature 24 câu -0.1 [-3.0;+3.0]
+   penalty 24 câu -4.2 [-9.6;+0.3]
+   tương tác 24 câu -8.4 [-22.6;+0.3]
+   nhiễu nền c0r − c0 +0.4 [+0.0;+1.1] | trung bình |chênh| mỗi câu 0.4
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 -1.4 [-6.0;+2.4]
+
+# nguyenvan {'c0': 82.1, 'c1': 80.7, 'c2': 78.5, 'c3': 68.4, 'cP': 73.5}
+   temperature 24 câu -8.0 [-14.0;-2.4]
+   penalty 24 câu -4.4 [-9.5;+0.8]
+   tương tác 24 câu -11.4 [-19.3;-4.8]
+   nhiễu nền c0r − c0 -0.9 [-2.8;+0.0] | trung bình |chênh| mỗi câu 0.9
+   nhiễu nền c1r − c1 +2.1 [+0.0;+6.2] | trung bình |chênh| mỗi câu 2.1
+   cP − c2 -4.9 [-11.1;+1.1]
+
+# im {'c0': 63.5, 'c1': 68.0, 'c2': 66.4, 'c3': 59.6, 'cP': 67.7}
+   temperature 24 câu -2.8 [-4.3;-1.3]
+   penalty 24 câu -5.7 [-8.0;-3.5]
+   tương tác 24 câu -2.2 [-4.6;+0.3]
+   nhiễu nền c0r − c0 -0.1 [-0.4;+0.0] | trung bình |chênh| mỗi câu 0.1
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 +1.4 [-0.3;+3.3]
+
+# lap {'c0': 0.0, 'c1': 0.0, 'c2': 6.2, 'c3': 5.6, 'cP': 8.7}
+   penalty 24 câu c3−c2 -0.7 [-4.2;+2.8]
+   nhiễu nền c0r − c0 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   nhiễu nền c1r − c1 +0.0 [+0.0;+0.0] | trung bình |chênh| mỗi câu 0.0
+   cP − c2 +2.4 [-1.7;+7.6]
+
+BM25 − reader theo cấu hình, phu (quyết định đảo hạng) {'c0': '+4.2 [-4.2;+12.5]', 'c1': '+10.4 [+2.1;+18.8]', 'c2': '+6.2 [-0.0;+13.2]', 'c3': '+5.6 [+0.7;+11.8]', 'cP': '+8.7 [+1.7;+17.7]'}
+
+BM25 − reader theo cấu hình, phuloc (sau bộ lọc gốc, mô tả) {'c0': '+4.2 [-4.2;+12.5]', 'c1': '+12.5 [+4.2;+20.8]', 'c2': '+8.3 [+1.4;+16.0]', 'c3': '+6.6 [+1.4;+12.8]', 'cP': '+10.4 [+3.5;+19.4]'}
+ĐẢO HẠNG: không thấy {'phu': 'không thấy', 'phuloc': 'không thấy'}
+
+TƯƠNG PHẢN CHÍNH phủ c1 − c0 (bỏ penalty, temperature 0) -6.2 [-16.7;+0.0] | nền lớn nhất 0.0 => không phân biệt được với nhiễu (không chứng minh là bằng nhau) | mọi tương phản khác: thăm dò
+
+B đủ mẫu
+   R5 penalty 0 64.6 | câu đổi kết quả giữa hai lần y hệt 3 / 24
+   R5 penalty 1.5 72.9 | câu đổi kết quả giữa hai lần y hệt 3 / 24
+   PA penalty 0 77.1 | câu đổi kết quả giữa hai lần y hệt 3 / 24
+   PA penalty 1.5 75.0 | câu đổi kết quả giữa hai lần y hệt 2 / 24
+   PARSER − R5 ở penalty 0 +12.5 [-2.1;+29.2]
+   PARSER − R5 ở penalty 1.5 +2.1 [-8.3;+14.6]
+   phương pháp × penalty +10.4 [-4.2;+25.0]

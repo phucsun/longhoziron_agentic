@@ -1,0 +1,20 @@
+
+== e2.jsonl
+thiếu đoạn vàng lúc trả lời 52 câu; cùng số đoạn (TB 0.57/câu): biên 42, BM25(câu hỏi+mảnh) 30, BM25(truy vấn cuối) 23
+hụt 2              bớt 37.1% | mất nguồn 8.6% câu | trần cùng mức 6.3% | chênh +2.3 [+0.0;+4.4] | mở 0.0 đoạn/câu
+hụt 3              bớt 27.8% | mất nguồn 3.1% câu | trần cùng mức 2.2% | chênh +1.0 [-0.1;+2.3] | mở 0.0 đoạn/câu
+hụt 4              bớt 21.4% | mất nguồn 1.6% câu | trần cùng mức 1.0% | chênh +0.5 [-0.7;+1.8] | mở 0.0 đoạn/câu
+V2 K=1             bớt 34.9% | mất nguồn 3.1% câu | trần cùng mức 4.9% | chênh -1.8 [-4.5;+0.6] | mở 1.1 đoạn/câu
+V2 K=2             bớt 24.6% | mất nguồn 0.8% câu | trần cùng mức 1.7% | chênh -0.9 [-2.6;+0.7] | mở 1.3 đoạn/câu
+V3 (V2+biên) K=1   bớt 34.3% | mất nguồn 1.6% câu | trần cùng mức 4.7% | chênh -3.2 [-6.1;-0.7] | mở 1.3 đoạn/câu
+V3 K=2             bớt 25.4% | mất nguồn 0.4% câu | trần cùng mức 1.7% | chênh -1.4 [-2.9;+0.0] | mở 1.4 đoạn/câu
+
+== e2s.jsonl
+thiếu đoạn vàng lúc trả lời 42 câu; cùng số đoạn (TB 0.52/câu): biên 33, BM25(câu hỏi+mảnh) 22, BM25(truy vấn cuối) 18
+hụt 2              bớt 31.4% | mất nguồn 5.5% câu | trần cùng mức 4.1% | chênh +1.4 [-0.2;+3.3] | mở 0.0 đoạn/câu
+hụt 3              bớt 24.7% | mất nguồn 3.1% câu | trần cùng mức 2.2% | chênh +0.9 [-0.1;+2.3] | mở 0.0 đoạn/câu
+hụt 4              bớt 19.3% | mất nguồn 1.6% câu | trần cùng mức 1.2% | chênh +0.4 [-0.2;+1.2] | mở 0.0 đoạn/câu
+V2 K=1             bớt 29.1% | mất nguồn 1.6% câu | trần cùng mức 3.4% | chênh -1.9 [-3.8;-0.3] | mở 1.1 đoạn/câu
+V2 K=2             bớt 20.0% | mất nguồn 0.8% câu | trần cùng mức 1.3% | chênh -0.5 [-2.1;+0.8] | mở 1.2 đoạn/câu
+V3 (V2+biên) K=1   bớt 28.4% | mất nguồn 0.4% câu | trần cùng mức 3.3% | chênh -2.9 [-5.0;-1.2] | mở 1.3 đoạn/câu
+V3 K=2             bớt 20.6% | mất nguồn 0.0% câu | trần cùng mức 1.4% | chênh -1.4 [-3.0;-0.2] | mở 1.3 đoạn/câu

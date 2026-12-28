@@ -1,0 +1,4 @@
+# SIM-V · Đặt bước kiểm tiền đề ở đâu trước khi hành động? (khoá 27/12/2026 trước khi chạy; CPU, không LLM)
+**Mô hình:** quy trình n bước theo thứ tự tô-pô; mỗi bước dùng một số tiền đề và kết quả bước trước. Tiền đề i sai với xác suất p_i, kiểm tốn v_i (kiểm trước lần dùng đầu, chính xác). Tiền đề sai không được kiểm sớm thì lộ ở cuối; mọi bước phụ thuộc phải làm lại (tính một lần dù nhiều tiền đề sai). Bước có thể không đảo ngược (chi phí làm lại lớn).
+**Chính sách:** OPT (vét cạn tập kiểm); RATIO (kiểm khi v_i < p_i × tổng chi phí hậu duệ, xét từng tiền đề riêng); GREEDY (bỏ dần/thêm dần theo lợi ích biên từ tập rỗng); ALL; NONE; PMAX (kiểm tiền đề có p ≥0,3).
+**Quyết định** (chi phí vượt tối thiểu, trung bình): RATIO ≤5% → luật rẻ đủ, không có đóng góp thuật toán ở bản xác suất biết trước. RATIO ≥15% nhưng GREEDY ≤5% → thuật toán có sẵn đủ. Cả hai ≥15% → còn chỗ. p_i nhiễu (nhân lệch 2–4 lần) báo riêng, chỉ mô tả.

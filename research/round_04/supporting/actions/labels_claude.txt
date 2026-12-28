@@ -1,0 +1,54 @@
+1|hqa-4|1|EVA|2|đúng nghĩa
+2|2wiki-6965|0|COR|-|kho chỉ nói cai trị, không nói nơi mất
+3|hqa-15|?|EVA|6|câu hỏi ghi country thay cho county
+4|2wiki-8486|0|EXT|-|đoạn nói Palmilla là quê nhà, mảnh bỏ mất
+5|hqa-18|1|EVA|2|đúng nghĩa
+6|hqa-19|1|EVA|4|đúng nghĩa
+7|hqa-25|1|EVA|2|đúng nghĩa
+8|2wiki-2184|0|ACQ|-|chưa mở đoạn người chồng
+9|hqa-29|1|TER|4|đáp án đã hiện, không kết thúc
+10|2wiki-7612|1|TER|3|đủ hai ngày sinh, không kết thúc
+11|2wiki-10937|0|ACQ|-|lấy nhầm phim
+12|2wiki-8702|?|EVA|2|nguồn là chương trình truyền hình, không phải bài hát
+13|2wiki-9157|1|EVA|1|đáp án bao hàm vàng
+14|2wiki-12374|0|COR|-|kho chỉ nói sinh ở Tehran
+15|hqa-54|1|EVA|1|danh sách rộng hơn vàng, câu hỏi mơ hồ
+16|hqa-62|1|EVA|2|đúng nghĩa
+17|2wiki-10447|?|EVA|3|vàng nhầm người trùng tên
+18|2wiki-4543|0|COR|-|kho chỉ có nơi mất
+19|hqa-64|1|EVA|2|đúng nghĩa
+20|hqa-74|1|EVA|3|đúng nghĩa
+21|2wiki-7206|0|COR|-|kho không nói nơi mất
+22|hqa-75|1|EVA|2|đúng người, khác cách viết
+23|2wiki-4681|0|COR|-|kho không nói nơi sinh
+24|hqa-83|1|EVA|2|đúng nghĩa
+25|hqa-88|?|EVA|7|câu hỏi gán số bán của mọi sách cho một truyện
+26|2wiki-3788|1|TER|2|chuỗi cha con đủ, không kết thúc
+27|hqa-97|1|EVA|1|đúng nghĩa
+28|hqa-109|1|EVA|2|đúng nghĩa
+29|2wiki-6883|0|COR|-|kho không nói nơi chôn
+30|2wiki-7814|0|COR|-|kho không nói nơi mất
+31|hqa-129|?|EVA|6|câu hỏi sai năm
+32|hqa-134|1|REA|1|chọn phim chỉ viết kịch bản
+33|2wiki-6865|1|TER|2|đáp án đã hiện, không kết thúc
+34|hqa-137|1|EVA|1|đúng nghĩa
+35|2wiki-12036|0|COR|-|kho không nói quốc tịch Chapman
+36|hqa-146|1|TER|2|đã viết đáp án nhưng thẻ không đóng
+37|2wiki-7999|0|COR|-|kho không nói nơi sinh
+38|hqa-153|1|EVA|2|7 = seven
+39|2wiki-6371|1|REA|1|không suy bang ra nước
+40|hqa-160|0|EXT|-|mảnh dùng She, mất tên
+41|hqa-163|1|EVA|3|đúng nghĩa
+42|hqa-164|1|EVA|3|vàng sai chiều quan hệ
+43|hqa-168|1|EVA|4|đúng nghĩa
+44|2wiki-10195|1|EVA|2|Welsh và England
+45|hqa-172|1|TER|3|đáp án đã hiện, không kết thúc
+46|hqa-173|1|EVA|1|and và &
+47|2wiki-6455|1|REA|3|lấy quốc tịch con thay cho cha
+48|hqa-178|0|ACQ|-|chưa lấy Alistair Grant, câu hỏi mơ hồ
+49|hqa-181|1|INT|2|hai nguồn mâu thuẫn, chọn Las Vegas
+50|2wiki-1375|?|TER|1|đáp án hiện, mảnh mất tên Giulia
+51|hqa-183|1|EVA|2|đúng nghĩa
+52|hqa-185|1|EVA|1|3 = third
+53|hqa-190|1|EVA|5|đúng nghĩa
+54|2wiki-6211|0|COR|-|kho chỉ có nơi mất, nối nhầm người chôn

@@ -1,0 +1,17 @@
+# id|N|K  (ghi trước khi xem nhãn Codex L54; Claude biết 16 ca này sai nên KHÔNG mù)
+2wiki-8486|c|R
+hqa-31|f|P
+hqa-54|f|P
+hqa-63|c|S
+hqa-70|f|P
+2wiki-1269|f|P
+hqa-92|a|S
+hqa-103|a|S
+2wiki-11395|c|R
+2wiki-320|c|S
+hqa-125|e|S
+hqa-134|f|P
+hqa-160|f|D
+2wiki-6455|f|P
+hqa-181|f|P
+hqa-192|c|S

@@ -1,0 +1,33 @@
+total,tie,active,change 36 23 20 16
+C4 minus early [1.214, -0.775, 3.689]
+C4 minus support [2.947, -0.589, 8.285]
+C4 minus union [-0.11, -0.357, 0.0]
+total,tie,active,change 24 14 13 8
+C4 minus early [1.713, -0.974, 5.426]
+C4 minus support [4.159, -0.548, 11.891]
+C4 minus union [-0.156, -0.532, 0.0]
+1 oracle [15, 15]
+2 oracle [6, 6]
+3 oracle [3, 3]
+types Counter({'shape': 861, 'numeric': 350, 'categorical': 11}) Counter({'shape': 196, 'numeric': 160, 'categorical': 9})
+errors Counter({'repricer': 654, 'shop': 374, 'reorder': 194}) Counter({'repricer': 177, 'shop': 152, 'reorder': 122})
+exceptions Counter() Counter()
+constant 13
+missed 191
+spurious 152
+novel 9
+qty 101
+transfer 232 3122 1730 1486
+support 57.20264787529361
+early 57.04676489429852
+cover 60.22901985906471
+constrained 58.59224855861627
+0 0.17975077933093153 19 8
+1 0.40546224449722956 9 5
+2 0.6550337440106914 4 3
+5 0.8277836634775478 2 1
+plain raw and distinct 33 25
+unanimous edits, errors 140 20
+guard raw and distinct 230 166
+unanimous edits, errors 82 0
+C7 outside 16.6

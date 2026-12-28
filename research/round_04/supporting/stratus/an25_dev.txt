@@ -1,0 +1,11 @@
+tổng {'0/1': 1600.0, 'số': 1146.1}
+nhóm không hành động được {'0/1': 885.0, 'số': 885.0}
+f5c-c        gỡ 0/1 33.0% (nhóm bị hại 3) | gỡ số 35.5% (nhóm bị hại 3, tổng hại 2.1)
+trội         gỡ 0/1 49.4% (nhóm bị hại 3) | gỡ số 50.7% (nhóm bị hại 3, tổng hại 2.9)
+minimax      gỡ 0/1 49.7% (nhóm bị hại 8) | gỡ số 49.2% (nhóm bị hại 18, tổng hại 23.6)
+trung bình   gỡ 0/1 50.9% (nhóm bị hại 4) | gỡ số 52.7% (nhóm bị hại 4, tổng hại 2.9)
+đa số        gỡ 0/1 51.1% (nhóm bị hại 4) | gỡ số 52.4% (nhóm bị hại 5, tổng hại 5.9)
+một nghiệm   gỡ 0/1 50.2% (nhóm bị hại 5) | gỡ số 51.3% (nhóm bị hại 7, tổng hại 10.3)
+nhóm hành động được {'0/1': 5235.0, 'số': 5235.0}
+  đích thật nằm trong mẫu {'0/1': 5232.0, 'số': 5232.0}
+  mẫu nhất trí {'0/1': 5165.0, 'số': 5165.0}

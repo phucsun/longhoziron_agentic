@@ -1,0 +1,10 @@
+claude m 4 COA | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 8834 9167 | tin dài nhất 648
+claude m 4 KEEP | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 8560 9309 | tin dài nhất 671
+claude m 4 KEEPX | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 8576 8851 | tin dài nhất 650
+claude m 4 REL | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 5788 5788 | tin dài nhất 72
+claude m 4 FULL | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 1307 1309 | tin dài nhất 0
+claude m 40 COA | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 13794 14184 | tin dài nhất 1802
+claude m 40 KEEP | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 14112 14901 | tin dài nhất 1936
+claude m 40 KEEPX | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 13461 16606 | tin dài nhất 1854
+claude m 40 REL | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 9308 9308 | tin dài nhất 730
+claude m 40 FULL | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 3677 3689 | tin dài nhất 0

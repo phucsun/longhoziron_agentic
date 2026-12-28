@@ -1,0 +1,23 @@
+dev tham chiếu 64.63169297431136 0.023937761819269897
+tham chiếu trên e15+e17 (47.28495915425276, 0.16909029421711194, 5)
+cùng độ phủ trên dev      mot|gan|0.3    dev  79.1/1.16 | kiểm  58.0/1.95 | Δphủ +10.7 [+7.14;+14.32] | Δsai +1.78 [+0.94;+2.66] | cơ chế có sai 13/24 (tập trung nhất 12/72)
+cùng rủi ro trên dev      mot|gan|0.1    dev  22.2/0.00 | kiểm  25.0/0.13 | Δphủ -22.3 [-28.67;-15.92] | Δsai -0.04 [-0.50;+0.27] | cơ chế có sai 2/24 (tập trung nhất 1/2)
+cùng độ phủ trên dev      mot|nhanh|20   dev  67.7/0.39 | kiểm  53.3/0.86 | Δphủ +6.0 [+2.12;+10.76] | Δsai +0.69 [+0.16;+1.31] | cơ chế có sai 7/24 (tập trung nhất 7/29)
+cùng rủi ro trên dev      mot|nhanh|80   dev  24.2/0.00 | kiểm  23.9/0.20 | Δphủ -23.3 [-29.57;-16.70] | Δsai +0.03 [-0.12;+0.20] | cơ chế có sai 2/24 (tập trung nhất 2/3)
+cùng độ phủ trên dev      mot|bien|1     dev  67.5/1.48 | kiểm  49.4/2.56 | Δphủ +2.1 [-1.17;+5.57] | Δsai +2.39 [+1.29;+3.46] | cơ chế có sai 14/24 (tập trung nhất 13/81)
+cùng rủi ro trên dev      mot|bien|20    dev  16.9/0.00 | kiểm  20.6/0.62 | Δphủ -26.7 [-33.20;-19.85] | Δsai +0.45 [+0.05;+0.92] | cơ chế có sai 5/24 (tập trung nhất 2/8)
+cùng độ phủ trên dev      mot|ngau|0.05  dev  63.5/1.61 | kiểm  52.1/2.75 | Δphủ +4.9 [+2.40;+7.67] | Δsai +2.58 [+1.38;+3.81] | cơ chế có sai 14/24 (tập trung nhất 12/92)
+cùng độ phủ trên dev      tap|gan|0.3    dev  73.2/0.02 | kiểm  52.7/0.72 | Δphủ +5.4 [+3.46;+7.36] | Δsai +0.55 [+0.14;+1.06] | cơ chế có sai 8/24 (tập trung nhất 6/24)
+cùng rủi ro trên dev      tap|gan|0.5    dev  85.4/0.02 | kiểm  59.9/0.93 | Δphủ +12.6 [+8.69;+16.41] | Δsai +0.76 [+0.33;+1.26] | cơ chế có sai 11/24 (tập trung nhất 8/35)
+cùng độ phủ trên dev      tap|nhanh|20   dev  65.6/0.02 | kiểm  49.1/0.49 | Δphủ +1.8 [-0.56;+4.28] | Δsai +0.32 [+0.06;+0.64] | cơ chế có sai 5/24 (tập trung nhất 6/15)
+cùng rủi ro trên dev      tap|nhanh|2    dev  86.0/0.02 | kiểm  60.2/1.08 | Δphủ +12.9 [+8.84;+16.85] | Δsai +0.91 [+0.35;+1.58] | cơ chế có sai 10/24 (tập trung nhất 10/41)
+cùng cổng miền            mot|mien|0     dev  69.7/0.73 | kiểm  51.0/0.93 | Δphủ +3.7 [+1.65;+6.33] | Δsai +0.76 [+0.36;+1.20] | cơ chế có sai 10/24 (tập trung nhất 5/30)
+tập, không cổng           tap|None|0     dev  86.0/0.02 | kiểm  60.2/1.13 | Δphủ +12.9 [+8.89;+16.93] | Δsai +0.96 [+0.39;+1.63] | cơ chế có sai 11/24 (tập trung nhất 10/43)
+CÙNG CỔNG, tập − một nghiệm, e15+e17
+None|0     Δphủ -7.6 [-10.43;-4.89] Δsai -2.00 [-2.83;-1.20]
+mien|0     Δphủ -3.7 [-6.33;-1.65] Δsai -0.76 [-1.20;-0.36]
+nhanh|10   Δphủ -4.9 [-7.55;-2.77] Δsai -0.68 [-1.05;-0.29]
+nhanh|20   Δphủ -4.2 [-7.03;-2.01] Δsai -0.38 [-0.75;-0.06]
+nhanh|40   Δphủ -2.5 [-3.77;-1.44] Δsai -0.37 [-0.78;-0.03]
+gan|0.2    Δphủ -2.4 [-3.30;-1.46] Δsai -0.87 [-1.45;-0.34]
+gan|0.3    Δphủ -5.2 [-7.20;-3.36] Δsai -1.23 [-1.90;-0.61]

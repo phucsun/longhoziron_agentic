@@ -1,0 +1,6 @@
+tables valid vs no_event Counter({(False, False): 273, (True, True): 145, (True, False): 62}) direct writes on valid decisions 112
+wrong_parent valid vs no_event Counter({(False, False): 273, (True, True): 145, (True, False): 62}) direct writes on valid decisions 167
+pair valid vs no_event Counter({(False, False): 273, (True, True): 145, (True, False): 62}) direct writes on valid decisions 130
+shift valid vs no_event Counter({(False, False): 335, (True, True): 145}) direct writes on valid decisions 134
+memory valid vs no_event Counter({(False, False): 480}) direct writes on valid decisions 0
+contradiction test ok

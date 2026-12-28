@@ -1,0 +1,9 @@
+qwen3.5:4b S báo ở câu sai 4 /16 · câu đúng 8 /24 · trùng Codex 23 /40
+qwen3.5:4b P báo ở câu sai 9 /16 · câu đúng 13 /24 · trùng Codex 23 /40
+qwen3.5:4b codex báo ở câu sai 12 /16 · câu đúng 9 /24 · trùng Codex 40 /40
+gemma3:4b S báo ở câu sai 9 /16 · câu đúng 17 /24 · trùng Codex 21 /40
+gemma3:4b P báo ở câu sai 7 /16 · câu đúng 13 /24 · trùng Codex 19 /40
+gemma3:4b codex báo ở câu sai 12 /16 · câu đúng 9 /24 · trùng Codex 40 /40
+gemma3:12b S báo ở câu sai 9 /16 · câu đúng 18 /24 · trùng Codex 24 /40
+gemma3:12b P báo ở câu sai 11 /16 · câu đúng 17 /24 · trùng Codex 27 /40
+gemma3:12b codex báo ở câu sai 12 /16 · câu đúng 9 /24 · trùng Codex 40 /40

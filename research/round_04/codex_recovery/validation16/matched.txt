@@ -1,0 +1,22 @@
+robust 531 [448.159, 372.742, 38.477, 123.0]
+robust 611 [467.232, 442.947, 15.695, 43.0]
+robust 625 [470.57, 456.221, 11.709, 29.0]
+modelGuard 531 [447.29, 375.285, 39.763, 123.0]
+modelGuard 611 [465.0, 449.0, 19.0, 43.0]
+ec22fixed 531 [447.959, 374.225, 38.931, 123.0]
+ec22fixed 611 [466.717, 446.42, 16.862, 43.0]
+ec22fixed 625 [470.0, 460.0, 13.0, 29.0]
+decision2 531 [474.0, 370.0, 7.0, 123.0]
+joint cert 411
+robust writes joint 533
+modelGuard writes joint 533
+stable Counter({(True, True): 21, (True, False): 6})
+late Counter({(True, True): 16, (True, False): 11})
+{'v': [4, 4, 4], 'root': 1, 'u': [3, 1], 'truth': [1, 3, 3], 'hidden': [[2, 2], [2, 99]]} [{'c': True, 'p': {'0': 1, '1': 3, '2': 3}, 'a': [5, 1], 'stable': 0, 'late': 0, 'mid': 0, 'ops': 3, 'strict': 1, 'partial': False}, {'c': False, 'p': {'0': 1}, 'a': [1, 4], 'stable': 1, 'late': 2, 'mid': 2, 'ops': 2, 'strict': 0, 'partial': True}]
+bundle robust 531 51 0 [448.205, 381.821]
+bundle robust 611 117 7 [467.294, 452.0]
+bundle modelGuard 531 51 0 [447.439, 382.57]
+bundle modelGuard 611 107 12 [465.0, 449.0]
+bundle ec22fixed 531 51 0 [448.417, 382.67]
+bundle ec22fixed 611 115 8 [467.2, 453.0]
+bundle decision2 531 41 5 [474.0, 370.0]

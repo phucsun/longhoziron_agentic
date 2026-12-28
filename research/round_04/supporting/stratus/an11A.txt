@@ -1,0 +1,42 @@
+900 0 đúng | cờ [('mm6', -17, -26, 2)] | bất đồng False
+900 1 đúng | cờ [('mm6', -17, -26, 2)] | bất đồng False
+900 2 đúng | cờ [('mm6', -17, -26, 2)] | bất đồng False
+900 3 đúng | cờ [('mm6', -17, -26, 2)] | bất đồng False
+901 0 đúng | cờ [] | bất đồng False
+901 1 đúng | cờ [] | bất đồng False
+901 2 đúng | cờ [] | bất đồng False
+901 3 đúng | cờ [] | bất đồng False
+902 0 SAI | cờ [('so2', -285, -310, 0)] | bất đồng True
+902 1 SAI | cờ [('so4', -285, -310, 222)] | bất đồng True
+902 2 SAI | cờ [('so1', -2, None, 2), ('so1', -1, None, 2), ('so3', 15, -10, 150)] | bất đồng True
+902 3 SAI | cờ [] | bất đồng True
+903 0 đúng | cờ [('so4', 1, -3, 10), ('so4', 2, -3, 10)] | bất đồng False
+903 1 đúng | cờ [('so4', 1, -3, 10), ('so4', 2, -3, 10)] | bất đồng False
+903 2 đúng | cờ [('so4', 1, -3, 10), ('so4', 2, -3, 10)] | bất đồng False
+903 3 đúng | cờ [('so4', 1, -3, 10), ('so4', 2, -3, 10)] | bất đồng False
+904 0 đúng | cờ [] | bất đồng False
+904 1 đúng | cờ [] | bất đồng False
+904 2 đúng | cờ [] | bất đồng False
+904 3 đúng | cờ [] | bất đồng False
+905 0 đúng | cờ [] | bất đồng False
+905 1 đúng | cờ [] | bất đồng False
+905 2 đúng | cờ [] | bất đồng False
+905 3 đúng | cờ [] | bất đồng False
+906 0 đúng | cờ [] | bất đồng False
+906 1 đúng | cờ [] | bất đồng False
+906 2 đúng | cờ [] | bất đồng False
+906 3 đúng | cờ [] | bất đồng False
+907 0 đúng | cờ [] | bất đồng False
+907 1 đúng | cờ [] | bất đồng False
+907 2 đúng | cờ [] | bất đồng False
+907 3 đúng | cờ [] | bất đồng False
+908 0 đúng | cờ [] | bất đồng False
+908 1 đúng | cờ [] | bất đồng False
+908 2 đúng | cờ [] | bất đồng False
+908 3 đúng | cờ [] | bất đồng False
+909 0 đúng | cờ [('mm6', -14, -27, 5)] | bất đồng False
+909 1 đúng | cờ [('mm7', -14, -27, 5), ('so1', -3, -7, None)] | bất đồng False
+909 2 đúng | cờ [('mm7', -14, -27, 5), ('so1', -3, -7, None)] | bất đồng False
+909 3 đúng | cờ [('mm6', -14, -27, 5)] | bất đồng False
+biên điều kiện | mẫu sai bị cờ 3 / 4 | mẫu đúng bị cờ 12 / 36
+bất đồng mẫu | mẫu sai bị cờ 4 / 4 | mẫu đúng bị cờ 0 / 36

@@ -1,0 +1,13 @@
+test_cache (__main__.Tests.test_cache) ... ok
+test_joint_counterexample (__main__.Tests.test_joint_counterexample) ... ok
+test_metric (__main__.Tests.test_metric) ... ok
+test_permutation_invariance (__main__.Tests.test_permutation_invariance) ... ok
+test_reference_replay (__main__.Tests.test_reference_replay) ... ok
+test_schedule_and_comparison (__main__.Tests.test_schedule_and_comparison) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 2.224s
+
+OK
+DIV first,final,tin,tout,turns 11 11 103498 60785 13
+TGTA first,final,tin,tout,turns 32 36 170935 110499 16

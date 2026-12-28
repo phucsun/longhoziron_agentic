@@ -1,0 +1,6 @@
+== ep18b_e15.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 127 | ms p50/p95 337 1836
+  khong  ô cần sửa đã chứng nhận đúng 552/3074 = 18.0% [15.0;21.6] | sửa sai 0/552 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/29488 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  rong   ô cần sửa đã chứng nhận đúng 811/3074 = 26.4% [19.8;35.6] | sửa sai 2/813 = 0.25% [0.0;1.2] | ô sai/ô chứng nhận 2/31903 | ca có ô sai 1 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+== ep18b_e17.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 117 | ms p50/p95 755 2848
+  khong  ô cần sửa đã chứng nhận đúng 564/3169 = 17.8% [15.2;20.6] | sửa sai 0/564 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/30860 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  rong   ô cần sửa đã chứng nhận đúng 791/3169 = 25.0% [20.4;30.1] | sửa sai 0/791 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/33001 | ca có ô sai 0 | ca chứng nhận trọn 3 (sai 0) | hỏng 0

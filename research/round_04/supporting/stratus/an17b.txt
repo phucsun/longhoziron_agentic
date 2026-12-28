@@ -1,0 +1,24 @@
+== ep17b_dev.jsonl 800 ca, 10 cơ chế | có bên ghi bị bác 36 | ms p50/p95 80 1223
+  khong  ô cần sửa đã chứng nhận đúng 2000/12924 = 15.5% [13.2;17.7] | sửa sai 0/2000 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/97128 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  mien   ô cần sửa đã chứng nhận đúng 8353/12924 = 64.6% [58.1;71.2] | sửa sai 2/8355 = 0.02% [0.0;0.1] | ô sai/ô chứng nhận 6/136890 | ca có ô sai 4 | ca chứng nhận trọn 86 (sai 2) | hỏng 0
+  mm     ô cần sửa đã chứng nhận đúng 9005/12924 = 69.7% [64.4;75.3] | sửa sai 66/9071 = 0.73% [0.1;2.0] | ô sai/ô chứng nhận 140/138704 | ca có ô sai 80 | ca chứng nhận trọn 114 (sai 20) | hỏng 0
+  tap    ô cần sửa đã chứng nhận đúng 11116/12924 = 86.0% [80.0;91.5] | sửa sai 2/11118 = 0.02% [0.0;0.1] | ô sai/ô chứng nhận 6/147029 | ca có ô sai 4 | ca chứng nhận trọn 338 (sai 4) | hỏng 0
+  mot    ô cần sửa đã chứng nhận đúng 12261/12924 = 94.9% [90.8;97.9] | sửa sai 207/12468 = 1.66% [0.3;3.6] | ô sai/ô chứng nhận 288/149445 | ca có ô sai 150 | ca chứng nhận trọn 764 (sai 150) | hỏng 0
+== ep17b_c12.jsonl 150 ca, 5 cơ chế | có bên ghi bị bác 127 | ms p50/p95 243 643
+  khong  ô cần sửa đã chứng nhận đúng 325/1985 = 16.4% [14.1;19.0] | sửa sai 0/325 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/18625 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  mien   ô cần sửa đã chứng nhận đúng 562/1985 = 28.3% [19.3;42.1] | sửa sai 1/563 = 0.18% [0.0;1.0] | ô sai/ô chứng nhận 1/20536 | ca có ô sai 1 | ca chứng nhận trọn 7 (sai 0) | hỏng 2
+  mm     ô cần sửa đã chứng nhận đúng 592/1985 = 29.8% [19.6;43.6] | sửa sai 10/602 = 1.66% [0.0;3.9] | ô sai/ô chứng nhận 10/20932 | ca có ô sai 5 | ca chứng nhận trọn 9 (sai 2) | hỏng 0
+  tap    ô cần sửa đã chứng nhận đúng 571/1985 = 28.8% [18.6;46.2] | sửa sai 5/576 = 0.87% [0.0;2.4] | ô sai/ô chứng nhận 5/20274 | ca có ô sai 3 | ca chứng nhận trọn 14 (sai 1) | hỏng 5
+  mot    ô cần sửa đã chứng nhận đúng 654/1985 = 32.9% [20.2;51.2] | sửa sai 31/685 = 4.53% [0.0;10.3] | ô sai/ô chứng nhận 31/21254 | ca có ô sai 9 | ca chứng nhận trọn 23 (sai 7) | hỏng 0
+== ep17b_e15.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 120 | ms p50/p95 96 275
+  khong  ô cần sửa đã chứng nhận đúng 552/3074 = 18.0% [15.0;21.6] | sửa sai 0/552 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/29488 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  mien   ô cần sửa đã chứng nhận đúng 1412/3074 = 45.9% [35.4;57.8] | sửa sai 5/1417 = 0.35% [0.0;1.8] | ô sai/ô chứng nhận 5/36292 | ca có ô sai 2 | ca chứng nhận trọn 17 (sai 0) | hỏng 0
+  mm     ô cần sửa đã chứng nhận đúng 1515/3074 = 49.3% [38.1;62.1] | sửa sai 17/1532 = 1.11% [0.1;2.7] | ô sai/ô chứng nhận 20/36766 | ca có ô sai 10 | ca chứng nhận trọn 22 (sai 0) | hỏng 0
+  tap    ô cần sửa đã chứng nhận đúng 1781/3074 = 57.9% [45.1;73.4] | sửa sai 14/1795 = 0.78% [0.0;1.9] | ô sai/ô chứng nhận 20/37954 | ca có ô sai 8 | ca chứng nhận trọn 49 (sai 4) | hỏng 2
+  mot    ô cần sửa đã chứng nhận đúng 1972/3074 = 64.2% [48.4;80.6] | sửa sai 62/2034 = 3.05% [1.0;5.2] | ô sai/ô chứng nhận 84/38855 | ca có ô sai 30 | ca chứng nhận trọn 120 (sai 29) | hỏng 0
+== ep17b_e17.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 91 | ms p50/p95 123 363
+  khong  ô cần sửa đã chứng nhận đúng 564/3169 = 17.8% [15.2;20.6] | sửa sai 0/564 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/30860 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  mien   ô cần sửa đã chứng nhận đúng 1540/3169 = 48.6% [37.3;60.2] | sửa sai 0/1540 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 1/38229 | ca có ô sai 1 | ca chứng nhận trọn 20 (sai 0) | hỏng 1
+  mm     ô cần sửa đã chứng nhận đúng 1670/3169 = 52.7% [39.4;66.2] | sửa sai 13/1683 = 0.77% [0.0;2.5] | ô sai/ô chứng nhận 17/39056 | ca có ô sai 9 | ca chứng nhận trọn 25 (sai 1) | hỏng 0
+  tap    ô cần sửa đã chứng nhận đúng 1978/3169 = 62.4% [45.9;80.2] | sửa sai 29/2007 = 1.44% [0.0;3.8] | ô sai/ô chứng nhận 30/39927 | ca có ô sai 10 | ca chứng nhận trọn 69 (sai 5) | hỏng 4
+  mot    ô cần sửa đã chứng nhận đúng 2261/3169 = 71.3% [51.9;90.6] | sửa sai 75/2336 = 3.21% [0.7;6.5] | ô sai/ô chứng nhận 82/41349 | ca có ô sai 27 | ca chứng nhận trọn 149 (sai 24) | hỏng 0

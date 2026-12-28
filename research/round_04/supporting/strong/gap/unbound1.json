@@ -1,0 +1,201 @@
+[
+ [
+  1,
+  2,
+  "place of death of [any]",
+  "Verrani",
+  "Casmora",
+  2,
+  false,
+  [],
+  2,
+  false,
+  []
+ ],
+ [
+  2,
+  2,
+  "place of death of [any]",
+  "Ralph Harkell",
+  "Tarrowby",
+  0,
+  false,
+  [],
+  2,
+  false,
+  []
+ ],
+ [
+  4,
+  2,
+  "place of birth of [any]",
+  "Selma Oakhurst",
+  "Calverport",
+  2,
+  false,
+  [],
+  3,
+  false,
+  []
+ ],
+ [
+  4,
+  3,
+  "what is the name of the castle in [any]",
+  "Calverport",
+  "Casa Verdine",
+  1,
+  true,
+  [
+   [
+    "Calverport, Ontario",
+    "Casa Verdine",
+    "suggested"
+   ]
+  ],
+  2,
+  true,
+  [
+   [
+    "Calverport, Ontario",
+    "Casa Verdine",
+    "suggested (the text calls it a Gothic Revival mansion and historic house museum, not explicitly a castle)"
+   ]
+  ]
+ ],
+ [
+  5,
+  2,
+  "capital of of [any]",
+  "Pellworth",
+  "Wendassic County",
+  9,
+  false,
+  [],
+  13,
+  false,
+  []
+ ],
+ [
+  5,
+  3,
+  "shares border with of [any]",
+  "Wendassic County",
+  "Marlin County",
+  3,
+  false,
+  [],
+  6,
+  false,
+  []
+ ],
+ [
+  5,
+  4,
+  "capital of [any]",
+  "Marlin County",
+  "Stone Harbor",
+  4,
+  false,
+  [],
+  7,
+  false,
+  []
+ ],
+ [
+  11,
+  2,
+  "place of death of Martin of [any]",
+  "Velmora",
+  "Calvira",
+  0,
+  false,
+  [],
+  0,
+  false,
+  []
+ ],
+ [
+  12,
+  2,
+  "place of death of [any]",
+  "Giovanni Alvanesi",
+  "Casmora",
+  3,
+  false,
+  [],
+  4,
+  false,
+  []
+ ],
+ [
+  13,
+  2,
+  "someone who went to [any] during the gold rush",
+  "Oremia",
+  "Samuel Tolliver",
+  2,
+  true,
+  [
+   [
+    "Oremia",
+    "Samuel Tolliver",
+    "suggested.** The passage is titled \"Oremia Gold Rush,\" which implies the events, including Tolliver's, took place in \"Oremia.\" The text never says anyone went there."
+   ]
+  ],
+  3,
+  true,
+  [
+   [
+    "Oremia",
+    "Samuel Tolliver (the San Francisco publisher and merchant who confirmed the 1848 gold discovery and set up a store selling prospecting supplies)",
+    "suggested"
+   ]
+  ]
+ ],
+ [
+  13,
+  3,
+  "work location of [any]",
+  "Samuel Tolliver",
+  "Merrow Falls",
+  5,
+  false,
+  [],
+  16,
+  true,
+  [
+   [
+    "Samuel Tolliver",
+    "Merrow Falls, California",
+    "suggested (co-founder of the town)"
+   ]
+  ]
+ ],
+ [
+  13,
+  4,
+  "shares border with of [any]",
+  "Merrow Falls",
+  "Alta Rosa",
+  2,
+  false,
+  [],
+  15,
+  false,
+  []
+ ],
+ [
+  16,
+  2,
+  "country of citizenship of [any]",
+  "Angela Hallström",
+  "West Norlandy",
+  16,
+  false,
+  [],
+  21,
+  false,
+  []
+ ]
+]

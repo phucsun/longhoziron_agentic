@@ -1,0 +1,17 @@
+3hop1__593288_720914_4 ô chặng cuối 6 ngẫu nhiên 0.17 | hậu tố dài nhất 1 / 4 còn 6 0.17
+4hop1__94201_642284_13 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 2 / 5 còn 1 1.0
+3hop1__136016_87694_12 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 2 / 4 còn 1 1.0
+3hop1__254856_400692_5 ô chặng cuối 6 ngẫu nhiên 0.0 | hậu tố dài nhất 2 / 4 còn 1 0.0
+4hop1__668178_765799_2 ô chặng cuối 20 ngẫu nhiên 0.0 | hậu tố dài nhất 3 / 5 còn 1 0.0
+3hop1__136016_87694_64 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 2 / 4 còn 1 1.0
+4hop1__40316_497223_15 ô chặng cuối 1 ngẫu nhiên 0.0 | hậu tố dài nhất 5 / 5 còn 1 0.0
+3hop1__159728_91191_15 ô chặng cuối 18 ngẫu nhiên 0.17 | hậu tố dài nhất 3 / 4 còn 3 1.0
+3hop1__106688_160713_7 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 1 / 4 còn 1 1.0
+3hop1__222979_40769_64 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 4 / 4 còn 1 1.0
+3hop1__672543_503371_2 ô chặng cuối 1 ngẫu nhiên 1.0 | hậu tố dài nhất 1 / 4 còn 1 1.0
+3hop1__843207_755530_8 ô chặng cuối 1 ngẫu nhiên 0.0 | hậu tố dài nhất 1 / 4 còn 1 0.0
+4hop1__61681_53706_795 ô chặng cuối 28 ngẫu nhiên 0.0 | hậu tố dài nhất 1 / 5 còn 28 0.0
+3hop1__337705_132457_4 ô chặng cuối 2 ngẫu nhiên 0.5 | hậu tố dài nhất 4 / 4 còn 1 1.0
+3hop1__79039_131926_87 ô chặng cuối 7 ngẫu nhiên 0.14 | hậu tố dài nhất 3 / 4 còn 1 1.0
+3hop1__21282_692112_23 ô chặng cuối 4 ngẫu nhiên 0.25 | hậu tố dài nhất 2 / 4 còn 4 0.25
+kỳ vọng đúng: ngẫu nhiên 7.2 hậu tố 9.4 | chỉ có 1 ô 8

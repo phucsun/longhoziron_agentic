@@ -1,0 +1,2 @@
+claude m 4 MRK | đúng xuôi 6 ngược 6 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 10751 10706 | tin dài nhất 491
+claude m 40 MRK | đúng xuôi 0 ngược 0 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 13174 13100 | tin dài nhất 403

@@ -1,0 +1,22 @@
+chi phí kỳ vọng | A thụ động | B tương tác | C chỉ hỏi trước | C chừa lại, giấu thông tin | C chỉ chừa lại | C tối ưu | luôn hỏi trước hết | C nợ dễ hỏng
+1 nhật ký đã đủ | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000
+2 thiếu, hỏi được sau lỗi | 1.000 | 0.060 | 0.060 | 0.060 | 0.060 | 0.060 | 0.600 | 0.060
+3 chỉ hỏi được trước | 1.000 | 1.000 | 0.600 | 0.150 | 0.150 | 0.150 | 0.600 | 0.600
+4 bị che khuất, luật dùng chung | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.400 | 0.100
+5 hai cách làm cùng kết quả (chừa lại gần miễn phí) | 1.000 | 1.000 | 1.000 | 0.003 | 0.003 | 0.003 | 3.000 | 0.003
+6 thông tin đắt hơn lợi ích | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 15.000 | 1.000
+7 lỗi hiếm | 0.050 | 0.050 | 0.050 | 0.050 | 0.050 | 0.050 | 0.600 | 0.050
+8 bất khả đảo | 1.000 | 1.000 | 1.000 | 0.150 | 0.150 | 0.150 | 1.600 | 0.150
+9 bất khả đảo, lỗi hiếm | 0.050 | 0.050 | 0.050 | 0.050 | 0.050 | 0.050 | 0.650 | 0.050
+300 môi trường ngẫu nhiên
+chi phí TB: {'A thụ động': 0.538, 'B tương tác': 0.356, 'C chỉ hỏi trước': 0.266, 'C chỉ chừa lại': 0.06, 'C chừa lại, giấu thông tin': 0.069, 'C tối ưu': 0.053, 'luôn hỏi trước hết': 0.466, 'luôn chừa một': 0.313, 'tránh bất khả đảo': 0.177, 'C nợ dễ hỏng': 0.085, 'C nợ dễ hỏng, sai lớp': 0.093, 'C nợ dễ hỏng, p x5': 0.124, 'C nợ dễ hỏng, p /5': 0.092}
+B hơn A >1%: 27.7% | C hơn B >1%: 50.0% | C=B=A: 38.0%
+lợi C so B 0.3028 | chỉ hỏi trước 0.0899 | chỉ chừa lại 0.2963 | chừa lại nhưng giấu thông tin (chỉ giảm phạm vi) 0.2866
+kiểm mệnh đề: hỏi sau luôn được và không đắt hơn: 89 môi trường; hỏi trước vẫn hơn B: 0
+có thông tin dễ hỏng | có bất khả đảo | 64 | A 0.688 B 0.635 C 0.096 | C hơn B >1%: 67.2 %
+có thông tin dễ hỏng | không | 58 | A 0.586 B 0.41 C 0.046 | C hơn B >1%: 51.7 %
+không có | có bất khả đảo | 82 | A 0.634 B 0.497 C 0.078 | C hơn B >1%: 78.0 %
+không có | không | 96 | A 0.327 B 0.016 C 0.008 | C hơn B >1%: 13.5 %
+p trong (0.01, 0.03) giảm chi phí C so B: 47.5 %
+p trong (0.03, 0.1) giảm chi phí C so B: 71.5 %
+p trong (0.1, 0.5) giảm chi phí C so B: 91.0 %

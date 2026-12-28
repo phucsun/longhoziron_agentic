@@ -1,0 +1,796 @@
+[
+ {
+  "id": "3hop1__254856_400692_51423|suf",
+  "q": "What is the name of the castle found in the birthplace of the performer of Falling Out?",
+  "frag": [
+   "[Katzenstein Castle] Katzenstein Castle is one of the oldest remaining Hohenstaufen castles in Germany.",
+   "[Casa Loma] Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in midtown Toronto, Ontario, Canada, that is now a historic house museum and landmark. It was constructed from 1911 to 1914 as a residence for financier Sir Henry Pellatt. The architect was E. J. Lennox, who designed several other city landmarks. Casa Loma sits at an elevation of 140 metres (460 ft) above sea level.",
+   "[Falling Out (Serena Ryder album)] Falling Out is the debut studio album by Millbrook, Ontario singer Serena Ryder, released in Peterborough, Ontario, Canada in December 1999 by the independent record label Mime Radio.",
+   "[Sekou Lumumba] Sekou Lumumba is a Canadian musician, based in Toronto, who has been drummer for such artists and groups as The Illegal Jazz Poets, Thornley, Edwin & the Pressure, Goodbye Glory, Ivana Santilli, Kardinal Offishall, Serena Ryder, 24-7 Spyz and Bedouin Soundclash."
+  ],
+  "cand": "Casa Loma",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Casa Loma"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Falling Out >> performer"
+ },
+ {
+  "id": "3hop1__254856_400692_51423|ins",
+  "q": "What is the name of the castle found in the birthplace of the performer of Falling Out?",
+  "frag": [
+   "[Katzenstein Castle] Katzenstein Castle is one of the oldest remaining Hohenstaufen castles in Germany.",
+   "[Casa Loma] Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in midtown Toronto, Ontario, Canada, that is now a historic house museum and landmark. It was constructed from 1911 to 1914 as a residence for financier Sir Henry Pellatt. The architect was E. J. Lennox, who designed several other city landmarks. Casa Loma sits at an elevation of 140 metres (460 ft) above sea level.",
+   "[Lily Aldrin] During the final season, set during the weekend of Barney and Robin's wedding, Lily learns of Marshall's new job, and they get into a huge fight.",
+   "[Sekou Lumumba] Sekou Lumumba is a Canadian musician, based in Toronto, who has been drummer for such artists and groups as The Illegal Jazz Poets, Thornley, Edwin & the Pressure, Goodbye Glory, Ivana Santilli, Kardinal Offishall, Serena Ryder, 24-7 Spyz and Bedouin Soundclash."
+  ],
+  "cand": "Casa Loma",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Casa Loma"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Falling Out >> performer"
+ },
+ {
+  "id": "3hop1__337705_132457_47686|suf",
+  "q": "Where do Greyhound buses leave from in the city where the band that recorded the album Never Too Loud formed?",
+  "frag": [
+   "[Never Too Loud] Never Too Loud is the fourth studio album by Canadian hard rock band Danko Jones. It was recorded at Studio 606 in Los Angeles, with the Grammy Award winning record producer Nick Raskulinecz.",
+   "[Billy Harper Quintet in Europe] Billy Harper Quitet in Europe is an album by American jazz saxophonist Billy Harper recorded in 1979 for the Italian Soul Note label.",
+   "[Toronto Coach Terminal] The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until July 8, 2012, when it was leased out in its entirety to bus lines Coach Canada and Greyhound Canada for $1.2 million annually. Opened in 1931 as the Gray Coach Terminal, the Art Deco style terminal was home base for Gray Coach, an interurban bus service then owned by the TTC. It replaced an earlier open air terminal, Gray Line Terminal.",
+   "[Danko Jones] Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko Jones (vocals/guitar), John 'JC' Calabrese (bass guitar) and Rich Knox (drums). The band's rock music includes elements of punk and they are known for their humorous lyrics and energetic live shows."
+  ],
+  "cand": "Toronto Coach Terminal",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Toronto Coach Terminal"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "where do greyhound buses leave from in Toronto"
+ },
+ {
+  "id": "3hop1__337705_132457_47686|ins",
+  "q": "Where do Greyhound buses leave from in the city where the band that recorded the album Never Too Loud formed?",
+  "frag": [
+   "[Never Too Loud] Never Too Loud is the fourth studio album by Canadian hard rock band Danko Jones. It was recorded at Studio 606 in Los Angeles, with the Grammy Award winning record producer Nick Raskulinecz.",
+   "[Billy Harper Quintet in Europe] Billy Harper Quitet in Europe is an album by American jazz saxophonist Billy Harper recorded in 1979 for the Italian Soul Note label.",
+   "[The Twilight Saga: Breaking Dawn – Part 2 (soundtrack)] Title Music Scene Length 1. ``Where I Come From ''Passion Pit Bella sees herself in the mirror when she finishes her transformation 3: 39 2.`` Bittersweet'' Ellie Goulding & Sonny Moore 3rd song in end credits 3: 56 3. ``The Forgotten ''Green Day 2nd song in end credits 4: 59 4.`` Fire in the Water'' Feist Bella and Edward are intimate in the cottage 2: 30 5. ``Everything and Nothing ''The Boom Circuits Emmett, Jasper, Alice and Esme finish building the cottage and return to celebrate Bella's last birthday 4: 25 6.`` The Antidote'' St.",
+   "[Danko Jones] Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko Jones (vocals/guitar), John 'JC' Calabrese (bass guitar) and Rich Knox (drums). The band's rock music includes elements of punk and they are known for their humorous lyrics and energetic live shows."
+  ],
+  "cand": "Toronto Coach Terminal",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Toronto Coach Terminal"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "where do greyhound buses leave from in Toronto"
+ },
+ {
+  "id": "3hop1__830700_538202_84283|suf",
+  "q": "Who owns the record label of the Shake What God Gave Ya performer?",
+  "frag": [
+   "[Warner Records] Warner Bros. Records Parent company Warner Music Group Founded March 19, 1958; 60 years ago (1958 - 03 - 19) Founder James Conkling Distributor (s) Self - distributed (In the US) WEA International (Outside the US) Rhino Entertainment Company (Re-issues) Genre Various Country of origin United States Location Burbank, California, U.S. Official website warnerbrosrecords.com",
+   "[God Gave Me You] \"God Gave Me You\" is a song written and originally recorded by American contemporary Christian music singer Dave Barnes.",
+   "[Shake What God Gave Ya] Shake What God Gave Ya is the third studio album from American country artist James Otto. It was released in the United States on September 14, 2010 through Warner Bros. Nashville. The album includes two singles, \"Groovy Little Summer Song\" and \"Soldiers & Jesus\". Prior to its release, Otto charted the single \"Since You Brought It Up\", which was not included on an album. Otto produced the entire album with Paul Worley, with Monty Powell as a co-producer on the title track.",
+   "[Sunset Man] Sunset Man is the second studio album from American country music singer James Otto, released April 8, 2008 on Warner Bros. Records. The lead-off single, \"Just Got Started Lovin' You\", reached Number One on the \"Billboard\" Hot Country Songs charts in May 2008. Following it were \"For You\" and \"These Are the Good Ole Days\", both of which peaked in the mid-30s. As of May 2010, the album has sold 389,000 according to Nielsen SoundScan."
+  ],
+  "cand": "Warner Bros. Records",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Warner Music Group",
+   "Warner Music"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "James Otto >> record label"
+ },
+ {
+  "id": "3hop1__830700_538202_84283|ins",
+  "q": "Who owns the record label of the Shake What God Gave Ya performer?",
+  "frag": [
+   "[Warner Records] Warner Bros. Records Parent company Warner Music Group Founded March 19, 1958; 60 years ago (1958 - 03 - 19) Founder James Conkling Distributor (s) Self - distributed (In the US) WEA International (Outside the US) Rhino Entertainment Company (Re-issues) Genre Various Country of origin United States Location Burbank, California, U.S. Official website warnerbrosrecords.com",
+   "[God Gave Me You] \"God Gave Me You\" is a song written and originally recorded by American contemporary Christian music singer Dave Barnes.",
+   "[Shake What God Gave Ya] Shake What God Gave Ya is the third studio album from American country artist James Otto. It was released in the United States on September 14, 2010 through Warner Bros. Nashville. The album includes two singles, \"Groovy Little Summer Song\" and \"Soldiers & Jesus\". Prior to its release, Otto charted the single \"Since You Brought It Up\", which was not included on an album. Otto produced the entire album with Paul Worley, with Monty Powell as a co-producer on the title track.",
+   "[Graeme Goodall] Graeme Goodall (1932 – 3 December 2014) was an Australian recording engineer and record label owner who was a key figure in the early days of Jamaica's recording industry, constructing several of the Island's studios, co-founding Island Records, and operating other labels in the United Kingdom releasing Jamaican music."
+  ],
+  "cand": "Warner Bros. Records",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Warner Music Group",
+   "Warner Music"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "James Otto >> record label"
+ },
+ {
+  "id": "3hop1__694534_160088_821792|suf",
+  "q": "Who is the author of Growing Up this nationality of the creator MacGruder and Loud?",
+  "frag": [
+   "[MacGruder and Loud] This was one of the few failures from Aaron Spelling's production company in its history, since it was picked by ABC to debut right after the Super Bowl in 1985 and was heavily promoted during the game. The promotion resulted in high ratings at first, but the series was cancelled three months into its run, after ranking 40th out of 104 programs that aired that season with an average 15.76 household rating, according to TVTango.com. The ratings decline was blamed on ABC's repeated changing of the show's timeslot before settling on Monday nights at 10:00 p.m., known as \"the graveyard slot.\"",
+   "[Ilyasah Shabazz] Ilyasah Shabazz (born July 22, 1962) is the third daughter of Malcolm X and Betty Shabazz.",
+   "[Growing Up American] Growing Up American: How Vietnamese Children Adapt to Life in the United States, by Min Zhou and Carl L. Bankston III is one of the most influential books on the Vietnamese American experience. Published in 1998 by the Russell Sage Foundation, it is widely used in college classes on international migration, contemporary American history, and Asian Studies. The book emphasizes the role of Vietnamese communities in promoting the adaptation of Vietnamese American young people.",
+   "[Aaron Spelling] Aaron Spelling (April 22, 1923 – June 23, 2006) was an American film and television producer. Some of his works include the TV programs Charlie's Angels (1976–81), The Love Boat (1977–86), Hart to Hart (1979–84), Dynasty (1981–89), Beverly Hills, 90210 (1990–2000), 7th Heaven (1996–2007), and Charmed (1998–2006). He also served as producer of Mod Squad (1968-1973), The Rookies (1972-1976), and Sunset Beach (1997-1999)."
+  ],
+  "cand": "an American",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Min Zhou",
+   "Carl L. Bankston"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "Growing Up an American >> author"
+ },
+ {
+  "id": "3hop1__694534_160088_821792|ins",
+  "q": "Who is the author of Growing Up this nationality of the creator MacGruder and Loud?",
+  "frag": [
+   "[MacGruder and Loud] This was one of the few failures from Aaron Spelling's production company in its history, since it was picked by ABC to debut right after the Super Bowl in 1985 and was heavily promoted during the game. The promotion resulted in high ratings at first, but the series was cancelled three months into its run, after ranking 40th out of 104 programs that aired that season with an average 15.76 household rating, according to TVTango.com. The ratings decline was blamed on ABC's repeated changing of the show's timeslot before settling on Monday nights at 10:00 p.m., known as \"the graveyard slot.\"",
+   "[Ilyasah Shabazz] Ilyasah Shabazz (born July 22, 1962) is the third daughter of Malcolm X and Betty Shabazz.",
+   "[African-American candidates for President of the United States] Major party, African American candidates for President of the United States could not run in primaries until nearly the third quarter of the 20th century, after the passage of the Civil Rights Act (1964) and Voting Rights Act (1965) opened up political participation to blacks in the South.",
+   "[Aaron Spelling] Aaron Spelling (April 22, 1923 – June 23, 2006) was an American film and television producer. Some of his works include the TV programs Charlie's Angels (1976–81), The Love Boat (1977–86), Hart to Hart (1979–84), Dynasty (1981–89), Beverly Hills, 90210 (1990–2000), 7th Heaven (1996–2007), and Charmed (1998–2006). He also served as producer of Mod Squad (1968-1973), The Rookies (1972-1976), and Sunset Beach (1997-1999)."
+  ],
+  "cand": "an American",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Min Zhou",
+   "Carl L. Bankston"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "Growing Up an American >> author"
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996|suf",
+  "q": "What city shares a border with the city where a person went to work during the gold rush in the biggest state in the USA by population?",
+  "frag": [
+   "[List of states and territories of the United States by population] As of April 1, 2010, the date of the 2010 United States Census, the nine most populous U.S. states contain slightly more than half of the total population. The 25 least populous states contain less than one - sixth of the total population. California, the most populous state, contains more people than the 21 least populous states combined.",
+   "[Salt Lake City] The Mormon pioneers organized a new state called Deseret and petitioned for its recognition in 1849.",
+   "[History of Sacramento, California] The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+   "[Rio Linda High School] Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District.",
+   "[California Gold Rush] Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+  ],
+  "cand": "Rio Linda",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Rio Linda"
+  ],
+  "hop": 0,
+  "n": 4,
+  "sub": "which is the biggest state in usa by population"
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996|ins",
+  "q": "What city shares a border with the city where a person went to work during the gold rush in the biggest state in the USA by population?",
+  "frag": [
+   "[The Handmaid's Tale] Set in a near - future New England, in a totalitarian, Christian theonomy that has overthrown the United States government, the novel explores themes of women in subjugation and the various means by which they gain individualism and independence.",
+   "[Salt Lake City] The Mormon pioneers organized a new state called Deseret and petitioned for its recognition in 1849.",
+   "[History of Sacramento, California] The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+   "[Rio Linda High School] Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District.",
+   "[California Gold Rush] Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''"
+  ],
+  "cand": "Rio Linda",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Rio Linda"
+  ],
+  "hop": 0,
+  "n": 4,
+  "sub": "which is the biggest state in usa by population"
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393|suf",
+  "q": "What is the seat of the county sharing a border with the county where Don Werner was born?",
+  "frag": [
+   "[Nada, Hainan] Nada () is a town in Danzhou city, Hainan province, China.",
+   "[Pulaski High School] Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+   "[Don Werner] Donald Paul Werner (born March 8, 1953 in Appleton, Wisconsin) is a retired Major League Baseball catcher. He played during seven seasons at the major league level, playing for the Cincinnati Reds and Texas Rangers (baseball). In 1978, the Reds starting catcher, Johnny Bench, sat out 20 plus games with an injury which gave Don a starting role. On June 16 of the same year he caught the only no-hitter of Hall of Famer Tom Seaver's career. He was drafted by the Reds in the 5th round of the amateur draft. Werner played his first professional season with their Rookie League Gulf Coast Reds in 1971, and his last with Texas' Triple-A club, the Oklahoma RedHawks in .",
+   "[Jerome Quinn] Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.",
+   "[John C. Petersen] John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a \"Greenback Democrat\" (even though he was opposed by a Democrat)."
+  ],
+  "cand": "Green Bay",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Green Bay"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Brown County >> capital"
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393|ins",
+  "q": "What is the seat of the county sharing a border with the county where Don Werner was born?",
+  "frag": [
+   "[Nada, Hainan] Nada () is a town in Danzhou city, Hainan province, China.",
+   "[Pulaski High School] Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+   "[Don Werner] Donald Paul Werner (born March 8, 1953 in Appleton, Wisconsin) is a retired Major League Baseball catcher. He played during seven seasons at the major league level, playing for the Cincinnati Reds and Texas Rangers (baseball). In 1978, the Reds starting catcher, Johnny Bench, sat out 20 plus games with an injury which gave Don a starting role. On June 16 of the same year he caught the only no-hitter of Hall of Famer Tom Seaver's career. He was drafted by the Reds in the 5th round of the amateur draft. Werner played his first professional season with their Rookie League Gulf Coast Reds in 1971, and his last with Texas' Triple-A club, the Oklahoma RedHawks in .",
+   "[Tymce] Tymce (, \"Tymtsi\") is a village in the administrative district of Gmina Lubaczów, within Lubaczów County, Subcarpathian Voivodeship, in south-eastern Poland, close to the border with Ukraine.",
+   "[John C. Petersen] John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a \"Greenback Democrat\" (even though he was opposed by a Democrat)."
+  ],
+  "cand": "Green Bay",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Green Bay"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Brown County >> capital"
+ },
+ {
+  "id": "3hop1__186307_503371_21711|suf",
+  "q": "When was the Palau de la Generalitat constructed in the city where Martin from where Jaulin is located died?",
+  "frag": [
+   "[Martin of Aragon] Martin the Humane (29 July 1356 – 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rule of the House of Barcelona came to an end.",
+   "[Gothic architecture] The Palais des Papes in Avignon is the best complete large royal palace, alongside the Royal palace of Olite, built during the 13th and 14th centuries for the kings of Navarre. The Malbork Castle built for the master of the Teutonic order is an example of Brick Gothic architecture. Partial survivals of former royal residences include the Doge's Palace of Venice, the Palau de la Generalitat in Barcelona, built in the 15th century for the kings of Aragon, or the famous Conciergerie, former palace of the kings of France, in Paris.",
+   "[Complexe Maisonneuve] Complexe Maisonneuve is an office building complex in Montreal, Quebec, Canada.",
+   "[Jaulín] Jaulín is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2004 census (INE), the municipality has a population of 307 inhabitants."
+  ],
+  "cand": "Barcelona",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Martin of Aragon >> place of death"
+ },
+ {
+  "id": "3hop1__186307_503371_21711|ins",
+  "q": "When was the Palau de la Generalitat constructed in the city where Martin from where Jaulin is located died?",
+  "frag": [
+   "[Execution of Louis XVI] The execution of Louis XVI, by means of the guillotine, a major event of the French Revolution, took place on 21 January 1793 at the Place de la Révolution (``Revolution Square '', formerly Place Louis XV, and renamed Place de la Concorde in 1795) in Paris.",
+   "[Gothic architecture] The Palais des Papes in Avignon is the best complete large royal palace, alongside the Royal palace of Olite, built during the 13th and 14th centuries for the kings of Navarre. The Malbork Castle built for the master of the Teutonic order is an example of Brick Gothic architecture. Partial survivals of former royal residences include the Doge's Palace of Venice, the Palau de la Generalitat in Barcelona, built in the 15th century for the kings of Aragon, or the famous Conciergerie, former palace of the kings of France, in Paris.",
+   "[Complexe Maisonneuve] Complexe Maisonneuve is an office building complex in Montreal, Quebec, Canada.",
+   "[Jaulín] Jaulín is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2004 census (INE), the municipality has a population of 307 inhabitants."
+  ],
+  "cand": "Barcelona",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Martin of Aragon >> place of death"
+ },
+ {
+  "id": "4hop1__47210_53706_795904_580996|suf",
+  "q": "What location borders the city founded by a former newspaper publisher selling supplies in the state where the valley girl accent originated?",
+  "frag": [
+   "[History of Sacramento, California] The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+   "[Rio Linda High School] Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District.",
+   "[California Gold Rush] Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+   "[Valley Girls] \"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series \"Gossip Girl\".",
+   "[Valley girl] Valley girl is a socio - economic stereotype depicting a class of women characterized by the colloquial California English dialect Valleyspeak and materialism."
+  ],
+  "cand": "Sacramento",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Rio Linda"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Sacramento >> shares border with"
+ },
+ {
+  "id": "4hop1__47210_53706_795904_580996|ins",
+  "q": "What location borders the city founded by a former newspaper publisher selling supplies in the state where the valley girl accent originated?",
+  "frag": [
+   "[History of Sacramento, California] The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+   "[Murtino] Murtino is a village of Macedonia that lies on the border between the Strumica Municipality and the Bosilovo Municipality, with a majority of its area in the Strumica Municipality.",
+   "[California Gold Rush] Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+   "[Valley Girls] \"Valley Girls\" is the twenty-fourth episode of the second season of The CW television series \"Gossip Girl\".",
+   "[Valley girl] Valley girl is a socio - economic stereotype depicting a class of women characterized by the colloquial California English dialect Valleyspeak and materialism."
+  ],
+  "cand": "Sacramento",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Rio Linda"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Sacramento >> shares border with"
+ },
+ {
+  "id": "3hop1__136016_87694_64412|suf",
+  "q": "When did the place where the Basilica that is named after the same person as Leeds Minister located in become its own country?",
+  "frag": [
+   "[Sunset Beach, Oregon] Sunset Beach is a small unincorporated community located between the cities of Seaside and Warrenton in Clatsop County, Oregon, United States.",
+   "[St. Peter's Basilica] The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.",
+   "[Vatican City] The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''.",
+   "[Leeds Minster] Leeds Minster, or the Minster and Parish Church of Saint Peter-at-Leeds, (formerly Leeds Parish Church), in Leeds, West Yorkshire is a large Church of England foundation of major architectural and liturgical significance. A church is recorded on the site as early as the 7th century, although the present structure is a Gothic Revival one, dating from the mid-19th century. It is dedicated to Saint Peter and was the Parish Church of Leeds before becoming a Minster in 2012. It has been designated a grade I listed building by English Heritage."
+  ],
+  "cand": "11 February 1929",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "11 February 1929"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "What is Leeds Minster named after?"
+ },
+ {
+  "id": "3hop1__136016_87694_64412|ins",
+  "q": "When did the place where the Basilica that is named after the same person as Leeds Minister located in become its own country?",
+  "frag": [
+   "[Sunset Beach, Oregon] Sunset Beach is a small unincorporated community located between the cities of Seaside and Warrenton in Clatsop County, Oregon, United States.",
+   "[St. Peter's Basilica] The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.",
+   "[Vatican City] The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''.",
+   "[World Series of Poker] In 2004, Harrah's Entertainment (now Caesars Entertainment) purchased Binion's Horseshoe, retained the rights to the Horseshoe and World Series of Poker brands, sold the hotel and casino to MTR Gaming Group, and announced that the 2005 Series events would be held at the Harrah's - owned Rio Hotel and Casino, located just off the Las Vegas Strip."
+  ],
+  "cand": "11 February 1929",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "11 February 1929"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "What is Leeds Minster named after?"
+ },
+ {
+  "id": "3hop1__239036_15840_36002|suf",
+  "q": "What were the Genesis's advantages over the platform of Xexys?",
+  "frag": [
+   "[Xexyz] Xexyz (pronounced zeks'-zees/zeks'-iz), known in Japan as , is a 1988 video game published by Hudson Soft for the Nintendo Entertainment System. The game was released in Japan on August 26, 1988, and saw a North American release sometime in April, 1990. The game was never released in Europe and the game is not playable on PAL consoles.",
+   "[Super Nintendo Entertainment System] To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping.",
+   "[Xbox 360] The Xbox 360's advantage over its competitors was due to the release of high profile titles from both first party and third party developers.",
+   "[Nintendo Entertainment System] The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System."
+  ],
+  "cand": "built on 16-bit architectures and offered improved graphics and sound",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "What were the Genesis's advantages over the NES ?"
+ },
+ {
+  "id": "3hop1__239036_15840_36002|ins",
+  "q": "What were the Genesis's advantages over the platform of Xexys?",
+  "frag": [
+   "[Xexyz] Xexyz (pronounced zeks'-zees/zeks'-iz), known in Japan as , is a 1988 video game published by Hudson Soft for the Nintendo Entertainment System. The game was released in Japan on August 26, 1988, and saw a North American release sometime in April, 1990. The game was never released in Europe and the game is not playable on PAL consoles.",
+   "[List of Oceanian countries by GDP (nominal)] Country Nominal GDP (2014 CIA estimate in millions USD) GDP per capita (2014 CIA estimate in USD) GDP (PPP) (IMF estimate in millions USD) GDP (PPP) per capita (IMF estimate in USD) Australia 1,444,000 46,400 1,188,764 47,644.363 Federated States of Micronesia 3,000 314 3,032.615 Fiji 4,212 8,200 8,374 9,353.390 Kiribati 1,700 211 1,820.750 Marshall Islands 3,300 180 3,239.708 Nauru 5,000 (2005 est.) - New Zealand 198,100 35,200 174,845 37,108.005 Palau 16,300 276 15,260.417 Papua New Guinea 16,060 2,400 28,022 3,542.097 Samoa 826 5,200 1,046 5,368.510 Solomon Islands 1,155 1,900 1,198 1,995.697 Tonga 454 4,900 557 5,332.190 Tuvalu 3,300 39 3,566.816 Vanuatu 812 3,300 723 2,631.360",
+   "[Xbox 360] The Xbox 360's advantage over its competitors was due to the release of high profile titles from both first party and third party developers.",
+   "[Nintendo Entertainment System] The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System."
+  ],
+  "cand": "built on 16-bit architectures and offered improved graphics and sound",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "What were the Genesis's advantages over the NES ?"
+ },
+ {
+  "id": "3hop1__462960_160545_34751|suf",
+  "q": "What year did the country where Pao Sarasin was born form an alliance with Japan?",
+  "frag": [
+   "[Pao Sarasin] Pao Sarasin died at Siriraj Hospital in Bangkok after a month-long hospitalization for a blood infection on March 7, 2013, at the age of 83. A royal bathing rite ceremony for Sarasin was held at the Wat Benchamabophit with Princess Maha Chakri Sirindhorn in attendance representing the royal family. He was survived by his wife, Thapuying Tawika Sarasin, and three sons, including Thai television host, Kanit Sarasin.",
+   "[Pacific War] The Axis states which assisted Japan included the authoritarian government of Thailand in World War II, which quickly formed a temporary alliance with the Japanese in 1941, as the Japanese forces were already invading the peninsula of southern Thailand. The Phayap Army sent troops to invade and occupy northeastern Burma, which was former Thai territory that had been annexed by Britain much earlier. Also involved were the Japanese puppet states of Manchukuo and Mengjiang (consisting of most of Manchuria and parts of Inner Mongolia respectively), and the collaborationist Wang Jingwei regime (which controlled the coastal regions of China).",
+   "[Bang Bon District] Bang Bon (Thai: บางบอน, pronounced [bāːŋ bɔ̄ːn]) is one of the 50 districts (khet) of Bangkok, Thailand. Its neighbours, clockwise from north, are Bang Khae, Phasi Charoen, Chom Thong, and Bang Khun Thian districts of Bangkok, Mueang Samut Sakhon District and Krathum Baen District of Samut Sakhon Province, and Nong Khaem District of Bangkok.",
+   "[Nobukazu Hirai] Nobukazu Hirai (born December 30, 1969) is a Japanese professional wrestler currently competing in All Japan Pro Wrestling as Super Hate."
+  ],
+  "cand": "Thailand",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "1941"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Where is Bangkok located?"
+ },
+ {
+  "id": "3hop1__462960_160545_34751|ins",
+  "q": "What year did the country where Pao Sarasin was born form an alliance with Japan?",
+  "frag": [
+   "[Pao Sarasin] Pao Sarasin died at Siriraj Hospital in Bangkok after a month-long hospitalization for a blood infection on March 7, 2013, at the age of 83. A royal bathing rite ceremony for Sarasin was held at the Wat Benchamabophit with Princess Maha Chakri Sirindhorn in attendance representing the royal family. He was survived by his wife, Thapuying Tawika Sarasin, and three sons, including Thai television host, Kanit Sarasin.",
+   "[Pacific War] The Axis states which assisted Japan included the authoritarian government of Thailand in World War II, which quickly formed a temporary alliance with the Japanese in 1941, as the Japanese forces were already invading the peninsula of southern Thailand. The Phayap Army sent troops to invade and occupy northeastern Burma, which was former Thai territory that had been annexed by Britain much earlier. Also involved were the Japanese puppet states of Manchukuo and Mengjiang (consisting of most of Manchuria and parts of Inner Mongolia respectively), and the collaborationist Wang Jingwei regime (which controlled the coastal regions of China).",
+   "[Ralph Vary Chamberlin] He also taught at Brigham Young University and the University of Pennsylvania, and worked for over a decade at the Museum of Comparative Zoology at Harvard University, where he described species from around the world.",
+   "[Nobukazu Hirai] Nobukazu Hirai (born December 30, 1969) is a Japanese professional wrestler currently competing in All Japan Pro Wrestling as Super Hate."
+  ],
+  "cand": "Thailand",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "1941"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Where is Bangkok located?"
+ },
+ {
+  "id": "4hop1__145087_32392_823060_610794|suf",
+  "q": "What county is the city that shares a border with the state capital of the state where Velma Barfield was born located in?",
+  "frag": [
+   "[WWNQ] WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+   "[Charleston, South Carolina] Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years. The invention of the cotton gin in 1793 revolutionized the processing of this crop, making short-staple cotton profitable. It was more easily grown in the upland areas, and cotton quickly became South Carolina's major export commodity. The Piedmont region was developed into cotton plantations, to which the sea islands and Lowcountry were already devoted. Slaves were also the primary labor force within the city, working as domestics, artisans, market workers, and laborers.",
+   "[Velma Barfield] Velma Barfield was born in rural South Carolina, but was raised near Fayetteville, North Carolina. Barfield's father reportedly was physically abusive and her mother, Lillian Bullard, did not intervene. She escaped by marrying Thomas Burke in 1949. The couple had two children and were reportedly happy until Barfield had a hysterectomy and developed back pain. These events led to a behavioral change in Barfield and an eventual drug addiction.",
+   "[Forest Acres, South Carolina] Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+   "[Tennessee] Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States."
+  ],
+  "cand": "Forest Acres",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Forest Acres >> located in the administrative territorial entity"
+ },
+ {
+  "id": "4hop1__145087_32392_823060_610794|ins",
+  "q": "What county is the city that shares a border with the state capital of the state where Velma Barfield was born located in?",
+  "frag": [
+   "[WWNQ] WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+   "[Charleston, South Carolina] Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years. The invention of the cotton gin in 1793 revolutionized the processing of this crop, making short-staple cotton profitable. It was more easily grown in the upland areas, and cotton quickly became South Carolina's major export commodity. The Piedmont region was developed into cotton plantations, to which the sea islands and Lowcountry were already devoted. Slaves were also the primary labor force within the city, working as domestics, artisans, market workers, and laborers.",
+   "[Velma Barfield] Velma Barfield was born in rural South Carolina, but was raised near Fayetteville, North Carolina. Barfield's father reportedly was physically abusive and her mother, Lillian Bullard, did not intervene. She escaped by marrying Thomas Burke in 1949. The couple had two children and were reportedly happy until Barfield had a hysterectomy and developed back pain. These events led to a behavioral change in Barfield and an eventual drug addiction.",
+   "[Selway National Forest] On October 29, 1934 the entire forest was divided between Bitterroot, Clearwater, Lolo and Nez Perce, and the name was discontinued.",
+   "[Tennessee] Tennessee (i/tɛnᵻˈsiː/) (Cherokee: ᏔᎾᏏ, Tanasi) is a state located in the southeastern United States."
+  ],
+  "cand": "Forest Acres",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Forest Acres >> located in the administrative territorial entity"
+ },
+ {
+  "id": "3hop1__145427_106426_157788|suf",
+  "q": "What is one railway line in the country the produced The Longest Night in the city where You Wenhui was born?",
+  "frag": [
+   "[You Wenhui] You Wenhui (; born October 20, 1979 in Shanghai) is a female Chinese beach volleyball player who competed in the 2004 Summer Olympics.",
+   "[There Ain't Nothin' Wrong with the Radio] ``There Ai n't Nothin 'Wrong with the Radio ''is a song co-written and recorded by American country music artist Aaron Tippin.",
+   "[The Longest Night in Shanghai] The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment and directed by Chinese director Zhang Yibai. It is a rare collaboration between China and Japan.",
+   "[Tokyo] Rail is the primary mode of transportation in Tokyo, which has the most extensive urban railway network in the world and an equally extensive network of surface lines. JR East operates Tokyo's largest railway network, including the Yamanote Line loop that circles the center of downtown Tokyo. Two different organizations operate the subway network: the private Tokyo Metro and the governmental Tokyo Metropolitan Bureau of Transportation. The Metropolitan Government and private carriers operate bus routes and one tram route. Local, regional, and national services are available, with major terminals at the giant railroad stations, including Tokyo, Shinagawa, and Shinjuku."
+  ],
+  "cand": "Yamanote Line loop",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Yamanote Line loop",
+   "Yamanote Line"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Which city was the birthplace of You Wenhui?"
+ },
+ {
+  "id": "3hop1__145427_106426_157788|ins",
+  "q": "What is one railway line in the country the produced The Longest Night in the city where You Wenhui was born?",
+  "frag": [
+   "[Thank God I Found You] \"Thank God I Found You\" is a song by American singer and songwriter Mariah Carey.",
+   "[There Ain't Nothin' Wrong with the Radio] ``There Ai n't Nothin 'Wrong with the Radio ''is a song co-written and recorded by American country music artist Aaron Tippin.",
+   "[The Longest Night in Shanghai] The Longest Night in Shanghai () is a 2007 film produced by Japan's Movie Eye Entertainment and directed by Chinese director Zhang Yibai. It is a rare collaboration between China and Japan.",
+   "[Tokyo] Rail is the primary mode of transportation in Tokyo, which has the most extensive urban railway network in the world and an equally extensive network of surface lines. JR East operates Tokyo's largest railway network, including the Yamanote Line loop that circles the center of downtown Tokyo. Two different organizations operate the subway network: the private Tokyo Metro and the governmental Tokyo Metropolitan Bureau of Transportation. The Metropolitan Government and private carriers operate bus routes and one tram route. Local, regional, and national services are available, with major terminals at the giant railroad stations, including Tokyo, Shinagawa, and Shinjuku."
+  ],
+  "cand": "Yamanote Line loop",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Yamanote Line loop",
+   "Yamanote Line"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Which city was the birthplace of You Wenhui?"
+ },
+ {
+  "id": "3hop1__159728_91191_156667|suf",
+  "q": "What was the name of the spouse of the first convert to the most prevalent religion in Jordan?",
+  "frag": [
+   "[Ali] Ali had four children with Fatimah: Hasan ibn Ali, Husayn ibn Ali, Zaynab bint Ali and Umm Kulthum bint Ali. His other well-known sons were al-Abbas ibn Ali, born to Fatima binte Hizam (Um al-Banin), and Muhammad ibn al-Hanafiyyah. Muhammad ibn al-Hanafiyyah was Ali's son from another wife from the Bani Hanifa tribe of central Arabia named Khawlah bint Ja'far, whom Ali had married after Fatimah's death.",
+   "[Religion in Jordan] Some issues, however, such as religious conversion, are controversial. Although conversion to Islam is relatively free of legal complications, those wishing to leave Islam risk the loss of civil rights and face immense societal pressure. Among the restrictions against religious minorities are:",
+   "[Topeka, Kansas] The name \"Topeka\" is a Kansa-Osage sentence that means \"place where we dug potatoes\", or \"a good place to dig potatoes\".",
+   "[Identity of the first male Muslim] One account in Tabari says that the first male convert is Zayd ibn Harithah, a freed slave who had become Muhammad's adopted son. It is known that Ali is the first person to convert to Islam, however some dispute this arguing he was only 12 years old at the time he embraced Islam."
+  ],
+  "cand": "Khawlah bint Ja'far",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Khawlah bint Ja'far",
+   "Fatimah",
+   "Fatima"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "What is Ali 's spouse's name?"
+ },
+ {
+  "id": "3hop1__159728_91191_156667|ins",
+  "q": "What was the name of the spouse of the first convert to the most prevalent religion in Jordan?",
+  "frag": [
+   "[Rose is a rose is a rose is a rose] In Stein's view, the sentence expresses the fact that simply using the name of a thing already invokes the imagery and emotions associated with it, an idea also intensively discussed in the problem of universals debate where Peter Abelard and others used the rose as an example concept.",
+   "[Religion in Jordan] Some issues, however, such as religious conversion, are controversial. Although conversion to Islam is relatively free of legal complications, those wishing to leave Islam risk the loss of civil rights and face immense societal pressure. Among the restrictions against religious minorities are:",
+   "[Topeka, Kansas] The name \"Topeka\" is a Kansa-Osage sentence that means \"place where we dug potatoes\", or \"a good place to dig potatoes\".",
+   "[Identity of the first male Muslim] One account in Tabari says that the first male convert is Zayd ibn Harithah, a freed slave who had become Muhammad's adopted son. It is known that Ali is the first person to convert to Islam, however some dispute this arguing he was only 12 years old at the time he embraced Islam."
+  ],
+  "cand": "Khawlah bint Ja'far",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Khawlah bint Ja'far",
+   "Fatimah",
+   "Fatima"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "What is Ali 's spouse's name?"
+ },
+ {
+  "id": "4hop1__567737_141375_458768_33637|suf",
+  "q": "How many ethnic minorities were looked at differently in the city where the headquarters of the company that Study in Brown's record label is a part of?",
+  "frag": [
+   "[The Right Stuff Records] The Right Stuff Records is a reissue record label that was part of EMI, which is now owned by Universal Music Group and is based out of Santa Monica, California.",
+   "[EmArcy Records] EmArcy Records is a jazz record label founded in 1954 by Mercury Records, and today a European jazz label owned by Universal Music Group. The name is a phonetic spelling of \"MRC\", the initials for Mercury Record Company.",
+   "[Study in Brown] Study in Brown (EmArcy Records, 1955) is a Clifford Brown and Max Roach album. The album consists predominantly of originals by members of the band. The songs \"Lands End\", by tenor saxophonist Harold Land, and \"Sandu\", by Brown, have gone on to become jazz standards. The song \"George's Dilemma\" is also known as \"Ulcer Department\". Brown's solo on \"Cherokee\" is among the most acclaimed solos in jazz.",
+   "[Miami] Miami is a major television production center, and the most important city in the U.S. for Spanish language media.",
+   "[Santa Monica, California] Around the start of the 20th century, a growing population of Asian Americans lived in or near Santa Monica and Venice. A Japanese fishing village was located near the Long Wharf while small numbers of Chinese lived or worked in both Santa Monica and Venice. The two ethnic minorities were often viewed differently by White Americans who were often well-disposed towards the Japanese but condescending towards the Chinese. The Japanese village fishermen were an integral economic part of the Santa Monica Bay community."
+  ],
+  "cand": "Santa Monica",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "two"
+  ],
+  "hop": 1,
+  "n": 4,
+  "sub": "What company is EmArcy Records part of?"
+ },
+ {
+  "id": "4hop1__567737_141375_458768_33637|ins",
+  "q": "How many ethnic minorities were looked at differently in the city where the headquarters of the company that Study in Brown's record label is a part of?",
+  "frag": [
+   "[The Right Stuff Records] The Right Stuff Records is a reissue record label that was part of EMI, which is now owned by Universal Music Group and is based out of Santa Monica, California.",
+   "[Sony Music] Wallerstein, who was promoted at the end of 1947 from president to chairman of the record company, restored Columbia's status as a leading record company and spearheaded the successful introduction of the long playing (LP) record before he retired as Columbia's chairman in 1951.",
+   "[Study in Brown] Study in Brown (EmArcy Records, 1955) is a Clifford Brown and Max Roach album. The album consists predominantly of originals by members of the band. The songs \"Lands End\", by tenor saxophonist Harold Land, and \"Sandu\", by Brown, have gone on to become jazz standards. The song \"George's Dilemma\" is also known as \"Ulcer Department\". Brown's solo on \"Cherokee\" is among the most acclaimed solos in jazz.",
+   "[Miami] Miami is a major television production center, and the most important city in the U.S. for Spanish language media.",
+   "[Santa Monica, California] Around the start of the 20th century, a growing population of Asian Americans lived in or near Santa Monica and Venice. A Japanese fishing village was located near the Long Wharf while small numbers of Chinese lived or worked in both Santa Monica and Venice. The two ethnic minorities were often viewed differently by White Americans who were often well-disposed towards the Japanese but condescending towards the Chinese. The Japanese village fishermen were an integral economic part of the Santa Monica Bay community."
+  ],
+  "cand": "Santa Monica",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "two"
+  ],
+  "hop": 1,
+  "n": 4,
+  "sub": "What company is EmArcy Records part of?"
+ },
+ {
+  "id": "4hop1__37608_32392_823060_610794|suf",
+  "q": "Which county has the location that shares a border with the city that became the state capital of where Representative Thomas Tucker was from?",
+  "frag": [
+   "[Charleston, South Carolina] Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years. The invention of the cotton gin in 1793 revolutionized the processing of this crop, making short-staple cotton profitable. It was more easily grown in the upland areas, and cotton quickly became South Carolina's major export commodity. The Piedmont region was developed into cotton plantations, to which the sea islands and Lowcountry were already devoted. Slaves were also the primary labor force within the city, working as domestics, artisans, market workers, and laborers.",
+   "[WWNQ] WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+   "[Tallahassee, Florida] Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida.",
+   "[Forest Acres, South Carolina] Forest Acres is a city in Richland County, South Carolina, United States. The population was 10,361 at the 2010 census. It is part of the Columbia, South Carolina, Metropolitan Statistical Area.",
+   "[Separation of church and state in the United States] Others, such as Rep. Roger Sherman of Connecticut, believed the clause was unnecessary because the original Constitution only gave Congress stated powers, which did not include establishing a national religion. Anti-Federalists such as Rep. Thomas Tucker of South Carolina moved to strike the establishment clause completely because it could preempt the religious clauses in the state constitutions. However, the Anti-Federalists were unsuccessful in persuading the House of Representatives to drop the clause from the first amendment."
+  ],
+  "cand": "Forest Acres",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Forest Acres >> located in the administrative territorial entity"
+ },
+ {
+  "id": "4hop1__37608_32392_823060_610794|ins",
+  "q": "Which county has the location that shares a border with the city that became the state capital of where Representative Thomas Tucker was from?",
+  "frag": [
+   "[Charleston, South Carolina] Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years. The invention of the cotton gin in 1793 revolutionized the processing of this crop, making short-staple cotton profitable. It was more easily grown in the upland areas, and cotton quickly became South Carolina's major export commodity. The Piedmont region was developed into cotton plantations, to which the sea islands and Lowcountry were already devoted. Slaves were also the primary labor force within the city, working as domestics, artisans, market workers, and laborers.",
+   "[WWNQ] WWNQ is a radio station licensed to Forest Acres, South Carolina, serving the Columbia, South Carolina market. Owned by Midlands Media Group LLC, the station broadcasts a country music format branded as 94.3 The Dude.",
+   "[Tallahassee, Florida] Tallahassee / ˌtæləˈhæsi / is the capital of the U.S. state of Florida.",
+   "[Minsk Region] Minsk Region or Minsk Voblasć or Minsk Oblast (, \"Minskaja vobłasć\" ; , \"Minskaja oblastj\") is one of the regions of Belarus.",
+   "[Separation of church and state in the United States] Others, such as Rep. Roger Sherman of Connecticut, believed the clause was unnecessary because the original Constitution only gave Congress stated powers, which did not include establishing a national religion. Anti-Federalists such as Rep. Thomas Tucker of South Carolina moved to strike the establishment clause completely because it could preempt the religious clauses in the state constitutions. However, the Anti-Federalists were unsuccessful in persuading the House of Representatives to drop the clause from the first amendment."
+  ],
+  "cand": "Forest Acres",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "hop": 3,
+  "n": 4,
+  "sub": "Forest Acres >> located in the administrative territorial entity"
+ },
+ {
+  "id": "3hop1__604991_339990_15538|suf",
+  "q": "When did the state that Frozen Run is located in reinstate the death penalty?",
+  "frag": [
+   "[Socialist Party of Oregon (Columbia County, Oregon)] The Socialist Party of Oregon in Columbia County, Oregon began around the First Red Scare. The first year (1914) it went mainstream, the Socialist party had 27 more registered members than the Prohibition Party, who were some members of the Suffrage movement. The Socialist party was similar to the Progressive Party in the county, as it tried from the outskirts of government to make change. While Socialism failed its first year, it still received attention from the press who was aware of the October Revolution (1918) in Russia (Now the Soviet Union) by a similarly named government led by Vladimir Lenin.",
+   "[Frozen Run] Frozen Run is a tributary of Hemlock Creek in Columbia County, Pennsylvania, in the United States. It is approximately long and flows through Hemlock Township. The watershed of the stream has an area of . The stream flows through Frosty Valley and is also near a fault. It is designated as a coldwater fishery. Parts of the watershed are impaired due to siltation. The stream has several unnamed tributaries.",
+   "[Supremacy Clause] The Supremacy Clause of the United States Constitution (Article VI, Clause 2) establishes that the Constitution, federal laws made pursuant to it, and treaties made under its authority, constitute the supreme law of the land.",
+   "[Capital punishment in the United States] Other states with long histories of no death penalty include Wisconsin (the only state with only one execution), Rhode Island (although later reintroduced, it was unused and abolished again), Maine, North Dakota, Minnesota, West Virginia, Iowa, and Vermont. The District of Columbia has also abolished the death penalty; it was last used in 1957. Oregon abolished the death penalty through an overwhelming majority in a 1964 public referendum but reinstated it in a 1984 joint death penalty/life imprisonment referendum by an even higher margin after a similar 1978 referendum succeeded but was not implemented due to judicial rulings."
+  ],
+  "cand": "1984",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "1984"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Frozen Run >> located in the administrative territorial entity"
+ },
+ {
+  "id": "3hop1__604991_339990_15538|ins",
+  "q": "When did the state that Frozen Run is located in reinstate the death penalty?",
+  "frag": [
+   "[Socialist Party of Oregon (Columbia County, Oregon)] The Socialist Party of Oregon in Columbia County, Oregon began around the First Red Scare. The first year (1914) it went mainstream, the Socialist party had 27 more registered members than the Prohibition Party, who were some members of the Suffrage movement. The Socialist party was similar to the Progressive Party in the county, as it tried from the outskirts of government to make change. While Socialism failed its first year, it still received attention from the press who was aware of the October Revolution (1918) in Russia (Now the Soviet Union) by a similarly named government led by Vladimir Lenin.",
+   "[Krasnovishersky District] It is located in the northeast of the krai, in the valley of the Vishera River, and borders with the Komi Republic in the north, Sverdlovsk Oblast in the east, Cherdynsky District in the west, Solikamsky District in the south, and with the territory of the town of krai significance of Alexandrovsk in the southeast.",
+   "[Supremacy Clause] The Supremacy Clause of the United States Constitution (Article VI, Clause 2) establishes that the Constitution, federal laws made pursuant to it, and treaties made under its authority, constitute the supreme law of the land.",
+   "[Capital punishment in the United States] Other states with long histories of no death penalty include Wisconsin (the only state with only one execution), Rhode Island (although later reintroduced, it was unused and abolished again), Maine, North Dakota, Minnesota, West Virginia, Iowa, and Vermont. The District of Columbia has also abolished the death penalty; it was last used in 1957. Oregon abolished the death penalty through an overwhelming majority in a 1964 public referendum but reinstated it in a 1984 joint death penalty/life imprisonment referendum by an even higher margin after a similar 1978 referendum succeeded but was not implemented due to judicial rulings."
+  ],
+  "cand": "1984",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "1984"
+  ],
+  "hop": 0,
+  "n": 3,
+  "sub": "Frozen Run >> located in the administrative territorial entity"
+ },
+ {
+  "id": "3hop1__120881_2053_52946|suf",
+  "q": "When is Celebrity Big Brother coming to the network which, along with ABC and the network which released Stand Against Fear, is the other major broadcaster based in NY?",
+  "frag": [
+   "[New York City] The television industry developed in New York and is a significant employer in the city's economy. The three major American broadcast networks are all headquartered in New York: ABC, CBS, and NBC. Many cable networks are based in the city as well, including MTV, Fox News, HBO, Showtime, Bravo, Food Network, AMC, and Comedy Central. The City of New York operates a public broadcast service, NYCTV, that has produced several original Emmy Award-winning shows covering music and culture in city neighborhoods and city government.",
+   "[Celebrity Big Brother (American TV series)] The main television coverage of Celebrity Big Brother was screened on CBS during the winter of the 2017 -- 18 network television season.",
+   "[Celebrity Big Brother (American TV series)] Celebrity Big Brother also known as Big Brother: Celebrity Edition is a spin - off series of the American reality television series Big Brother. This season will air during the winter of the 2017 -- 18 network television season on CBS and will be the second U.S. Big Brother season to air outside the usual summer television season, the first being Big Brother 9 in 2008. Julie Chen will return as host, with Allison Grodner and Rich Meehan returning as executive producers. The season will be produced by Fly on the Wall Entertainment in association with Endemol Shine North America. CBS announced that the series is set to premiere on February 7, 2018 and conclude on February 25, 2018.",
+   "[Stand Against Fear] Stand Against Fear (also called Unlikely Suspects) is a 1996 American made-for-television drama film starring Sarah Chalke as a cheerleader who takes action when she faces sexual intimidation from football players at her school. The film is a part of the \"Moment of Truth\" franchise and aired on NBC on December 16, 1996."
+  ],
+  "cand": "February 7, 2018",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "February 7, 2018"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "when is celebrity big brother coming to CBS"
+ },
+ {
+  "id": "3hop1__120881_2053_52946|ins",
+  "q": "When is Celebrity Big Brother coming to the network which, along with ABC and the network which released Stand Against Fear, is the other major broadcaster based in NY?",
+  "frag": [
+   "[New York City] The television industry developed in New York and is a significant employer in the city's economy. The three major American broadcast networks are all headquartered in New York: ABC, CBS, and NBC. Many cable networks are based in the city as well, including MTV, Fox News, HBO, Showtime, Bravo, Food Network, AMC, and Comedy Central. The City of New York operates a public broadcast service, NYCTV, that has produced several original Emmy Award-winning shows covering music and culture in city neighborhoods and city government.",
+   "[Celebrity Big Brother (American TV series)] The main television coverage of Celebrity Big Brother was screened on CBS during the winter of the 2017 -- 18 network television season.",
+   "[You Give Love a Bad Name] ``You Give Love a Bad Name ''Artwork for U.S. vinyl single, also used for the album Slippery When Wet Single by Bon Jovi from the album Slippery When Wet B - side`` Raise Your Hands'' (US) ``Let It Rock ''(UK) Released July 23, 1986 Format CD single 7'' Recorded 1986 Genre Hard rock Length 3: 42 (album version) 4: 06 (full version) Label Mercury Songwriter (s) Jon Bon Jovi Richie Sambora Desmond Child Producer (s) Bruce Fairbairn Bon Jovi singles chronology`` Silent Night ''(1985) ``You Give Love a Bad Name'' (1986)`` Livin 'on a Prayer ''(1986) ``Silent Night'' (1985)`` You Give Love a Bad Name ''(1986) ``Livin' on a Prayer'' (1986) Alternative cover",
+   "[Stand Against Fear] Stand Against Fear (also called Unlikely Suspects) is a 1996 American made-for-television drama film starring Sarah Chalke as a cheerleader who takes action when she faces sexual intimidation from football players at her school. The film is a part of the \"Moment of Truth\" franchise and aired on NBC on December 16, 1996."
+  ],
+  "cand": "February 7, 2018",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "February 7, 2018"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "when is celebrity big brother coming to CBS"
+ },
+ {
+  "id": "3hop1__813285_774554_124169|suf",
+  "q": "What year did the post end of Governor of the city where the author of Quadragesimo Anno died?",
+  "frag": [
+   "[Flag of Vatican City] The flag of Vatican City was adopted on June 7, 1929, the year Pope Pius XI signed the Lateran Treaty with Italy, creating a new independent state governed by the Holy See. The Vatican flag is modeled on the 1808 yellow and white flag of the earlier Papal States, to which a papal tiara and keys were later added. The Vatican (and the Holy See) also refer to it, interchangeably, as the flag of the Holy See.",
+   "[Census of Quirinius] The Census of Quirinius was a census of Judea taken by Publius Sulpicius Quirinius, Roman governor of Syria, upon the imposition of direct Roman rule in 6 CE.",
+   "[Governor of Vatican City] The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001.",
+   "[Quadragesimo anno] Quadragesimo anno (Latin for \"In the 40th Year\") is an encyclical issued by Pope Pius XI on 15 May 1931, 40 years after Leo XIII's encyclical \"Rerum novarum,\" further developing Catholic social teaching. Unlike Leo XIII, who addressed the condition of workers, Pius XI discusses the ethical implications of the social and economic order. He describes the major dangers for human freedom and dignity arising from unrestrained capitalism, socialism, and totalitarian communism. He also calls for the reconstruction of the social order based on the principles of solidarity and subsidiarity."
+  ],
+  "cand": "Vatican City",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "1952"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Pius XI >> place of death"
+ },
+ {
+  "id": "3hop1__813285_774554_124169|ins",
+  "q": "What year did the post end of Governor of the city where the author of Quadragesimo Anno died?",
+  "frag": [
+   "[Capital punishment in the United States] Within the context of the overall murder rate, the death penalty cannot be said to be widely or routinely used in the United States; in recent years the average has been about one execution for about every 700 murders committed, or 1 execution for about every 325 murder convictions.",
+   "[Census of Quirinius] The Census of Quirinius was a census of Judea taken by Publius Sulpicius Quirinius, Roman governor of Syria, upon the imposition of direct Roman rule in 6 CE.",
+   "[Governor of Vatican City] The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001.",
+   "[Quadragesimo anno] Quadragesimo anno (Latin for \"In the 40th Year\") is an encyclical issued by Pope Pius XI on 15 May 1931, 40 years after Leo XIII's encyclical \"Rerum novarum,\" further developing Catholic social teaching. Unlike Leo XIII, who addressed the condition of workers, Pius XI discusses the ethical implications of the social and economic order. He describes the major dangers for human freedom and dignity arising from unrestrained capitalism, socialism, and totalitarian communism. He also calls for the reconstruction of the social order based on the principles of solidarity and subsidiarity."
+  ],
+  "cand": "Vatican City",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "1952"
+  ],
+  "hop": 1,
+  "n": 3,
+  "sub": "Pius XI >> place of death"
+ },
+ {
+  "id": "3hop1__302383_503371_21711|suf",
+  "q": "When was the Palau de la Generalitat constructed in the city where Martin from the region where Codo is located died?",
+  "frag": [
+   "[Martin of Aragon] Martin the Humane (29 July 1356 – 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rule of the House of Barcelona came to an end.",
+   "[Codo, Aragon] Codo is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2008 census (INE), the municipality has a population of 228 inhabitants.",
+   "[Gothic architecture] The Palais des Papes in Avignon is the best complete large royal palace, alongside the Royal palace of Olite, built during the 13th and 14th centuries for the kings of Navarre. The Malbork Castle built for the master of the Teutonic order is an example of Brick Gothic architecture. Partial survivals of former royal residences include the Doge's Palace of Venice, the Palau de la Generalitat in Barcelona, built in the 15th century for the kings of Aragon, or the famous Conciergerie, former palace of the kings of France, in Paris.",
+   "[Complexe Maisonneuve] Complexe Maisonneuve is an office building complex in Montreal, Quebec, Canada."
+  ],
+  "cand": "Barcelona",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "When was the Palau de la Generalitat in Barcelona constructed?"
+ },
+ {
+  "id": "3hop1__302383_503371_21711|ins",
+  "q": "When was the Palau de la Generalitat constructed in the city where Martin from the region where Codo is located died?",
+  "frag": [
+   "[Martin of Aragon] Martin the Humane (29 July 1356 – 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rule of the House of Barcelona came to an end.",
+   "[Codo, Aragon] Codo is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2008 census (INE), the municipality has a population of 228 inhabitants.",
+   "[Valencia] Valencia has experienced a surge in its cultural development during the last thirty years, exemplified by exhibitions and performances at such iconic institutions as the Palau de la Música, the Palacio de Congresos, the Metro, the City of Arts and Sciences (Ciutat de les Arts i les Ciències), the Valencian Museum of Enlightenment and Modernity (Museo Valenciano de la Ilustracion y la Modernidad), and the Institute of Modern Art (Instituto Valenciano de Arte Moderno).",
+   "[Complexe Maisonneuve] Complexe Maisonneuve is an office building complex in Montreal, Quebec, Canada."
+  ],
+  "cand": "Barcelona",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "hop": 2,
+  "n": 3,
+  "sub": "When was the Palau de la Generalitat in Barcelona constructed?"
+ }
+]

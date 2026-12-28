@@ -1,0 +1,21 @@
+hư hại (ô) 1600
+đọc-ghi, sớm nhất
+   nhất trí                     {'đổi': 490, 'đúng': 477, 'phá': 3, 'sai→sai khác': 10, 'số tệ hơn': 0}
+   chắc sai, chưa rõ giá trị    {'đổi': 16, 'đúng': 13, 'phá': 0, 'sai→sai khác': 3, 'số tệ hơn': 0}
+   có thể đang đúng             {'đổi': 1, 'đúng': 0, 'phá': 1, 'sai→sai khác': 0, 'số tệ hơn': 1}
+   có ⊤                         {'đổi': 0, 'đúng': 0, 'phá': 0, 'sai→sai khác': 0, 'số tệ hơn': 0}
+TRỘI, nhóm đọc-ghi (đề xuất)
+   nhất trí                     {'đổi': 668, 'đúng': 653, 'phá': 5, 'sai→sai khác': 10, 'số tệ hơn': 1}
+   chắc sai, chưa rõ giá trị    {'đổi': 67, 'đúng': 61, 'phá': 0, 'sai→sai khác': 6, 'số tệ hơn': 0}
+   có thể đang đúng             {'đổi': 24, 'đúng': 24, 'phá': 0, 'sai→sai khác': 0, 'số tệ hơn': 0}
+   có ⊤                         {'đổi': 0, 'đúng': 0, 'phá': 0, 'sai→sai khác': 0, 'số tệ hơn': 0}
+đa số, nhóm đọc-ghi
+   nhất trí                     {'đổi': 668, 'đúng': 653, 'phá': 5, 'sai→sai khác': 10, 'số tệ hơn': 1}
+   chắc sai, chưa rõ giá trị    {'đổi': 67, 'đúng': 62, 'phá': 0, 'sai→sai khác': 5, 'số tệ hơn': 0}
+   có thể đang đúng             {'đổi': 35, 'đúng': 34, 'phá': 0, 'sai→sai khác': 1, 'số tệ hơn': 0}
+   có ⊤                         {'đổi': 0, 'đúng': 0, 'phá': 0, 'sai→sai khác': 0, 'số tệ hơn': 0}
+một nghiệm, nhóm đọc-ghi
+   nhất trí                     {'đổi': 668, 'đúng': 653, 'phá': 5, 'sai→sai khác': 10, 'số tệ hơn': 1}
+   chắc sai, chưa rõ giá trị    {'đổi': 67, 'đúng': 58, 'phá': 0, 'sai→sai khác': 9, 'số tệ hơn': 3}
+   có thể đang đúng             {'đổi': 50, 'đúng': 30, 'phá': 20, 'sai→sai khác': 0, 'số tệ hơn': 4}
+   có ⊤                         {'đổi': 0, 'đúng': 0, 'phá': 0, 'sai→sai khác': 0, 'số tệ hơn': 0}

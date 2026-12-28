@@ -1,0 +1,28 @@
+đúng 182 sai 50
+suy diễn (suggest/appear/seem/likely/would be): đúng 33 (18%) sai 18 (36%) | nếu kích hoạt: precision 35%
+kiến thức ngoài (I know/actually/known): đúng 9 (5%) sai 4 (8%) | nếu kích hoạt: precision 31%
+nói cần kiểm nhưng vẫn nhận (let me verify…): đúng 24 (13%) sai 8 (16%) | nếu kích hoạt: precision 25%
+nêu mâu thuẫn: đúng 3 (2%) sai 2 (4%) | nếu kích hoạt: precision 40%
+thừa nhận thiếu: đúng 2 (1%) sai 0 (0%) | nếu kích hoạt: precision 0%
+dựa vào trường answer: đúng 1 (1%) sai 4 (8%) | nếu kích hoạt: precision 80%
+
+ 2wiki-8486 Where was the director of film Acta General De Chile born? ['Palmilla'] | Chile 
+  ĐOẠN Miguel Littín
+Miguel Ernesto Littin Cucumides (born 9 August 1942) is a Chilean film director, screenwriter, film producer and novelist.He was born to a Palestinian father, Hernán Littin and a Greek mother, Cristina Cucumides.Miguel Littin directed the most popular Chilean film of all time, "El Chacal de Nahueltoro" (1969) becoming a figure of the New Latin American Cinema.Littin was exiled in México shortly after Augusto Pinochet came to power in a military coup, which ousted the democratically elected socialist president Salvador Allende, on September 11, 1973.His 1973 film "The Promised Land" was entered into the Cannes Film Festival, New York film festival and the 8th Moscow International Film Festival.In México he directed several films:Then he went to Nicaragua to make Alsino and the Condor, based on the novel "Alsino" by Pedro Prado.In 1981 he was a member of the jury at the 12th 
+
+ hqa-103 Where is the stadium at which 1964 Georgia Tech Yellow Jackets football team played their home game located?  ['North Avenue at Techwood Drive'] | Grant Field in Atlanta, Georgia 
+  ĐOẠN Bobby Dodd Stadium
+Bobby Dodd Stadium at Historic Grant Field is the football stadium located at the corner of North Avenue at Techwood Drive on the campus of the Georgia Institute of Technology in Atlanta. It has been home to the Georgia Tech Yellow Jackets football team, often referred to as the "Ramblin' Wreck", in rudimentary form since 1905 and as a complete stadium since 1913. The team participates in the NCAA Division I Football Bowl Subdivision as a member of the Atlantic Coast Conference. It is the oldest stadium in the FBS and has been the site of more home wins than any other FBS stadium.
+
+ hqa-125 Mummulgum is a stop on the Bruxner Highway before reaching the town on the banks of which river? ['Richmond'] | Shannon Brook 
+  ĐOẠN Casino, New South Wales
+Casino is a town in the Northern Rivers area of New South Wales, Australia, with a population of 9,629 people at the 2011 census . It lies on the banks of the Richmond River and is situated at the junction of the Bruxner Highway and the Summerland Way.
+
+ hqa-160 Who held the record for the longest service in the Australian Parliament for a woman, and was surpassed by  a former Australian politician who was the 29th Speaker of the House of Representatives? ['Kathryn Jean Martin'] | Dorothy Tangney held the record for the longest service in the Australian Parlia 
+  ĐOẠN Kathy Sullivan (Australian politician)
+Kathryn Jean Martin "Kathy" Sullivan AM (born 8 March 1942), Australian politician, was a Liberal member of the Australian Senate from 1974 to 1984, representing Queensland, and a member of the House of Representatives for the Division of Moncrieff, Queensland, from 1984 to 2001. She previously held the record for the longest service in the Australian Parliament for a woman, oustripping the record previously held by Dorothy Tangney. This record has since been surpassed by Bronwyn Bishop. She was the first woman member of the parliament to have served in both houses.
+
+ hqa-190 Joe Walker played for which team that ends their regular season with the Civil War rivalry game? ['Oregon Ducks football'] | The Oregon Ducks. Joe Walker played college football at Oregon, and the Oregon D 
+  ĐOẠN Oregon Ducks football
+The Oregon Ducks football program is a college football team for the University of Oregon, located in the U.S. state of Oregon. The team competes at the NCAA Division I level in the FBS and is a member of the Pac-12 Conference (Pac-12). Known as the Ducks, the team was commonly called the Webfoots until the mid-1960s. The first football team was fielded in 1894. Oregon plays its home games at the 54,000 seat Autzen Stadium in Eugene; its main rivals are the Oregon State Beavers and the Washington Huskies. The Ducks and Beavers historically end each regular season with the Civil War rivalry game in late November.
+74123

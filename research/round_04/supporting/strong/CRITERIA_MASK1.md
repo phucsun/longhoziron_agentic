@@ -1,0 +1,3 @@
+# MASK-1 · Model đọc bảng thắng phép nối nhờ bằng chứng hay nhờ trí nhớ? (khoá 26/12/2026 trước khi chạy; sau khi đã thấy JR-1)
+Cùng 16 bảng JR-1, cùng kế hoạch, Claude. PLAN: bảng + các bước (không câu hỏi gốc). CODE: như PLAN nhưng mọi thực thể thay bằng mã E1, E2… (cùng tên sau chuẩn hoá thì cùng mã; tên chứa nhau giữ hai mã và ghi dòng "E3 có thể là E7"). Bước 1 giữ hằng gốc và mã của nó.
+Đọc: CODE ≈ PLAN (chênh ≤2) → lợi thế đến từ cấu trúc bảng, đáng làm phép nối mềm. CODE ≤ OPEN+2 và PLAN ≥ CODE+5 → lợi thế chủ yếu do ngữ nghĩa tên và trí nhớ, KHÔNG được tính là bằng chứng cho phép nối mềm.

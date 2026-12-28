@@ -1,0 +1,20 @@
+DƯ ĐỊA thứ tự: đang đọc 1.116 (đích trích được, 95 vòng), 1.409 (đích chứa đoạn, 193 vòng); tối thiểu 1. Vòng đã trúng ngay chunk đầu: 85/95, 139/193
+DƯ ĐỊA dừng: 551 vòng; 218 vòng đã đủ bằng chứng, 109 vòng thiếu nhưng đọc hết vẫn hụt, 224 vòng trúng được. Ngưỡng 0,1 đọc 1.40 chunk/vòng; oracle 0.41. Phần đọc thừa theo loại vòng (chunk/vòng toàn bộ): đủ rồi 0.32, vô vọng 0.29, trúng được 0.79
+H3 nhu cầu (oracle) giữ nguyên giữa hai vòng liền nhau còn thiếu: 92/193
+THỨ TỰ so với quên lịch sử (đích trích được || đích chứa đoạn)
+  giữ nguyên lịch sử                                         -0.011 [-0.049;+0.022] thắng 2 thua 1 || +0.021 [-0.058;+0.108] thắng 5 thua 11
+  ORACLE: chỉ giữ bằng chứng khi CÙNG nhu cầu                +0.011 [+0.000;+0.033] thắng 0 thua 1 || +0.041 [-0.016;+0.122] thắng 2 thua 10
+  chỉ giữ khi truy vấn giống ≥0,4 (chạy được)                +0.000 [-0.031;+0.032] thắng 1 thua 1 || +0.052 [-0.011;+0.151] thắng 1 thua 11
+  ORACLE: tiên nghiệm đúng đoạn, bỏ BM25                     -0.074 [-0.144;-0.011] thắng 10 thua 6 || -0.409 [-0.549;-0.289] thắng 54 thua 0
+THÔNG TIN trong lần im lặng trước: tỉ số trúng thật / dự đoán của mô hình chỉ-BM25, trên chunk vòng trước im lặng (1 = không có tin)
+  1 y hệt (sau khi bỏ từ phụ)          chunk    9, câu   3: trúng   0, dự đoán    0.6, tỉ số 0.00 [0.00;0.00]
+  2 thêm từ                            chunk   19, câu   7: trúng   1, dự đoán    2.1, tỉ số 0.48 [0.00;5.65]
+  3 bớt từ                             chunk   28, câu  11: trúng   2, dự đoán    3.4, tỉ số 0.58 [0.00;1.43]
+  4 sửa một phần                       chunk  105, câu  30: trúng   9, dự đoán   17.7, tỉ số 0.51 [0.23;0.86]
+  5 đổi hẳn                            chunk  222, câu  73: trúng  34, dự đoán   35.2, tỉ số 0.97 [0.72;1.22]
+  6 quay lại truy vấn cũ               chunk   99, câu  16: trúng   7, dự đoán   12.7, tỉ số 0.55 [0.24;0.93]
+  CÙNG nhu cầu (oracle)                chunk  244, câu  40: trúng  22, dự đoán   36.5, tỉ số 0.60 [0.40;0.87]
+  KHÁC nhu cầu (oracle)                chunk  238, câu  84: trúng  31, dự đoán   35.3, tỉ số 0.88 [0.64;1.15]
+  sau vòng có tin                      chunk  394, câu  91: trúng  46, dự đoán   54.3, tỉ số 0.85 [0.63;1.06]
+  sau vòng không chunk nào có tin      chunk   88, câu  10: trúng   7, dự đoán   17.4, tỉ số 0.40 [0.25;0.65]
+  tất cả                               chunk  482, câu  91: trúng  53, dự đoán   71.8, tỉ số 0.74 [0.55;0.95]

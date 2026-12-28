@@ -1,0 +1,2 @@
+site 150 | F1 nhận 10 sai 0 | F2 nhận 14 sai 1 | một nghiệm F2 nhận 20 sai 4 | F1 bác 136 | F2 bác 127 trần 4 mơ hồ 5
+hang 150 | F1 nhận 4 sai 0 | F2 nhận 4 sai 0 | một nghiệm F2 nhận 39 sai 6 | F1 bác 120 | F2 bác 110 trần 30 mơ hồ 6

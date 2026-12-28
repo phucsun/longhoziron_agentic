@@ -1,0 +1,6 @@
+MuSiQue đúng {'chung': 173, 'chung + đáp án dự kiến': 173, 'ent (3+2)': 211, 'ent bỏ đáp án dự kiến': 211, 'last (3+2)': 211, 'chỉ 1 đáp án, 5 đoạn': 210} / 222
+MuSiQue đáp án gần nhất bị thay {'chung': 79, 'chung + đáp án dự kiến': 79, 'ent (3+2)': 86, 'ent bỏ đáp án dự kiến': 86, 'last (3+2)': 79, 'chỉ 1 đáp án, 5 đoạn': 47} / 222
+e2.jsonl {'chung': 55, 'chung + đáp án dự kiến': 55, 'ent (3+2)': 54, 'ent bỏ đáp án dự kiến': 54, 'last (3+2)': 53, 'chỉ 1 đáp án, 5 đoạn': 32} / 61
+e2s.jsonl {'chung': 45, 'chung + đáp án dự kiến': 45, 'ent (3+2)': 44, 'ent bỏ đáp án dự kiến': 44, 'last (3+2)': 45, 'chỉ 1 đáp án, 5 đoạn': 28} / 50
+name_gap Q khi có báo thiếu: 35 mục nêu ra kéo được đúng đoạn 15
+name_gap J khi có báo thiếu: 9 mục nêu ra kéo được đúng đoạn 0

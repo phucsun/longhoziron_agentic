@@ -1,0 +1,52 @@
+{
+ "E2": {
+  "file": "E2.json",
+  "status": "có file kết quả, 199 dòng (chưa khẳng định đủ mẫu)",
+  "digest": "7f3251fa6878"
+ },
+ "B1": {
+  "file": "B1.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "P4": {
+  "file": "P4.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "micro": {
+  "file": "micro.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "P7": {
+  "file": "P7.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "P8": {
+  "file": "P8.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "sensitivity": {
+  "file": "sensitivity.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "P9": {
+  "file": "P9.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "X1_cfgx": {
+  "file": "X1_cfgx.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ },
+ "X2_recov": {
+  "file": "X2_recov.json",
+  "status": "chưa có file kết quả (cấu hình dự kiến)",
+  "digest": "7f3251fa6878"
+ }
+}

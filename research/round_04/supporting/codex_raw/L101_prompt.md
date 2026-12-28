@@ -1,0 +1,6 @@
+Bạn là cộng tác viên độc lập. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc; không sửa file, không gọi tác nhân khác, không gọi model.
+Bài toán: phục hồi phản thực sau khi agent ghi sai; suy cơ chế môi trường từ nhật ký hiện tại; chạy lại bỏ ghi của agent.
+Đọc trong research/round_04/supporting/stratus: CRITERIA_EXEC27.md (sắp khoá), ghep/it_ct.py, ghep/doi.py, ghep/quyetdinh.py, ghep/chamdoi.py, ghep/hoi.py, ghep/chamdoi_q.txt, ghep/hoi_q.txt (bản có điểm mới), ghep/hoi.txt (bản cũ).
+Đã làm theo góp ý lượt trước của bạn: mức chứng thực theo quyết định; mọi lần gọi có đầu vào đổi; nhánh có đích không điểm; cùng hoán vị phá hoà; AURC. Với thước mới, chứng thực không còn hơn độc lập; lợi thế có đích dao động 4,4/5,4/9,2 giữa ba biến thể.
+Nhiệm vụ: trước khi khoá, (1) tìm lỗi mã có thể đổi kết quả xác nhận khi chạy EXEC27=xacnhan (gồm loại cơ chế, tên nhánh, khoá Z0, cách tính rủi ro và hỏi); (2) tiêu chí nào mơ hồ, có đường hậu nghiệm, hoặc không trả lời đúng câu hỏi; (3) H1/H2 có thể đạt vì lý do tầm thường nào không liên quan tới cơ chế có đích, và đối chứng rẻ tính từ dữ liệu sẵn có để loại trừ; (4) nếu trượt, thay đổi kiến trúc có cơ sở nhất. Bác bỏ phải kèm sửa tối thiểu.
+Trả lời ngắn bằng tiếng Việt, xếp theo mức ảnh hưởng, dẫn dòng mã.

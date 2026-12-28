@@ -1,0 +1,12 @@
+STABLE TNR     đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+STABLE CANARY  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+STABLE SWITCH  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+STABLE DESIGN  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+DRIFT  TNR     đúng 70.8% | giữ bản tốt 70.0 | bỏ bản xấu 71.5
+DRIFT  CANARY  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+DRIFT  SWITCH  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+DRIFT  DESIGN  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+SHARED TNR     đúng 66.0% | giữ bản tốt 62.5 | bỏ bản xấu 69.5
+SHARED CANARY  đúng 0.0% | giữ bản tốt 0.0 | bỏ bản xấu 0.0
+SHARED SWITCH  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0
+SHARED DESIGN  đúng 100.0% | giữ bản tốt 100.0 | bỏ bản xấu 100.0

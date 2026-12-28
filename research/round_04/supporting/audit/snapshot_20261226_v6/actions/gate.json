@@ -1,0 +1,15 @@
+{
+ "b": -5.785208889395325,
+ "w": [
+  6.539678998987971,
+  -1.6065374985300576,
+  -1.9443154009475832
+ ],
+ "theta": 0.05,
+ "n": 3827,
+ "feat": [
+  "loc: điểm BM25 cao nhất của đoạn CHƯA có trong sổ / điểm cao nhất",
+  "min(t,8)/8, t = số truy vấn đã phát",
+  "độ giống Jaccard cao nhất với truy vấn cũ"
+ ]
+}

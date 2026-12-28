@@ -1,0 +1,2 @@
+C5' log-loss thêm quan sát im lặng +0.0043 [+0.0009;+0.0077] => chưa thấy tin riêng | hệ số im lặng, im lặng×giống [-0.1, -0.52]
+C8 trúng sau im lặng: đổi chữ 35/61, gần như cũ 21/41 | chênh phần dư +0.07 [-0.11;+0.23] => chưa kết luận

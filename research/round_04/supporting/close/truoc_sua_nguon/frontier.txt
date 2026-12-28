@@ -1,0 +1,48 @@
+
+== e2.jsonl
+sai: chấm/kho                 34 câu | biên từ mảnh khác rỗng 12, TB 0.76 đoạn | +câu hỏi 16, TB 0.94 | thiếu đoạn vàng 9, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 6, chứa hết 5
+sai: chấm/kho (hết lượt)      13 câu | biên từ mảnh khác rỗng 2, TB 0.15 đoạn | +câu hỏi 2, TB 0.15 | thiếu đoạn vàng 1, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 1, chứa hết 1
+sai: sửa được                 16 câu | biên từ mảnh khác rỗng 7, TB 0.62 đoạn | +câu hỏi 10, TB 0.88 | thiếu đoạn vàng 8, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 6, chứa hết 5
+sai: sửa được (hết lượt)      10 câu | biên từ mảnh khác rỗng 5, TB 0.70 đoạn | +câu hỏi 5, TB 0.70 | thiếu đoạn vàng 4, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 3, chứa hết 2
+đúng                         182 câu | biên từ mảnh khác rỗng 60, TB 0.49 đoạn | +câu hỏi 63, TB 0.56 | thiếu đoạn vàng 30, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 26, chứa hết 26
+đúng (hết lượt)                1 câu | biên từ mảnh khác rỗng 1, TB 2.00 đoạn | +câu hỏi 1, TB 2.00 | thiếu đoạn vàng 0, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 0, chứa hết 0
+    2wiki-8486 EXT EXT biên [] thiếu vàng []
+    hqa-31 INT EVA biên ['Hayden (musician)'] thiếu vàng ['Hayden (musician)']
+    hqa-54 EVA INT biên ['Army (Ellie Goulding song)'] thiếu vàng []
+    hqa-63 ACQ ACQ biên ['What Are Little Girls Made O'] thiếu vàng ['What Are Little Boys Made Of', 'What Are Little Girls Made O']
+    hqa-70 ACQ EVA biên ['Teen Titans (season 4)', 'Teen Titans Go! (TV series)', 'Teen Titans'] thiếu vàng ['Teen Titans Go! (TV series)']
+    2wiki-1269 ACQ ACQ biên ['Charles II, Duke of Lorraine'] thiếu vàng ['Charles II, Duke of Lorraine']
+    hqa-92 ACQ ACQ biên [] thiếu vàng ['Flamingo Las Vegas']
+    hqa-103 ACQ EVA biên [] thiếu vàng []
+    2wiki-11395 ACQ EXT biên [] thiếu vàng ['Shaan (singer)']
+    2wiki-320 ACQ ACQ biên ['Connie Chan'] thiếu vàng ['Connie Chan']
+    hqa-125 ACQ ACQ biên ['Bruxner Highway', 'Tenterfield, New South Wales'] thiếu vàng []
+    hqa-134 REA REA biên [] thiếu vàng []
+    hqa-160 EXT EXT biên [] thiếu vàng []
+    2wiki-6455 REA INT biên ['William Herbert, 1st Earl of', 'Henry Herbert, 9th Earl of P'] thiếu vàng []
+    hqa-181 INT EVA biên ['Randall Cunningham'] thiếu vàng []
+    hqa-192 ACQ ACQ biên ['Ibn Khaldun'] thiếu vàng ['Ibn Khaldun']
+
+== e2s.jsonl
+sai mới                        3 câu | biên từ mảnh khác rỗng 1, TB 0.33 đoạn | +câu hỏi 1, TB 0.33 | thiếu đoạn vàng 0, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 0, chứa hết 0
+sai mới (hết lượt)             3 câu | biên từ mảnh khác rỗng 1, TB 1.67 đoạn | +câu hỏi 1, TB 1.67 | thiếu đoạn vàng 0, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 0, chứa hết 0
+sai: chấm/kho                 32 câu | biên từ mảnh khác rỗng 12, TB 0.78 đoạn | +câu hỏi 15, TB 0.94 | thiếu đoạn vàng 9, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 6, chứa hết 5
+sai: chấm/kho (hết lượt)       7 câu | biên từ mảnh khác rỗng 1, TB 0.14 đoạn | +câu hỏi 1, TB 0.14 | thiếu đoạn vàng 1, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 0, chứa hết 0
+sai: sửa được                 15 câu | biên từ mảnh khác rỗng 5, TB 0.53 đoạn | +câu hỏi 6, TB 0.60 | thiếu đoạn vàng 4, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 2, chứa hết 2
+sai: sửa được (hết lượt)       7 câu | biên từ mảnh khác rỗng 5, TB 1.00 đoạn | +câu hỏi 5, TB 1.00 | thiếu đoạn vàng 3, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 3, chứa hết 2
+đúng                         189 câu | biên từ mảnh khác rỗng 58, TB 0.44 đoạn | +câu hỏi 61, TB 0.49 | thiếu đoạn vàng 25, biên(mảnh+câu hỏi) chứa đoạn vàng thiếu 22, chứa hết 22
+    2wiki-8486 EXT EXT biên [] thiếu vàng []
+    hqa-54 EVA INT biên ['Army (Ellie Goulding song)'] thiếu vàng []
+    hqa-70 ACQ EVA biên ['Teen Titans (season 4)', 'Teen Titans Go! (TV series)', 'Teen Titans'] thiếu vàng ['Teen Titans Go! (TV series)']
+    2wiki-1269 ACQ ACQ biên [] thiếu vàng []
+    hqa-92 ACQ ACQ biên [] thiếu vàng ['Flamingo Las Vegas']
+    hqa-103 ACQ EVA biên [] thiếu vàng []
+    2wiki-11395 ACQ EXT biên [] thiếu vàng []
+    2wiki-320 ACQ ACQ biên ['Connie Chan'] thiếu vàng ['Connie Chan']
+    hqa-125 ACQ ACQ biên ['Bruxner Highway', 'Tenterfield, New South Wales'] thiếu vàng []
+    hqa-134 REA REA biên [] thiếu vàng []
+    hqa-160 EXT EXT biên [] thiếu vàng []
+    2wiki-6455 REA INT biên ['Henry Herbert, 9th Earl of P'] thiếu vàng []
+    hqa-178 ACQ EVA biên [] thiếu vàng ['Alistair Grant', 'British people']
+    hqa-181 INT EVA biên ['Randall Cunningham'] thiếu vàng []
+    hqa-192 ACQ ACQ biên [] thiếu vàng []

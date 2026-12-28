@@ -1,0 +1,58 @@
+
+## sổ=bm | thứ tự đọc, đích=det: 95 vòng, 85 câu | κ học được theo fold [(0.25, 0), (0, 0), (0.25, 0), (0, 0), (0.25, 0)]
+  quên lịch sử                               1.105 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.105 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.105 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.116 | chênh +0.011 [+0.000;+0.033]
+  không sổ                                   1.242 | chênh +0.137 [+0.069;+0.208]
+  im lặng xếp cuối                           1.568 | chênh +0.463 [+0.337;+0.600]
+
+## sổ=bm | thứ tự đọc, đích=y: 193 vòng, 93 câu | κ học được theo fold [(0.25, 0), (0, 0), (0.25, 0), (0, 0), (0.25, 0)]
+  quên lịch sử                               1.368 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.368 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.368 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.394 | chênh +0.026 [-0.037;+0.102]
+  không sổ                                   1.528 | chênh +0.161 [-0.006;+0.307]
+  im lặng xếp cuối                           1.627 | chênh +0.259 [+0.105;+0.420]
+  DỪNG, mọi vòng (551 vòng): AUC chỉ bm 0.936; thêm lịch sử +0.011 [-0.003;+0.026]
+    cố định 1                1.00 chunk/vòng, giữ 90.6%
+    cố định 2                2.00 chunk/vòng, giữ 97.8%
+    cố định 3                3.00 chunk/vòng, giữ 99.6%
+    ngưỡng 0.3               0.66 chunk/vòng, giữ 89.7%
+    ngưỡng 0.2               0.88 chunk/vòng, giữ 94.6%
+    ngưỡng 0.1               1.34 chunk/vòng, giữ 98.7%
+    ngưỡng 0.05              1.84 chunk/vòng, giữ 99.6%
+    ngưỡng 0.3 + lịch sử     0.58 chunk/vòng, giữ 82.1%
+    ngưỡng 0.2 + lịch sử     0.86 chunk/vòng, giữ 92.0%
+    ngưỡng 0.1 + lịch sử     1.28 chunk/vòng, giữ 96.0%
+    ngưỡng 0.05 + lịch sử    1.75 chunk/vòng, giữ 97.8%
+  ngưỡng 0,1 so cố định 2: tỉ lệ chunk 0.67 [0.58;0.77] | chênh giữ +0.9 [-1.7;+3.3] điểm
+
+## sổ=loc | thứ tự đọc, đích=det: 95 vòng, 85 câu | κ học được theo fold [(0.25, -0.5), (-0.5, 0.25), (0.25, 1), (0, 0), (0.25, 0)]
+  quên lịch sử                               1.116 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.116 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.126 | chênh +0.011 [+0.000;+0.033]
+  Bayes, κ=1 (giữ nguyên)                    1.105 | chênh -0.011 [-0.049;+0.022]
+  không sổ                                   1.242 | chênh +0.126 [+0.065;+0.190]
+  im lặng xếp cuối                           1.579 | chênh +0.463 [+0.337;+0.600]
+
+## sổ=loc | thứ tự đọc, đích=y: 193 vòng, 93 câu | κ học được theo fold [(0.25, -0.5), (-0.5, 0.25), (0.25, 1), (0, 0), (0.25, 0)]
+  quên lịch sử                               1.409 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.440 | chênh +0.031 [+0.000;+0.090]
+  Bayes, κ học được × độ giống truy vấn      1.456 | chênh +0.047 [+0.000;+0.126]
+  Bayes, κ=1 (giữ nguyên)                    1.430 | chênh +0.021 [-0.057;+0.112]
+  không sổ                                   1.528 | chênh +0.119 [-0.030;+0.260]
+  im lặng xếp cuối                           1.648 | chênh +0.238 [+0.092;+0.394]
+  DỪNG, mọi vòng (551 vòng): AUC chỉ bm 0.924; thêm lịch sử +0.018 [+0.003;+0.034]
+    cố định 1                1.00 chunk/vòng, giữ 90.2%
+    cố định 2                2.00 chunk/vòng, giữ 97.8%
+    cố định 3                3.00 chunk/vòng, giữ 99.6%
+    ngưỡng 0.3               0.70 chunk/vòng, giữ 88.8%
+    ngưỡng 0.2               0.93 chunk/vòng, giữ 94.2%
+    ngưỡng 0.1               1.40 chunk/vòng, giữ 98.7%
+    ngưỡng 0.05              1.94 chunk/vòng, giữ 99.6%
+    ngưỡng 0.3 + lịch sử     0.60 chunk/vòng, giữ 80.8%
+    ngưỡng 0.2 + lịch sử     0.86 chunk/vòng, giữ 90.6%
+    ngưỡng 0.1 + lịch sử     1.31 chunk/vòng, giữ 95.5%
+    ngưỡng 0.05 + lịch sử    1.79 chunk/vòng, giữ 97.8%
+  ngưỡng 0,1 so cố định 2: tỉ lệ chunk 0.70 [0.61;0.80] | chênh giữ +0.9 [-1.7;+3.3] điểm

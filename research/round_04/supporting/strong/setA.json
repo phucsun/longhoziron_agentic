@@ -1,0 +1,695 @@
+[
+ {
+  "id": "A00",
+  "src": "2wiki-5238",
+  "q": "Are Guillaume Poyet and Pierre-Alexis Delamair from the same country?",
+  "frag": [
+   "Pierre- Alexis Delamair( Châtenay- Malabry 1675/ 6 — Agde 25 July 1745) was a French architect, theorist and city planner (reader's note: French)",
+   "Guillaume Poyet( c. 1473 – April 1548) was a French magistrate born in Angers. (reader's note: France)"
+  ],
+  "cand": "Yes, both Guillaume Poyet and Pierre-Alexis Delamair are from the same country - France. Pierre-Alexis Delamair was a French architect, theorist and city planner, while Guillaume Poyet was a French magistrate born in Angers.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "yes"
+  ]
+ },
+ {
+  "id": "A01",
+  "src": "hqa-192",
+  "q": "Georges-Henri Bousquet translated the work of a historian who is of what heritage?",
+  "frag": [
+   "He is also known for his translation work of the great Muslim authors, Al-Ghazali, a theologian who died in 1111 and Tunisian historian Ibn Khaldun (1332-1406). (reader's note: Al-Ghazali and Ibn Khaldun)",
+   "The 20th-century French jurist and Islamologist Georges-Henri Bousquet (1900–1978) died in Latresne. (reader's note: Georges-Henri Bousquet was a French jurist and Islamologist)",
+   "He is also known for his translation work of the great Muslim authors, Al-Ghazali, a theologian who died in 1111 and Tunisian historian Ibn Khaldun (1332-1406). (reader's note: Tunisian)"
+  ],
+  "cand": "Tunisian",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "North African Arab"
+  ]
+ },
+ {
+  "id": "A02",
+  "src": "2wiki-7373",
+  "q": "What is the place of birth of the director of film Nightworld (Film)?",
+  "frag": [
+   "Nightworld is a Bulgarian psychological horror thriller directed by Patricio Valladares and starring Robert Englund and Jason London. (reader's note: Patricio Valladares)",
+   "Patricio Valladares (born 17 July 1982, Chillán, Chile) is a Chilean film director, screenwriter and comic book writer (reader's note: Chillán, Chile)"
+  ],
+  "cand": "Chillán, Chile",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Chillán",
+   "Chillan"
+  ]
+ },
+ {
+  "id": "A03",
+  "src": "2wiki-6455",
+  "q": "Which country William Herbert, 18Th Earl Of Pembroke's father is from?",
+  "frag": [
+   "William Alexander Sidney Herbert, 18th Earl of Pembroke, 15th Earl of Montgomery (born 18 May 1978) is an English peer. (reader's note: England)",
+   "William Alexander Sidney Herbert, 18th Earl of Pembroke, 15th Earl of Montgomery (born 18 May 1978) is an English peer.He became earl in 2003 following the death of his father, Henry Herbert, 17th Earl of Pembroke. (reader's note: Henry Herbert, 17th Earl of Pembroke)",
+   "Henry George Charles Alexander Herbert, 17th Earl of Pembroke, 14th Earl of Montgomery (19 May 1939 – 7 October 2003), styled Lord Herbert between 1960 and 1969 and often known simply as Henry Herbert, was a British landowner, member of the House of Lords, film director, and producer. (reader's note: British)"
+  ],
+  "cand": "England",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "UK",
+   "United Kingdom",
+   "British",
+   "🇬🇧",
+   "GBR",
+   "U.K.",
+   "United Kingdom of Great Britain and Northern Ireland"
+  ]
+ },
+ {
+  "id": "A04",
+  "src": "2wiki-8849",
+  "q": "When did Conall Mac Comgaill's father die?",
+  "frag": [
+   "Conall mac Comgaill was king of Dál Riata from about 558 until 574.He was a son of Comgall mac Domangairt. (reader's note: Conall mac Comgaill was king of Dál Riata from about 558 until 574.)",
+   "The \"Annals of Ulster\" report his death in 538, 542 and 545, the \"Annals of Tigernach\" in 537. (reader's note: 537, 538, 542, or 545)"
+  ],
+  "cand": "Conall Mac Comgaill's father, Comgall mac Domangairt, died between 537 and 545 according to historical records. The Annals of Tigernach report his death in 537, while the Annals of Ulster report it as 538, 542, or 545.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "538"
+  ]
+ },
+ {
+  "id": "A05",
+  "src": "hqa-31",
+  "q": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+  "frag": [
+   "Atsushi Sakurai (櫻井 敦司 , Sakurai Atsushi , born March 7, 1966 in Fujioka, Gunma) is a Japanese musician and singer-songwriter. He has been the vocalist of the rock band Buck-Tick since 1985 (reader's note: Japan)",
+   "Buck-Tick (stylized as BUCK-TICK) is a Japanese rock band, formed in Fujioka, Gunma in 1983. (reader's note: Japan)"
+  ],
+  "cand": "Japan",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Fujioka, Gunma"
+  ]
+ },
+ {
+  "id": "A06",
+  "src": "hqa-128",
+  "q": "Where is the Bubblegum Alley, that is similar to Gum Wall, located in California?",
+  "frag": [
+   "Similar to Bubblegum Alley in San Luis Obispo, California, the Market Theater Gum Wall is a local landmark. (reader's note: San Luis Obispo, California)",
+   "It is a 15 ft high and 70 ft long alley lined with chewed gum left by passers-by. It covers a stretch of 20 meters in the 700 block of Higuera Street in downtown San Luis Obispo. (reader's note: downtown San Luis Obispo, California)"
+  ],
+  "cand": "Bubblegum Alley is located in San Luis Obispo, California. Specifically, it's a 15 ft high and 70 ft long alley lined with chewed gum left by passers-by, covering a stretch of 20 meters in the 700 block of Higuera Street in downtown San Luis Obispo.",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "San Luis Obispo, California"
+  ]
+ },
+ {
+  "id": "A07",
+  "src": "hqa-187",
+  "q": "Which travel parody series featured American actor, comedian, and radio host best known as the host of \"The Joe Schmo Show\"?",
+  "frag": [
+   "The show focuses on a dysfunctional radio station, KBOM. Krall plays a moronic intern turned moronic DJ when KBOM's regular shock jock, Rip Rebel, defects to satellite radio. (reader's note: Joe Schmo Show)",
+   "\"She has had recurring roles in television series such as 'The Joe Schmo Show' and 'The Parkers', and has appeared in films including 'Fast Forward', 'Crossroads', 'The Malibu Bikini Shop', 'Red Heat', 'When Harry Met Sally...', 'Chopper Chicks in Zombietown', 'Moonbase', 'Trois' (2000) and 'I Got the Hook Up' (1998).\" (reader's note: Gretchen Palmer)",
+   "Ralph Garman (born November 17, 1964) is an American actor, comedian, and radio host best known as the host of \"The Joe Schmo Show\"... (reader's note: Ralph Garman)",
+   "The nine episode season features comedic guests like Weird Al Yankovic, Ralph Garman, Jeff B. Davis, Randall Park, David Koechner, Conphidance and many more. (reader's note: Hidden America with Jonah Ray)",
+   "best known as the host of \"The Joe Schmo Show\" (reader's note: The Joe Schmo Show)",
+   "Hidden America with Jonah Ray is a travel parody series that debuted in June 2, 2016 on Seeso. Parodying the style of Anthony Bourdain's travel show, viewers follow Jonah Ray as he explores and pokes fun at local restaurants, memorials and historical sites in various cities. (reader's note: Hidden America with Jonah Ray is a travel parody series that debuted on Seeso on June 2, 2016.)"
+  ],
+  "cand": "Hidden America with Jonah Ray",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Hidden America with Jonah Ray"
+  ]
+ },
+ {
+  "id": "A08",
+  "src": "2wiki-12543",
+  "q": "Where was the place of death of the director of film O Anjo Da Noite?",
+  "frag": [
+   "\"In 1975, he won the Gramado Film Festival Best Actor Award for his performance on Walter Hugo Khouri's\" O Anjo da Noite\".\"\" (reader's note: Walter Hugo Khouri)",
+   "\\\"O Anjo da Noite (English: \\\"The Angel of the Night\\\") is a 1974 Brazilian film directed by Walter Hugo Khouri and starring Selma Egrei and Eliezer Gomes.\\ (reader's note: Walter Hugo Khouri)",
+   "Walter Hugo Khouri (São Paulo, 21 October 1929 – São Paulo, 27 June 2003) was a Brazilian film director and producer of Lebanese and Italian descent. (reader's note: São Paulo)"
+  ],
+  "cand": "São Paulo",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "São Paulo city",
+   "São Paulo",
+   "Sao Paulo"
+  ]
+ },
+ {
+  "id": "A09",
+  "src": "hqa-125",
+  "q": "Mummulgum is a stop on the Bruxner Highway before reaching the town on the banks of which river?",
+  "frag": [
+   "Mummulgum is located on Shannon Brook between Tenterfield and Casino on the Bruxner Highway (Highway 44). (reader's note: Shannon Brook)",
+   "Mummulgum is located on Shannon Brook between Tenterfield and Casino on the Bruxner Highway (Highway 44). (reader's note: Mummulgum is located on the Bruxner Highway between Tenterfield and Casino.)",
+   "Tabulam is a rural village in the far north-east of New South Wales, Australia, 800 kilometres from the state capital, Sydney. Tabulam is located on the Bruxner Highway (Highway 44) between Tenterfield and Casino (reader's note: Mummulgum is not mentioned in the document; however, Tabulam is a village located on the Bruxner Highway between Tenterfield and Casino.)",
+   "Mummulgum is located on Shannon Brook between Tenterfield and Casino on the Bruxner Highway (Highway 44). (reader's note: Mummulgum is a rural village in the Northern Rivers region of New South Wales, Australia, located on the Bruxner Highway between Tenterfield and Casino.)"
+  ],
+  "cand": "Shannon Brook",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Richmond"
+  ]
+ },
+ {
+  "id": "A10",
+  "src": "hqa-63",
+  "q": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+  "frag": [
+   "\"Billy Boy\" is a traditional folk song and nursery rhyme found in the United States. It has a Roud Folk Song Index number of 326. (reader's note: 326)"
+  ],
+  "cand": "326",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "821"
+  ]
+ },
+ {
+  "id": "A11",
+  "src": "2wiki-7140",
+  "q": "Which film whose director was born first, In The Midst Of My Days or Outcasts Of The Trail?",
+  "frag": [
+   "In the Midst of My Days(\" U sredini mojih dana\") is a 1988 Croatian film directed by Jakov Sedlar. (reader's note: Jakov Sedlar)",
+   "Outcasts of the Trail is a 1949 American Western film directed by Philip Ford and written by Olive Cooper. (reader's note: Philip Ford)",
+   "Philip Ford( October 16, 1900 – January 12, 1976) was an American film director and actor. (reader's note: October 16, 1900)",
+   "Jakov Sedlar( born 6 November 1952) is a Croatian film director and producer. (reader's note: Jakov Sedlar: 6 November 1952)"
+  ],
+  "cand": "Outcasts Of The Trail",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Outcasts Of The Trail",
+   "Outcasts of the Trail"
+  ]
+ },
+ {
+  "id": "A12",
+  "src": "hqa-133",
+  "q": "Which Eminem album included vocals from a singer who had an album titled \"Unapologetic\"?",
+  "frag": [
+   "\"Numb\" is a song by Barbadian singer Rihanna from her seventh studio album \"Unapologetic\" (2012). It features guest vocals by American rapper Eminem, making it the pair's third collaboration since the two official versions of \"Love the Way You Lie\". (reader's note: Eminem featured on the song 'Numb' from Rihanna's album 'Unapologetic')",
+   "\"Numb\" is a song by Barbadian singer Rihanna from her seventh studio album \"Unapologetic\" (2012). It features guest vocals by American rapper Eminem (reader's note: Unapologetic)",
+   "\"Numb\" is a song by Barbadian singer Rihanna from her seventh studio album \"Unapologetic\" (2012). It features guest vocals by American rapper Eminem, making it the pair's third collaboration since the two official versions of \"Love the Way You Lie\". (reader's note: The song 'Numb' is the third collaboration between Eminem and Rihanna following their previous two official versions of 'Love the Way You Lie'.)",
+   "\"The Monster\" is a song by American rapper Eminem, featuring guest vocals from Barbadian singer Rihanna, taken from Eminem's album \"The Marshall Mathers LP 2\" (2013). The song marks the fourth collaboration between Eminem and Rihanna, following \"Love the Way You Lie\", its sequel \"Love the Way You Lie (Part II)\" (2010), and \"Numb\" (2012). (reader's note: The Marshall Mathers LP 2)",
+   "\"Numb\" is a song by Barbadian singer Rihanna from her seventh studio album \"Unapologetic\" (2012). It features guest vocals by American rapper Eminem, making it the pair's third collaboration since the two official versions of \"Love the Way You Lie\". ... Lil Wayne, Eminem, and Travis Barker of Blink-182 performed the song together along with Drake's song \"Forever\" at the 52nd Grammy Awards in 2010. (reader's note: Unapologetic (featuring Eminem), Detroit King (Eminem x Lil Wayne - Drop the World), and a performance at the 52nd Grammy Awards featuring Eminem, Lil Wayne, Travis Barker, and Drake.)",
+   "\"The Monster\" marks the fourth collaboration between Eminem and Rihanna, following \"Love the Way You Lie\", its sequel \"Love the Way You Lie (Part II)\" (2010), and \"Numb\" (2012). (reader's note: The Monster was the fourth collaboration between Eminem and Rihanna.)",
+   "\"Numb\" is a song by Barbadian singer Rihanna from her seventh studio album \"Unapologetic\" (2012). It features guest vocals by American rapper Eminem, making it the pair's third collaboration since the two official versions of \"Love the Way You Lie\". (reader's note: Eminem and Rihanna collaborated on the song 'Numb' from Rihanna's album 'Unapologetic'.)"
+  ],
+  "cand": "The Marshall Mathers LP 2",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "\"The Marshall Mathers LP 2\""
+  ]
+ },
+ {
+  "id": "A13",
+  "src": "2wiki-3595",
+  "q": "Did the movies The Hideout (Film) and Trieste Mia!, originate from the same country?",
+  "frag": [
+   "The Hideout Inn, also known as The Hideout, is a music venue and former factory bar located in an industrial area between the Lincoln Park and Bucktown neighborhoods of Chicago in the Elston Avenue Industrial Corridor. (reader's note: United States)",
+   "\"The Hideout is a 2007 Italian- American mystery film written and directed by Pupi Avati.\" (reader's note: Italy)",
+   "\"Trieste mia!, alternately titled Trieste del mio cuore, is a 1951 Italian war melodrama film directed by Mario Costa.\" (reader's note: Italy)"
+  ],
+  "cand": "Yes, both The Hideout and Trieste Mia! originated from the same country - Italy. The Hideout is a 2007 Italian-American mystery film written and directed by Pupi Avati, while Trieste Mia! is a 1951 Italian war melodrama film directed by Mario Costa.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "yes"
+  ]
+ },
+ {
+  "id": "A14",
+  "src": "2wiki-2503",
+  "q": "Which film was released more recently, Espoir: Sierra De Teruel or The Trygon Factor?",
+  "frag": [
+   "\"The Trygon Factor\" (1966) (reader's note: 1966)",
+   "It was not commercially released until 1945. (reader's note: 1945)"
+  ],
+  "cand": "The Trygon Factor was released more recently than Espoir: Sierra De Teruel (1966 vs. 1945).",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "The Trygon Factor",
+   "Trygon Factor"
+  ]
+ },
+ {
+  "id": "A15",
+  "src": "hqa-181",
+  "q": "Randall Cunningham II was a multi-sport athlete at the high school located in what Nevada city?",
+  "frag": [
+   "Vashti, like her brother two years ahead of her in school, jumped for Bishop Gorman High School in Las Vegas, Nevada until March 2016 when she signed with Nike. (reader's note: Las Vegas)",
+   "He was a high jumper and quarterback at Bishop Gorman High School. (reader's note: Bishop Gorman)",
+   "Bishop Gorman High School (also commonly referred to as Gorman High School or BGHS) is a Roman Catholic, private, preparatory school located in Summerlin, Nevada. (reader's note: Summerlin)",
+   "He was a high jumper and quarterback at Bishop Gorman High School. (reader's note: Bishop Gorman High School)"
+  ],
+  "cand": "Las Vegas",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Summerlin"
+  ]
+ },
+ {
+  "id": "A16",
+  "src": "hqa-22",
+  "q": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+  "frag": [
+   "Apple Remote Desktop (ARD) is a Macintosh application produced by Apple Inc., first released on March 14, 2002, that replaced a similar product called \"Apple Network Assistant\". (reader's note: Macintosh)",
+   "Front Row is a discontinued media center software application for Apple's Macintosh computers and Apple TV for navigating and viewing video, photos, podcasts, and music from a computer, optical disc, or the Internet through a 10-foot user interface (similar to Windows Media Center and Kodi). The software relies on iTunes and iPhoto and is controlled by an Apple Remote or the keyboard function keys. (reader's note: Apple Remote was designed to control Front Row; other devices that can control it are Macintosh computers, Apple TV, and keyboard function keys.)",
+   "The device was originally designed to interact with the Front Row media program on the iSight iMac G5 (reader's note: Front Row media program on the iSight iMac G5)"
+  ],
+  "cand": "Apple Remote was originally designed to interact with **Front Row**, a media center software application for Apple's Macintosh computers and Apple TV. Aside from the Apple Remote, other devices that can control Front Row include: - **Macintosh computers** - **Apple TV** - **Keyboard function keys** ",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "keyboard function keys"
+  ]
+ },
+ {
+  "id": "A17",
+  "src": "hqa-108",
+  "q": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+  "frag": [
+   "The winners of the Knock-out stage—India, South Africa, Sri Lanka and Indies—reached the semi-finals. (reader's note: India)",
+   "Zaheer Khan, Yuvraj Singh and Marlon Samuels made their ODI debuts during the competition. (reader's note: Zaheer Khan, Yuvraj Singh and Marlon Samuels)",
+   "Zaheer Khan, Yuvraj Singh and Marlon Samuels made their ODI debuts during the competition. (reader's note: The document states that Zaheer Khan and Yuvraj Singh made their ODI debuts during the 2000 ICC KnockOut Trophy but does not provide their birth dates.)",
+   "Zaheer Khan (born 7 October 1978) is a former Indian cricketer who played all forms of the game for Indian national cricket team from 2000 till 2014. (reader's note: 7 October 1978)"
+  ],
+  "cand": "Zaheer Khan was born on 7 October 1978. He is a former Indian cricketer who made his ODI debut during the 2000 ICC KnockOut Trophy.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "7 October 1978"
+  ]
+ },
+ {
+  "id": "A18",
+  "src": "hqa-122",
+  "q": "What's the name of the fantasy film starring Sarah Bolger, featuring a New England family who discover magical creatures around their estate?",
+  "frag": [
+   "The Spiderwick Chronicles is a 2008 American fantasy adventure film based on the bestselling book series of the same name by Holly Black and Tony DiTerlizzi. It was directed by Mark Waters and stars Freddie Highmore, Sarah Bolger, Mary-Louise Parker, Martin Short, Nick Nolte, and Seth Rogen. Set in the Spiderwick Estate in New England, it follows the adventures of Jared Grace and his family as they discover a field guide to faeries, battle goblins, mole trolls and other magical creatures. (reader's note: The Spiderwick Chronicles)",
+   "Barbie and the Secret Door is a 2014 American/Canadian direct-to-video computer animated musical fantasy film... The story focuses on Alexa, a shy princess who discovers a secret door in her kingdom and enters a whimsical land filled with magical creatures. (reader's note: Barbie and the Secret Door)"
+  ],
+  "cand": "The Spiderwick Chronicles",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "The Spiderwick Chronicles"
+  ]
+ },
+ {
+  "id": "A19",
+  "src": "2wiki-2881",
+  "q": "Which album came out first, Your Body Above Me or We'Re Here With You?",
+  "frag": [
+   "We're Here BecauseWe're Here is the eighth album by the British rock band Anathema.It was released on 31 May 2010. (reader's note: 31 May 2010)",
+   "The album was released eight years after their debut,\" Your Body Above Me\". (reader's note: Eight years after the release of 'Your Body Above Me')",
+   "Released on Geffen Records on October 21, 1997 (reader's note: October 21, 1997)",
+   "\"See the Sun is the second LP by the American alternative rock band Black Lab.The album was released eight years after their debut,\" Your Body Above Me\". (reader's note: 1995)"
+  ],
+  "cand": "Your Body Above Me came out first, released on October 21, 1997, while We'Re Here With You was released approximately 8 years later around 2005.",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Your Body Above Me"
+  ]
+ },
+ {
+  "id": "A20",
+  "src": "hqa-70",
+  "q": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?",
+  "frag": [
+   "The series follows the adventures of a team of crime-fighting teenaged superheroes, consisting of the leader Robin (voiced by Scott Menville), foreign alien princess Starfire (voiced by Hynden Walch), the technological genius Cyborg (voiced by Khary Payton), the dark sorceress Raven (voiced by Tara Strong), and the green shapeshifter Beast Boy (voiced by Greg Cipes). (reader's note: Raven)",
+   "It stars Scott Menville, Hynden Walch, Khary Payton, Tara Strong, and Greg Cipes as the voices of the main characters. (reader's note: Tara Strong voiced a main character in Teen Titans)",
+   "\"Many of her major voice roles include animated series such as \"Rugrats\", \"The Powerpuff Girls\", \"The Fairly OddParents\", \"Drawn Together\", \"Teen Titans\" and the spin-off series \"Teen Titans Go!\" (reader's note: Teen Titans)"
+  ],
+  "cand": "Raven",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Teen Titans Go!"
+  ]
+ },
+ {
+  "id": "A21",
+  "src": "2wiki-1269",
+  "q": "What nationality is Catherine Of Lorraine, Margravine Of Baden-Baden's father?",
+  "frag": [
+   "She was the daughter of Duke Charles II of Lorraine and the countess Margaret of the Palatinate. (reader's note: French)",
+   "She was the daughter of Jacob, Margrave of Baden- Baden, and his wife Catherine of Lorraine. (reader's note: Jacob)",
+   "She was the daughter of Jacob, Margrave of Baden- Baden, and his wife Catherine of Lorraine. (reader's note: German)",
+   "Catherine of Lorraine (1407 – 1 March 1439) was Margravine of Baden-Baden by marriage to Margrave Jacob of Baden-Baden.She was the daughter of Duke Charles II of Lorraine and the countess Margaret of the Palatinate. (reader's note: Jacob's nationality origin is not explicitly stated in the document, but his wife Catherine of Lorraine was from Lorraine and the Palatinate.)",
+   "Margaret of Baden( 1431 – 24 October 1457) was a Margravine of Baden by birth and by marriage Margravine of Brandenburg- Ansbach and Brandenburg- Kulmbach.She was the daughter of Jacob, Margrave of Baden- Baden, and his wife Catherine of Lorraine. (reader's note: Jacob was the father of Margaret of Baden, who was born in 1431. The text does not explicitly state Jacob's nationality or origin.)"
+  ],
+  "cand": "Based on the document evidence, Catherine Of Lorraine, Margravine Of Baden-Baden's father was Jacob, Margrave of Baden-Baden, and his nationality was German.",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Republic of France",
+   "FRA",
+   "FR",
+   "🇫🇷",
+   "République française",
+   "French Republic",
+   "La France",
+   "France",
+   "fr"
+  ]
+ },
+ {
+  "id": "A22",
+  "src": "2wiki-6275",
+  "q": "Which film has the director born later, Juanita (1935 Film) or No Es Bueno Que El Hombre Esté Solo?",
+  "frag": [
+   "Juanita is a 1935 French musical comedy film directed by Pierre Caron (reader's note: Pierre Caron)",
+   "\"No es bueno que el hombre esté solo is a 1973 Spanish drama film directed by Pedro Olea.\" (reader's note: Pedro Olea)",
+   "Pierre Caron( 15 August 1901- 22 February 1971) was a French film director. (reader's note: Pierre Caron: 15 August 1901)",
+   "Pedro Olea( 30 June 1938, Bilbao) is a Spanish screenwriter, film producer and film director. (reader's note: 30 June 1938)"
+  ],
+  "cand": "No Es Bueno Que El Hombre Esté Solo",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "No es bueno que el hombre esté solo",
+   "No Es Bueno Que El Hombre Esté Solo"
+  ]
+ },
+ {
+  "id": "A23",
+  "src": "hqa-61",
+  "q": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+  "frag": [
+   "The iconic, avant-garde score to the film \"Alien\" was composed by Jerry Goldsmith (reader's note: Alien)",
+   "The score also uses musical motifs, sound treatments and excerpts from Jerry Goldsmith's original soundtrack to \"Alien\" (1979). (reader's note: Alien)",
+   "Christus Apollo: Cantata Celebrating the Eighth Day of Creation and the Promise of the Ninth is a cantata in four movements for narrator, mezzo-soprano, choir, and orchestra, based on a text by the science fiction author Ray Bradbury and composed by the American composer Jerry Goldsmith. The piece was commissioned by the California Chamber Symphony in 1969, and premiered later that year in Royce Hall at UCLA with the narration performed by Charlton Heston (who had starred in the 1968 film, \"Planet of the Apes\", for which Goldsmith had composed the musical score). (reader's note: Christus Apollo and Planet of the Apes)",
+   "It stars Dennis Quaid, Martin Short and Meg Ryan, with Robert Picardo and Kevin McCarthy, with music composed by Jerry Goldsmith. (reader's note: Innerspace)",
+   "The film was produced by Gordon Carroll, David Giler and Walter Hill through their company Brandywine Productions, and was distributed by 20th Century Fox. Shusett was executive producer. (reader's note: Gordon Carroll, David Giler, Walter Hill (producers); Dan O'Bannon (screenwriter))",
+   "Innerspace is a 1987 American science fiction comedy film directed by Joe Dante and produced by Michael Finnell. Steven Spielberg served as executive producer. (reader's note: Director: Joe Dante; Executive Producer: Michael Finnell)",
+   "Dan O'Bannon, drawing upon previous works of science fiction and horror, wrote the screenplay from a story he co-authored with Ronald Shusett. The film was produced by Gordon Carroll, David Giler and Walter Hill through their company Brandywine Productions, and was distributed by 20th Century Fox. Giler and Hill revised and made additions to the script. Shusett was executive producer. (reader's note: Ronald Shusett)",
+   "Total Recall is a 1990 American science-fiction action film directed by Paul Verhoeven... It was written by Ronald Shusett (reader's note: Paul Verhoeven)",
+   "The iconic, avant-garde score to the film \"Alien\" was composed by Jerry Goldsmith (reader's note: Jerry Goldsmith)",
+   "The piece was commissioned by the California Chamber Symphony in 1969, and premiered later that year in Royce Hall at UCLA with the narration performed by Charlton Heston (who had starred in the 1968 film, \"Planet of the Apes\", for which Goldsmith had composed the musical score). (reader's note: Jerry Goldsmith)",
+   "Innerspace is a 1987 American science fiction comedy film directed by Joe Dante and produced by Michael Finnell. Steven Spielberg served as executive producer. (reader's note: Michael Finnell)",
+   "Dan O'Bannon, drawing upon previous works of science fiction and horror, wrote the screenplay from a story he co-authored with Ronald Shusett. The film was produced by Gordon Carroll, David Giler and Walter Hill through their company Brandywine Productions, and was distributed by 20th Century Fox. Shusett was executive producer. (reader's note: Ronald Shusett was the executive producer of the film Alien.)",
+   "Dan O'Bannon, drawing upon previous works of science fiction and horror, wrote the screenplay from a story he co-authored with Ronald Shusett. The film was produced by Gordon Carroll, David Giler and Walter Hill through their company Brandywine Productions, and was distributed by 20th Century Fox. Giler and Hill revised and made additions to the script. Shusett was executive producer. (reader's note: Ronald Shusett was the executive producer of the film Alien.)",
+   "The score to the 1986 James Cameron film \"Aliens\" was composed by James Horner. The score also uses musical motifs, sound treatments and excerpts from Jerry Goldsmith's original soundtrack to \"Alien\" (1979). (reader's note: Jerry Goldsmith)",
+   "Dan O'Bannon, drawing upon previous works of science fiction and horror, wrote the screenplay from a story he co-authored with Ronald Shusett. (reader's note: Ronald Shusett co-authored the story for the Alien screenplay.)"
+  ],
+  "cand": "Ronald Shusett",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Ronald Shusett"
+  ]
+ },
+ {
+  "id": "A24",
+  "src": "hqa-103",
+  "q": "Where is the stadium at which 1964 Georgia Tech Yellow Jackets football team played their home game located? ",
+  "frag": [
+   "The 1964 Georgia Tech Yellow Jackets football team represented the Georgia Institute of Technology during the 1964 college football season. The Yellow Jackets were led by 20th-year head coach Bobby Dodd, and played their home games at Grant Field in Atlanta, Georgia. (reader's note: Grant Field in Atlanta, Georgia)"
+  ],
+  "cand": "Grant Field in Atlanta, Georgia",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "North Avenue at Techwood Drive"
+  ]
+ },
+ {
+  "id": "A25",
+  "src": "2wiki-4471",
+  "q": "Which film has the director who died later, Majhli Didi or Dream Of The Rhine?",
+  "frag": [
+   "Dream of the Rhine is a 1933 German comedy film directed by Herbert Selpin and starring Eduard Wesener, Käthe Haack and Hugo Fischer- Köppe. (reader's note: Herbert Selpin)",
+   "\"Hrishikesh Mukherjee( 30 September 1922 – 27 August 2006) was an Indian film director, editor and writer regarded as one of the greatest filmmakers of Indian cinema, known for a number of films, including Anari,\" SatyakamChupke ChupkeAnupamaAnandAbhimaanGuddiGol MaalMajhli DidiChaitaliAashirwadBawarchiKissi Se Na Kehna\", and\" Namak Haraam.\" (reader's note: Hrishikesh Mukherjee)",
+   "Mej Didi is a 1950 Bengali film directed by Sabyasachi. (reader's note: Sabyasachi)",
+   "Herbert Selpin( 29 May 1904 – 1 August 1942) was a German film director and screenwriter of light entertainment during the 1930s and 1940s. (reader's note: Born: 29 May 1904, Died: 1 August 1942)"
+  ],
+  "cand": "Majhli Didi",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Majhli Didi"
+  ]
+ },
+ {
+  "id": "A26",
+  "src": "2wiki-11395",
+  "q": "What nationality is the performer of song Harabo Toke?",
+  "frag": [
+   "\"The music video features actors Shakib Khan and Srabanti Chatterjee.\" (reader's note: Bangladeshi)"
+  ],
+  "cand": "Bangladeshi",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "India",
+   "🇮🇳",
+   "IN",
+   "in",
+   "IND",
+   "Republic of India",
+   "Hindustan",
+   "Bharat",
+   "Bharatvarsh"
+  ]
+ },
+ {
+  "id": "A27",
+  "src": "hqa-134",
+  "q": "This American crime film set in South Los Angeles was written and directed by the same director and writer of screenwriter of \"Street Kings\", \"End of Watch\", \"Sabotage\", \"Fury\" and what other film? ",
+  "frag": [
+   "He is best known for being the writer of \"Training Day\" (2001), and the director and writer of \"Harsh Times\" (2005), \"Street Kings\" (2008), \"End of Watch\" (2012), \"Sabotage\" (2014), \"Fury\" (2014), and \"Suicide Squad\" (2016). (reader's note: David Ayer)",
+   "He is best known for being the writer of \"Training Day\" (2001), and the director and writer of \"Harsh Times\" (2005), \"Street Kings\" (2008), \"End of Watch\" (2012), \"Sabotage\" (2014), \"Fury\" (2014), and \"Suicide Squad\" (2016). (reader's note: The American crime film set in South Los Angeles written and directed by David Ayer is \"Training Day\" (2001). Other films associated with him include \"Harsh Times\" (2005), \"Street Kings\" (2008), \"End )",
+   "Harsh Times is a 2005 American crime film set in South Los Angeles. The film stars Christian Bale and Freddy Rodriguez, and was written and directed by David Ayer, who wrote the script for the Academy Award-winning 2001 film \"Training Day\". (reader's note: The film is Harsh Times; another film associated with him is Training Day)",
+   "End of Watch is a 2012 American crime drama film written and directed by David Ayer. It stars Jake Gyllenhaal and Michael Peña as Brian Taylor and Miguel Zavala, two Los Angeles Police Department officers who work in South Los Angeles. (reader's note: End of Watch)",
+   "He is best known for being the writer of \"Training Day\" (2001), and the director and writer of \"Harsh Times\" (2005), \"Street Kings\" (2008), \"End of Watch\" (2012), \"Sabotage\" (2014), \"Fury\" (2014), and \"Suicide Squad\" (2016). (reader's note: Training Day)",
+   "Harsh Times is a 2005 American crime film set in South Los Angeles. The film stars Christian Bale and Freddy Rodriguez, and was written and directed by David Ayer (reader's note: Harsh Times)",
+   "End of Watch is a 2012 American crime drama film written and directed by David Ayer. (reader's note: End of Watch)"
+  ],
+  "cand": "Training Day",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Suicide Squad"
+  ]
+ },
+ {
+  "id": "A28",
+  "src": "2wiki-8486",
+  "q": "Where was the director of film Acta General De Chile born?",
+  "frag": [
+   "Miguel Ernesto Littin Cucumides (born 9 August 1942) is a Chilean film director, screenwriter, film producer and novelist. (reader's note: Miguel Ernesto Littin Cucumides)",
+   "Acta General de Chile is a 1986 documentary film about the Pinochet dictatorship directed by Miguel Littín (reader's note: Miguel Littín)",
+   "Miguel Ernesto Littin Cucumides (born 9 August 1942) is a Chilean film director... He was born to a Palestinian father, Hernán Littin and a Greek mother, Cristina Cucumides. (reader's note: Chile)"
+  ],
+  "cand": "Chile",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Palmilla"
+  ]
+ },
+ {
+  "id": "A29",
+  "src": "2wiki-4892",
+  "q": "Which film whose director is younger, The Tiger Makes Out or La Vérité Sur Bébé Donge?",
+  "frag": [
+   "La Vérité sur Bébé Donge( aka\" The Truth About Bebe Donge\" or UK title:\" The Truth of Our Marriage\") is a 1952 French film directed by Henri Decoin, and starring Danielle Darrieux and Jean Gabin. (reader's note: Henri Decoin)",
+   "The Tiger Makes Out is a 1967 American black comedy film directed by Arthur Hiller and starring Eli Wallach and Anne Jackson. (reader's note: Arthur Hiller)",
+   "The Tiger Makes Out is a 1967 American black comedy film directed by Arthur Hiller (reader's note: Arthur Hiller's birth year is not mentioned in the document)",
+   "Henri Decoin( 18 March 1890 – 4 July 1969) was a French film director and screenwriter... Arthur Hiller,( November 22, 1923 – August 17, 2016) was a Canadian- American television and film director... (reader's note: Henri Decoin: Born 1890, died 1969 (Age 79); Arthur Hiller: Born 1923, died 2016 (Age 93))"
+  ],
+  "cand": "The Tiger Makes Out has the younger director. Arthur Hiller (director of The Tiger Makes Out) was born in 1923, while Henri Decoin (director of La Vérité Sur Bébé Donge) was born in 1890. Therefore, Arthur Hiller is younger than Henri Decoin by about 33 years.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "Tiger Makes Out",
+   "The Tiger Makes Out"
+  ]
+ },
+ {
+  "id": "A30",
+  "src": "hqa-160",
+  "q": "Who held the record for the longest service in the Australian Parliament for a woman, and was surpassed by  a former Australian politician who was the 29th Speaker of the House of Representatives?",
+  "frag": [
+   "Bronwyn Kathleen Bishop (née Setright; born 19 October 1942) is a former Australian politician who was the 29th Speaker of the House of Representatives, holding the office between 12 November 2013 and 2 August 2015. (reader's note: Bronwyn Bishop)",
+   "Until Kelly Vincent's election to the South Australian Legislative Council in 2010, Dundas was the youngest woman ever elected to an Australian parliament. (reader's note: Youngest woman ever elected to an Australian parliament)",
+   "She previously held the record for the longest service in the Australian Parliament for a woman, oustripping the record previously held by Dorothy Tangney. This record has since been surpassed by Bronwyn Bishop. (reader's note: Bronwyn Bishop)"
+  ],
+  "cand": "Dorothy Tangney held the record for the longest service in the Australian Parliament for a woman, and this record has since been surpassed by Bronwyn Bishop, who was the 29th Speaker of the House of Representatives.",
+  "suf": 1,
+  "cand_ok": 0,
+  "gold": [
+   "Kathryn Jean Martin"
+  ]
+ },
+ {
+  "id": "A31",
+  "src": "hqa-54",
+  "q": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+  "frag": [
+   "\"The song was written by Savan Kotecha, Ilya Salmanzadeh, Tove Lo, Max Martin and Ali Payami; the latter two also produced it.\" \"Goulding also collaborated with Jonny Lattimer on the singles 'Starry Eyed' and 'The Writer', and shared writing credits with Fraser T Smith on 'Your Biggest Mistake'.\" \"She collaborated with Richard Stannard and Ash Howes on 'Lights'\" (reader's note: Savan Kotecha, Ilya Salmanzadeh, Tove Lo, Max Martin, Ali Payami, Jonny Lattimer, Fraser T Smith, Richard Stannard, and Ash Howes)",
+   "Goulding worked with several producers on the album, including Jim Eliot, Starsmith, Billboard, Justin Parker, MONSTA, Madeon and Mike Spencer, in addition to collaborating with artists such as Tinie Tempah and Calvin Harris. (reader's note: Jim Eliot, Starsmith, Billboard, Justin Parker, MONSTA, Madeon, Mike Spencer, Tinie Tempah, and Calvin Harris)",
+   "\"On My Mind\" is a song by English singer Ellie Goulding from her third studio album \"Delirium\" (2015). It was written by Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh. ... The album spawned three singles: \"On My Mind\", \"Army\" and \"Something in the Way You Move\". (reader's note: Ellie Goulding, Max Martin, Savan Kotecha, and Ilya Salmanzadeh)"
+  ],
+  "cand": "Ellie Goulding worked with Savan Kotecha, Ilya Salmanzadeh, Tove Lo, Max Martin, Ali Payami, Jonny Lattimer, Fraser T Smith, Richard Stannard, and Ash Howes on her third studio album Delirium.",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Max Martin, Savan Kotecha and Ilya Salmanzadeh"
+  ]
+ },
+ {
+  "id": "A32",
+  "src": "2wiki-4246",
+  "q": "What is the date of birth of the director of film A Single Shot?",
+  "frag": [
+   "A Single Shot is a 2013 American crime thriller film directed by David M. Rosenthal (reader's note: David M. Rosenthal)",
+   "David Mitchell Rosenthal (born March 23, 1969) is an American screenwriter, film director and producer. (reader's note: March 23, 1969)"
+  ],
+  "cand": "The director of the film \"A Single Shot\" is David M. Rosenthal (also known as David Mitchell Rosenthal), and his date of birth is March 23, 1969.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "March 23, 1969"
+  ]
+ },
+ {
+  "id": "A33",
+  "src": "hqa-142",
+  "q": "Both Truth in Science and Discovery embrace what campaign?",
+  "frag": [
+   "Its \"Teach the Controversy\" campaign aims to permit teaching of anti-evolution, intelligent-design beliefs in United States public high school science courses alongside accepted scientific theories, positing that a scientific controversy exists over these subjects. (reader's note: The Discovery Institute's Teach the Controversy campaign)",
+   "Truth in Science is a United Kingdom-based creationist organization which promotes the Discovery Institute's \"Teach the Controversy\" campaign (reader's note: Teach the Controversy)"
+  ],
+  "cand": "Both Truth in Science and Discovery embrace the \"Teach the Controversy\" campaign. This campaign aims to permit teaching of anti-evolution and intelligent-design beliefs in United States public high school science courses alongside accepted scientific theories, positing that a scientific controversy ",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "\"Teach the Controversy\" campaign"
+  ]
+ },
+ {
+  "id": "A34",
+  "src": "hqa-43",
+  "q": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+  "frag": [
+   "Giuseppe Edoardo Arimondi, OSML, OMS, OCI (Savigliano, 26 April 1846 – Adwa, 1 March 1896) was an Italian general... After a long and successfull colonial service, he died in combat at Adwa... (reader's note: Giuseppe Arimondi died in combat at Adwa)",
+   "The Treaty of Addis Ababa, signed 23 October 1896, formally ended the First Italo–Ethiopian War on terms mostly favorable to Ethiopia. This treaty superseded a secret agreement between Ethiopia and Italy negotiated days after the decisive Battle of Adwa in March of the same year, in which Ethiopian forces commanded by Menelik II defeated the Italians. (reader's note: The Treaty of Addis Ababa formally ended the First Italo–Ethiopian War on terms mostly favorable to Ethiopia.)",
+   "Full-scale war broke out in 1895, with Italian troops having initial success until Ethiopian troops counterattacked Italian positions and besieged the Italian fort of Meqele, forcing its surrender. Italian defeat came about after the Battle of Adwa, where the Ethiopian army dealt the heavily outnumbered Italians a decisive blow and forced their retreat back into Eritrea. (reader's note: The Ethiopian army defeated the heavily outnumbered Italians with a decisive blow, forcing their retreat back into Eritrea.)",
+   "This climactic battle of the First Italo-Ethiopian War, was a decisive defeat for Italy and secured Ethiopian sovereignty. (reader's note: The Battle of Adwa resulted in a decisive defeat for Italy and secured Ethiopian sovereignty.)",
+   "culminating in its victory over the Italians at the Battle of Adwa in 1896 with the military leadership of Ras Makonnen, and ensuring its sovereignty and freedom from colonization. (reader's note: The victory ensured Ethiopia's sovereignty and freedom from colonization.)"
+  ],
+  "cand": "The Battle of Adwa, in which Giuseppe Arimondi lost his life, secured Ethiopian sovereignty and freedom from colonization for Ethiopia. This decisive 1896 victory over Italian forces ensured Ethiopia remained independent and was not colonized by European powers.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "sovereignty"
+  ]
+ },
+ {
+  "id": "A35",
+  "src": "hqa-92",
+  "q": "Where does the hotel and casino located in which Bill Cosby's third album was recorded?",
+  "frag": [
+   "Why Is There Air? (1965) is Bill Cosby's third album. It was recorded at the Flamingo Hotel in Las Vegas, Nevada. (reader's note: Flamingo Hotel)"
+  ],
+  "cand": "Flamingo Hotel in Las Vegas, Nevada",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "Las Vegas Strip in Paradise"
+  ]
+ },
+ {
+  "id": "A36",
+  "src": "2wiki-320",
+  "q": "Which country Dexter Young's mother is from?",
+  "frag": [
+   "Dexter Young (a.k.a. Yeung Tin-king, , born 25 March 1975) is a Hong Kong actor who joined TVB in 2007.He is the son of well-known Hong Kong actress Connie Chan. (reader's note: Hong Kong)"
+  ],
+  "cand": "Hong Kong",
+  "suf": 0,
+  "cand_ok": 0,
+  "gold": [
+   "CHN",
+   "cn",
+   "People's Republic of China",
+   "Communist China",
+   "PR China",
+   "PRC",
+   "🇨🇳",
+   "CN",
+   "Asia Brewery",
+   "China"
+  ]
+ },
+ {
+  "id": "A37",
+  "src": "2wiki-11864",
+  "q": "Which film was released more recently, Hollow Point or Ploy?",
+  "frag": [
+   "The film premiered during the Directors' Fortnight at the 2007 Cannes Film Festival... The film contained sex scenes that were shown at Cannes, but due to censorship concerns had to be re-edited by the director so the film could be shown in cinemas in Thailand when it opened there on June 7, 2007. (reader's note: Ploy: June 7, 2007; The Hollow Point: December 16, 2016)"
+  ],
+  "cand": "Hollow Point was released more recently than Ploy. Ploy premiered on June 7, 2007, while Hollow Point was released on December 16, 2016.",
+  "suf": 0,
+  "cand_ok": 1,
+  "gold": [
+   "Ploy"
+  ]
+ },
+ {
+  "id": "A38",
+  "src": "hqa-120",
+  "q": "What major truck road is located in Backford Cross?",
+  "frag": [
+   "The A41 is a major trunk road in England that links London and Birkenhead... It passes through or near various towns and cities including ... Chester and Ellesmere Port. (reader's note: A41)",
+   "Backford Cross is located around the A41/A5117 junction (reader's note: A41/A5117)",
+   "The A5117 intersects the M53 at Junction 10. This junction is just east of Cheshire Oaks Designer Outlet. The road then continues almost parallel to the M56, which it intersects at Junction 14, at which there is a Motorway service area. (reader's note: The A5117 road has a roundabout with the A540 at Backford Cross.)"
+  ],
+  "cand": "The A41 is the major truck road located in Backford Cross. Backford Cross is situated at the junction of the A41 and A5117, where the A41 serves as a major trunk road linking London and Birkenhead through England.",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "The A41"
+  ]
+ },
+ {
+  "id": "A39",
+  "src": "2wiki-5507",
+  "q": "Which film has the director who is older than the other, A Hungarian Fairy Tale or The Hero Of My Dreams?",
+  "frag": [
+   "Gyula Gazdag( born 19 July 1947 in Budapest) is a Hungarian film director, screenwriter and actor. (reader's note: 57 years old)",
+   "Gyula Gazdag( born 19 July 1947 in Budapest) is a Hungarian film director, screenwriter and actor. (reader's note: Gyula Gazdag)",
+   "\"A Hungarian Fairy Tale( original title:Hol volt, hol nem volt) is a 1987 Hungarian film directed by Gyula Gazdag.\" ... \"The Hero of My Dreams is a 1960 West German romantic comedy film directed by Arthur Maria Rabenalt\" (reader's note: Gyula Gazdag and Arthur Maria Rabenalt)",
+   "Arthur Maria Rabenalt( 25 June 1905 – 26 February 1993) was an Austrian film director. (reader's note: 1905)"
+  ],
+  "cand": "The Hero Of My Dreams",
+  "suf": 1,
+  "cand_ok": 1,
+  "gold": [
+   "The Hero Of My Dreams"
+  ]
+ }
+]

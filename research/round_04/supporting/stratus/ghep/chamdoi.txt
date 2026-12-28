@@ -1,0 +1,49 @@
+
+## CẢ VẾT HIỆN TẠI | 12 ca, ô hư hại 151
+                  | token ra | bản hợp lệ TB | đa số: gỡ, phá, ô sửa sai | chỉ sửa ô nhất trí: gỡ, phá, ô sửa sai | ca im lặng sai (mọi bản hợp lệ cùng một đáp án sai) | ca kho có bản đúng
+một chương trình  | 59118 | 1.0 | 91.4% 2 10 | 91.4% 2 10 | 5 | 7
+độc lập, 3        | 181666 | 3.0 | 92.7% 0 8 | 92.1% 0 6 | 3 | 7
+độc lập, 4        | 243360 | 4.0 | 92.7% 0 8 | 90.7% 0 6 | 3 | 7
+tự soát           | 95011 | 1.0 | 91.4% 2 10 | 91.4% 2 10 | 5 | 7
+đa dạng (h0+3)    | 137234 | 4.0 | 91.4% 2 10 | 88.1% 0 8 | 2 | 7
+có đích (h0+3)    | 218378 | 4.0 | 86.8% 5 13 | 82.1% 0 4 | 0 | 7
+có đích, không điểm| 244604 | 4.0 | 86.8% 5 15 | 79.5% 1 7 | 0 | 8
+ORACLE thực đơn   | 27670 | 1.0 | 97.4% 0 4 | 97.4% 0 4 | 3 | 9
+-- Câu 5: h0 so với từng đối thủ hợp lệ
+   độc lập, 4       {'h0 đúng, đối thủ đúng': 20, 'cùng sai khác nhau': 5, 'h0 đúng, đối thủ sai (báo động giả)': 1, 'cùng sai giống nhau': 10} | ca sai được báo 2/5, ca đúng bị báo oan 1/7 | ô sai: 13, bị nghi 4, có đối thủ cho giá trị đúng 2; ô đúng bị nghi oan 12
+   đa dạng (h0+3)   {'h0 đúng, đối thủ sai (báo động giả)': 3, 'h0 đúng, đối thủ đúng': 18, 'cùng sai khác nhau': 6, 'cùng sai giống nhau': 9} | ca sai được báo 3/5, ca đúng bị báo oan 2/7 | ô sai: 13, bị nghi 2, có đối thủ cho giá trị đúng 2; ô đúng bị nghi oan 7
+   có đích, không điểm {'h0 đúng, đối thủ sai (báo động giả)': 21, 'cùng sai khác nhau': 12, 'h0 sai, đối thủ đúng': 3} | ca sai được báo 5/5, ca đúng bị báo oan 7/7 | ô sai: 13, bị nghi 3, có đối thủ cho giá trị đúng 1; ô đúng bị nghi oan 40
+   có đích (h0+3)   {'h0 đúng, đối thủ sai (báo động giả)': 21, 'cùng sai khác nhau': 15} | ca sai được báo 5/5, ca đúng bị báo oan 7/7 | ô sai: 13, bị nghi 6, có đối thủ cho giá trị đúng 2; ô đúng bị nghi oan 33
+-- Rủi ro theo độ phủ, trên 150 ô h0 sửa, sai 10 | AURC (thấp là tốt); (độ phủ %, rủi ro %)
+   độc lập, 4             4.2 [(95, 4.2), (99, 5.4), (100, 6.7)]
+   đa dạng (h0+3)         5.7 [(94, 5.7), (96, 6.3), (100, 6.7)]
+   có đích, không điểm    5.5 [(85, 5.5), (90, 5.2), (95, 6.3), (100, 6.7)]
+   có đích (h0+3)         3.5 [(85, 3.1), (89, 5.2), (94, 6.4), (100, 6.7)]
+   chứng thực             3.1 [(16, 0.0), (19, 3.4), (21, 3.1), (23, 2.9), (28, 2.4), (30, 2.2), (31, 2.2)]
+   có đích + chứng thực   3.4 [(16, 0.0), (19, 3.4), (21, 3.2), (23, 2.9), (27, 2.4), (29, 2.3), (30, 2.2)]
+
+## CHỈ SAU KHI AGENT GHI | 12 ca, ô hư hại 151
+                  | token ra | bản hợp lệ TB | đa số: gỡ, phá, ô sửa sai | chỉ sửa ô nhất trí: gỡ, phá, ô sửa sai | ca im lặng sai (mọi bản hợp lệ cùng một đáp án sai) | ca kho có bản đúng
+một chương trình  | 44802 | 1.0 | 75.5% 8 25 | 75.5% 8 25 | 8 | 4
+độc lập, 3        | 133769 | 2.9 | 77.5% 5 22 | 78.1% 4 18 | 4 | 4
+độc lập, 4        | 188367 | 3.9 | 77.5% 5 22 | 78.1% 4 18 | 4 | 4
+tự soát           | 77476 | 1.0 | 75.5% 8 25 | 75.5% 8 25 | 8 | 4
+đa dạng (h0+3)    | 105587 | 4.0 | 74.8% 7 24 | 74.2% 5 14 | 3 | 4
+có đích (h0+3)    | 127049 | 4.0 | 68.2% 17 36 | 70.2% 2 5 | 0 | 4
+có đích, không điểm| 145367 | 4.0 | 70.9% 13 32 | 67.5% 4 6 | 0 | 4
+ORACLE thực đơn   | 25620 | 1.0 | 88.7% 4 11 | 88.7% 4 11 | 5 | 7
+-- Câu 5: h0 so với từng đối thủ hợp lệ
+   độc lập, 4       {'cùng sai khác nhau': 9, 'cùng sai giống nhau': 15, 'h0 đúng, đối thủ đúng': 11} | ca sai được báo 4/8, ca đúng bị báo oan 0/4 | ô sai: 37, bị nghi 7, có đối thủ cho giá trị đúng 3; ô đúng bị nghi oan 6
+   đa dạng (h0+3)   {'cùng sai giống nhau': 13, 'h0 đúng, đối thủ đúng': 12, 'cùng sai khác nhau': 11} | ca sai được báo 5/8, ca đúng bị báo oan 0/4 | ô sai: 37, bị nghi 11, có đối thủ cho giá trị đúng 3; ô đúng bị nghi oan 8
+   có đích, không điểm {'cùng sai khác nhau': 24, 'h0 đúng, đối thủ sai (báo động giả)': 12} | ca sai được báo 8/8, ca đúng bị báo oan 4/4 | ô sai: 37, bị nghi 19, có đối thủ cho giá trị đúng 4; ô đúng bị nghi oan 31
+   có đích (h0+3)   {'cùng sai khác nhau': 24, 'h0 đúng, đối thủ sai (báo động giả)': 12} | ca sai được báo 8/8, ca đúng bị báo oan 4/4 | ô sai: 37, bị nghi 22, có đối thủ cho giá trị đúng 11; ô đúng bị nghi oan 30
+-- Rủi ro theo độ phủ, trên 147 ô h0 sửa, sai 25 | AURC (thấp là tốt); (độ phủ %, rủi ro %)
+   độc lập, 4             13.0 [(95, 12.9), (96, 13.5), (97, 14.7), (100, 17.0)]
+   đa dạng (h0+3)         11.1 [(89, 10.7), (93, 13.9), (98, 16.7), (100, 17.0)]
+   có đích, không điểm    6.7 [(76, 5.4), (85, 8.0), (98, 16.7), (100, 17.0)]
+   có đích (h0+3)         6.1 [(77, 4.4), (85, 10.4), (95, 15.0), (100, 17.0)]
+   chứng thực             6.8 [(16, 0.0), (17, 0.0), (19, 0.0), (31, 6.5), (33, 6.2), (39, 8.8), (49, 6.9)]
+   có đích + chứng thực   4.4 [(16, 0.0), (17, 0.0), (18, 0.0), (29, 0.0), (30, 0.0), (36, 3.8), (46, 2.9)]
+
+Câu 4, khâu CHỌN: chọn bản thật 8 / 26
+Câu 4, khâu SINH: trong 13 ca chưa bản nào đúng ở 3 mẫu; có bản đúng sau 6 mẫu: 0

@@ -1,0 +1,207 @@
+{
+ "experiment": "P9",
+ "doc_cach_doc": "requested = suy từ script; effective_inferred = gộp theo mã nguồn v0.40.21, KHÔNG đọc trực tiếp từ bộ lấy mẫu; env = chụp lúc ghi manifest; paper = đọc từ mã phát hành của tác giả, không phải cấu hình đã quan sát khi đo số trong bài",
+ "written": "2026-12-27T12:33:00+0700",
+ "status": "có file kết quả, 872 dòng (chưa khẳng định đủ mẫu)",
+ "output_mtime": "2026-12-27T12:15:15",
+ "env": {
+  "backend": "Ollama 0.40.21",
+  "runner": "mlx",
+  "runner_process": "Sat Dec 26 15:05:28 2026     /Applications/Ollama.app/Contents/Resources/ollama runner --model qwen3.5:4b --port 51499 --ctx-size 8192",
+  "model": "qwen3.5:4b",
+  "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "quantization": "nvfp4",
+  "format": "safetensors",
+  "model_params": {
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0,
+   "temperature": 1.0,
+   "top_k": 20.0,
+   "top_p": 0.95
+  },
+  "train_context": 262144,
+  "hardware": {
+   "chip": "Apple M4 Pro",
+   "ram_gb": 24,
+   "os": "26.6.2",
+   "build": "25G83"
+  },
+  "python": "3.14.7",
+  "loaded": [
+   {
+    "name": "qwen3.5:4b",
+    "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "context_length": 8192,
+    "size_vram": 5770515984
+   }
+  ],
+  "observed_in_log": {
+   "so_yeu_cau": 20860,
+   "prompt_dai_nhat": 14376,
+   "prompt_tren_8192": 261,
+   "dong_song_song": "MLX automatic parallelism\" parallel=8 context_length=262144 projected_context_length=8192 full_context_bytes=775290880 workspace=4294967296 headroom=10967564288"
+  }
+ },
+ "scripts": {
+  "p9/p9.py": "dba4769a4a88d7cacd004867d31d300ccbb23a81bbdd2f160c611f1c2ebc82ae"
+ },
+ "prompt_template": "ChatML tự ghép, raw=true: Ollama không áp template; reader/oneshot có khối <think> rỗng (không suy nghĩ), lead mở <think>",
+ "extra": null,
+ "roles": {
+  "expand": {
+   "requested": {
+    "seed": 0,
+    "num_ctx": 16384,
+    "stop": [
+     "<|im_end|>"
+    ],
+    "temperature": 0,
+    "presence_penalty": 0,
+    "num_predict": 300
+   },
+   "effective_inferred": {
+    "temperature": {
+     "value": 0,
+     "source": "request"
+    },
+    "top_k": {
+     "value": 20.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "top_p": {
+     "value": 0.95,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "min_p": {
+     "value": 0.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "typical_p": {
+     "value": 1.0,
+     "source": "mặc định backend"
+    },
+    "repeat_last_n": {
+     "value": 64,
+     "source": "mặc định backend"
+    },
+    "repeat_penalty": {
+     "value": 1.0,
+     "source": "mặc định của model (Modelfile)"
+    },
+    "presence_penalty": {
+     "value": 0,
+     "source": "request"
+    },
+    "frequency_penalty": {
+     "value": 0.0,
+     "source": "mặc định backend"
+    },
+    "seed": {
+     "value": 0,
+     "source": "request",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "num_predict": {
+     "value": 300,
+     "source": "request"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "chỉ là gợi ý để tính số luồng (mlxrunner/parallel.go:15); runner không cắt ở 8192 hay 16384: nhật ký có prompt dài hơn 8192 được xử lý đủ; theo mã, giới hạn là context của model (nhật ký ghi 262144)"
+    },
+    "stop": {
+     "value": [
+      "<|im_end|>"
+     ],
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "runner MLX không đọc (chỉ llm/llama_server.go đọc); dừng nhờ token kết thúc của tokenizer (mlxrunner/pipeline.go:342)"
+    }
+   }
+  },
+  "reader": {
+   "requested": {
+    "seed": 0,
+    "num_ctx": 16384,
+    "stop": [
+     "<|im_end|>"
+    ],
+    "temperature": 0,
+    "presence_penalty": 0,
+    "num_predict": 512
+   },
+   "effective_inferred": {
+    "temperature": {
+     "value": 0,
+     "source": "request"
+    },
+    "top_k": {
+     "value": 20.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "top_p": {
+     "value": 0.95,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "min_p": {
+     "value": 0.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "typical_p": {
+     "value": 1.0,
+     "source": "mặc định backend"
+    },
+    "repeat_last_n": {
+     "value": 64,
+     "source": "mặc định backend"
+    },
+    "repeat_penalty": {
+     "value": 1.0,
+     "source": "mặc định của model (Modelfile)"
+    },
+    "presence_penalty": {
+     "value": 0,
+     "source": "request"
+    },
+    "frequency_penalty": {
+     "value": 0.0,
+     "source": "mặc định backend"
+    },
+    "seed": {
+     "value": 0,
+     "source": "request",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "num_predict": {
+     "value": 512,
+     "source": "request"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "chỉ là gợi ý để tính số luồng (mlxrunner/parallel.go:15); runner không cắt ở 8192 hay 16384: nhật ký có prompt dài hơn 8192 được xử lý đủ; theo mã, giới hạn là context của model (nhật ký ghi 262144)"
+    },
+    "stop": {
+     "value": [
+      "<|im_end|>"
+     ],
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "runner MLX không đọc (chỉ llm/llama_server.go đọc); dừng nhờ token kết thúc của tokenizer (mlxrunner/pipeline.go:342)"
+    }
+   }
+  }
+ },
+ "paper": null,
+ "unverified": [
+  "giá trị cuối cùng trong bộ lấy mẫu suy ra từ mã nguồn v0.40.21, chưa đọc trực tiếp từ tiến trình",
+  "bản đã cài đúng bằng mã nguồn gắn thẻ cùng số (chưa so mã băm bản dựng)",
+  "kết quả temperature 0 có thể đổi theo phần prompt đã cache và cách chia prefill 2048 token"
+ ]
+}

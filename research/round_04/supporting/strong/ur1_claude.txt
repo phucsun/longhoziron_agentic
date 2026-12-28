@@ -1,0 +1,2 @@
+claude câu 4 chặng 13 | r_u 8 (đúng giá trị 9 ) r_b 9 | U1B1,U1B0,U0B1,U0B0 [7, 1, 2, 3] | nối đủ: U 0 B 0 U rồi vá 1 | n_j TB/max 3.3 9 | token ra U/câu 1189
+claude câu 8 chặng 27 | r_u 17 (đúng giá trị 19 ) r_b 19 | U1B1,U1B0,U0B1,U0B0 [15, 2, 4, 6] | nối đủ: U 1 B 2 U rồi vá 4 | n_j TB/max 7.2 31 | token ra U/câu 1744

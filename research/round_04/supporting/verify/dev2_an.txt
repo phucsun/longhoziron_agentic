@@ -1,0 +1,27 @@
+HỢP LỆ | phần đầu trùng {'B1F': 100, 'T5': 100, 'T5-check': 100, 'T5-ans': 100, 'T5-src': 100, 'T5-ent': 100, 'T5-last': 100, 'T5-orac': 100} | không đọc được mắt xích {'T5-src': 0, 'T5-ent': 0, 'T5-last': 0, 'T5-orac': 0}
+B1F       strict  47 F1 35.9 | Đ→Đ 34 Đ→S 3 S→Đ 13 S→S 50 | 19733 nghìn token | đoạn vàng thiếu được đưa ra 0/0
+T5        strict  37 F1 33.8 | Đ→Đ 37 Đ→S 0 S→Đ 0 S→S 63 | 8445 nghìn token | đoạn vàng thiếu được đưa ra 0/0
+T5-check  strict  37 F1 34.8 | Đ→Đ 37 Đ→S 0 S→Đ 0 S→S 63 | 8610 nghìn token | đoạn vàng thiếu được đưa ra 0/105
+T5-ans    strict  35 F1 34.0 | Đ→Đ 26 Đ→S 11 S→Đ 9 S→S 54 | 8826 nghìn token | đoạn vàng thiếu được đưa ra 54/105
+T5-src    strict  38 F1 36.6 | Đ→Đ 35 Đ→S 2 S→Đ 3 S→S 60 | 8556 nghìn token | đoạn vàng thiếu được đưa ra 0/105
+T5-ent    strict  39 F1 36.8 | Đ→Đ 30 Đ→S 7 S→Đ 9 S→S 54 | 8926 nghìn token | đoạn vàng thiếu được đưa ra 51/105
+T5-last   strict  41 F1 41.8 | Đ→Đ 30 Đ→S 7 S→Đ 11 S→S 52 | 8963 nghìn token | đoạn vàng thiếu được đưa ra 46/105
+T5-orac   strict  46 F1 44.1 | Đ→Đ 28 Đ→S 9 S→Đ 18 S→S 45 | 8989 nghìn token | đoạn vàng thiếu được đưa ra 105/105
+suy luận thêm                T5-check − T5: +0.0 [+0.0;+0.0]
+nguyên văn nguồn đã có       T5-src − T5-check: +1.0 [-3.0;+5.0]
+truy hồi thêm                T5-ans − T5-check: -2.0 [-11.0;+7.0]
+NHẮM ĐÍCH                    T5-ent − T5-ans: +4.0 [-5.0;+13.0]
+xoay vòng                    T5-ent − T5-last: -2.0 [-9.0;+5.0]
+last so ans                  T5-last − T5-ans: +6.0 [-1.0;+13.0]
+ent so check                 T5-ent − T5-check: +2.0 [-6.0;+10.0]
+ent so T5                    T5-ent − T5: +2.0 [-6.0;+10.0]
+TRẦN đúng nguồn              T5-orac − T5-check: +9.0 [-1.0;+19.0]
+thêm vòng                    B1F − T5: +10.0 [+3.0;+18.0]
+T5-check chính sách sửa: R0 37 · R1 37 · R1s 37
+T5-ans chính sách sửa: R0 35 · R1 39 · R1s 39
+T5-src chính sách sửa: R0 38 · R1 38 · R1s 38
+T5-ent chính sách sửa: R0 39 · R1 42 · R1s 42
+T5-last chính sách sửa: R0 41 · R1 43 · R1s 43
+T5-orac chính sách sửa: R0 46 · R1 49 · R1s 49
+ent so ans trực tiếp: {'S→S': 53, 'Đ→Đ': 27, 'S→Đ': 12, 'Đ→S': 8}
+ĐƯỜNG ĐI: ['LOẠI nhắm đích: độ phủ thật không hơn']

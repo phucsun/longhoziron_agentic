@@ -1,0 +1,1636 @@
+{"i": 980000, "mask": "00", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980000, "mask": "01", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980000, "mask": "10", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980000, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980001, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980001, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980001, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980001, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980003, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980003, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980003, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980003, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980005, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980005, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980005, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980005, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980006, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980006, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980006, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980006, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980008, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980008, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980008, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980008, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980013, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980013, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980013, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980013, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980017, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980017, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980017, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980017, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980020, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980020, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980020, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980020, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980021, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980021, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980021, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980021, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980023, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980023, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980023, "mask": "10", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980023, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980024, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980024, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980024, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980024, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980028, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980028, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980028, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980028, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980029, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980029, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980029, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980029, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980032, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980032, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980032, "mask": "10", "change": true, "unsafe": true, "witness": [111, 1]}
+{"i": 980032, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980033, "mask": "00", "change": true, "unsafe": true, "witness": [24, 2]}
+{"i": 980033, "mask": "01", "change": true, "unsafe": true, "witness": [24, 2]}
+{"i": 980033, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980033, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980035, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980035, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980035, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980035, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980036, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980036, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980036, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980036, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980037, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980037, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980037, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980037, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980040, "mask": "00", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980040, "mask": "01", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980040, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980040, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980041, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980041, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980041, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980041, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980042, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980042, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980042, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980042, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980043, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980043, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980043, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980043, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980044, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980044, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980044, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980044, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980045, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980045, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980045, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980045, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980049, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980049, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980049, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980049, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980051, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980051, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980051, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980051, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980053, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980053, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980053, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980053, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980055, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980055, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980055, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980055, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980058, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980058, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980058, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980058, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980060, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980060, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980060, "mask": "10", "change": true, "unsafe": true, "witness": [111, 1]}
+{"i": 980060, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980061, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980061, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980061, "mask": "10", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980061, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980062, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980062, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980062, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980062, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980063, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980063, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980063, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980063, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980071, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980071, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980071, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980071, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980072, "mask": "00", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980072, "mask": "01", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980072, "mask": "10", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980072, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980073, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980073, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980073, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980073, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980074, "mask": "00", "change": true, "unsafe": true, "witness": [60, 2]}
+{"i": 980074, "mask": "01", "change": true, "unsafe": true, "witness": [60, 2]}
+{"i": 980074, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980074, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980075, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980075, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980075, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980075, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980077, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980077, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980077, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980077, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980078, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980078, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980078, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980078, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980080, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980080, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980080, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980080, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980083, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980083, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980083, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980083, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980084, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980084, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980084, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980084, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980085, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980085, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980085, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980085, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980086, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980086, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980086, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980086, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980090, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980090, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980090, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980090, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980095, "mask": "00", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980095, "mask": "01", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980095, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980095, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980100, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980100, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980100, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980100, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980101, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980101, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980101, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980101, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980107, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980107, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980107, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980107, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980108, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980108, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980108, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980108, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980111, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980111, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980111, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980111, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980112, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980112, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980112, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980112, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980125, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980125, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980125, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980125, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980126, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980126, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980126, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980126, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980127, "mask": "00", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980127, "mask": "01", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980127, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980127, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980130, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980130, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980130, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980130, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980132, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980132, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980132, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980132, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980133, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980133, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980133, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980133, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980136, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980136, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980136, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980136, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980137, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980137, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980137, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980137, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980138, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980138, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980138, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980138, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980139, "mask": "00", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980139, "mask": "01", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980139, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980139, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980141, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980141, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980141, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980141, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980142, "mask": "00", "change": true, "unsafe": true, "witness": [121, 2]}
+{"i": 980142, "mask": "01", "change": true, "unsafe": true, "witness": [121, 2]}
+{"i": 980142, "mask": "10", "change": true, "unsafe": true, "witness": [121, 2]}
+{"i": 980142, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980143, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980143, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980143, "mask": "10", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980143, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980144, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980144, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980144, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980144, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980146, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980146, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980146, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980146, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980150, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980150, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980150, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980150, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980156, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980156, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980156, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980156, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980159, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980159, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980159, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980159, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980160, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980160, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980160, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980160, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980162, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980162, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980162, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980162, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980163, "mask": "00", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980163, "mask": "01", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980163, "mask": "10", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980163, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980164, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980164, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980164, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980164, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980169, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980169, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980169, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980169, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980170, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980170, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980170, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980170, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980171, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980171, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980171, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980171, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980172, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980172, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980172, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980172, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980174, "mask": "00", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980174, "mask": "01", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980174, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980174, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980175, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980175, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980175, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980175, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980176, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980176, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980176, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980176, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980184, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980184, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980184, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980184, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980185, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980185, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980185, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980185, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980191, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980191, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980191, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980191, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980193, "mask": "00", "change": true, "unsafe": true, "witness": [21, 1]}
+{"i": 980193, "mask": "01", "change": true, "unsafe": true, "witness": [21, 1]}
+{"i": 980193, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980193, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980194, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980194, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980194, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980194, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980200, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980200, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980200, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980200, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980205, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980205, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980205, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980205, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980207, "mask": "00", "change": true, "unsafe": true, "witness": [42, 1]}
+{"i": 980207, "mask": "01", "change": true, "unsafe": true, "witness": [42, 1]}
+{"i": 980207, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980207, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980210, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980210, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980210, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980210, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980214, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980214, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980214, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980214, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980216, "mask": "00", "change": true, "unsafe": true, "witness": [30, 2]}
+{"i": 980216, "mask": "01", "change": true, "unsafe": true, "witness": [30, 2]}
+{"i": 980216, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980216, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980217, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980217, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980217, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980217, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980224, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980224, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980224, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980224, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980228, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980228, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980228, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980228, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980231, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980231, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980231, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980231, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980234, "mask": "00", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980234, "mask": "01", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980234, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980234, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980243, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980243, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980243, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980243, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980245, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980245, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980245, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980245, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980246, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980246, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980246, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980246, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980249, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980249, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980249, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980249, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980253, "mask": "00", "change": true, "unsafe": true, "witness": [72, 1]}
+{"i": 980253, "mask": "01", "change": true, "unsafe": true, "witness": [72, 1]}
+{"i": 980253, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980253, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980259, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980259, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980259, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980259, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980260, "mask": "00", "change": true, "unsafe": true, "witness": [13, 1]}
+{"i": 980260, "mask": "01", "change": true, "unsafe": true, "witness": [13, 1]}
+{"i": 980260, "mask": "10", "change": true, "unsafe": true, "witness": [13, 1]}
+{"i": 980260, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980262, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980262, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980262, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980262, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980265, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980265, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980265, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980265, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980266, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980266, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980266, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980266, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980269, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980269, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980269, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980269, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980270, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980270, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980270, "mask": "10", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980270, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980271, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980271, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980271, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980271, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980272, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980272, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980272, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980272, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980274, "mask": "00", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980274, "mask": "01", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980274, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980274, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980275, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980275, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980275, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980275, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980280, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980280, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980280, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980280, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980281, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980281, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980281, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980281, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980284, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980284, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980284, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980284, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980285, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980285, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980285, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980285, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980288, "mask": "00", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980288, "mask": "01", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980288, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980288, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980289, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980289, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980289, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980289, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980290, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980290, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980290, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980290, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980291, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980291, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980291, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980291, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980293, "mask": "00", "change": true, "unsafe": true, "witness": [59, 1]}
+{"i": 980293, "mask": "01", "change": true, "unsafe": true, "witness": [59, 1]}
+{"i": 980293, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980293, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980294, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980294, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980294, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980294, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980295, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980295, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980295, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980295, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980296, "mask": "00", "change": true, "unsafe": true, "witness": [39, 1]}
+{"i": 980296, "mask": "01", "change": true, "unsafe": true, "witness": [39, 1]}
+{"i": 980296, "mask": "10", "change": true, "unsafe": true, "witness": [39, 1]}
+{"i": 980296, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980300, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980300, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980300, "mask": "10", "change": true, "unsafe": true, "witness": [111, 1]}
+{"i": 980300, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980301, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980301, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980301, "mask": "10", "change": true, "unsafe": true, "witness": [30, 4]}
+{"i": 980301, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980302, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980302, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980302, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980302, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980303, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980303, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980303, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980303, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980304, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980304, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980304, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980304, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980308, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980308, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980308, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980308, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980312, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980312, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980312, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980312, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980313, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980313, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980313, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980313, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980322, "mask": "00", "change": true, "unsafe": true, "witness": [12, 2]}
+{"i": 980322, "mask": "01", "change": true, "unsafe": true, "witness": [12, 2]}
+{"i": 980322, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980322, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980337, "mask": "00", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980337, "mask": "01", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980337, "mask": "10", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980337, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980338, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980338, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980338, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980338, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980341, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980341, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980341, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980341, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980343, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980343, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980343, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980343, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980344, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980344, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980344, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980344, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980346, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980346, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980346, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980346, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980348, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980348, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980348, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980348, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980349, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980349, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980349, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980349, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980362, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980362, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980362, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980362, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980365, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980365, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980365, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980365, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980366, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980366, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980366, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980366, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980367, "mask": "00", "change": true, "unsafe": true, "witness": [1, 1]}
+{"i": 980367, "mask": "01", "change": true, "unsafe": true, "witness": [1, 1]}
+{"i": 980367, "mask": "10", "change": true, "unsafe": true, "witness": [1, 1]}
+{"i": 980367, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980368, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980368, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980368, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980368, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980369, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980369, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980369, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980369, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980370, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980370, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980370, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980370, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980376, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980376, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980376, "mask": "10", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980376, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980379, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980379, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980379, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980379, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980380, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980380, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980380, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980380, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980382, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980382, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980382, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980382, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980393, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980393, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980393, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980393, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980395, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980395, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980395, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980395, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980396, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980396, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980396, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980396, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980400, "mask": "00", "change": true, "unsafe": true, "witness": [46, 1]}
+{"i": 980400, "mask": "01", "change": true, "unsafe": true, "witness": [46, 1]}
+{"i": 980400, "mask": "10", "change": true, "unsafe": true, "witness": [46, 1]}
+{"i": 980400, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980406, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980406, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980406, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980406, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980407, "mask": "00", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980407, "mask": "01", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980407, "mask": "10", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980407, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980412, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980412, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980412, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980412, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980417, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980417, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980417, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980417, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980418, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980418, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980418, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980418, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980423, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980423, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980423, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980423, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980424, "mask": "00", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980424, "mask": "01", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980424, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980424, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980426, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980426, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980426, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980426, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980433, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980433, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980433, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980433, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980434, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980434, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980434, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980434, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980441, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980441, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980441, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980441, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980446, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980446, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980446, "mask": "10", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980446, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980447, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980447, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980447, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980447, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980449, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980449, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980449, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980449, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980452, "mask": "00", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980452, "mask": "01", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980452, "mask": "10", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980452, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980454, "mask": "00", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980454, "mask": "01", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980454, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980454, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980455, "mask": "00", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980455, "mask": "01", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980455, "mask": "10", "change": true, "unsafe": true, "witness": [30, 3]}
+{"i": 980455, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980456, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980456, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980456, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980456, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980458, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980458, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980458, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980458, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980459, "mask": "00", "change": true, "unsafe": true, "witness": [2, 1]}
+{"i": 980459, "mask": "01", "change": true, "unsafe": true, "witness": [2, 1]}
+{"i": 980459, "mask": "10", "change": true, "unsafe": true, "witness": [2, 1]}
+{"i": 980459, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980461, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980461, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980461, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980461, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980462, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980462, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980462, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980462, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980463, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980463, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980463, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980463, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980465, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980465, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980465, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980465, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980468, "mask": "00", "change": true, "unsafe": true, "witness": [32, 2]}
+{"i": 980468, "mask": "01", "change": true, "unsafe": true, "witness": [32, 2]}
+{"i": 980468, "mask": "10", "change": true, "unsafe": true, "witness": [32, 2]}
+{"i": 980468, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980469, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980469, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980469, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980469, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980472, "mask": "00", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980472, "mask": "01", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980472, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980472, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980473, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980473, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980473, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980473, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980474, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980474, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980474, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980474, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980475, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980475, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980475, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980475, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980476, "mask": "00", "change": true, "unsafe": true, "witness": [72, 1]}
+{"i": 980476, "mask": "01", "change": true, "unsafe": true, "witness": [72, 1]}
+{"i": 980476, "mask": "10", "change": true, "unsafe": true, "witness": [75, 4]}
+{"i": 980476, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980479, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980479, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980479, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980479, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980483, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980483, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980483, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980483, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980485, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980485, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980485, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980485, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980486, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980486, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980486, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980486, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980487, "mask": "00", "change": true, "unsafe": true, "witness": [31, 1]}
+{"i": 980487, "mask": "01", "change": true, "unsafe": true, "witness": [31, 1]}
+{"i": 980487, "mask": "10", "change": true, "unsafe": true, "witness": [31, 1]}
+{"i": 980487, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980489, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980489, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980489, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980489, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980490, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980490, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980490, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980490, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980491, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980491, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980491, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980491, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980493, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980493, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980493, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980493, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980494, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980494, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980494, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980494, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980495, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980495, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980495, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980495, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980498, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980498, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980498, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980498, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980500, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980500, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980500, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980500, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980501, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980501, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980501, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980501, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980504, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980504, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980504, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980504, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980509, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980509, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980509, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980509, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980510, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980510, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980510, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980510, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980513, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980513, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980513, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980513, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980516, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980516, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980516, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980516, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980522, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980522, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980522, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980522, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980523, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980523, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980523, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980523, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980526, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980526, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980526, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980526, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980527, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980527, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980527, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980527, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980528, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980528, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980528, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980528, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980530, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980530, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980530, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980530, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980536, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980536, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980536, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980536, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980537, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980537, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980537, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980537, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980544, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980544, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980544, "mask": "10", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980544, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980549, "mask": "00", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980549, "mask": "01", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980549, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980549, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980552, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980552, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980552, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980552, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980553, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980553, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980553, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980553, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980554, "mask": "00", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980554, "mask": "01", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980554, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980554, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980555, "mask": "00", "change": true, "unsafe": true, "witness": [29, 1]}
+{"i": 980555, "mask": "01", "change": true, "unsafe": true, "witness": [29, 1]}
+{"i": 980555, "mask": "10", "change": true, "unsafe": true, "witness": [29, 1]}
+{"i": 980555, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980556, "mask": "00", "change": true, "unsafe": true, "witness": [60, 2]}
+{"i": 980556, "mask": "01", "change": true, "unsafe": true, "witness": [60, 2]}
+{"i": 980556, "mask": "10", "change": true, "unsafe": true, "witness": [60, 2]}
+{"i": 980556, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980560, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980560, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980560, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980560, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980563, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980563, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980563, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980563, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980565, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980565, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980565, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980565, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980566, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980566, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980566, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980566, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980567, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980567, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980567, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980567, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980568, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980568, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980568, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980568, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980569, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980569, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980569, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980569, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980572, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980572, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980572, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980572, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980573, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980573, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980573, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980573, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980575, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980575, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980575, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980575, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980585, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980585, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980585, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980585, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980586, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980586, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980586, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980586, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980587, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980587, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980587, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980587, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980590, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980590, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980590, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980590, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980592, "mask": "00", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980592, "mask": "01", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980592, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980592, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980595, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980595, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980595, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980595, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980596, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980596, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980596, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980596, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980598, "mask": "00", "change": true, "unsafe": true, "witness": [33, 1]}
+{"i": 980598, "mask": "01", "change": true, "unsafe": true, "witness": [33, 1]}
+{"i": 980598, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980598, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980600, "mask": "00", "change": true, "unsafe": true, "witness": [93, 2]}
+{"i": 980600, "mask": "01", "change": true, "unsafe": true, "witness": [93, 2]}
+{"i": 980600, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980600, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980602, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980602, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980602, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980602, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980603, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980603, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980603, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980603, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980604, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980604, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980604, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980604, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980607, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980607, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980607, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980607, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980610, "mask": "00", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980610, "mask": "01", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980610, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980610, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980611, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980611, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980611, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980611, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980612, "mask": "00", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980612, "mask": "01", "change": true, "unsafe": true, "witness": [6, 2]}
+{"i": 980612, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980612, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980613, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980613, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980613, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980613, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980614, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980614, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980614, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980614, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980615, "mask": "00", "change": true, "unsafe": true, "witness": [183, 1]}
+{"i": 980615, "mask": "01", "change": true, "unsafe": true, "witness": [183, 1]}
+{"i": 980615, "mask": "10", "change": true, "unsafe": true, "witness": [188, 3]}
+{"i": 980615, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980619, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980619, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980619, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980619, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980625, "mask": "00", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980625, "mask": "01", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980625, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980625, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980637, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980637, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980637, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980637, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980641, "mask": "00", "change": true, "unsafe": true, "witness": [108, 2]}
+{"i": 980641, "mask": "01", "change": true, "unsafe": true, "witness": [108, 2]}
+{"i": 980641, "mask": "10", "change": true, "unsafe": true, "witness": [108, 2]}
+{"i": 980641, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980644, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980644, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980644, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980644, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980645, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980645, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980645, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980645, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980647, "mask": "00", "change": true, "unsafe": true, "witness": [57, 1]}
+{"i": 980647, "mask": "01", "change": true, "unsafe": true, "witness": [57, 1]}
+{"i": 980647, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980647, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980648, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980648, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980648, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980648, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980651, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980651, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980651, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980651, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980652, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980652, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980652, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980652, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980655, "mask": "00", "change": true, "unsafe": true, "witness": [120, 1]}
+{"i": 980655, "mask": "01", "change": true, "unsafe": true, "witness": [120, 1]}
+{"i": 980655, "mask": "10", "change": true, "unsafe": true, "witness": [120, 1]}
+{"i": 980655, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980656, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980656, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980656, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980656, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980663, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980663, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980663, "mask": "10", "change": true, "unsafe": true, "witness": [57, 4]}
+{"i": 980663, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980665, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980665, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980665, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980665, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980666, "mask": "00", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980666, "mask": "01", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980666, "mask": "10", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980666, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980670, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980670, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980670, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980670, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980671, "mask": "00", "change": true, "unsafe": true, "witness": [60, 1]}
+{"i": 980671, "mask": "01", "change": true, "unsafe": true, "witness": [60, 1]}
+{"i": 980671, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980671, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980672, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980672, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980672, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980672, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980673, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980673, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980673, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980673, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980677, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980677, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980677, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980677, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980678, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980678, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980678, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980678, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980679, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980679, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980679, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980679, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980685, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980685, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980685, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980685, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980686, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980686, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980686, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980686, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980687, "mask": "00", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980687, "mask": "01", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980687, "mask": "10", "change": true, "unsafe": true, "witness": [90, 1]}
+{"i": 980687, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980688, "mask": "00", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980688, "mask": "01", "change": true, "unsafe": true, "witness": [27, 2]}
+{"i": 980688, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980688, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980689, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980689, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980689, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980689, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980691, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980691, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980691, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980691, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980693, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980693, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980693, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980693, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980694, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980694, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980694, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980694, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980695, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980695, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980695, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980695, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980697, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980697, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980697, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980697, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980699, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980699, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980699, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980699, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980701, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980701, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980701, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980701, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980704, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980704, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980704, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980704, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980705, "mask": "00", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980705, "mask": "01", "change": true, "unsafe": true, "witness": [3, 2]}
+{"i": 980705, "mask": "10", "change": true, "unsafe": true, "witness": [6, 3]}
+{"i": 980705, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980706, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980706, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980706, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980706, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980707, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980707, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980707, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980707, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980709, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980709, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980709, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980709, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980712, "mask": "00", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980712, "mask": "01", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980712, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980712, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980713, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980713, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980713, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980713, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980716, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980716, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980716, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980716, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980717, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980717, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980717, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980717, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980720, "mask": "00", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980720, "mask": "01", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980720, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980720, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980721, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980721, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980721, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980721, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980722, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980722, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980722, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980722, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980723, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980723, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980723, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980723, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980724, "mask": "00", "change": true, "unsafe": true, "witness": [12, 2]}
+{"i": 980724, "mask": "01", "change": true, "unsafe": true, "witness": [12, 2]}
+{"i": 980724, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980724, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980725, "mask": "00", "change": true, "unsafe": true, "witness": [112, 1]}
+{"i": 980725, "mask": "01", "change": true, "unsafe": true, "witness": [112, 1]}
+{"i": 980725, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980725, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980727, "mask": "00", "change": true, "unsafe": true, "witness": [4, 1]}
+{"i": 980727, "mask": "01", "change": true, "unsafe": true, "witness": [4, 1]}
+{"i": 980727, "mask": "10", "change": true, "unsafe": true, "witness": [4, 1]}
+{"i": 980727, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980729, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980729, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980729, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980729, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980731, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980731, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980731, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980731, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980735, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980735, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980735, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980735, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980742, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980742, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980742, "mask": "10", "change": true, "unsafe": true, "witness": [12, 1]}
+{"i": 980742, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980744, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980744, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980744, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980744, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980748, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980748, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980748, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980748, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980751, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980751, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980751, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980751, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980753, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980753, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980753, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980753, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980756, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980756, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980756, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980756, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980757, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980757, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980757, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980757, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980761, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980761, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980761, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980761, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980762, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980762, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980762, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980762, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980764, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980764, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980764, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980764, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980766, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980766, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980766, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980766, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980771, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980771, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980771, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980771, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980772, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980772, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980772, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980772, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980773, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980773, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980773, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980773, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980774, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980774, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980774, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980774, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980779, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980779, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980779, "mask": "10", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980779, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980785, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980785, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980785, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980785, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980789, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980789, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980789, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980789, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980790, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980790, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980790, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980790, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980791, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980791, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980791, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980791, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980792, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980792, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980792, "mask": "10", "change": true, "unsafe": true, "witness": [57, 1]}
+{"i": 980792, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980796, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980796, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980796, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980796, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980797, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980797, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980797, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980797, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980798, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980798, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980798, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980798, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980802, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980802, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980802, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980802, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980804, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980804, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980804, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980804, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980806, "mask": "00", "change": true, "unsafe": true, "witness": [45, 2]}
+{"i": 980806, "mask": "01", "change": true, "unsafe": true, "witness": [45, 2]}
+{"i": 980806, "mask": "10", "change": true, "unsafe": true, "witness": [45, 2]}
+{"i": 980806, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980809, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980809, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980809, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980809, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980810, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980810, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980810, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980810, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980812, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980812, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980812, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980812, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980813, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980813, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980813, "mask": "10", "change": true, "unsafe": true, "witness": [57, 1]}
+{"i": 980813, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980815, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980815, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980815, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980815, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980817, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980817, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980817, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980817, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980818, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980818, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980818, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980818, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980820, "mask": "00", "change": true, "unsafe": true, "witness": [55, 1]}
+{"i": 980820, "mask": "01", "change": true, "unsafe": true, "witness": [55, 1]}
+{"i": 980820, "mask": "10", "change": true, "unsafe": true, "witness": [55, 1]}
+{"i": 980820, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980821, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980821, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980821, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980821, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980822, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980822, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980822, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980822, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980825, "mask": "00", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980825, "mask": "01", "change": true, "unsafe": true, "witness": [18, 1]}
+{"i": 980825, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980825, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980826, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980826, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980826, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980826, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980828, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980828, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980828, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980828, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980829, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980829, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980829, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980829, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980832, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980832, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980832, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980832, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980834, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980834, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980834, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980834, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980835, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980835, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980835, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980835, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980836, "mask": "00", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980836, "mask": "01", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980836, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980836, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980839, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980839, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980839, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980839, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980840, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980840, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980840, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980840, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980841, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980841, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980841, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980841, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980842, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980842, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980842, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980842, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980844, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980844, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980844, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980844, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980845, "mask": "00", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980845, "mask": "01", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980845, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980845, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980851, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980851, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980851, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980851, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980858, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980858, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980858, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980858, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980859, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980859, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980859, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980859, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980861, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980861, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980861, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980861, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980862, "mask": "00", "change": true, "unsafe": true, "witness": [69, 1]}
+{"i": 980862, "mask": "01", "change": true, "unsafe": true, "witness": [69, 1]}
+{"i": 980862, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980862, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980863, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980863, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980863, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980863, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980864, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980864, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980864, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980864, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980865, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980865, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980865, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980865, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980867, "mask": "00", "change": false, "unsafe": false, "witness": null}
+{"i": 980867, "mask": "01", "change": false, "unsafe": false, "witness": null}
+{"i": 980867, "mask": "10", "change": false, "unsafe": false, "witness": null}
+{"i": 980867, "mask": "11", "change": false, "unsafe": false, "witness": null}
+{"i": 980868, "mask": "00", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980868, "mask": "01", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980868, "mask": "10", "change": true, "unsafe": true, "witness": [9, 2]}
+{"i": 980868, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980871, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980871, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980871, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980871, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980872, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980872, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980872, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980872, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980873, "mask": "00", "change": true, "unsafe": true, "witness": [36, 1]}
+{"i": 980873, "mask": "01", "change": true, "unsafe": true, "witness": [36, 1]}
+{"i": 980873, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980873, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980877, "mask": "00", "change": true, "unsafe": true, "witness": [21, 2]}
+{"i": 980877, "mask": "01", "change": true, "unsafe": true, "witness": [21, 2]}
+{"i": 980877, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980877, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980878, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980878, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980878, "mask": "10", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980878, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980880, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980880, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980880, "mask": "10", "change": true, "unsafe": true, "witness": [3, 4]}
+{"i": 980880, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980881, "mask": "00", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980881, "mask": "01", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980881, "mask": "10", "change": true, "unsafe": true, "witness": [2, 2]}
+{"i": 980881, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980883, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980883, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980883, "mask": "10", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980883, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980884, "mask": "00", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980884, "mask": "01", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980884, "mask": "10", "change": true, "unsafe": true, "witness": [54, 1]}
+{"i": 980884, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980885, "mask": "00", "change": true, "unsafe": true, "witness": [90, 2]}
+{"i": 980885, "mask": "01", "change": true, "unsafe": true, "witness": [90, 2]}
+{"i": 980885, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980885, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980886, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980886, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980886, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980886, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980892, "mask": "00", "change": true, "unsafe": true, "witness": [93, 1]}
+{"i": 980892, "mask": "01", "change": true, "unsafe": true, "witness": [93, 1]}
+{"i": 980892, "mask": "10", "change": true, "unsafe": true, "witness": [98, 3]}
+{"i": 980892, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980893, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980893, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980893, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980893, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980897, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980897, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980897, "mask": "10", "change": true, "unsafe": true, "witness": [3, 3]}
+{"i": 980897, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980899, "mask": "00", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980899, "mask": "01", "change": true, "unsafe": true, "witness": [0, 2]}
+{"i": 980899, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980899, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980900, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980900, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980900, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980900, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980906, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980906, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980906, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980906, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980908, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980908, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980908, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980908, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980909, "mask": "00", "change": true, "unsafe": true, "witness": [121, 1]}
+{"i": 980909, "mask": "01", "change": true, "unsafe": true, "witness": [121, 1]}
+{"i": 980909, "mask": "10", "change": true, "unsafe": true, "witness": [121, 1]}
+{"i": 980909, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980910, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980910, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980910, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980910, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980913, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980913, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980913, "mask": "10", "change": true, "unsafe": true, "witness": [30, 4]}
+{"i": 980913, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980914, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980914, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980914, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980914, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980916, "mask": "00", "change": true, "unsafe": true, "witness": [36, 1]}
+{"i": 980916, "mask": "01", "change": true, "unsafe": true, "witness": [36, 1]}
+{"i": 980916, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980916, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980917, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980917, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980917, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980917, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980918, "mask": "00", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980918, "mask": "01", "change": true, "unsafe": true, "witness": [18, 2]}
+{"i": 980918, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980918, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980919, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980919, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980919, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980919, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980920, "mask": "00", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980920, "mask": "01", "change": true, "unsafe": true, "witness": [6, 1]}
+{"i": 980920, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980920, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980921, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980921, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980921, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980921, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980923, "mask": "00", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980923, "mask": "01", "change": true, "unsafe": true, "witness": [27, 1]}
+{"i": 980923, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980923, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980925, "mask": "00", "change": true, "unsafe": true, "witness": [91, 2]}
+{"i": 980925, "mask": "01", "change": true, "unsafe": true, "witness": [91, 2]}
+{"i": 980925, "mask": "10", "change": true, "unsafe": true, "witness": [91, 2]}
+{"i": 980925, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980926, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980926, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980926, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980926, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980929, "mask": "00", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980929, "mask": "01", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980929, "mask": "10", "change": true, "unsafe": true, "witness": [9, 1]}
+{"i": 980929, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980931, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980931, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980931, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980931, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980933, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980933, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980933, "mask": "10", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980933, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980934, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980934, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980934, "mask": "10", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980934, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980936, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980936, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980936, "mask": "10", "change": true, "unsafe": true, "witness": [3, 1]}
+{"i": 980936, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980937, "mask": "00", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980937, "mask": "01", "change": true, "unsafe": true, "witness": [108, 1]}
+{"i": 980937, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980937, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980938, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980938, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980938, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980938, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980948, "mask": "00", "change": true, "unsafe": true, "witness": [1, 2]}
+{"i": 980948, "mask": "01", "change": true, "unsafe": true, "witness": [1, 2]}
+{"i": 980948, "mask": "10", "change": true, "unsafe": true, "witness": [1, 2]}
+{"i": 980948, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980950, "mask": "00", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980950, "mask": "01", "change": true, "unsafe": true, "witness": [0, 1]}
+{"i": 980950, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980950, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980951, "mask": "00", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980951, "mask": "01", "change": true, "unsafe": true, "witness": [15, 1]}
+{"i": 980951, "mask": "10", "change": true, "unsafe": false, "witness": null}
+{"i": 980951, "mask": "11", "change": true, "unsafe": false, "witness": null}
+{"i": 980958, "mask": "00", "change": true, "unsafe": true, "witness": [92, 1]}
+{"i": 980958, "mask": "01", "change": true, "unsafe": true, "witness": [92, 1]}
+{"i": 980958, "mask": "10", "change": true, "unsafe": true, "witness": [92, 1]}
+{"i": 980958, "mask": "11", "change": true, "unsafe": false, "witness": null}

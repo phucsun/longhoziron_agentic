@@ -1,0 +1,5 @@
+cd "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/stratus"
+for i in 0 1 2 3; do python3 exec18b.py e17 $i 4 > /private/tmp/claude-501/s/857008143190/scratchpad/k_e17_$i.j 2>/private/tmp/claude-501/s/857008143190/scratchpad/k_e17_$i.err & python3 exec20.py e17 $i 4 2 > /private/tmp/claude-501/s/857008143190/scratchpad/m_e17_$i.j 2>/private/tmp/claude-501/s/857008143190/scratchpad/m_e17_$i.err & done; wait
+for i in 0 1 2 3; do python3 exec18b.py e15 $i 4 > /private/tmp/claude-501/s/857008143190/scratchpad/k_e15_$i.j 2>/private/tmp/claude-501/s/857008143190/scratchpad/k_e15_$i.err & done; wait
+for w in e15 e17; do cat /private/tmp/claude-501/s/857008143190/scratchpad/k_${w}_?.j > ep18b_$w.jsonl; done; cat /private/tmp/claude-501/s/857008143190/scratchpad/m_e17_?.j > ep20_e17.jsonl; cat /private/tmp/claude-501/s/857008143190/scratchpad/k_*.err /private/tmp/claude-501/s/857008143190/scratchpad/m_*.err | tail -5
+python3 an18b.py ep18b_e15.jsonl ep18b_e17.jsonl | tee an18b.txt

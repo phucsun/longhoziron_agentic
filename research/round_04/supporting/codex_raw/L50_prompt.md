@@ -1,0 +1,3 @@
+Bạn là người gán nhãn độc lập, phiên mới. Không sửa file, không gọi tác nhân khác, không Ollama/GPU. Tiếng Việt.
+Đọc research/round_04/supporting/actions/LABELS.md và research/round_04/supporting/actions/packet.md (đọc hết mọi ca; khi packet cắt ngắn đoạn hoặc mảnh, tra bản đầy đủ trong research/round_04/supporting/parser_pilot/e2.jsonl, trường A.rounds[].found, gp). KHÔNG đọc tài liệu 39, 40 hay file nhãn khác.
+Tự đọc và phán đoán từng ca, không dùng luật khớp chuỗi để gán. Trả về đúng một dòng mỗi ca theo mẫu, trong khối ``` ```, đủ mọi ca, không thêm bảng khác. Sau khối: tối đa 150 từ về các ca khó và mẫu hỏng bạn thấy.

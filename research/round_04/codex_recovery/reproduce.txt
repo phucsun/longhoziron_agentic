@@ -1,0 +1,9 @@
+dev.py identical 12 2.19 seconds
+mutate.py identical 12 1.36 seconds
+influence.py sau identical 12 1.81 seconds
+influence.py ca identical 12 2.17 seconds
+witness.py sau identical 12 1.83 seconds
+witness.py ca identical 12 2.2 seconds
+transfer.py identical 240 2.0 seconds
+checks.py identical 84 10.95 seconds
+raw_check.py identical 12 2.13 seconds

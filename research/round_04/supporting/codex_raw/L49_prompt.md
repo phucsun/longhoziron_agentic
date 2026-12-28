@@ -1,0 +1,3 @@
+Bạn là người kiểm cuối độc lập, phiên mới. Không sửa file, không gọi tác nhân khác, không Ollama/GPU, mã < 1 phút. Tiếng Việt, tối đa ~300 từ. Thư mục research/round_04/.
+Chỉ kiểm các sửa đổi SAU lượt 48 (codex_raw/L48_answer.md trong supporting/): 40_stopping_reformulation.md (mục 1, 4, 5, 7, 10), supporting/stopping/late.py, cover.py, cover.txt, an_st.py, queue_st.sh, và phần thêm cuối 39_belief_failure_analysis.md mục G.
+1. Có số nào lệch nguồn, câu nào mâu thuẫn hoặc nói quá? 2. cover.py có lỗi (sổ dựng lại, nội suy theo độ phủ, bootstrap ghép) đổi được −17,6% [−27,7; −0,1] không? 3. Còn lỗi nào phải sửa trước khi ST-1 chạy? Nếu không thấy lỗi đáng kể thì nói thẳng.

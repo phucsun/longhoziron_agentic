@@ -1,0 +1,2 @@
+e2.jsonl đoạn trong sổ 724 | gán nhầm 99 (14%) | là đoạn vàng 30 ở 24 câu | câu trả lời sai có đoạn vàng bị coi là đã xem 4 ['hqa-54', 'hqa-62', 'hqa-103', 'hqa-125'] | mảnh mất hết nguồn ở bản chặt 32
+e2s.jsonl đoạn trong sổ 769 | gán nhầm 99 (13%) | là đoạn vàng 25 ở 20 câu | câu trả lời sai có đoạn vàng bị coi là đã xem 4 ['hqa-54', 'hqa-62', 'hqa-103', 'hqa-125'] | mảnh mất hết nguồn ở bản chặt 33

@@ -1,0 +1,14 @@
+0
+10
+20
+30
+40
+50
+58 câu, 5 cặp khuôn kim | reader đọc đúng chunk có kim, nêu đúng nhân vật 7 [0;25] | reader nói ở chunk không kim 0 [0;0]
+top-5: câu hỏi gốc 0 [0;0] | mở rộng từ khoá 9 [2;14] | chỉ từ mở rộng 10 [2;18] | RRF 5 [2;9]
+top-20: câu hỏi gốc 0 [0;0] | mở rộng từ khoá 19 [9;28] | chỉ từ mở rộng 26 [14;38] | RRF 12 [2;22]
+top-50: câu hỏi gốc 5 [2;9] | mở rộng từ khoá 29 [21;39] | chỉ từ mở rộng 29 [17;40] | RRF 24 [18;30]
+TRẢ LỜI ĐÚNG: tra (câu hỏi + từ mở rộng) top-20 rồi 1 lượt đọc 3 [0;12] | đọc đúng chunk có kim 7 [0;25] (trích đúng 5 [0;19]) | tra − 0,8·đọc -2 [-8;0] | dấu ổn định khi bỏ từng cặp khuôn KHÔNG
+  onehop 32 reader 12 mở rộng top-20 31
+  twohop 20 reader 0 mở rộng top-20 5
+  twohop2 6 reader 0 mở rộng top-20 0

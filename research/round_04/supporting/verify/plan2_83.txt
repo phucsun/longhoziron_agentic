@@ -1,0 +1,20 @@
+P n=83 | kế hoạch rỗng 0, đúng số bước 57 | báo khi THIẾU 79, báo khi ĐỦ (nhầm) 22 → J=69 điểm | phủ: chung 64, chỉ mục nêu 36, 3 nhắm+2 chung 66, last 81
+    thiếu đúng 1 chặng 46 báo 42 | mục nêu kéo đúng đoạn 17
+    thiếu nhiều hơn 37 báo 37 | mục nêu kéo đúng đoạn 19
+G n=83 | kế hoạch rỗng 0, đúng số bước 83 | báo khi THIẾU 82, báo khi ĐỦ (nhầm) 32 → J=60 điểm | phủ: chung 64, chỉ mục nêu 57, 3 nhắm+2 chung 71, last 81
+    thiếu đúng 1 chặng 46 báo 45 | mục nêu kéo đúng đoạn 26
+    thiếu nhiều hơn 37 báo 37 | mục nêu kéo đúng đoạn 31
+P: báo THIẾU − báo ĐỦ +69 [+58;+80]
+BỎ SÓT
+  3hop1__106900_443779_52195 2 [('Which country broadcasts Dahsyat?', 'Indonesia', 'VERIF'), ('Which country jointly established a Commission of Truth and Friendship with', 'East Timor', 'VERIF'), ('Who is the president of East Timor?', 'Susilo Bambang Yudhoyono', 'VERIF')]
+  4hop1__61681_53706_795904_580996 3 [('What is the biggest state in the USA by population?', 'California', 'VERIF'), ('Where did John Sutter work during the gold rush?', 'San Francisco', 'VERIF'), ('What city shares a border with San Francisco?', 'Sacramento', 'VERIF')]
+  3hop1__275261_443779_52195 2 [('Where is Pantar found?', 'Indonesia', 'VERIF'), ('What country formed the Timor Leste Commission of Truth and Friendship with', 'East Timor', 'VERIF'), ('Who is the president of that country?', 'Susilo Bambang Yudhoyono', 'VERIF')]
+  3hop1__635099_131926_87157 2 [('Where was Write This Down formed?', 'Minneapolis', 'VERIF'), ('What is the direction of flow of the body of water by Minneapolis?', 'north', 'VERIF')]
+BÁO NHẦM
+  3hop1__841091_339990_54675 1 [('Where is Knob Mountain located?', 'northeastern part of Colu', 'VERIF'), ('What mountain can you see from Portland in that state?', '', 'MISSI'), ('What mountain can you see from Portland, Oregon?', 'Mt. Hood and Mt. St. Hele', 'VERIF')]
+  4hop1__341156_49925_13759_736921 2 [('Who wanted to reform the religion underlying Daraga Church?', 'Martin Luther', 'VERIF'), ('What state did this man preach a sermon on Marian devotion in?', 'Wittenberg', 'VERIF'), ('Is this state German?', 'yes', 'INFER')]
+  3hop1__106900_443779_52195 2 [('Which country broadcasts Dahsyat?', 'Indonesia', 'VERIF'), ('Which country jointly established a Commission of Truth and Friendship with', 'East Timor', 'VERIF'), ('Who is the president of East Timor?', 'null', 'MISSI')]
+  3hop1__446612_160545_34754 1 [('Where did Ercole Manfredi die?', 'null', 'MISSI'), ('What country helped Japan after World War II?', 'Thailand', 'VERIF'), ('What does the US believe caused that country to help Japan?', 'blackmail', 'VERIF')]
+  3hop1__617062_127905_48717 2 [('What league did Jim Wilson play in?', 'Indians', 'VERIF'), ('Who was the second pick in the 1999 draft of that league?', 'Josh Beckett', 'MISSI')]
+  4hop1__94201_642284_131926_87157 2 [('Who designed Southeast Library?', 'Ralph Rapson', 'VERIF'), ('Where did this designer die?', 'null', 'MISSI'), ('What river flows near this city?', 'Mississippi River', 'VERIF'), ('In which direction does this river flow?', 'southwards', 'VERIF')]
+  3hop1__462960_160545_34751 2 [('Where was Pao Sarasin born?', '', 'MISSI'), ('What country is that location in?', 'Thailand', 'VERIF'), ('When did that country form an alliance with Japan?', '1941', 'VERIF')]

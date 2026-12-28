@@ -1,0 +1,19 @@
+ca 800 điểm đúng 160
+always      nhận  800/800 = 100.0% [100;100] | sai trong số nhận 640 = 80.0% [68.0;92.9] | nhận đúng/tổng 20.0% | nguồn có nhận 10/10
+own_replay  nhận   82/800 =  10.2% [3;19] | sai trong số nhận 4 = 4.9% [0.0;34.0] | nhận đúng/tổng 9.8% | nguồn có nhận 8/10
+gap         nhận    4/800 =   0.5% [0;2] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 0.5% | nguồn có nhận 1/10
+gap_own     nhận   44/800 =   5.5% [1;12] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 5.5% | nguồn có nhận 6/10
+range       nhận    0/800 =   0.0% [0;0] | sai trong số nhận 0 = 0.0%  | nhận đúng/tổng 0.0% | nguồn có nhận 0/10
+range_own   nhận   78/800 =   9.8% [2;18] | sai trong số nhận 4 = 5.1% [0.0;34.3] | nhận đúng/tổng 9.2% | nguồn có nhận 8/10
+branch_cov  nhận  540/800 =  67.5% [45;90] | sai trong số nhận 414 = 76.7% [63.1;91.8] | nhận đúng/tổng 15.8% | nguồn có nhận 9/10
+global_id   nhận    0/800 =   0.0% [0;0] | sai trong số nhận 0 = 0.0%  | nhận đúng/tổng 0.0% | nguồn có nhận 0/10
+set         nhận    9/800 =   1.1% [0;4] | sai trong số nhận 1 = 11.1% [0.0;100.0] | nhận đúng/tổng 1.0% | nguồn có nhận 3/10
+set_own     nhận  160/800 =  20.0% [9;35] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 20.0% | nguồn có nhận 8/10
+set quá cap 25 | cấu trúc bị bác 0 | ô chứng nhận 136600 / 147037 sai 1185 | ô mơ hồ 10437 trong đó nhu cầu sửa đã xác định 1961 | tập chứa sự thật 650 / 775 | số trạng thái TB 34.87741935483871
+set_own quá cap 0 | cấu trúc bị bác 539 | ô chứng nhận 147300 / 150528 sai 1522 | ô mơ hồ 3228 trong đó nhu cầu sửa đã xác định 870 | tập chứa sự thật 626 / 800 | số trạng thái TB 4.4375
+60 {'always': '800/800 sai 640', 'own_replay': '82/800 sai 4', 'gap': '4/800 sai 0', 'gap_own': '44/800 sai 0', 'range': '0/800 sai 0', 'range_own': '78/800 sai 4', 'branch_cov': '540/800 sai 414', 'global_id': '0/800 sai 0', 'set': '9/800 sai 1', 'set_own': '160/800 sai 0'}
+union_own truy vấn 200 nhận 43 sai 0 | nhận đúng/tổng 21.5% | sai theo hạt {}
+agree_own truy vấn 200 nhận 29 sai 1 | nhận đúng/tổng 14.0% | sai theo hạt {908: 1}
+own_replay sai theo (hạt,k) {'(908, 1)': 1, '(908, 0)': 1, '(908, 2)': 1, '(908, 3)': 1}
+set_own sai theo (hạt,k) {}
+own_replay từ chối 718 | set_own nhận trong đó 122 đúng 122 | cấu trúc bị bác 539

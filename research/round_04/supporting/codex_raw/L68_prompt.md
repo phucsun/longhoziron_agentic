@@ -1,0 +1,5 @@
+Bạn là lập trình viên kiểm chứng độc lập. Chỉ đọc file được giao. Không sửa file, không gọi tác nhân khác.
+Việc 1: đọc đặc tả research/round_04/supporting/strong/gap/SPEC_JOIN2.md và CHỈ dựa vào đó viết bản cài đặt tham chiếu Python thuần (chỉ thư viện chuẩn), hàm join(plan, rows, aliases=()) trả dict {"paths","answers","cut","conflicts"} và canon(s). Ưu tiên cách vét cạn/đơn giản, khác hẳn cách duyệt tối ưu. Đừng xem mã nối hiện có trước khi viết xong.
+Việc 2: viết danh sách ca kiểm hồi quy dạng Python: CASES = [(tên, plan, rows, aliases, kỳ vọng dict con)], ít nhất 14 ca: Germany/East Germany, bí danh, chiều quan hệ ngược, hằng chặng đầu, NONE kèm giải thích, bộ trùng, nhiều ứng viên, tên mơ hồ, dữ kiện mâu thuẫn, đảo hàng, "Appleton, Wisconsin"~"Appleton", nhiều tham chiếu, đường sai hoàn chỉnh che đường đúng đứt, giá trị thiếu.
+Việc 3: rà các sửa sau lượt 66 trong research/round_04/supporting/strong/jr1b.py và luật chấm X.ok/cl (jr1.py): nêu lỗi còn lại có thể đổi kết luận.
+Trả đúng dạng: khối ```python đầu tiên là toàn bộ module (gồm canon, join, CASES), sau đó phần chữ tối đa 250 từ, tiếng Việt. Nếu đặc tả mơ hồ chỗ nào, nêu rõ cách bạn hiểu.

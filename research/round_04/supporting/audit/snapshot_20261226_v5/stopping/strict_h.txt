@@ -1,0 +1,22 @@
+M0                                          logit trong  -0.7% [-0.7;+0.3]
+R3 = điểm, số vòng, độ giống                logit cv     -20.3% [-25.4;-11.5]
+R3 = điểm, số vòng, độ giống                logit trong  -20.3% [-25.4;-11.8]
+G                                           logit cv     -20.0% [-25.5;-11.4]
+G                                           logit trong  -20.6% [-25.8;-12.4]
+HET                                         logit cv     -18.7% [-25.8;-10.6]
+HET                                         logit trong  -20.2% [-27.1;-12.4]
+VT chỉ lịch sử của chunk (im lặng, có tin)  logit cv     -16.4% [-22.9;-7.0]
+VT chỉ lịch sử của chunk (im lặng, có tin)  logit trong  -16.4% [-22.9;-7.6]
+R3 + lịch sử của chunk                      logit cv     -20.2% [-25.9;-11.7]
+R3 + lịch sử của chunk                      logit trong  -20.2% [-26.0;-12.1]
+G                                           gbdt  cv     -18.5% [-24.6;-7.5]
+G                                           gbdt  trong  -23.6% [-32.2;-14.6]
+HET                                         gbdt  cv     -16.8% [-25.1;-7.1]
+HET                                         gbdt  trong  -26.8% [-34.9;-19.1]
+đích "còn thiếu" × điểm M0 (H5)                -14.1% [-18.8;-6.8]
+học trên 30 câu: G so M0 cùng cỡ -16.3% -15.4% -19.4% -18.0%
+học trên 61 câu: G so M0 cùng cỡ -17.2% -16.9% -18.6% -19.2%
+học trên 123 câu: G so M0 cùng cỡ -19.0% -19.5% -19.5% -19.3%
+belief vị trí thêm gì ngoài R3? +0.1% [-1.4;+1.1]
+R3 so với "cắt sau vòng 6" -6.8% [-11.0;+3.0]
+python3 strict_h.py  11.97s user 0.20s system 257% cpu 4.732 total

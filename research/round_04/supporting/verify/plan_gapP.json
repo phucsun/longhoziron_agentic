@@ -1,0 +1,3030 @@
+[
+ {
+  "id": "3hop1__841091_339990_54675",
+  "k": 1,
+  "plan": [
+   "Knob Mountain",
+   "state",
+   "Portland"
+  ],
+  "st": [
+   {
+    "need": "Knob Mountain",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "state",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Portland",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Columbia County >> located in the administrative territorial entity",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__341156_49925_13759_736921",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "Where did Martin Luther preach a sermon on Marian devotion a month before his death?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__324448_831637_91775",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "what does seal stand for in U.S. Navy seals",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__9285_5188_86687",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Despite being headquartered in Poland , the top-ranking operatives of the Warsaw Pact were from which country?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__140786_2053_52946",
+  "k": 2,
+  "plan": [
+   "Celebrity Big Brother",
+   "broadcast company",
+   "Just Men!?"
+  ],
+  "st": [
+   {
+    "need": "Celebrity Big Brother",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "broadcast company",
+    "value": "CBS",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Just Men!?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when is celebrity big brother coming to CBS",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__79039_131926_87157",
+  "k": 2,
+  "plan": [
+   "juicy lucy",
+   "home of juicy lucy",
+   "body of water by home of juicy lucy",
+   "direction of flow of body of water"
+  ],
+  "st": [
+   {
+    "need": "juicy lucy",
+    "value": "A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside the meat patty instead of on top, resulting in a melted core of cheese within the patty.",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "home of juicy lucy",
+    "value": "Two bars in Minneapolis claim to be the inventor of the burger",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "body of water by home of juicy lucy",
+    "value": "Minneapolis lies on both banks of the Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "direction of flow of body of water",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the direction of flow of Mississippi River",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__830700_538202_84283",
+  "k": 1,
+  "plan": [
+   "Shake What God Gave Ya",
+   "performer",
+   "record label",
+   "owner"
+  ],
+  "st": [
+   {
+    "need": "Shake What God Gave Ya",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "performer",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "record label",
+    "value": "Warner Bros. Nashville",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "owner",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "James Otto >> record label",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__106900_443779_52195",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "who is the president of newly declared independent country East Timor",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__159803_89752_75165",
+  "k": 2,
+  "plan": [
+   "United States",
+   "region where trading practices were once threatened by the Navigation Acts",
+   "largest state in that region",
+   "population of that state"
+  ],
+  "st": [
+   {
+    "need": "United States",
+    "value": "New England",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "region where trading practices were once threatened by the Navigation Acts",
+    "value": "New England",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "largest state in that region",
+    "value": "Maine",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "population of that state",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the population of the state of Maine",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_64412",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "st. Peter ’s basilica the head of the catholic religion is located in",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__446612_160545_34754",
+  "k": 1,
+  "plan": [
+   "Ercolo Manfredi",
+   "country of death",
+   "US belief reason"
+  ],
+  "st": [
+   {
+    "need": "Ercolo Manfredi",
+    "value": "Ercolo Manfredi",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "country of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "US belief reason",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Where is Bangkok located?",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__127821_157828_162309",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "When did Kosovo first attend the Olympics games as an independent team?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__128516_30587_83479",
+  "k": 2,
+  "plan": [
+   "WEDR",
+   "city",
+   "ocean adjacent",
+   "Germany's goal in battle"
+  ],
+  "st": [
+   {
+    "need": "WEDR",
+    "value": "Miami",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "city",
+    "value": "Miami",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "ocean adjacent",
+    "value": "Atlantic Ocean",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Germany's goal in battle",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what was germany's main goal in the battle of the Atlantic",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__131783_131926_87157",
+  "k": 1,
+  "plan": [
+   "The Minikahda Club",
+   "location",
+   "flow direction"
+  ],
+  "st": [
+   {
+    "need": "The Minikahda Club",
+    "value": "The Minikahda Club",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "location",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "flow direction",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which is the body of water by Minneapolis ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "what is the name of the castle in Toronto",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": false
+  }
+ },
+ {
+  "id": "3hop1__145924_131905_41948",
+  "k": 1,
+  "plan": [
+   "Who is Caspar Voght?",
+   "What body of water is near Caspar Voght's death place?",
+   "Besides the Irish Channel and [Body of Water from #2], what else lowered in the last cold phase?"
+  ],
+  "st": [
+   {
+    "need": "Who is Caspar Voght?",
+    "value": "German merchant and social reformer from Hamburg",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What body of water is near Caspar Voght's death place?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Besides the Irish Channel and [Body of Water from #2], what else lowered in the last cold phase?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "sub": "Which is the body of water by Hamburg ?",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__844109_720914_41132",
+  "k": 1,
+  "plan": [
+   "Who created The Entombment?",
+   "Where did [Creator] die?",
+   "How many times did the plague occur in [Location]?"
+  ],
+  "st": [
+   {
+    "need": "Who created The Entombment?",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did [Creator] die?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "How many times did the plague occur in [Location]?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Titian >> place of death",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__617062_127905_48717",
+  "k": 2,
+  "plan": [
+   "Jim Wilson",
+   "league",
+   "1999 draft pick 2"
+  ],
+  "st": [
+   {
+    "need": "Jim Wilson",
+    "value": "Indians",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "league",
+    "value": "Major League Baseball",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "1999 draft pick 2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "who was the second pick in the 1999 Major League Baseball draft",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": false
+  }
+ },
+ {
+  "id": "3hop1__106845_5188_86687",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Despite being headquartered in Poland , the top-ranking operatives of the Warsaw Pact were from which country?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__128554_39743_24526",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "In which of Virginia 's regions is Richmond?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996",
+  "k": 3,
+  "plan": [
+   "biggest state in the USA by population",
+   "gold rush city in California",
+   "cities bordering Sacramento"
+  ],
+  "st": [
+   {
+    "need": "biggest state in the USA by population",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "gold rush city in California",
+    "value": "San Francisco",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "cities bordering Sacramento",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Sacramento >> shares border with",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__158139_19788_15107",
+  "k": 1,
+  "plan": [
+   "Eritrea",
+   "most common religion",
+   "suicide statistics by gender and age"
+  ],
+  "st": [
+   {
+    "need": "Eritrea",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "most common religion",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "suicide statistics by gender and age",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which religion is widely practiced in South-East Asia ?",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__483634_720378_15538",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "When did Oregon reinstate the death penalty?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__37608_32392_823060_610794",
+  "k": 2,
+  "plan": [
+   "Thomas Tucker",
+   "state capital",
+   "county"
+  ],
+  "st": [
+   {
+    "need": "Thomas Tucker",
+    "value": "Thomas Tucker of South Carolina moved to strike the establishment clause completely because it could preempt the religious clauses in the state constitutions.",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "state capital",
+    "value": "Although the city lost the status of state capital to Columbia in 1786, Charleston became even more prosperous in the plantation-dominated economy of the post-Revolutionary years.",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "county",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Columbia >> shares border with",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__145494_698949_157828_162309",
+  "k": 3,
+  "plan": null,
+  "st": [],
+  "sub": "When did Kosovo first attend the Olympics games as an independent team?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__241001_568433_51423",
+  "k": 2,
+  "plan": [
+   "Arna Selznick",
+   "company",
+   "headquarters",
+   "castle"
+  ],
+  "st": [
+   {
+    "need": "Arna Selznick",
+    "value": "Nelvana's",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "company",
+    "value": "Sheridan College",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "headquarters",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "castle",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the name of the castle in Toronto",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": false
+  }
+ },
+ {
+  "id": "4hop1__94201_642284_131926_87157",
+  "k": 2,
+  "plan": [
+   "Southeast Library",
+   "designer",
+   "died",
+   "city"
+  ],
+  "st": [
+   {
+    "need": "Southeast Library",
+    "value": "Southeast Library's building was designed by master architect Ralph Rapson and originally functioned as a credit union for university and state employees. It opened as a library in 1967. The State Cap",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "designer",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "died",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "city",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which is the body of water by Minneapolis ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__145087_32392_823060_610794",
+  "k": 3,
+  "plan": null,
+  "st": [],
+  "sub": "Forest Acres >> located in the administrative territorial entity",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__139773_88110_21193",
+  "k": 2,
+  "plan": [
+   "Rachel Maddow",
+   "The Rachel Maddow Show",
+   "TV channel hosting The Rachel Maddow Show",
+   "original partners in TV channel hosting The Rachel Maddow Show"
+  ],
+  "st": [
+   {
+    "need": "Rachel Maddow",
+    "value": "Rachel Maddow",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "The Rachel Maddow Show",
+    "value": "The Rachel Maddow Show",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "TV channel hosting The Rachel Maddow Show",
+    "value": "MSNBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "original partners in TV channel hosting The Rachel Maddow Show",
+    "value": "Microsoft and General Electric's NBC unit",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "sub": "What is used in Microsoft 's CAB format?",
+  "weak": false,
+  "nver": 4,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_124169",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "st. Peter ’s basilica the head of the catholic religion is located in",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__462960_160545_34751",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "What year did Thailand form an alliance with Japan?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__694534_160088_821792",
+  "k": 2,
+  "plan": [
+   "Who is the author of Growing Up?",
+   "What is the nationality of MacGruder?",
+   "Who created Loud?"
+  ],
+  "st": [
+   {
+    "need": "Who is the author of Growing Up?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the nationality of MacGruder?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Who created Loud?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Growing Up an American >> author",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__622145_42197_18397",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Who argued that the USSR had itself become an imperialist power?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__302383_503371_21711",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "When was the Palau de la Generalitat in Barcelona constructed?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__103890_10659_23296",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "Who invaded Poland after the Nazi’s?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__813285_774554_124169",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "On what date did Governor of Vatican City end?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__120881_2053_52946",
+  "k": 1,
+  "plan": [
+   "Celebrity Big Brother",
+   "network",
+   "based",
+   "NY"
+  ],
+  "st": [
+   {
+    "need": "Celebrity Big Brother",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "network",
+    "value": "NBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "based",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "NY",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Along with ABC and NBC , what other major broadcaster is based in New York?",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__88342_49853_128008_92225",
+  "k": 2,
+  "plan": [
+   "MVP award",
+   "competition",
+   "league",
+   "season"
+  ],
+  "st": [
+   {
+    "need": "MVP award",
+    "value": "after the World Series",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "competition",
+    "value": "World Series",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "league",
+    "value": "American League",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "season",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which is the league of the New York Yankees ?",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__346812_15840_36014",
+  "k": 2,
+  "plan": [
+   "Drac's Night Out",
+   "platform",
+   "Nintendo",
+   "limit"
+  ],
+  "st": [
+   {
+    "need": "Drac's Night Out",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "platform",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Nintendo",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "limit",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What was Nintendo's limit on games per developer per year on the NES ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__275261_443779_52195",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "who is the president of newly declared independent country East Timor",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__354480_834494_34099",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "How long are Tucson 's city council terms?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__135794_87694_64412",
+  "k": 2,
+  "plan": [
+   "Basilica of Saint Peter",
+   "San Pietro in Montorio",
+   "Saint Peter",
+   "City where Basilica of Saint Peter is located"
+  ],
+  "st": [
+   {
+    "need": "Basilica of Saint Peter",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "San Pietro in Montorio",
+    "value": "Rome's Janiculum hill",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Saint Peter",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "City where Basilica of Saint Peter is located",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when did Vatican City become its own country",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__21282_692112_236857",
+  "k": 1,
+  "plan": [
+   "The Sun",
+   "German chancellor criticized by The Sun",
+   "citizenship country",
+   "women's football country"
+  ],
+  "st": [
+   {
+    "need": "The Sun",
+    "value": "The Sun",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "German chancellor criticized by The Sun",
+    "value": "Angela Merkel",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "citizenship country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "women's football country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Angela Merkel >> country of citizenship",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__222979_40769_64047",
+  "k": 2,
+  "plan": [
+   "What is the luxury division of Scion?",
+   "What model number corresponds to RX 350 in that division?",
+   "When did the body style of that model change?"
+  ],
+  "st": [
+   {
+    "need": "What is the luxury division of Scion?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What model number corresponds to RX 350 in that division?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When did the body style of that model change?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when did Lexus rx 350 change body style",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__145427_106426_157788",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "What is one railway line in Japan ?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": false
+  }
+ },
+ {
+  "id": "3hop1__847684_339990_54675",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Columbia County >> located in the administrative territorial entity",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__84887_538202_84283",
+  "k": 2,
+  "plan": [
+   "singer of I just got started lovin you",
+   "record label of singer of I just got started lovin you",
+   "owner of record label of singer of I just got started lovin you"
+  ],
+  "st": [
+   {
+    "need": "singer of I just got started lovin you",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "record label of singer of I just got started lovin you",
+    "value": "Warner Bros. Records",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "owner of record label of singer of I just got started lovin you",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "who is the owner of Warner Bros. Records",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__469478_15840_36014",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "What was Nintendo's limit on games per developer per year on the NES ?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__86965_488922_4093",
+  "k": 2,
+  "plan": [
+   "legislators elected for six year terms",
+   "country legislators elected for six year terms",
+   "prime minister country legislators elected for six year terms"
+  ],
+  "st": [
+   {
+    "need": "legislators elected for six year terms",
+    "value": "Senate",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "country legislators elected for six year terms",
+    "value": "Pakistan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "prime minister country legislators elected for six year terms",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What is the term for prime minister in Pakistan ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__73796_87694_64412",
+  "k": 2,
+  "plan": [
+   "Basilica of St Peter",
+   "Where is the Basilica of St Peter located?",
+   "When did Vatican City become an independent country?"
+  ],
+  "st": [
+   {
+    "need": "Basilica of St Peter",
+    "value": "Rome",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where is the Basilica of St Peter located?",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Vatican City become an independent country?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when did Vatican City become its own country",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__844109_720914_27537",
+  "k": 1,
+  "plan": [
+   "Who created The Entombment?",
+   "Where did [Creator] die?",
+   "Why did Roncalli leave [City]?"
+  ],
+  "st": [
+   {
+    "need": "Who created The Entombment?",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did [Creator] die?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Why did Roncalli leave [City]?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Titian >> place of death",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__632623_160713_77246",
+  "k": 2,
+  "plan": [
+   "Where is Rabwah located?",
+   "What is the majority religion in India during the creation of that country?",
+   "In the Arabic dictionary, what is the meaning of the word for that religion?"
+  ],
+  "st": [
+   {
+    "need": "Where is Rabwah located?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the majority religion in India during the creation of that country?",
+    "value": "Hindu",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "In the Arabic dictionary, what is the meaning of the word for that religion?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the meaning of Hindu in arabic dictionary",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__47210_53706_795904_580996",
+  "k": 1,
+  "plan": [
+   "Valley girl accent origin",
+   "State where Valley girl accent originated",
+   "City founded by former newspaper publisher in that state",
+   "Location bordering that city"
+  ],
+  "st": [
+   {
+    "need": "Valley girl accent origin",
+    "value": "Valleyspeak",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "State where Valley girl accent originated",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "City founded by former newspaper publisher in that state",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Location bordering that city",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "someone who went to California during the gold rush",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__604991_339990_15538",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Columbia County >> located in the administrative territorial entity",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "k": 1,
+  "plan": [
+   "Southeast Library",
+   "designer",
+   "died",
+   "city"
+  ],
+  "st": [
+   {
+    "need": "Southeast Library",
+    "value": "Southeast Library's building",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "designer",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "died",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "city",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Ralph Rapson >> place of death",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__31995_24918_24939",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "Who met with Gorbachev on November 22?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__593288_720914_41132",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Titian >> place of death",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__222497_309482_80702",
+  "k": 2,
+  "plan": [
+   "Al gran sole carico d'amore",
+   "composer",
+   "place",
+   "famous bridge"
+  ],
+  "st": [
+   {
+    "need": "Al gran sole carico d'amore",
+    "value": "Al gran sole carico d'amore",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "composer",
+    "value": "Luigi Nono",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "place",
+    "value": "Venice",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "famous bridge",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the name of the famous bridge in Venice",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__186307_503371_21711",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Martin of Aragon >> place of death",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__635099_131926_87157",
+  "k": 2,
+  "plan": [
+   "Write This Down",
+   "formed city",
+   "body of water",
+   "flow direction"
+  ],
+  "st": [
+   {
+    "need": "Write This Down",
+    "value": "Write This Down is an American Christian rock band from Minneapolis, Minnesota.",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "formed city",
+    "value": "Minneapolis lies on both banks of the Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "body of water",
+    "value": "Minneapolis lies on both banks of the Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "flow direction",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what is the direction of flow of Mississippi River",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__68802_89752_75165",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "what is the largest state in New England",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__365934_87694_64412",
+  "k": 1,
+  "plan": [
+   "Vatican City",
+   "Mantua Cathedral"
+  ],
+  "st": [
+   {
+    "need": "Vatican City",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Mantua Cathedral",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "sub": "st. Peter ’s basilica the head of the catholic religion is located in",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": false,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__40316_497223_15840_36002",
+  "k": 1,
+  "plan": [
+   "Genesis",
+   "game system with a 3 letter abbreviation",
+   "football league that the Los Angeles Rams are representative of"
+  ],
+  "st": [
+   {
+    "need": "Genesis",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "game system with a 3 letter abbreviation",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "football league that the Los Angeles Rams are representative of",
+    "value": "NFL",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "sub": "NFL >> platform",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__228_237521_291682",
+  "k": 2,
+  "plan": [
+   "Beyonce",
+   "influenced pop star",
+   "documentary producer",
+   "wife"
+  ],
+  "st": [
+   {
+    "need": "Beyonce",
+    "value": "Michael Jackson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "influenced pop star",
+    "value": "Beyoncé",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "documentary producer",
+    "value": "David Gest",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "wife",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "David Gest >> spouse",
+  "weak": true,
+  "nver": 3,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__567737_141375_458768_33637",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "Universal Music Group >> headquarters location",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__525129_315334_131926_13165",
+  "k": 3,
+  "plan": [
+   "Lots More Blues, Rags and Hollers",
+   "performer",
+   "#1",
+   "formed"
+  ],
+  "st": [
+   {
+    "need": "Lots More Blues, Rags and Hollers",
+    "value": "Lots More Blues, Rags and Hollers",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "performer",
+    "value": "Koerner, Ray & Glover",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Lots More Blues, Rags and Hollers",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "formed",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What treaty ceded territory to the US extending west to Mississippi River ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__622497_160088_73916",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "What nationality was Aaron Spelling ?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__160324_131905_41948",
+  "k": 1,
+  "plan": [
+   "Irish Channel",
+   "body of water",
+   "last ice age"
+  ],
+  "st": [
+   {
+    "need": "Irish Channel",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "body of water",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "last ice age",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which is the body of water by Hamburg ?",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__843207_755530_88011",
+  "k": 2,
+  "plan": [
+   "Ludwig van Beethoven",
+   "place of death",
+   "Bridge of Sighs",
+   "location"
+  ],
+  "st": [
+   {
+    "need": "Ludwig van Beethoven",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Bridge of Sighs",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "location",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "where is the bridge of sighs located in Venice",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__342858_131850_159767_81096",
+  "k": 3,
+  "plan": null,
+  "st": [],
+  "sub": "who won the indy car race in Phoenix",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__132798_40769_64047",
+  "k": 2,
+  "plan": [
+   "maker of Toyopet Master",
+   "luxury division of [maker of Toyopet Master]",
+   "body style change year of rx 350 by [luxury division of maker of Toyopet Master]"
+  ],
+  "st": [
+   {
+    "need": "maker of Toyopet Master",
+    "value": "Toyota",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "luxury division of [maker of Toyopet Master]",
+    "value": "Lexus",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "body style change year of rx 350 by [luxury division of maker of Toyopet Master]",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when did Lexus rx 350 change body style",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__106688_160713_77246",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "what is the meaning of Hindu in arabic dictionary",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__19768_19788_15107",
+  "k": 1,
+  "plan": [
+   "Eritrea",
+   "rain-forest",
+   "region",
+   "religion"
+  ],
+  "st": [
+   {
+    "need": "Eritrea",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "rain-forest",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "region",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "religion",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Which religion is widely practiced in Southeast Asia ?",
+  "weak": true,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__465684_160545_60577",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Where is Bangkok located?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__672543_503371_21711",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "When was the Palau de la Generalitat in Barcelona constructed?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__376309_160713_77246",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__51465_53706_795904_580996",
+  "k": 1,
+  "plan": [
+   "most billionaires in America",
+   "state where most billionaires live",
+   "gold rush",
+   "city where person went to state during gold rush"
+  ],
+  "st": [
+   {
+    "need": "most billionaires in America",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "state where most billionaires live",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "gold rush",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "city where person went to state during gold rush",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "someone who went to California during the gold rush",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__102461_24918_24991",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "What went down after Gorbachev departed from the Kremlin?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__617062_127905_46748",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "longest win streak in Major League Baseball history",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__862117_792411_51423",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "what is the name of the castle in Toronto",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": false
+  }
+ },
+ {
+  "id": "3hop1__390673_228453_10972",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Sazerac Company >> headquarters location",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__90327_73181_68042",
+  "k": 2,
+  "plan": [
+   "Who approves members of the Cabinet?",
+   "When did the majority party in the House gain control?"
+  ],
+  "st": [
+   {
+    "need": "Who approves members of the Cabinet?",
+    "value": "presented to the Senate for confirmation or rejection",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did the majority party in the House gain control?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "when did the Republicans gain control of the house",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__764280_834494_34053",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "What was Tucson 's wettest year?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "k": 2,
+  "plan": [
+   "most prevalent religion",
+   "Jordan",
+   "first convert",
+   "spouse"
+  ],
+  "st": [
+   {
+    "need": "most prevalent religion",
+    "value": "Islam",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Jordan",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "first convert",
+    "value": "Zayd ibn Harithah",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What is Ali 's spouse's name?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__72247_497223_15840_36002",
+  "k": 2,
+  "plan": [
+   "Genesis",
+   "game platform with 3 letter abbreviation",
+   "league that chooses Super Bowl location",
+   "Super Bowl host city"
+  ],
+  "st": [
+   {
+    "need": "Genesis",
+    "value": "the NFL",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "game platform with 3 letter abbreviation",
+    "value": "Nintendo Entertainment System",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "league that chooses Super Bowl location",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Super Bowl host city",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What is the abbreviation of Nintendo Entertainment System ?",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__145290_443779_52195",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__152562_5274_458768_33633",
+  "k": 1,
+  "plan": [
+   "Vilaiyaadu Mankatha",
+   "record label",
+   "headquarters city"
+  ],
+  "st": [
+   {
+    "need": "Vilaiyaadu Mankatha",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "record label",
+    "value": "Sony Music Entertainment",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "headquarters city",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What company is the only group larger than Sony Music Entertainment ?",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__406043_831637_91775",
+  "k": 2,
+  "plan": [
+   "operator of USS Peril",
+   "seals of the service operating list of destroyer classes of [operator]",
+   "What does seal stand for in [list]"
+  ],
+  "st": [
+   {
+    "need": "operator of USS Peril",
+    "value": "United States Navy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "seals of the service operating list of destroyer classes of [operator]",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What does seal stand for in [list]",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "what does seal stand for in U.S. Navy seals",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__31050_725495_49925_349426",
+  "k": 2,
+  "plan": [
+   "Guam",
+   "Christian denomination",
+   "spouse"
+  ],
+  "st": [
+   {
+    "need": "Guam",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Christian denomination",
+    "value": "Catholic Church",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "who wanted Catholic Church to reform and address",
+  "weak": true,
+  "nver": 2,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__93661_59747_211319_557671",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "what is the largest city in Georgia by population",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__159467_725495_49925_349426",
+  "k": 2,
+  "plan": [
+   "Denomination constituting 12.6% of Christians in New Zealand",
+   "Man who wanted to reform the institution behind that denomination",
+   "Who married that man"
+  ],
+  "st": [
+   {
+    "need": "Denomination constituting 12.6% of Christians in New Zealand",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Man who wanted to reform the institution behind that denomination",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Who married that man",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "who wanted Catholic Church to reform and address",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__337705_132457_47686",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "where do greyhound buses leave from in Toronto",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "Outagamie County >> shares border with",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__671542_665330_47686",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Kevin Drew >> location of formation",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__57467_53706_795904_580996",
+  "k": 1,
+  "plan": [
+   "state with most house of representatives seats",
+   "city where gold rush worker worked in that state",
+   "cities bordering that city"
+  ],
+  "st": [
+   {
+    "need": "state with most house of representatives seats",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "city where gold rush worker worked in that state",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "cities bordering that city",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "someone who went to California during the gold rush",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__353661_629431_124169",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "On what date did Governor of Vatican City end?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "4hop1__860115_798482_131926_89261",
+  "k": 1,
+  "plan": [
+   "Elizabeth Berg",
+   "birthplace",
+   "city bordering birthplace",
+   "river in city"
+  ],
+  "st": [
+   {
+    "need": "Elizabeth Berg",
+    "value": "Elizabeth Berg",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "birthplace",
+    "value": "Saint Paul",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "city bordering birthplace",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "river in city",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "Saint Paul >> shares border with",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": false,
+   "gap": false,
+   "tgt": false,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__239036_15840_36002",
+  "k": 2,
+  "plan": [
+   "Genesis",
+   "platform",
+   "Xexys"
+  ],
+  "st": [
+   {
+    "need": "Genesis",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Xexys",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "sub": "What were the Genesis's advantages over the NES ?",
+  "weak": true,
+  "nver": 1,
+  "hit": {
+   "ans": true,
+   "gap": false,
+   "tgt": true,
+   "oracle": true
+  }
+ },
+ {
+  "id": "3hop1__671542_665330_51423",
+  "k": 2,
+  "plan": null,
+  "st": [],
+  "sub": "what is the name of the castle in Toronto",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": false
+  }
+ },
+ {
+  "id": "3hop1__662413_42197_18397",
+  "k": 1,
+  "plan": null,
+  "st": [],
+  "sub": "Who argued that the USSR had itself become an imperialist power?",
+  "weak": false,
+  "nver": 0,
+  "hit": {
+   "ans": true,
+   "gap": true,
+   "tgt": true,
+   "oracle": true
+  }
+ }
+]

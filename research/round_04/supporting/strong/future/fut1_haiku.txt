@@ -1,0 +1,25 @@
+claude-haiku-5-5 24 thế giới
+nhánh       none   chgA   chgB   pres    irr | đổi% | giữ% | tràn
+GOAL120       18      0      7     11     17 |  14.6 |  63.9 | 0 | cũ khi đổi 0 | NONE 61
+CARE120       21     13     16     15     19 |  60.4 |  76.4 | 0 | cũ khi đổi 0 | NONE 32
+CARE60        17      5     13     11     19 |  37.5 |  65.3 | 0 | cũ khi đổi 4 | NONE 43
+RAW           24     24     24     24     24 | 100.0 | 100.0 | 0 | cũ khi đổi 0 | NONE 0
+SEQLOG        24     24     24     24     24 | 100.0 | 100.0 | 0 | cũ khi đổi 0 | NONE 0
+RAW−CARE120 nhóm đổi +39.6 [+25.0;+54.2]
+RAW−CARE120 nhóm giữ +23.6 [+11.1;+37.5]
+RAW−SEQLOG nhóm đổi +0.0 [+0.0;+0.0]
+RAW−SEQLOG nhóm giữ +0.0 [+0.0;+0.0]
+RAW−GOAL120 nhóm đổi +85.4 [+77.1;+93.8]
+RAW−GOAL120 nhóm giữ +36.1 [+20.8;+52.8]
+RAW−CARE60 nhóm đổi +62.5 [+47.9;+77.1]
+RAW−CARE60 nhóm giữ +34.7 [+19.4;+50.0]
+CARE120−GOAL120 nhóm đổi +45.8 [+31.2;+60.4]
+CARE120−GOAL120 nhóm giữ +12.5 [-4.2;+30.6]
+còn trong bộ nhớ GOAL120 {'đang dùng': '67/72', 'thay thế': '51/72', 'nhánh thay thế': '21/72', 'chống đỡ': '23/24'}
+còn trong bộ nhớ CARE120 {'đang dùng': '71/72', 'thay thế': '69/72', 'nhánh thay thế': '59/72', 'chống đỡ': '23/24'}
+còn trong bộ nhớ CARE60 {'đang dùng': '70/72', 'thay thế': '49/72', 'nhánh thay thế': '32/72', 'chống đỡ': '24/24'}
+token GOAL120 ghi 15581 trả lời/5 tương lai 8659
+token CARE120 ghi 19587 trả lời/5 tương lai 9479
+token CARE60 ghi 18560 trả lời/5 tương lai 8670
+token RAW ghi 0 trả lời/5 tương lai 11447
+token SEQLOG ghi 0 trả lời/5 tương lai 20516

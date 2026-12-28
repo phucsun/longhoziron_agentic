@@ -1,0 +1,4 @@
+kho 130 đoạn | chặng 109 | đoạn cùng từ quan hệ p50-75-90 [1, 2, 6] | biết chủ thể: top5 95% top20 99% | ghép câu gốc: top5 71% | chỉ quan hệ: top5 50% top50 69%
+kho 1005 đoạn | chặng 109 | đoạn cùng từ quan hệ p50-75-90 [1, 5, 10] | biết chủ thể: top5 91% top20 97% | ghép câu gốc: top5 65% | chỉ quan hệ: top5 42% top50 66%
+kho 3526 đoạn | chặng 109 | đoạn cùng từ quan hệ p50-75-90 [1, 12, 31] | biết chủ thể: top5 85% top20 95% | ghép câu gốc: top5 63% | chỉ quan hệ: top5 37% top50 61%
+kho 9431 đoạn | chặng 109 | đoạn cùng từ quan hệ p50-75-90 [35, 35, 35] | biết chủ thể: top5 84% top20 94% | ghép câu gốc: top5 53% | chỉ quan hệ: top5 28% top50 53%

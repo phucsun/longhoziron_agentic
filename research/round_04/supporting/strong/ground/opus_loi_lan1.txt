@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/strong/ground/run.py", line 103, in <module>
+    with ThreadPoolExecutor(6) as e:Z=list(e.map(one,D))
+                                      ~~~~^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 454, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/strong/ground/run.py", line 87, in one
+    M=lambda:dict(tin=0,tout=0,calls=0);o={};b0,b1=M(),M();R0=t0(y,b0);R1=t1(y,b1)
+                                                                          ~~^^^^^^
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/strong/ground/run.py", line 51, in t1
+    a=ask('Text:\n'+'\n'.join(f'[{i*n+j+1}] {s}' for j,s in enumerate(c))+f"\n\nRelations to look for, where [any] stands for any entity:\n{REL}\n4. another name of [any] (entity: one name; value: the other name of the same person or place)\n\nRecord every statement in the text about one of these relations, for whatever entity it is about, including statements that are denied or no longer true. One per line, exactly 8 columns:\nrelation number | entity name | descriptor given for the entity, or - | value name | descriptor given for the value, or - | asserted or denied | current or past-only | sentence number\nA past event such as a death is current. Use past-only only for a state the text says no longer holds. Put only the bare name in the name columns. Write NONE if there is none.",m)
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/strong/ground/run.py", line 17, in ask
+    if z.get('is_error') or not z.get('result'):raise RuntimeError(str(z)[:200])
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {'duration_api_ms': 0, 'stop_reason': 'stop_sequence', 'session_id': '739332ea-bb9d-4764-bcf0-e9609d0672b3', 'total_cost_usd': 0, 'usage': {'output_tokens_details': {'thinking_tokens': 0}, 'input_toke

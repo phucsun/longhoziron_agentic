@@ -1,0 +1,12 @@
+{"seed": 1300, "damage": 7, "base": 1, "eligible": 20, "oracle": [0, 0, 0], "arms": {"h0": {"support": [0.0, 0.0, 0.0], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1301, "damage": 14, "base": 0, "eligible": 23, "oracle": [0, 0, 0], "arms": {"h0": {"support": [0.0, 0.0, 0.0], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1302, "damage": 12, "base": 6, "eligible": 25, "oracle": [0, 0, 0], "arms": {"h0": {"support": [5.25, 3.5, 1.75], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1303, "damage": 4, "base": 0, "eligible": 23, "oracle": [0, 0, 0], "arms": {"h0": {"support": [0.0, 0.0, 0.0], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1304, "damage": 13, "base": 3, "eligible": 24, "oracle": [1, 0, 0], "arms": {"h0": {"support": [2.0, 0.0, 0.0], "early": [2.0, 0.0, 0.0], "constrained": [2.0, 0.0, 0.0]}}}
+{"seed": 1305, "damage": 9, "base": 2, "eligible": 25, "oracle": [0, 0, 0], "arms": {"h0": {"support": [1.5, 0.9, 0.0], "early": [2.0, 2.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1306, "damage": 8, "base": 4, "eligible": 19, "oracle": [1, 0, 0], "arms": {"h0": {"support": [1.0, 1.0, 1.0], "early": [1.0, 1.0, 1.0], "constrained": [1.0, 1.0, 1.0]}}}
+{"seed": 1307, "damage": 21, "base": 4, "eligible": 29, "oracle": [2, 0, 0], "arms": {"h0": {"support": [2.8, 1.2, 0.0], "early": [2.0, 2.0, 0.0], "constrained": [2.0, 0.0, 0.0]}}}
+{"seed": 1308, "damage": 15, "base": 0, "eligible": 23, "oracle": [0, 0, 0], "arms": {"h0": {"support": [0.0, 0.0, 0.0], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}
+{"seed": 1309, "damage": 25, "base": 13, "eligible": 25, "oracle": [9, 5, 3], "arms": {"h0": {"support": [9.5, 6.4, 3.0], "early": [9.0, 7.0, 3.0], "constrained": [11.0, 7.0, 3.0]}}}
+{"seed": 1310, "damage": 12, "base": 4, "eligible": 24, "oracle": [2, 1, 0], "arms": {"h0": {"support": [4.0, 4.0, 3.05], "early": [4.0, 4.0, 4.0], "constrained": [4.0, 4.0, 2.5]}}}
+{"seed": 1311, "damage": 11, "base": 0, "eligible": 23, "oracle": [0, 0, 0], "arms": {"h0": {"support": [0.0, 0.0, 0.0], "early": [0.0, 0.0, 0.0], "constrained": [0.0, 0.0, 0.0]}}}

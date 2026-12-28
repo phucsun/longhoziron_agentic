@@ -1,0 +1,10 @@
+0
+10
+20
+30
+40
+50
+hqa n 30 | đủ mọi đoạn vàng: B1 20 danh sách 23 | recall đoạn +5.0 [-3.3; +13.3] thắng 5 thua 2 | đoạn không vàng/câu 1.0 → 5.1 | ký tự/câu 894 → 2145 | câu trích không định vị được 7
+2wiki n 30 | đủ mọi đoạn vàng: B1 28 danh sách 27 | recall đoạn +0.8 [-6.7; +10.0] thắng 2 thua 3 | đoạn không vàng/câu 1.8 → 4.2 | ký tự/câu 2016 → 3137 | câu trích không định vị được 43
+cả hai n 60 | đủ mọi đoạn vàng: B1 48 danh sách 50 | recall đoạn +2.9 [-2.9; +9.2] thắng 7 thua 5 | đoạn không vàng/câu 1.4 → 4.7 | ký tự/câu 1455 → 2641 | câu trích không định vị được 50
+riêng câu A sai: n 17 đủ vàng B1 11 danh sách 12

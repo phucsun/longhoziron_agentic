@@ -1,0 +1,17 @@
+câu 60
+
+kho 50: phủ đoạn vàng top-1/5/20/50 [37.2, 81.4, 96.2, 100.0] | điểm cao nhất TB 18.7
+  softmax: xác suất gán cho hạng 1 TB 92% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 41% | khối gán ngoài top-20 0.1% so với thật 2.5%
+  chia tổng: xác suất gán cho hạng 1 TB 17% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 41% | khối gán ngoài top-20 20.4% so với thật 2.5%
+
+kho 200: phủ đoạn vàng top-1/5/20/50 [36.5, 75.6, 80.8, 94.2] | điểm cao nhất TB 24.1
+  softmax: xác suất gán cho hạng 1 TB 93% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 40% | khối gán ngoài top-20 0.1% so với thật 14.2%
+  chia tổng: xác suất gán cho hạng 1 TB 6% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 40% | khối gán ngoài top-20 61.9% so với thật 14.2%
+
+kho 800: phủ đoạn vàng top-1/5/20/50 [34.6, 63.5, 75.6, 79.5] | điểm cao nhất TB 27.9
+  softmax: xác suất gán cho hạng 1 TB 90% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 38% | khối gán ngoài top-20 0.1% so với thật 19.6%
+  chia tổng: xác suất gán cho hạng 1 TB 2% | thật (vàng ở hạng 1, chia theo số đoạn vàng để tổng = 1) 38% | khối gán ngoài top-20 84.5% so với thật 19.6%
+loại bridge_comparison 18 câu: phủ top-5 54.2 top-20 59.7
+loại comparison 13 câu: phủ top-5 92.3 top-20 100.0
+loại compositional 20 câu: phủ top-5 57.5 top-20 77.5
+loại inference 9 câu: phủ top-5 72.2 top-20 100.0

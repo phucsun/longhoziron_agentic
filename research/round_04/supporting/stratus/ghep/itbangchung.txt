@@ -1,0 +1,3 @@
+cả vết hiện tại          ca 360 (tràn 0) | còn >1 đáp án 38% | một nghiệm: sai ở 15% ca, gỡ 97.6% | MBR gỡ 98.3% | nhất trí gỡ 94.2%, phá 0
+thêm một lịch sử         ca 360 (tràn 0) | còn >1 đáp án 18% | một nghiệm: sai ở 7% ca, gỡ 99.0% | MBR gỡ 99.3% | nhất trí gỡ 98.0%, phá 0
+chỉ sau khi agent ghi    ca 171 (tràn 189) | còn >1 đáp án 97% | một nghiệm: sai ở 72% ca, gỡ 74.9% | MBR gỡ 81.7% | nhất trí gỡ 85.8%, phá 0

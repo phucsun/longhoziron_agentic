@@ -1,0 +1,25 @@
+n 40
+reverse|45|plan      acc 1.000  đáp án trong memory 1.000  ký tự 105
+reverse|45|blind     acc 1.000  đáp án trong memory 1.000  ký tự 104
+reverse|45|none      acc 0.425  đáp án trong memory 0.425  ký tự 103
+reverse|45|llm       acc 0.200  đáp án trong memory 0.250  ký tự 136
+reverse|100|plan     acc 0.825  đáp án trong memory 1.000  ký tự 254
+reverse|100|blind    acc 0.825  đáp án trong memory 1.000  ký tự 254
+reverse|100|none     acc 0.825  đáp án trong memory 1.000  ký tự 254
+random|45|plan       acc 0.950  đáp án trong memory 0.950  ký tự 107
+random|45|blind      acc 0.900  đáp án trong memory 0.950  ký tự 102
+random|45|none       acc 0.850  đáp án trong memory 0.850  ký tự 80
+random|45|llm        acc 0.400  đáp án trong memory 0.650  ký tự 150
+late|45|plan         acc 1.000  đáp án trong memory 1.000  ký tự 102
+late|45|blind        acc 0.175  đáp án trong memory 0.550  ký tự 104
+late|45|none         acc 1.000  đáp án trong memory 1.000  ký tự 102
+late|45|llm          acc 0.825  đáp án trong memory 0.850  ký tự 132
+reverse plan − none +0.575 [+0.425, +0.725]
+reverse plan − blind +0.000 [+0.000, +0.000]
+reverse plan − llm +0.800 [+0.675, +0.925]
+random plan − none +0.100 [+0.025, +0.200]
+random plan − blind +0.050 [+0.000, +0.125]
+random plan − llm +0.550 [+0.400, +0.725]
+late plan − none +0.000 [+0.000, +0.000]
+late plan − blind +0.825 [+0.700, +0.925]
+late plan − llm +0.175 [+0.075, +0.300]

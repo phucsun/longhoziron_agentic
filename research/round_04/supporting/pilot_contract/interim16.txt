@@ -1,0 +1,40 @@
+n 16
+linkable|120|contract        acc 0.812  answer in memory 0.875  chars 78
+linkable|120|nocontract      acc 0.500  answer in memory 0.500  chars 84
+linkable|120|nocontract_fifo acc 0.000  answer in memory 0.000  chars 115
+linkable|180|contract        acc 0.750  answer in memory 1.000  chars 140
+linkable|180|nocontract      acc 0.875  answer in memory 0.875  chars 116
+linkable|180|nocontract_fifo acc 0.000  answer in memory 0.000  chars 167
+linkable|400|contract        acc 1.000  answer in memory 1.000  chars 348
+linkable|400|nocontract      acc 1.000  answer in memory 1.000  chars 348
+linkable|400|nocontract_fifo acc 1.000  answer in memory 1.000  chars 348
+linkable|180|rewrite         acc 0.188  answer in memory 0.188  chars 128
+linkable|180|mergeprompt     acc 0.312  answer in memory 0.375  chars 145
+linkable|180|mhm             acc 0.188  answer in memory 0.562  chars 178
+unlinkable|120|contract      acc 0.000  answer in memory 0.000  chars 84
+unlinkable|120|nocontract    acc 0.000  answer in memory 0.000  chars 70
+unlinkable|120|nocontract_fifo acc 0.000  answer in memory 0.000  chars 95
+unlinkable|180|contract      acc 0.312  answer in memory 0.500  chars 168
+unlinkable|180|nocontract    acc 0.500  answer in memory 0.500  chars 137
+unlinkable|180|nocontract_fifo acc 0.000  answer in memory 0.000  chars 160
+unlinkable|400|contract      acc 0.938  answer in memory 1.000  chars 348
+unlinkable|400|nocontract    acc 0.938  answer in memory 1.000  chars 348
+unlinkable|400|nocontract_fifo acc 0.938  answer in memory 1.000  chars 348
+unlinkable|180|rewrite       acc 0.000  answer in memory 0.375  chars 172
+unlinkable|180|mergeprompt   acc 0.125  answer in memory 0.562  chars 171
+unlinkable|180|mhm           acc 0.062  answer in memory 0.188  chars 164
+linkable 120 contract-nocontract +0.312 [+0.125, +0.562]
+linkable 180 contract-nocontract -0.125 [-0.438, +0.188]
+linkable 400 contract-nocontract +0.000 [+0.000, +0.000]
+linkable 180 contract-nocontract_fifo +0.750 [+0.500, +0.938]
+linkable 180 contract-rewrite +0.562 [+0.250, +0.812]
+linkable 180 contract-mergeprompt +0.438 [+0.125, +0.750]
+linkable 180 contract-mhm +0.562 [+0.312, +0.812]
+unlinkable 120 contract-nocontract +0.000 [+0.000, +0.000]
+unlinkable 180 contract-nocontract -0.188 [-0.375, +0.000]
+unlinkable 400 contract-nocontract +0.000 [+0.000, +0.000]
+unlinkable 180 contract-nocontract_fifo +0.312 [+0.125, +0.562]
+unlinkable 180 contract-rewrite +0.312 [+0.062, +0.562]
+unlinkable 180 contract-mergeprompt +0.188 [-0.125, +0.500]
+unlinkable 180 contract-mhm +0.250 [+0.000, +0.500]
+diff-in-diff 180 +0.062 [-0.312, +0.438]

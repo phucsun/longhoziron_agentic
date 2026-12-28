@@ -1,0 +1,22 @@
+
+== e2.jsonl 998 vòng
+đoạn mới, trong đó đoạn vàng mới, câu trích mới: {'cũ': 472, 'mới+vàng+trích mới': 421, 'cũ+trích mới': 61, 'mới+trích mới': 42, 'mới': 1, 'mới+vàng': 1}
+có đoạn mới nhưng KHÔNG phải đoạn vàng: 43/465; riêng từ vòng 3: 22/111
+sau vòng 1: cùng nhu cầu vòng trước 442/742; vòng hụt mà nhu cầu đã từng hỏi 460/498, vòng hụt nhu cầu MỚI 38
+còn nhận đoạn vàng sau vòng hụt: nhu cầu cũ 69/460=15% | nhu cầu mới 16/38=42% | còn đoạn điểm cao chưa có trong sổ 68/197=35% | hết 17/301=6%
+  V2 K=2 hai vòng cuối lúc đóng: {'cùng nhu cầu → hết': 22, 'cùng nhu cầu → còn vàng': 5, 'khác nhu cầu → hết': 4, 'khác nhu cầu → còn vàng': 1} ['hqa-88']
+  V2 K=1 hai vòng cuối lúc đóng: {'cùng nhu cầu → hết': 20, 'cùng nhu cầu → còn vàng': 12, 'khác nhu cầu → hết': 10, 'khác nhu cầu → còn vàng': 6} ['hqa-86', 'hqa-88', '2wiki-5421', '2wiki-7814', '2wiki-12036', 'hqa-144']
+  V1 K=2 hai vòng cuối lúc đóng: {'cùng nhu cầu → hết': 13, 'khác nhu cầu → còn vàng': 7, 'cùng nhu cầu → còn vàng': 11, 'khác nhu cầu → hết': 10} ['2wiki-11401', '2wiki-7251', '2wiki-4681', 'hqa-86', '2wiki-12036', 'hqa-144', 'hqa-168']
+  hụt 2 hai vòng cuối lúc đóng: {'cùng nhu cầu → hết': 24, 'cùng nhu cầu → còn vàng': 17, 'khác nhu cầu → hết': 6, 'khác nhu cầu → còn vàng': 5} ['2wiki-4681', 'hqa-86', '2wiki-12036', 'hqa-144', 'hqa-168']
+≥4 vòng sau đoạn vàng cuối: 36 câu, trong đó vẫn thỉnh thoảng có đoạn mới vô ích: 11
+
+== e2s.jsonl 914 vòng
+đoạn mới, trong đó đoạn vàng mới, câu trích mới: {'mới+vàng+trích mới': 420, 'cũ': 377, 'cũ+trích mới': 71, 'mới+trích mới': 43, 'mới+vàng': 2, 'mới': 1}
+có đoạn mới nhưng KHÔNG phải đoạn vàng: 44/466; riêng từ vòng 3: 23/84
+sau vòng 1: cùng nhu cầu vòng trước 362/658; vòng hụt mà nhu cầu đã từng hỏi 391/438, vòng hụt nhu cầu MỚI 47
+còn nhận đoạn vàng sau vòng hụt: nhu cầu cũ 50/391=13% | nhu cầu mới 19/47=40% | còn đoạn điểm cao chưa có trong sổ 44/145=30% | hết 25/293=9%
+  V2 K=2 hai vòng cuối lúc đóng: {'cùng nhu cầu → còn vàng': 3, 'cùng nhu cầu → hết': 19, 'khác nhu cầu → hết': 7, 'khác nhu cầu → còn vàng': 3} ['hqa-88', '2wiki-7814', 'hqa-163']
+  V2 K=1 hai vòng cuối lúc đóng: {'cùng nhu cầu → còn vàng': 6, 'cùng nhu cầu → hết': 25, 'khác nhu cầu → hết': 9, 'khác nhu cầu → còn vàng': 3} ['hqa-88', '2wiki-7814', 'hqa-163']
+  V1 K=2 hai vòng cuối lúc đóng: {'cùng nhu cầu → còn vàng': 6, 'cùng nhu cầu → hết': 16, 'khác nhu cầu → hết': 10, 'khác nhu cầu → còn vàng': 3} ['2wiki-7814', 'hqa-163', 'hqa-168']
+  hụt 2 hai vòng cuối lúc đóng: {'cùng nhu cầu → còn vàng': 9, 'cùng nhu cầu → hết': 24, 'khác nhu cầu → hết': 7, 'khác nhu cầu → còn vàng': 4} ['hqa-63', '2wiki-7814', 'hqa-163', 'hqa-168']
+≥4 vòng sau đoạn vàng cuối: 36 câu, trong đó vẫn thỉnh thoảng có đoạn mới vô ích: 11

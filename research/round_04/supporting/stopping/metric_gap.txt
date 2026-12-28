@@ -1,0 +1,5 @@
+vòng trúng 416 | vòng có ≥2 chunk cùng cho đoạn mới 59
+loc≥0.5: 1.76 chunk/vòng | giữ vòng trúng (cũ) 98.6% | giữ chunk trúng 97.5% | vòng giữ ĐỦ mọi chunk trúng 97.1%
+loc≥0.6: 1.39 chunk/vòng | giữ vòng trúng (cũ) 97.6% | giữ chunk trúng 93.9% | vòng giữ ĐỦ mọi chunk trúng 93.3%
+loc≥0.7: 1.08 chunk/vòng | giữ vòng trúng (cũ) 95.9% | giữ chunk trúng 90.8% | vòng giữ ĐỦ mọi chunk trúng 89.7%
+loc≥0.8: 0.85 chunk/vòng | giữ vòng trúng (cũ) 92.5% | giữ chunk trúng 85.7% | vòng giữ ĐỦ mọi chunk trúng 83.9%

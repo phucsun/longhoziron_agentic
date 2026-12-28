@@ -1,0 +1,9 @@
+4 16 2
+8 18 2
+16 23 1
+32 26 1
+240 27 1
+[{(0, 0): 0, (0, 1): 1, (0, 2): 2, (1, 0): 1, (1, 1): 2, (1, 2): 0, (2, 0): 2, (2, 1): 0, (2, 2): 1}]
+pair Counter({'cert': 397, 'reads': 382, 'recovered': 190, 'bad': 0, 'blocked': 0})
+tables Counter({'cert': 397, 'reads': 382, 'bad': 198, 'recovered': 58, 'blocked': 0})
+memory Counter({'cert': 397, 'reads': 382, 'bad': 286, 'recovered': 69, 'blocked': 0})

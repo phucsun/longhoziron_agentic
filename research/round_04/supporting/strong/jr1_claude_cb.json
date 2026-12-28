@@ -1,0 +1,3672 @@
+[
+ {
+  "id": "3hop1__593288_720914_41132",
+  "G": [
+   "22"
+  ],
+  "gold": [
+   "Titian",
+   "Venice",
+   "22"
+  ],
+  "FULL": {
+   "tin": 25206,
+   "tout": 139,
+   "calls": 1,
+   "depth": 1,
+   "a": "**22**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 5098,
+   "tout": 135,
+   "calls": 3,
+   "depth": 3,
+   "a": "22 times (between 1361 and 1528)",
+   "V": [
+    "Titian",
+    "Venice",
+    "22 times (between 1361 and 1528)"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Violante",
+    "Titian (the painting is \"attributed to\" Titian)",
+    1
+   ],
+   [
+    2,
+    "Étienne Ficquet",
+    "Paris",
+    1
+   ],
+   [
+    2,
+    "Jake Porter",
+    "Los Angeles",
+    1
+   ],
+   [
+    2,
+    "Christian Ackermann",
+    "Tallinn (implied: he was \"active in Tallinn… until his death in 1710\")",
+    1
+   ],
+   [
+    3,
+    "Constantinople",
+    "37 larger and smaller epidemics between 1701 and 1750",
+    1
+   ],
+   [
+    3,
+    "Constantinople",
+    "31 more epidemics between 1751 and 1800",
+    1
+   ],
+   [
+    3,
+    "Algiers",
+    "5 outbreaks (1620–21, 1654–57, 1665, 1691, 1740–42)",
+    1
+   ],
+   [
+    3,
+    "Islamic world",
+    "plague present in at least one location virtually every year between 1500 and 1850",
+    1
+   ],
+   [
+    2,
+    "Ulfat Idilbi",
+    "Paris",
+    3
+   ],
+   [
+    2,
+    "Ignacio López Rayón",
+    "Mexico City",
+    3
+   ],
+   [
+    3,
+    "Venice",
+    "22 times (between 1361 and 1528)",
+    3
+   ],
+   [
+    3,
+    "Russia",
+    "25 times (between 1350 and 1490)",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 28326,
+   "tout": 1167,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 30165,
+   "tout": 1309,
+   "calls": 5,
+   "depth": 2,
+   "a": "22 times (between 1361 and 1528)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Titian (the painting is \"attributed to\" Titian)",
+     "v": "Venice",
+     "hint": 0,
+     "has": false,
+     "gold": "Venice"
+    }
+   ],
+   "V": [
+    "Titian (the painting is \"attributed to\" Titian)",
+    "Venice",
+    "22 times (between 1361 and 1528)"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 30233,
+   "tout": 1314,
+   "calls": 5,
+   "depth": 2,
+   "a": "22 times (between 1361 and 1528)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Titian (the painting is \"attributed to\" Titian)",
+     "v": "Venice",
+     "hint": 5,
+     "has": true,
+     "gold": "Venice"
+    }
+   ],
+   "V": [
+    "Titian (the painting is \"attributed to\" Titian)",
+    "Venice",
+    "22 times (between 1361 and 1528)"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29659,
+   "tout": 1286,
+   "calls": 5,
+   "depth": 2,
+   "a": "**22 times** (between 1361 and 1528)",
+   "ok": 0
+  },
+  "CB": {
+   "a": "**22 times**, between 1361 and 1528. *Violante* is by Titian, who died in Venice."
+  }
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "G": [
+   "Treaty of Paris"
+  ],
+  "gold": [
+   "Ralph Rapson",
+   "Minneapolis",
+   "Mississippi River",
+   "Treaty of Paris"
+  ],
+  "FULL": {
+   "tin": 24230,
+   "tout": 217,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Treaty of Paris**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 7976,
+   "tout": 156,
+   "calls": 4,
+   "depth": 4,
+   "a": "Treaty of Paris",
+   "V": [
+    "Ralph Rapson",
+    "Minneapolis",
+    "Mississippi River",
+    "Treaty of Paris"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Southeast Library",
+    "Ralph Rapson",
+    0
+   ],
+   [
+    2,
+    "Eyup",
+    "Constantinople",
+    0
+   ],
+   [
+    3,
+    "Minneapolis",
+    "Mississippi River",
+    0
+   ],
+   [
+    3,
+    "Pimpirev Glacier",
+    "South Bay",
+    0
+   ],
+   [
+    3,
+    "Cyzicus",
+    "Sea of Marmara",
+    0
+   ],
+   [
+    3,
+    "Falling Waters, West Virginia",
+    "Potomac River",
+    1
+   ],
+   [
+    3,
+    "Wilkes Land",
+    "Indian Ocean",
+    1
+   ],
+   [
+    3,
+    "Portage Diversion",
+    "Assiniboine River",
+    1
+   ],
+   [
+    3,
+    "Delta Beach",
+    "Lake Manitoba",
+    1
+   ],
+   [
+    2,
+    "David Daube",
+    "Berkeley, California",
+    2
+   ],
+   [
+    2,
+    "Ian Brownlie",
+    "Cairo",
+    2
+   ],
+   [
+    2,
+    "Phạm Văn Phú",
+    "Saigon, South Vietnam",
+    2
+   ],
+   [
+    3,
+    "Atlantic City, New Jersey",
+    "Atlantic Ocean",
+    2
+   ],
+   [
+    2,
+    "Adolf Overweg",
+    "Maduari, Chad",
+    3
+   ],
+   [
+    3,
+    "San Diego",
+    "San Diego Bay",
+    3
+   ],
+   [
+    4,
+    "Mississippi River",
+    "Treaty of Paris",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27454,
+   "tout": 1549,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 29293,
+   "tout": 1677,
+   "calls": 5,
+   "depth": 2,
+   "a": "Treaty of Paris",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Ralph Rapson",
+     "v": "Minneapolis",
+     "hint": 0,
+     "has": false,
+     "gold": "Minneapolis"
+    }
+   ],
+   "V": [
+    "Ralph Rapson",
+    "Minneapolis",
+    "Mississippi River",
+    "Treaty of Paris"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 29331,
+   "tout": 1557,
+   "calls": 5,
+   "depth": 2,
+   "a": "Treaty of Paris",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Ralph Rapson",
+     "v": "Minneapolis",
+     "hint": 1,
+     "has": true,
+     "gold": "Minneapolis"
+    }
+   ],
+   "V": [
+    "Ralph Rapson",
+    "Minneapolis",
+    "Mississippi River",
+    "Treaty of Paris"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 28822,
+   "tout": 1559,
+   "calls": 5,
+   "depth": 2,
+   "a": "Treaty of Paris",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**Treaty of Paris (1783)**"
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_124169",
+  "G": [
+   "1952"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "1952"
+  ],
+  "FULL": {
+   "tin": 25055,
+   "tout": 89,
+   "calls": 1,
+   "depth": 1,
+   "a": "Leeds Minster: St Peter. St. Peter's Basilica is in Vatican City. Governor post held until Serafini's death in 1952; post not mentioned in the Fundamental Law effective 22 February 2001. \"End\" likely 1952.",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 5476,
+   "tout": 212,
+   "calls": 3,
+   "depth": 3,
+   "a": "22 February 2001",
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "22 February 2001"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    0
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)",
+    0
+   ],
+   [
+    1,
+    "Sant'Eustachio",
+    "Saint Eustace",
+    1
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    2
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 28235,
+   "tout": 946,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 29883,
+   "tout": 955,
+   "calls": 5,
+   "depth": 2,
+   "a": "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+     "v": "Vatican City",
+     "hint": 0,
+     "has": false,
+     "gold": "Vatican City"
+    }
+   ],
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 29929,
+   "tout": 955,
+   "calls": 5,
+   "depth": 2,
+   "a": "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+     "v": "Vatican City",
+     "hint": 1,
+     "has": true,
+     "gold": "Vatican City"
+    }
+   ],
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29467,
+   "tout": 952,
+   "calls": 5,
+   "depth": 2,
+   "a": "**1952**",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**28 February 2025**, though this is uncertain: the question is ambiguous, and an older source may expect 1 October 2021."
+  }
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "G": [
+   "Casa Loma"
+  ],
+  "gold": [
+   "Serena Ryder",
+   "Toronto",
+   "Casa Loma"
+  ],
+  "FULL": {
+   "tin": 24281,
+   "tout": 258,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Casa Loma**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 5644,
+   "tout": 26,
+   "calls": 3,
+   "depth": 3,
+   "a": "NONE",
+   "V": [
+    "Serena Ryder",
+    "Millbrook, Ontario",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    2,
+    "Claus von Stauffenberg",
+    "Stauffenberg castle of Jettingen (between Ulm and Augsburg, Swabia, Kingdom of Bavaria)",
+    1
+   ],
+   [
+    3,
+    "Jettingen",
+    "Stauffenberg castle",
+    1
+   ],
+   [
+    3,
+    "Pidhirtsi",
+    "Pidhirtsi Castle",
+    1
+   ],
+   [
+    2,
+    "Fletcher Steele",
+    "Rochester, New York, United States",
+    2
+   ],
+   [
+    2,
+    "Giuseppe Demachi",
+    "Alessandria, Italy",
+    2
+   ],
+   [
+    3,
+    "Parish of Cumnock (Dumfries House policies), East Ayrshire, Scotland",
+    "Terringzean Castle (also called Taringzean or Craufordstone/Craufurdstoun)",
+    2
+   ],
+   [
+    3,
+    "Dumfries House (near the stables)",
+    "Lefnoreis Castle / Lochnorris Castle (it once stood there)",
+    2
+   ],
+   [
+    3,
+    "Dischingen municipality, Heidenheim district, Baden-Württemberg, Germany",
+    "Katzenstein Castle",
+    2
+   ],
+   [
+    3,
+    "Milwaukee, Wisconsin, United States",
+    "Pythian Castle Lodge (a lodge building, not a true castle)",
+    2
+   ],
+   [
+    1,
+    "Falling Out",
+    "Serena Ryder",
+    3
+   ],
+   [
+    2,
+    "Jenna Boyd",
+    "Bedford, Texas",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27403,
+   "tout": 1097,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 31025,
+   "tout": 1114,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of birth of Serena Ryder",
+     "v": "Millbrook, Ontario",
+     "hint": 0,
+     "has": false,
+     "gold": "Toronto"
+    },
+    {
+     "i": 3,
+     "s": "what is the name of the castle in Millbrook, Ontario",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Casa Loma"
+    }
+   ],
+   "V": [
+    "Serena Ryder",
+    "Millbrook, Ontario",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 31171,
+   "tout": 1114,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of birth of Serena Ryder",
+     "v": "Millbrook, Ontario",
+     "hint": 6,
+     "has": false,
+     "gold": "Toronto"
+    },
+    {
+     "i": 3,
+     "s": "what is the name of the castle in Millbrook, Ontario",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Casa Loma"
+    }
+   ],
+   "V": [
+    "Serena Ryder",
+    "Millbrook, Ontario",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 28821,
+   "tout": 1355,
+   "calls": 5,
+   "depth": 2,
+   "a": "**Casa Loma**",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**Edinburgh Castle.** This is a low-confidence guess: I couldn't reliably identify who performed \"Falling Out,\" so the castle answer may be wrong."
+  }
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "G": [
+   "Green Bay"
+  ],
+  "gold": [
+   "Appleton",
+   "Outagamie County",
+   "Brown County",
+   "Green Bay"
+  ],
+  "FULL": {
+   "tin": 25008,
+   "tout": 253,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Green Bay**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 7327,
+   "tout": 395,
+   "calls": 4,
+   "depth": 4,
+   "a": "Green Bay",
+   "V": [
+    "Appleton, Wisconsin",
+    "Outagamie County",
+    "Brown County",
+    "Green Bay"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Don Werner",
+    "NONE (Don Werner is not mentioned in the text)",
+    0
+   ],
+   [
+    2,
+    "Province of Toledo",
+    "Toledo",
+    0
+   ],
+   [
+    2,
+    "Warmian-Masurian Voivodeship",
+    "Olsztyn",
+    0
+   ],
+   [
+    2,
+    "Protectorate of Nigeria",
+    "Lagos",
+    0
+   ],
+   [
+    2,
+    "East Timor",
+    "Dili",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Madrid",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Cuenca",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Ciudad Real",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Badajoz",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Cáceres",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Ávila",
+    0
+   ],
+   [
+    3,
+    "Poland",
+    "Kaliningrad Oblast",
+    0
+   ],
+   [
+    4,
+    "Province of Toledo",
+    "Toledo",
+    0
+   ],
+   [
+    4,
+    "Warmian-Masurian Voivodeship",
+    "Olsztyn",
+    0
+   ],
+   [
+    4,
+    "Protectorate of Nigeria",
+    "Lagos",
+    0
+   ],
+   [
+    4,
+    "East Timor",
+    "Dili",
+    0
+   ],
+   [
+    1,
+    "Don Werner",
+    "Appleton, Wisconsin",
+    1
+   ],
+   [
+    2,
+    "Windhoek",
+    "Namibia",
+    1
+   ],
+   [
+    2,
+    "Fredericton",
+    "New Brunswick",
+    1
+   ],
+   [
+    2,
+    "Ou Reang Ov",
+    "Ou Reang Ov District",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Zambia",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Angola",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Botswana",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "South Africa",
+    1
+   ],
+   [
+    3,
+    "Zambia",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Angola",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Botswana",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "South Africa",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Kampong Cham Province",
+    1
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Prey Veng Province",
+    1
+   ],
+   [
+    3,
+    "Kampong Cham Province",
+    "Prey Veng Province",
+    1
+   ],
+   [
+    4,
+    "Namibia",
+    "Windhoek",
+    1
+   ],
+   [
+    4,
+    "New Brunswick",
+    "Fredericton",
+    1
+   ],
+   [
+    4,
+    "Ou Reang Ov District",
+    "Ou Reang Ov",
+    1
+   ],
+   [
+    2,
+    "Subcarpathian Voivodeship",
+    "Rzeszów",
+    2
+   ],
+   [
+    2,
+    "Sarawak",
+    "Kuching",
+    2
+   ],
+   [
+    2,
+    "Central African Republic",
+    "Bangui",
+    2
+   ],
+   [
+    2,
+    "Koh Sotin District",
+    "Chi Haer",
+    2
+   ],
+   [
+    2,
+    "Kampong Cham Province",
+    "Kampong Cham",
+    2
+   ],
+   [
+    2,
+    "Danzhou",
+    "Nada",
+    2
+   ],
+   [
+    2,
+    "Carreño",
+    "Candás",
+    2
+   ],
+   [
+    2,
+    "Apulia",
+    "Bari",
+    2
+   ],
+   [
+    2,
+    "Oklahoma",
+    "Oklahoma City",
+    2
+   ],
+   [
+    2,
+    "Ottoman Empire",
+    "Istanbul",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Corvera de Asturias",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Gozón",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Cantabrian Sea",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Gijón",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Molise",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Campania",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Basilicata",
+    2
+   ],
+   [
+    3,
+    "Koh Sotin District",
+    "Mekong River",
+    2
+   ],
+   [
+    3,
+    "Poland",
+    "Ukraine",
+    2
+   ],
+   [
+    3,
+    "Central African Republic",
+    "Democratic Republic of the Congo",
+    2
+   ],
+   [
+    4,
+    "Subcarpathian Voivodeship",
+    "Rzeszów",
+    2
+   ],
+   [
+    4,
+    "Sarawak",
+    "Kuching",
+    2
+   ],
+   [
+    4,
+    "Central African Republic",
+    "Bangui",
+    2
+   ],
+   [
+    4,
+    "Koh Sotin District",
+    "Chi Haer",
+    2
+   ],
+   [
+    4,
+    "Kampong Cham Province",
+    "Kampong Cham",
+    2
+   ],
+   [
+    4,
+    "Danzhou",
+    "Nada",
+    2
+   ],
+   [
+    4,
+    "Carreño",
+    "Candás",
+    2
+   ],
+   [
+    4,
+    "Apulia",
+    "Bari",
+    2
+   ],
+   [
+    4,
+    "Oklahoma",
+    "Oklahoma City",
+    2
+   ],
+   [
+    4,
+    "Ottoman Empire",
+    "Istanbul",
+    2
+   ],
+   [
+    2,
+    "Washington, D.C.",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Chol Kiri",
+    "Chol Kiri District",
+    3
+   ],
+   [
+    2,
+    "Kampong Chhnang",
+    "Kampong Chhnang Province",
+    3
+   ],
+   [
+    2,
+    "Sleen",
+    "one of the six dingspels (administrative areas) of Drenthe",
+    3
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Thom Province",
+    3
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Cham Province",
+    3
+   ],
+   [
+    3,
+    "Union Street–Academy Hill Historic District",
+    "Bridge Street Historic District",
+    3
+   ],
+   [
+    4,
+    "United States",
+    "Washington, D.C.",
+    3
+   ],
+   [
+    4,
+    "Chol Kiri District",
+    "Chol Kiri",
+    3
+   ],
+   [
+    4,
+    "Kampong Chhnang Province",
+    "Kampong Chhnang",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 28150,
+   "tout": 3927,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 33981,
+   "tout": 4561,
+   "calls": 7,
+   "depth": 4,
+   "a": "Windhoek",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "capital of of NONE (Don Werner is not mentioned in the text)",
+     "v": "Windhoek",
+     "hint": 0,
+     "has": false,
+     "gold": "Outagamie County"
+    },
+    {
+     "i": 3,
+     "s": "shares border with of Windhoek",
+     "v": "Zambia, Angola, Botswana, South Africa",
+     "hint": 0,
+     "has": false,
+     "gold": "Brown County"
+    },
+    {
+     "i": 4,
+     "s": "capital of Zambia, Angola, Botswana, South Africa",
+     "v": "Windhoek",
+     "hint": 0,
+     "has": false,
+     "gold": "Green Bay"
+    }
+   ],
+   "V": [
+    "NONE (Don Werner is not mentioned in the text)",
+    "Windhoek",
+    "Zambia, Angola, Botswana, South Africa",
+    "Windhoek"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 32456,
+   "tout": 4363,
+   "calls": 6,
+   "depth": 3,
+   "a": "Windhoek",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "capital of of NONE (Don Werner is not mentioned in the text)",
+     "v": "Windhoek",
+     "hint": 6,
+     "has": false,
+     "gold": "Outagamie County"
+    },
+    {
+     "i": 3,
+     "s": "shares border with of Windhoek",
+     "v": "Namibia",
+     "hint": 15,
+     "has": false,
+     "gold": "Brown County"
+    }
+   ],
+   "V": [
+    "NONE (Don Werner is not mentioned in the text)",
+    "Windhoek",
+    "Namibia",
+    "Windhoek"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 30379,
+   "tout": 4327,
+   "calls": 5,
+   "depth": 2,
+   "a": "**Green Bay**",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**Oshkosh.** Don Werner was born in Appleton, Wisconsin, in Outagamie County. Winnebago County borders it, and its seat is Oshkosh. Outagamie has several neighbors, so other valid answers include Green Bay (Brown County) and Chilton (Calumet County)."
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_64412",
+  "G": [
+   "11 February 1929"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "11 February 1929"
+  ],
+  "FULL": {
+   "tin": 24700,
+   "tout": 52,
+   "calls": 1,
+   "depth": 1,
+   "a": "Leeds Minster → Saint Peter → St. Peter's Basilica → Vatican City → Lateran Treaty.",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 5143,
+   "tout": 23,
+   "calls": 3,
+   "depth": 3,
+   "a": "11 February 1929",
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "11 February 1929"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Sant'Eustachio",
+    "Saint Eustace",
+    0
+   ],
+   [
+    1,
+    "Irene Marie Models",
+    "Irene Marie",
+    0
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    0
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    1
+   ],
+   [
+    3,
+    "Vatican City",
+    "11 February 1929 (Lateran Treaty established the modern city-state)",
+    1
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    3
+   ],
+   [
+    1,
+    "Bacarra Church",
+    "St. Andrew",
+    3
+   ],
+   [
+    1,
+    "Cathedral Basilica of Lima",
+    "St John, Apostle and Evangelist",
+    3
+   ],
+   [
+    1,
+    "Esztergom Basilica",
+    "Saint Mary of the Assumption and Saint Adalbert",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27872,
+   "tout": 1272,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 31485,
+   "tout": 1317,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Eustace ’s basilica the head of the catholic religion is located in",
+     "v": "Rome",
+     "hint": 0,
+     "has": false,
+     "gold": "Vatican City"
+    },
+    {
+     "i": 3,
+     "s": "when did Rome become its own country",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "11 February 1929"
+    }
+   ],
+   "V": [
+    "Saint Eustace",
+    "Rome",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 29665,
+   "tout": 1519,
+   "calls": 5,
+   "depth": 2,
+   "a": "11 February 1929 (Lateran Treaty established the modern city-state)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Eustace ’s basilica the head of the catholic religion is located in",
+     "v": "Vatican City",
+     "hint": 1,
+     "has": true,
+     "gold": "Vatican City"
+    }
+   ],
+   "V": [
+    "Saint Eustace",
+    "Vatican City",
+    "11 February 1929 (Lateran Treaty established the modern city-state)"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29144,
+   "tout": 1280,
+   "calls": 5,
+   "depth": 2,
+   "a": "11 February 1929",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**1929**, when the Lateran Treaty created Vatican City. Leeds Minster is dedicated to St Peter, and St. Peter's Basilica is in Vatican City."
+  }
+ },
+ {
+  "id": "4hop1__40316_497223_15840_36002",
+  "G": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "gold": [
+   "NFL",
+   "Nintendo Entertainment System",
+   "NES",
+   "built on 16-bit architectures and offered improved graphics and sound"
+  ],
+  "FULL": {
+   "tin": 24730,
+   "tout": 11,
+   "calls": 1,
+   "depth": 1,
+   "a": "Improved graphics and sound",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 8274,
+   "tout": 202,
+   "calls": 4,
+   "depth": 4,
+   "a": "Improved graphics and sound.** The text says this about the Genesis compared with the 8-bit NES, the console NFL was made for, not the game itself",
+   "V": [
+    "Professional American football team",
+    "National Football League (NFL)",
+    "NFL",
+    "Improved graphics and sound.** The text says this about the Genesis compared with the 8-bit NES, the console NFL was made for, not the game itself"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Los Angeles Rams",
+    "NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+    0
+   ],
+   [
+    3,
+    "Qui studio a voi stadio",
+    "QSVS",
+    0
+   ],
+   [
+    3,
+    "Drug Enforcement Administration",
+    "DEA",
+    0
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    0
+   ],
+   [
+    3,
+    "Women's National Basketball Association",
+    "WNBA",
+    0
+   ],
+   [
+    3,
+    "National Hockey League",
+    "NHL",
+    0
+   ],
+   [
+    4,
+    "NES (8-bit)",
+    "16-bit architecture with improved graphics and sound",
+    0
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "professional American football team (NFL)",
+    1
+   ],
+   [
+    2,
+    "Nokia Lumia 530",
+    "Windows Phone 8.1",
+    1
+   ],
+   [
+    3,
+    "Nintendo Entertainment System",
+    "NES",
+    1
+   ],
+   [
+    3,
+    "Family Computer",
+    "Famicom",
+    1
+   ],
+   [
+    3,
+    "Family Computer",
+    "FC",
+    1
+   ],
+   [
+    3,
+    "University of Southern California",
+    "USC",
+    1
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    1
+   ],
+   [
+    3,
+    "Alvarado Transportation Center",
+    "ATC",
+    1
+   ],
+   [
+    3,
+    "Kansas City Symphony",
+    "KCS",
+    1
+   ],
+   [
+    3,
+    "National Autonomous University of Mexico",
+    "UNAM",
+    1
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    1
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "American football team (National Football League team)",
+    2
+   ],
+   [
+    3,
+    "European Recovery Program",
+    "ERP",
+    2
+   ],
+   [
+    3,
+    "Federal Emergency Management Agency",
+    "FEMA",
+    2
+   ],
+   [
+    3,
+    "People for the Ethical Treatment of Animals",
+    "PETA",
+    2
+   ],
+   [
+    3,
+    "National Football Conference",
+    "NFC",
+    2
+   ],
+   [
+    3,
+    "American Football Conference",
+    "AFC",
+    2
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    2
+   ],
+   [
+    3,
+    "census-designated place",
+    "CDP",
+    2
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "NFL (professional football) team",
+    3
+   ],
+   [
+    2,
+    "NFL (video game)",
+    "Nintendo Entertainment System",
+    3
+   ],
+   [
+    3,
+    "Supervisory Control Of Program Execution",
+    "SCOPE",
+    3
+   ],
+   [
+    3,
+    "National Hockey League",
+    "NHL",
+    3
+   ],
+   [
+    3,
+    "census-designated place",
+    "CDP",
+    3
+   ],
+   [
+    3,
+    "Kepler Object of Interest",
+    "KOI",
+    3
+   ],
+   [
+    3,
+    "Democratic People's Republic of Korea",
+    "North Korea",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27959,
+   "tout": 1629,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 33933,
+   "tout": 2036,
+   "calls": 7,
+   "depth": 4,
+   "a": "Improved graphics and sound (over the 8-bit NES)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "platform of NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+     "v": "Anaheim Stadium",
+     "hint": 0,
+     "has": false,
+     "gold": "Nintendo Entertainment System"
+    },
+    {
+     "i": 3,
+     "s": "What is the abbreviation of Anaheim Stadium ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "NES"
+    },
+    {
+     "i": 4,
+     "s": "What were the Genesis's advantages over the NONE ?",
+     "v": "Improved graphics and sound (over the 8-bit NES)",
+     "hint": 0,
+     "has": false,
+     "gold": "built on 16-bit architectures and offered improved graphics and sound"
+    }
+   ],
+   "V": [
+    "NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+    "Anaheim Stadium",
+    "NONE",
+    "Improved graphics and sound (over the 8-bit NES)"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 34033,
+   "tout": 2318,
+   "calls": 7,
+   "depth": 4,
+   "a": "Improved graphics and sound (over the 8-bit NES)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "platform of NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+     "v": "Anaheim Stadium",
+     "hint": 1,
+     "has": true,
+     "gold": "Nintendo Entertainment System"
+    },
+    {
+     "i": 3,
+     "s": "What is the abbreviation of Anaheim Stadium ?",
+     "v": "NONE",
+     "hint": 1,
+     "has": true,
+     "gold": "NES"
+    },
+    {
+     "i": 4,
+     "s": "What were the Genesis's advantages over the NONE ?",
+     "v": "Improved graphics and sound (over the 8-bit NES)",
+     "hint": 0,
+     "has": false,
+     "gold": "built on 16-bit architectures and offered improved graphics and sound"
+    }
+   ],
+   "V": [
+    "NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+    "Anaheim Stadium",
+    "NONE",
+    "Improved graphics and sound (over the 8-bit NES)"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29639,
+   "tout": 1647,
+   "calls": 5,
+   "depth": 2,
+   "a": "16-bit architecture with improved graphics and sound",
+   "ok": 0
+  },
+  "CB": {
+   "a": "**Faster processor (\"blast processing\"), lower price, and a larger established game library** compared with the SNES."
+  }
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "G": [
+   "Khawlah bint Ja'far",
+   "Fatimah",
+   "Fatima"
+  ],
+  "gold": [
+   "Islam",
+   "Ali",
+   "Khawlah bint Ja'far"
+  ],
+  "FULL": {
+   "tin": 24679,
+   "tout": 196,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Fatimah**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 6754,
+   "tout": 173,
+   "calls": 3,
+   "depth": 3,
+   "a": "Elizabeth Bennet",
+   "V": [
+    "Christianity",
+    "NONE",
+    "Elizabeth Bennet"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Eswatini (Swaziland)",
+    "Christianity",
+    0
+   ],
+   [
+    1,
+    "States of Grace",
+    "Mormonism",
+    0
+   ],
+   [
+    3,
+    "Mr. Darcy (Fitzwilliam Darcy)",
+    "Elizabeth Bennet",
+    0
+   ],
+   [
+    3,
+    "Mr. Darcy (the elder, Fitzwilliam Darcy's father)",
+    "Lady Anne Darcy (née Fitzwilliam)",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Fatimah",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Khawlah bint Ja'far",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Fatima binte Hizam (Um al-Banin)",
+    0
+   ],
+   [
+    3,
+    "Syed Modi",
+    "Ameeta Modi",
+    0
+   ],
+   [
+    3,
+    "Ameeta Modi",
+    "Raja Sanjay Singh",
+    0
+   ],
+   [
+    3,
+    "Daniel Webster",
+    "Grace Fletcher Webster",
+    0
+   ],
+   [
+    1,
+    "Religion in Jordan",
+    "Islam",
+    1
+   ],
+   [
+    1,
+    "Huguenots",
+    "Protestantism",
+    1
+   ],
+   [
+    1,
+    "Huguenots",
+    "Catholicism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Hinduism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Islam",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Christianity",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sikhism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Buddhism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Jainism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Zoroastrianism (Parsis)",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sarnaism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Gond",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sari",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Donyi-Polo",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sanamahism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Khasi",
+    1
+   ],
+   [
+    3,
+    "Frederick Eckstein",
+    "Bertha Diener",
+    1
+   ],
+   [
+    3,
+    "Bertha Diener",
+    "Frederick Eckstein",
+    1
+   ],
+   [
+    3,
+    "Margaret of the Palatinate",
+    "Charles II, Duke of Lorraine",
+    1
+   ],
+   [
+    3,
+    "Charles II, Duke of Lorraine",
+    "Margaret of the Palatinate",
+    1
+   ],
+   [
+    3,
+    "Rupert of Germany",
+    "Elisabeth of Nuremberg",
+    1
+   ],
+   [
+    3,
+    "Elisabeth of Nuremberg",
+    "Rupert of Germany",
+    1
+   ],
+   [
+    3,
+    "Frederick V, Burgrave of Nuremberg",
+    "Elisabeth of Meissen",
+    1
+   ],
+   [
+    3,
+    "Elisabeth of Meissen",
+    "Frederick V, Burgrave of Nuremberg",
+    1
+   ],
+   [
+    1,
+    "Identity of the first male Muslim",
+    "Islam",
+    2
+   ],
+   [
+    2,
+    "Islam",
+    "Zayd ibn Harithah (first male convert, according to one account in Tabari)",
+    2
+   ],
+   [
+    2,
+    "Islam",
+    "Ali (described as the first person to convert to Islam, though some dispute this)",
+    2
+   ],
+   [
+    3,
+    "George Wickham",
+    "Lydia Bennet",
+    2
+   ],
+   [
+    1,
+    "Rachel Berry",
+    "Jewish",
+    3
+   ],
+   [
+    3,
+    "Rachel Berry",
+    "Jesse St. James",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27845,
+   "tout": 2367,
+   "calls": 4,
+   "depth": 1,
+   "a": "Fatimah",
+   "cuts": [],
+   "V": [
+    "Islam",
+    "Ali (described as the first person to convert to Islam, though some dispute this)",
+    "Fatimah"
+   ],
+   "ok": 1
+  },
+  "FWD": {
+   "tin": 27845,
+   "tout": 2367,
+   "calls": 4,
+   "depth": 1,
+   "a": "Fatimah",
+   "cuts": [],
+   "V": [
+    "Islam",
+    "Ali (described as the first person to convert to Islam, though some dispute this)",
+    "Fatimah"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 27845,
+   "tout": 2367,
+   "calls": 4,
+   "depth": 1,
+   "a": "Fatimah",
+   "cuts": [],
+   "V": [
+    "Islam",
+    "Ali (described as the first person to convert to Islam, though some dispute this)",
+    "Fatimah"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 29727,
+   "tout": 2374,
+   "calls": 5,
+   "depth": 2,
+   "a": "Fatimah",
+   "ok": 1
+  },
+  "CB": {
+   "a": "Islam; first convert Khadija, whose spouse was Muhammad."
+  }
+ },
+ {
+  "id": "3hop1__106688_160713_77246",
+  "G": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "gold": [
+   "Pakistan",
+   "Hindu",
+   "the country of India"
+  ],
+  "FULL": {
+   "tin": 24310,
+   "tout": 461,
+   "calls": 1,
+   "depth": 1,
+   "a": "**The country of India.**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 7216,
+   "tout": 27,
+   "calls": 3,
+   "depth": 3,
+   "a": "The country of India (Al-Hind)",
+   "V": [
+    "Pakistan",
+    "Hindu",
+    "The country of India (Al-Hind)"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Mushkil",
+    "Pakistan",
+    2
+   ],
+   [
+    2,
+    "Partition of India",
+    "Hindu",
+    2
+   ],
+   [
+    3,
+    "Hind",
+    "India (country)",
+    2
+   ],
+   [
+    2,
+    "Dominion of India",
+    "Hindu",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27486,
+   "tout": 948,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 32696,
+   "tout": 968,
+   "calls": 6,
+   "depth": 3,
+   "a": "The country of India (Al-Hind)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+     "v": "Hindu",
+     "hint": 0,
+     "has": false,
+     "gold": "Hindu"
+    },
+    {
+     "i": 3,
+     "s": "what is the meaning of Hindu in arabic dictionary",
+     "v": "The country of India (Al-Hind)",
+     "hint": 0,
+     "has": false,
+     "gold": "the country of India"
+    }
+   ],
+   "V": [
+    "Pakistan",
+    "Hindu",
+    "The country of India (Al-Hind)"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 32619,
+   "tout": 975,
+   "calls": 6,
+   "depth": 3,
+   "a": "The country of India (Al-Hind)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+     "v": "Hindu (Hinduism)",
+     "hint": 1,
+     "has": false,
+     "gold": "Hindu"
+    },
+    {
+     "i": 3,
+     "s": "what is the meaning of Hindu (Hinduism) in arabic dictionary",
+     "v": "The country of India (Al-Hind)",
+     "hint": 0,
+     "has": false,
+     "gold": "the country of India"
+    }
+   ],
+   "V": [
+    "Pakistan",
+    "Hindu (Hinduism)",
+    "The country of India (Al-Hind)"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 28627,
+   "tout": 951,
+   "calls": 5,
+   "depth": 2,
+   "a": "India",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**Hindu**, which in Arabic usage means \"a person from al-Hind,\" i.e., an inhabitant of India. This assumes *Mushkil* is the Pakistani release, so the Hindu-majority part of British India became India when Pakistan was created in 1947."
+  }
+ },
+ {
+  "id": "3hop1__222979_40769_64047",
+  "G": [
+   "Sales began worldwide in April 2012"
+  ],
+  "gold": [
+   "Toyota",
+   "Lexus",
+   "Sales began worldwide in April 2012"
+  ],
+  "FULL": {
+   "tin": 24345,
+   "tout": 396,
+   "calls": 1,
+   "depth": 1,
+   "a": "**April 2012**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 5722,
+   "tout": 32,
+   "calls": 3,
+   "depth": 3,
+   "a": "April 2012 (facelift unveiled March 2012)",
+   "V": [
+    "Toyota",
+    "Lexus",
+    "April 2012 (facelift unveiled March 2012)"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    0
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    0
+   ],
+   [
+    2,
+    "Toyota",
+    "Lexus",
+    0
+   ],
+   [
+    2,
+    "Nissan",
+    "Infiniti",
+    0
+   ],
+   [
+    1,
+    "Scion (Scion Fuse)",
+    "Toyota",
+    1
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    1
+   ],
+   [
+    1,
+    "Scion",
+    "Toyota",
+    2
+   ],
+   [
+    3,
+    "Lexus RX 350",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)",
+    2
+   ],
+   [
+    2,
+    "Hyundai Motor Group",
+    "Genesis Motors",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27475,
+   "tout": 762,
+   "calls": 4,
+   "depth": 1,
+   "a": "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)",
+   "cuts": [],
+   "V": [
+    "Toyota",
+    "Lexus",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)"
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 27475,
+   "tout": 762,
+   "calls": 4,
+   "depth": 1,
+   "a": "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)",
+   "cuts": [],
+   "V": [
+    "Toyota",
+    "Lexus",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 27475,
+   "tout": 762,
+   "calls": 4,
+   "depth": 1,
+   "a": "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)",
+   "cuts": [],
+   "V": [
+    "Toyota",
+    "Lexus",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 28689,
+   "tout": 766,
+   "calls": 5,
+   "depth": 2,
+   "a": "2012",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**2009** (for the 2010 model year), when Lexus launched the third-generation RX 350. Later redesigns came in 2015 (2016 model year) and 2022 (2023 model year)."
+  }
+ },
+ {
+  "id": "3hop1__672543_503371_21711",
+  "G": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "gold": [
+   "Aragon",
+   "Barcelona",
+   "built in the 15th century"
+  ],
+  "FULL": {
+   "tin": 24106,
+   "tout": 122,
+   "calls": 1,
+   "depth": 1,
+   "a": "**15th century**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 5226,
+   "tout": 187,
+   "calls": 3,
+   "depth": 3,
+   "a": "15th century",
+   "V": [
+    "Province of Zaragoza",
+    "NONE",
+    "15th century"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Piedratajada",
+    "province of Zaragoza",
+    0
+   ],
+   [
+    3,
+    "Palau de la Generalitat in Barcelona",
+    "15th century",
+    2
+   ]
+  ],
+  "OPEN": {
+   "tin": 27301,
+   "tout": 201,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 28872,
+   "tout": 514,
+   "calls": 5,
+   "depth": 2,
+   "a": "15th century",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Martin of province of Zaragoza",
+     "v": "Barcelona",
+     "hint": 0,
+     "has": false,
+     "gold": "Barcelona"
+    }
+   ],
+   "V": [
+    "province of Zaragoza",
+    "Barcelona",
+    "15th century"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 28924,
+   "tout": 568,
+   "calls": 5,
+   "depth": 2,
+   "a": "15th century",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Martin of province of Zaragoza",
+     "v": "Palau de la Generalitat, Barcelona",
+     "hint": 1,
+     "has": true,
+     "gold": "Barcelona"
+    }
+   ],
+   "V": [
+    "province of Zaragoza",
+    "Palau de la Generalitat, Barcelona",
+    "15th century"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 28427,
+   "tout": 206,
+   "calls": 5,
+   "depth": 2,
+   "a": "15th century",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**15th century** (begun in the early 1400s and expanded through the 17th century). Martin the Humane, King of Aragon, the region that contains Piedratajada, died in Barcelona, where the Palau de la Generalitat stands."
+  }
+ },
+ {
+  "id": "3hop1__843207_755530_88011",
+  "G": [
+   "passes over the Rio di Palazzo"
+  ],
+  "gold": [
+   "Giovanni Gabrieli",
+   "Venice",
+   "passes over the Rio di Palazzo"
+  ],
+  "FULL": {
+   "tin": 25031,
+   "tout": 184,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Over the Rio di Palazzo**, connecting the New Prison to the Doge's Palace in Venice.",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 5244,
+   "tout": 50,
+   "calls": 3,
+   "depth": 3,
+   "a": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+   "V": [
+    "Giovanni Gabrieli",
+    "Venice",
+    "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    2,
+    "Albert Eichhorn",
+    "Braunschweig",
+    0
+   ],
+   [
+    2,
+    "Vladimir Rapoport",
+    "Moscow",
+    1
+   ],
+   [
+    1,
+    "Sonata pian' e forte",
+    "Giovanni Gabrieli",
+    2
+   ],
+   [
+    2,
+    "Simon Sabiani",
+    "Barcelona, Spain",
+    2
+   ],
+   [
+    2,
+    "Roald Bakke",
+    "Texas Tower 4",
+    3
+   ],
+   [
+    3,
+    "Bridge of Sighs",
+    "Venice, northern Italy (over the Rio di Palazzo)",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 28171,
+   "tout": 592,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 31654,
+   "tout": 629,
+   "calls": 6,
+   "depth": 3,
+   "a": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Giovanni Gabrieli",
+     "v": "Venice",
+     "hint": 0,
+     "has": false,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "where is the bridge of sighs located in Venice",
+     "v": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+     "hint": 0,
+     "has": false,
+     "gold": "passes over the Rio di Palazzo"
+    }
+   ],
+   "V": [
+    "Giovanni Gabrieli",
+    "Venice",
+    "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 31690,
+   "tout": 629,
+   "calls": 6,
+   "depth": 3,
+   "a": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Giovanni Gabrieli",
+     "v": "Venice",
+     "hint": 1,
+     "has": false,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "where is the bridge of sighs located in Venice",
+     "v": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+     "hint": 0,
+     "has": false,
+     "gold": "passes over the Rio di Palazzo"
+    }
+   ],
+   "V": [
+    "Giovanni Gabrieli",
+    "Venice",
+    "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29364,
+   "tout": 610,
+   "calls": 5,
+   "depth": 2,
+   "a": "Over the Rio di Palazzo in Venice",
+   "ok": 0
+  },
+  "CB": {
+   "a": "Venice: it connects the Doge's Palace to the prisons, over the Rio di Palazzo."
+  }
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996",
+  "G": [
+   "Rio Linda"
+  ],
+  "gold": [
+   "California",
+   "Samuel Brannan",
+   "Sacramento",
+   "Rio Linda"
+  ],
+  "FULL": {
+   "tin": 24460,
+   "tout": 521,
+   "calls": 1,
+   "depth": 1,
+   "a": "**Rio Linda**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 7297,
+   "tout": 271,
+   "calls": 4,
+   "depth": 4,
+   "a": "NONE",
+   "V": [
+    "NONE",
+    "Samuel Brannan",
+    "San Francisco",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "United States",
+    "California",
+    0
+   ],
+   [
+    2,
+    "American River",
+    "Samuel Brannan",
+    0
+   ],
+   [
+    3,
+    "Kęstutis Stoškus",
+    "National Museum of Lithuania",
+    0
+   ],
+   [
+    3,
+    "Charles Augustus Rosenheimer Campbell",
+    "San Antonio, Texas",
+    0
+   ],
+   [
+    4,
+    "Paramun",
+    "Serbia",
+    0
+   ],
+   [
+    4,
+    "Murtino",
+    "Strumica Municipality",
+    0
+   ],
+   [
+    4,
+    "Murtino",
+    "Bosilovo Municipality",
+    0
+   ],
+   [
+    2,
+    "Salt Lake City",
+    "Gold Rush gold seekers",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Komi Republic",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Sverdlovsk Oblast",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Cherdynsky District",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Solikamsky District",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Alexandrovsk",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Zarqa Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Balqa Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Madaba Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Karak Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Ma'an Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Saudi Arabia",
+    1
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "Barcelona (La Vanguardia)",
+    2
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "University Pompeu Fabra",
+    2
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "Autonomous University of Barcelona",
+    2
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "University of Maine",
+    2
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "Wright Valley, Victoria Land, Antarctica",
+    2
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Laos",
+    2
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Cambodia",
+    2
+   ],
+   [
+    3,
+    "Barack Obama",
+    "Chicago",
+    3
+   ],
+   [
+    3,
+    "Michelle Robinson",
+    "Chicago",
+    3
+   ],
+   [
+    3,
+    "Terry McMillan",
+    "Nashville",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Kentucky",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Virginia",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "North Carolina",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Georgia",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Alabama",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Mississippi",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Arkansas",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Missouri",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Massinga District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Homoine District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Funhalouro District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Indian Ocean",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27628,
+   "tout": 1899,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 32728,
+   "tout": 2078,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "someone who went to California during the gold rush",
+     "v": "Chinese immigrants",
+     "hint": 0,
+     "has": false,
+     "gold": "Samuel Brannan"
+    },
+    {
+     "i": 3,
+     "s": "work location of Chinese immigrants",
+     "v": "California Gold Rush",
+     "hint": 0,
+     "has": false,
+     "gold": "Sacramento"
+    },
+    {
+     "i": 4,
+     "s": "shares border with of California Gold Rush",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Rio Linda"
+    }
+   ],
+   "V": [
+    "California",
+    "Chinese immigrants",
+    "California Gold Rush",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 32938,
+   "tout": 1971,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "someone who went to California during the gold rush",
+     "v": "Chinese immigrants",
+     "hint": 0,
+     "has": false,
+     "gold": "Samuel Brannan"
+    },
+    {
+     "i": 3,
+     "s": "work location of Chinese immigrants",
+     "v": "California",
+     "hint": 7,
+     "has": false,
+     "gold": "Sacramento"
+    },
+    {
+     "i": 4,
+     "s": "shares border with of California",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Rio Linda"
+    }
+   ],
+   "V": [
+    "California",
+    "Chinese immigrants",
+    "California",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 29409,
+   "tout": 2212,
+   "calls": 5,
+   "depth": 2,
+   "a": "**Kentucky**, though this is a weak guess. The chain breaks at step 3: the facts give no work location for Samuel Brannan, the gold-rush figure from step 2. The only U.S. thread they continue is Nashville, Tennessee, and Tennessee borders Kentucky (and several other states). That makes the answer a state, not a city.",
+   "ok": 0
+  },
+  "CB": {
+   "a": "**West Sacramento**, assuming the gold-rush city meant is Sacramento, California. The question doesn't say who the person is, so this is a guess."
+  }
+ },
+ {
+  "id": "3hop1__337705_132457_47686",
+  "G": [
+   "Toronto Coach Terminal"
+  ],
+  "gold": [
+   "Danko Jones",
+   "Toronto",
+   "Toronto Coach Terminal"
+  ],
+  "FULL": {
+   "tin": 24304,
+   "tout": 13,
+   "calls": 1,
+   "depth": 1,
+   "a": "Toronto Coach Terminal",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 4978,
+   "tout": 27,
+   "calls": 3,
+   "depth": 3,
+   "a": "Toronto Coach Terminal",
+   "V": [
+    "Danko Jones",
+    "Toronto",
+    "Toronto Coach Terminal"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    3,
+    "Toronto",
+    "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012",
+    1
+   ],
+   [
+    1,
+    "Never Too Loud",
+    "Danko Jones",
+    2
+   ],
+   [
+    2,
+    "Danko Jones",
+    "Toronto",
+    2
+   ],
+   [
+    2,
+    "Central Park Brass",
+    "New York City",
+    2
+   ],
+   [
+    2,
+    "Fischerspooner",
+    "New York City",
+    3
+   ],
+   [
+    3,
+    "Philadelphia",
+    "Philadelphia Greyhound Terminal, 1001 Filbert Street, Center City Philadelphia",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27449,
+   "tout": 890,
+   "calls": 4,
+   "depth": 1,
+   "a": "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012",
+   "cuts": [],
+   "V": [
+    "Danko Jones",
+    "Toronto",
+    "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012"
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 27449,
+   "tout": 890,
+   "calls": 4,
+   "depth": 1,
+   "a": "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012",
+   "cuts": [],
+   "V": [
+    "Danko Jones",
+    "Toronto",
+    "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 27449,
+   "tout": 890,
+   "calls": 4,
+   "depth": 1,
+   "a": "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012",
+   "cuts": [],
+   "V": [
+    "Danko Jones",
+    "Toronto",
+    "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 28671,
+   "tout": 912,
+   "calls": 5,
+   "depth": 2,
+   "a": "Toronto Coach Terminal (610 Bay Street)",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**Union Station Bus Terminal** in Toronto. *Never Too Loud* is a Danko Jones album, and the band formed in Toronto. Greyhound buses there used to leave from the Toronto Coach Terminal on Bay Street."
+  }
+ },
+ {
+  "id": "3hop1__79039_131926_87157",
+  "G": [
+   "rises in northern Minnesota and meanders slowly southwards",
+   "Minnesota"
+  ],
+  "gold": [
+   "Minneapolis",
+   "Mississippi River",
+   "rises in northern Minnesota and meanders slowly southwards"
+  ],
+  "FULL": {
+   "tin": 24634,
+   "tout": 6,
+   "calls": 1,
+   "depth": 1,
+   "a": "Southwards",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 5819,
+   "tout": 22,
+   "calls": 3,
+   "depth": 3,
+   "a": "Southwards",
+   "V": [
+    "Minneapolis",
+    "Mississippi River",
+    "Southwards"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    2,
+    "Minneapolis",
+    "Mississippi River",
+    0
+   ],
+   [
+    2,
+    "Duncan Islands",
+    "Torres Strait",
+    0
+   ],
+   [
+    2,
+    "Mamaroneck (Town and Village)",
+    "Mamaroneck River",
+    0
+   ],
+   [
+    3,
+    "Šešuvis",
+    "southwest",
+    0
+   ],
+   [
+    3,
+    "Mamaroneck River",
+    "south",
+    0
+   ],
+   [
+    3,
+    "Mississippi River",
+    "southwards",
+    0
+   ],
+   [
+    3,
+    "Straits of Mackinac (Lake Michigan–Huron)",
+    "generally eastward",
+    0
+   ],
+   [
+    1,
+    "Jucy Lucy",
+    "Minneapolis",
+    1
+   ],
+   [
+    2,
+    "Savannah, Georgia",
+    "Savannah River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia",
+    "James River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia region",
+    "Appomattox River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia region",
+    "Chickahominy River",
+    1
+   ],
+   [
+    2,
+    "Israel",
+    "Mediterranean Sea",
+    1
+   ],
+   [
+    2,
+    "Israel",
+    "Red Sea",
+    1
+   ],
+   [
+    2,
+    "Balearic Islands",
+    "Sea of Sardinia",
+    1
+   ],
+   [
+    2,
+    "Sardinia",
+    "Sea of Sardinia",
+    1
+   ],
+   [
+    2,
+    "Jaffrey and Rindge, New Hampshire",
+    "Contoocook Lake",
+    1
+   ],
+   [
+    2,
+    "Lindau",
+    "Upper Lake (Lake Constance)",
+    1
+   ],
+   [
+    2,
+    "Mainau",
+    "Lake Überlingen",
+    1
+   ],
+   [
+    3,
+    "Contoocook River",
+    "north",
+    1
+   ],
+   [
+    3,
+    "Catherine Creek",
+    "northwest",
+    1
+   ],
+   [
+    2,
+    "Sturbridge, Massachusetts",
+    "Walker Pond",
+    2
+   ],
+   [
+    2,
+    "Madison, New Hampshire",
+    "Silver Lake",
+    2
+   ],
+   [
+    2,
+    "Zhejiang",
+    "Hangzhou Bay",
+    2
+   ],
+   [
+    3,
+    "Silver Lake",
+    "via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Saco River in Maine",
+    2
+   ]
+  ],
+  "OPEN": {
+   "tin": 27788,
+   "tout": 1522,
+   "calls": 4,
+   "depth": 1,
+   "a": "southwards",
+   "cuts": [],
+   "V": [
+    "Minneapolis",
+    "Mississippi River",
+    "southwards"
+   ],
+   "ok": 1
+  },
+  "FWD": {
+   "tin": 27788,
+   "tout": 1522,
+   "calls": 4,
+   "depth": 1,
+   "a": "southwards",
+   "cuts": [],
+   "V": [
+    "Minneapolis",
+    "Mississippi River",
+    "southwards"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 27788,
+   "tout": 1522,
+   "calls": 4,
+   "depth": 1,
+   "a": "southwards",
+   "cuts": [],
+   "V": [
+    "Minneapolis",
+    "Mississippi River",
+    "southwards"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 29322,
+   "tout": 1527,
+   "calls": 5,
+   "depth": 2,
+   "a": "southwards",
+   "ok": 1
+  },
+  "CB": {
+   "a": "**South** (the Mississippi River at Minneapolis)"
+  }
+ },
+ {
+  "id": "3hop1__21282_692112_236857",
+  "G": [
+   "GDR",
+   "East Germany"
+  ],
+  "gold": [
+   "Angela Merkel",
+   "East Germany",
+   "GDR"
+  ],
+  "FULL": {
+   "tin": 23972,
+   "tout": 174,
+   "calls": 1,
+   "depth": 1,
+   "a": "**East Germany**",
+   "ok": 1
+  },
+  "SEQ": {
+   "tin": 6437,
+   "tout": 25,
+   "calls": 3,
+   "depth": 3,
+   "a": "East Germany (GDR)",
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "East Germany (GDR)"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    2,
+    "Sophia (robot)",
+    "Saudi Arabia",
+    0
+   ],
+   [
+    2,
+    "Leni Larsen Kaurin",
+    "Norway",
+    0
+   ],
+   [
+    2,
+    "John Oponjo Benjamin",
+    "Sierra Leone",
+    0
+   ],
+   [
+    2,
+    "Albert Bedouce",
+    "France",
+    0
+   ],
+   [
+    2,
+    "Ida Corr",
+    "Denmark",
+    0
+   ],
+   [
+    2,
+    "Enric Miralles",
+    "Spain",
+    0
+   ],
+   [
+    2,
+    "Richard Purdum",
+    "United Kingdom",
+    0
+   ],
+   [
+    2,
+    "Marie Anne de Bourbon",
+    "France",
+    0
+   ],
+   [
+    3,
+    "Norway women's national football team",
+    "Norway",
+    0
+   ],
+   [
+    1,
+    "The Sun (United Kingdom)",
+    "Angela Merkel",
+    1
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "France",
+    1
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "Belgium",
+    1
+   ],
+   [
+    2,
+    "Bárbara Micheline do Monte Barbosa",
+    "Brazil",
+    1
+   ],
+   [
+    3,
+    "Brazil women's national football team",
+    "Brazil",
+    1
+   ],
+   [
+    2,
+    "Konrad Adenauer",
+    "Germany",
+    2
+   ],
+   [
+    2,
+    "Hans Leussink",
+    "Germany",
+    2
+   ],
+   [
+    2,
+    "Rory Gallagher",
+    "Ireland",
+    2
+   ],
+   [
+    2,
+    "Francesco Fontebasso",
+    "Italy",
+    2
+   ],
+   [
+    3,
+    "Women's football in East Germany",
+    "East Germany (GDR)",
+    2
+   ],
+   [
+    2,
+    "Joey Kirk",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Jeremy Staat",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Kevin S. Huffman",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "James J. Egan",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Ole Rasmussen",
+    "Denmark",
+    3
+   ],
+   [
+    2,
+    "Sandra Betschart",
+    "Switzerland",
+    3
+   ],
+   [
+    2,
+    "Rudolf Doležal",
+    "Czech Republic",
+    3
+   ],
+   [
+    2,
+    "Erik Refilsson",
+    "Sweden",
+    3
+   ],
+   [
+    3,
+    "Switzerland women's national football team",
+    "Switzerland",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 27112,
+   "tout": 1770,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 29450,
+   "tout": 1775,
+   "calls": 5,
+   "depth": 2,
+   "a": "East Germany (GDR)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "country of citizenship of Angela Merkel",
+     "v": "Germany",
+     "hint": 0,
+     "has": false,
+     "gold": "East Germany"
+    }
+   ],
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "East Germany (GDR)"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 29523,
+   "tout": 1775,
+   "calls": 5,
+   "depth": 2,
+   "a": "East Germany (GDR)",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "country of citizenship of Angela Merkel",
+     "v": "Germany",
+     "hint": 4,
+     "has": true,
+     "gold": "East Germany"
+    }
+   ],
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "East Germany (GDR)"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 28622,
+   "tout": 1834,
+   "calls": 5,
+   "depth": 2,
+   "a": "Merkel is a German citizen. The facts list \"Women's football in East Germany\", and Merkel grew up in East Germany, so the best-supported answer is:",
+   "ok": 0
+  },
+  "CB": {
+   "a": "**Germany**"
+  }
+ }
+]

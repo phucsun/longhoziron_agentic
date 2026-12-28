@@ -1,0 +1,13 @@
+STABLE 1-nhịp 100.0 %
+STABLE chỉ nhìn rpm 53.75 %
+DRIFT 1-nhịp 100.0 %
+DRIFT chỉ nhìn rpm 47.75 %
+SHARED 1-nhịp 100.0 %
+SHARED chỉ nhìn rpm 100.0 %
+opus RAW đã làm 20/36, lệnh đầu đúng công cụ và giá trị 20/20
+opus HINT đã làm 36/36, lệnh đầu đúng công cụ và giá trị 36/36
+opus EFF đã làm 24/36, lệnh đầu đúng công cụ và giá trị 24/24
+opus RAW-H đã làm 15/36, lệnh đầu đúng công cụ và giá trị 15/15
+haiku EFF đã làm 6/36, lệnh đầu đúng công cụ và giá trị 6/6
+haiku RAW đã làm 36/36, lệnh đầu đúng công cụ và giá trị 36/36
+haiku HINT đã làm 36/36, lệnh đầu đúng công cụ và giá trị 36/36

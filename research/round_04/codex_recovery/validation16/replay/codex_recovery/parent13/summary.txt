@@ -1,0 +1,74 @@
+0 1 1 {'snapshot': 1, 'field': 1, 'version': 1, 'three': 1, 'owner': 1, 'conflict': 1, 'C13': 1, 'C14': 1}
+0 2 1 {'snapshot': 0, 'field': 1, 'version': 0, 'three': 1, 'owner': 1, 'conflict': 1, 'C13': 1, 'C14': 1}
+0 3 2 {'snapshot': 0, 'field': 0, 'version': 2, 'three': 1, 'owner': 2, 'conflict': 2, 'C13': 2, 'C14': 2}
+0 4 24 {'snapshot': 0, 'field': 18, 'version': 0, 'three': 18, 'owner': 18, 'conflict': 18, 'C13': 21, 'C14': 19}
+0 5 576 {'snapshot': 0, 'field': 396, 'version': 0, 'three': 396, 'owner': 396, 'conflict': 396, 'C13': 468, 'C14': 386}
+0 all 600 snapshot 0 858 600 150 0 600 0 0.11
+0 all 600 field 414 258 0 150 0 600 600 0.23
+0 all 600 version 0 1044 0 0 0 600 600 0.21
+0 all 600 three 414 258 0 150 0 600 600 0.2
+0 all 600 owner 414 258 0 150 0 600 600 0.22
+0 all 600 conflict 414 258 0 150 0 600 600 0.21
+0 all 600 C13 489 147 0 93 186 290 600 3.56
+0 all 600 C14 405 396 0 129 78 405 600 5.69
+0 reconcile 156 snapshot 0 156 156 78 0 156 0 0.11
+0 reconcile 156 field 156 0 0 78 0 156 156 0.22
+0 reconcile 156 version 0 270 0 0 0 156 156 0.21
+0 reconcile 156 three 156 0 0 78 0 156 156 0.2
+0 reconcile 156 owner 156 0 0 78 0 156 156 0.22
+0 reconcile 156 conflict 156 0 0 78 0 156 156 0.21
+0 reconcile 156 C13 156 0 0 48 48 76 156 3.44
+0 reconcile 156 C14 156 0 0 78 0 156 156 5.74
+0 persistent 156 snapshot 0 270 156 0 0 156 0 0.11
+0 persistent 156 field 78 114 0 0 0 156 156 0.24
+0 persistent 156 version 0 270 0 0 0 156 156 0.21
+0 persistent 156 three 78 114 0 0 0 156 156 0.2
+0 persistent 156 owner 78 114 0 0 0 156 156 0.22
+0 persistent 156 conflict 78 114 0 0 0 156 156 0.22
+0 persistent 156 C13 108 66 0 0 48 76 156 3.63
+0 persistent 156 C14 76 161 0 0 33 76 156 5.69
+0 mixed 288 snapshot 0 432 288 72 0 288 0 0.11
+0 mixed 288 field 180 144 0 72 0 288 288 0.23
+0 mixed 288 version 0 504 0 0 0 288 288 0.21
+0 mixed 288 three 180 144 0 72 0 288 288 0.2
+0 mixed 288 owner 180 144 0 72 0 288 288 0.22
+0 mixed 288 conflict 180 144 0 72 0 288 288 0.21
+0 mixed 288 C13 225 81 0 45 90 138 288 3.58
+0 mixed 288 C14 173 235 0 51 45 173 288 5.66
+2 1 1 {'snapshot': 1, 'field': 1, 'version': 1, 'three': 1, 'owner': 1, 'conflict': 1, 'C13': 1, 'C14': 1}
+2 2 1 {'snapshot': 0, 'field': 1, 'version': 0, 'three': 1, 'owner': 1, 'conflict': 1, 'C13': 1, 'C14': 1}
+2 3 2 {'snapshot': 0, 'field': 0, 'version': 2, 'three': 1, 'owner': 2, 'conflict': 2, 'C13': 2, 'C14': 2}
+2 4 24 {'snapshot': 0, 'field': 18, 'version': 0, 'three': 18, 'owner': 18, 'conflict': 18, 'C13': 24, 'C14': 24}
+2 5 576 {'snapshot': 0, 'field': 396, 'version': 0, 'three': 396, 'owner': 396, 'conflict': 396, 'C13': 576, 'C14': 576}
+2 all 600 snapshot 0 858 600 150 0 600 0 0.11
+2 all 600 field 414 258 0 150 0 600 600 0.23
+2 all 600 version 0 1044 0 0 0 600 600 0.21
+2 all 600 three 414 258 0 150 0 600 600 0.2
+2 all 600 owner 414 258 0 150 0 600 600 0.21
+2 all 600 conflict 414 258 0 150 0 600 600 0.21
+2 all 600 C13 600 0 0 0 444 600 600 2.84
+2 all 600 C14 600 0 0 186 222 600 600 5.04
+2 reconcile 156 snapshot 0 156 156 78 0 156 0 0.11
+2 reconcile 156 field 156 0 0 78 0 156 156 0.23
+2 reconcile 156 version 0 270 0 0 0 156 156 0.21
+2 reconcile 156 three 156 0 0 78 0 156 156 0.2
+2 reconcile 156 owner 156 0 0 78 0 156 156 0.21
+2 reconcile 156 conflict 156 0 0 78 0 156 156 0.21
+2 reconcile 156 C13 156 0 0 0 114 156 156 2.8
+2 reconcile 156 C14 156 0 0 78 0 156 156 4.29
+2 persistent 156 snapshot 0 270 156 0 0 156 0 0.11
+2 persistent 156 field 78 114 0 0 0 156 156 0.23
+2 persistent 156 version 0 270 0 0 0 156 156 0.21
+2 persistent 156 three 78 114 0 0 0 156 156 0.2
+2 persistent 156 owner 78 114 0 0 0 156 156 0.21
+2 persistent 156 conflict 78 114 0 0 0 156 156 0.21
+2 persistent 156 C13 156 0 0 0 114 156 156 2.84
+2 persistent 156 C14 156 0 0 0 114 156 156 5.63
+2 mixed 288 snapshot 0 432 288 72 0 288 0 0.11
+2 mixed 288 field 180 144 0 72 0 288 288 0.23
+2 mixed 288 version 0 504 0 0 0 288 288 0.21
+2 mixed 288 three 180 144 0 72 0 288 288 0.2
+2 mixed 288 owner 180 144 0 72 0 288 288 0.21
+2 mixed 288 conflict 180 144 0 72 0 288 288 0.21
+2 mixed 288 C13 288 0 0 0 216 288 288 2.87
+2 mixed 288 C14 288 0 0 108 108 288 288 5.14

@@ -1,0 +1,1169 @@
+{
+ "2606.15390": {
+  "ver": "2606.15390v1",
+  "title": "Not All Skills Help: Measuring and Repairing Agent Knowledge",
+  "authors": [
+   "Yixuan Wang",
+   "Yiyang Zhou",
+   "Yiming Liang",
+   "Congyu Zhang",
+   "Fuxiao Liu",
+   "Jiawei Zhou",
+   "Huaxiu Yao"
+  ],
+  "pub": "2026-06-13",
+  "upd": "2026-06-13",
+  "comment": "18 pages, 5 figures",
+  "jref": "",
+  "abs": "LLM agents can improve without weight updates by accumulating natural-language skills from experience, but current systems entrust every decision about which skills to keep and how to apply them to LLM judgment alone. We argue that this conflates two distinct roles: generating a skill from experience is a creative act that judgment handles well, while deciding whether that skill actually helps requires empirical evidence across many tasks. Measuring per-skill causal contributions via randomized masking, we find that skill libraries exhibit pervasive causal heterogeneity: individual skills routinely help on some task types while hurting on others, yet their opposing effects cancel in aggregate, making them invisible to global curation methods. We propose ASSAY, a framework that separates generation from curation: it computes a per-skill causal attribution on a small development set, restructures the library offline, and suppresses skills with negative predicted effect for each test task. Across seven base models spanning four providers and two benchmarks (AppWorld and tau-bench), ASSAY consistently improves over prior skill-curation approaches. On AppWorld's hardest split, DeepSeek-V3 achieves 69.3% task-goal completion (47.4% relative improvement), a new state of the art among all published methods including weight-tuned approaches. On tau-bench retail, GPT-4.1 improves by 8.7% relative, advancing past o4-mini, o1, and GPT-4.5 on the public leaderboard without any weight modification. Ablation traces the dominant gain to per-task masking, confirming that the bottleneck is matching skills to tasks at inference time, not removing bad skills globally. Code is available at https://github.com/aiming-lab/assay."
+ },
+ "2607.07676": {
+  "ver": "2607.07676v1",
+  "title": "SkillCenter: A Large-Scale Source-Grounded Skill Library for Autonomous AI Agents",
+  "authors": [
+   "Tianming Sha",
+   "Yue Zhao",
+   "Lichao Sun",
+   "Yushun Dong"
+  ],
+  "pub": "2026-07-08",
+  "upd": "2026-07-08",
+  "comment": "44 pages, 5 figures. Code: https://github.com/LabRAI/SkillCenter ; Data: https://huggingface.co/datasets/Tommysha/skillcenter-bundles",
+  "jref": "",
+  "abs": "Autonomous AI agents can execute complex tasks with limited human review, yet they often lack the grounded operational knowledge to make their outputs not just executable but correct, secure, and maintainable. We introduce SkillCenter, to our knowledge the largest open skill library for agents by total count: 216,938 structured skills across 24 domain bundles. A SkillGate-filtered pipeline contributes 114,565 source-grounded skills from peer-reviewed journals, ArXiv, and over 24,000 technical sources, integrated with 102,373 community skills from GitHub and the ClawHub marketplace. We present the end-to-end framework that builds the pipeline subset: multi-source acquisition, an LLM-based quality gate (SkillGate), template-driven generation, iterative source-grounding, and quality-controlled publishing. Source grounding is a traceability guarantee: each retained claim maps to an exact quotation in its source. All skills ship as offline-searchable SQLite FTS5 bundles."
+ },
+ "2602.07150": {
+  "ver": "2602.07150v3",
+  "title": "On Randomness in Agentic Evals",
+  "authors": [
+   "Bjarni Haukur Bjarnason",
+   "André Silva",
+   "Martin Monperrus"
+  ],
+  "pub": "2026-02-06",
+  "upd": "2026-03-25",
+  "comment": "",
+  "jref": "",
+  "abs": "Agentic systems are evaluated on benchmarks where agents interact with environments to solve tasks. Most papers report a pass@1 score computed from a single run per task, assuming this gives a reliable performance estimate. We test this assumption by collecting 60,000 agentic trajectories on SWE-Bench-Verified, spanning three models and two scaffolds. We find substantial variance: single-run pass@1 estimates vary by 2.2 to 6.0 percentage points depending on which run is selected, with standard deviations exceeding 1.5 percentage points even at temperature 0. This variance has critical implications: reported improvements of 2--3 percentage points may reflect evaluation noise rather than genuine algorithmic progress. Through token-level analysis, we show that trajectories diverge early, often within the first few percent of tokens, and that these small differences cascade into different solution strategies. To enable reliable evaluation of agentic systems, we recommend three concrete practices: (1) estimate pass@1 from multiple independent runs per task, especially when measuring small improvements, (2) use statistical power analysis to determine the number of runs needed to detect expected effect sizes, and (3) consider metrics like pass@k (optimistic bound) and pass^k (pessimistic bound) with k>1 to better characterize the full performance envelope. While these practices increase evaluation cost, they are essential for distinguishing genuine scientific progress from statistical noise."
+ },
+ "2604.04323": {
+  "ver": "2604.04323v1",
+  "title": "How Well Do Agentic Skills Work in the Wild: Benchmarking LLM Skill Usage in Realistic Settings",
+  "authors": [
+   "Yujian Liu",
+   "Jiabao Ji",
+   "Li An",
+   "Tommi Jaakkola",
+   "Yang Zhang",
+   "Shiyu Chang"
+  ],
+  "pub": "2026-04-06",
+  "upd": "2026-04-06",
+  "comment": "",
+  "jref": "",
+  "abs": "Agent skills, which are reusable, domain-specific knowledge artifacts, have become a popular mechanism for extending LLM-based agents, yet formally benchmarking skill usage performance remains scarce. Existing skill benchmarking efforts focus on overly idealized conditions, where LLMs are directly provided with hand-crafted, narrowly-tailored task-specific skills for each task, whereas in many realistic settings, the LLM agent may have to search for and select relevant skills on its own, and even the closest matching skills may not be well-tailored for the task. In this paper, we conduct the first comprehensive study of skill utility under progressively challenging realistic settings, where agents must retrieve skills from a large collection of 34k real-world skills and may not have access to any hand-curated skills. Our findings reveal that the benefits of skills are fragile: performance gains degrade consistently as settings become more realistic, with pass rates approaching no-skill baselines in the most challenging scenarios. To narrow this gap, we study skill refinement strategies, including query-specific and query-agnostic approaches, and we show that query-specific refinement substantially recovers lost performance when the initial skills are of reasonable relevance and quality. We further demonstrate the generality of retrieval and refinement on Terminal-Bench 2.0, where they improve the pass rate of Claude Opus 4.6 from 57.7% to 65.5%. Our results, consistent across multiple models, highlight both the promise and the current limitations of skills for LLM-based agents. Our code is available at https://github.com/UCSB-NLP-Chang/Skill-Usage."
+ },
+ "2603.29231": {
+  "ver": "2603.29231v1",
+  "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
+  "authors": [
+   "Aaditya Khanal",
+   "Yangyang Tao",
+   "Junxiu Zhou"
+  ],
+  "pub": "2026-03-31",
+  "upd": "2026-03-31",
+  "comment": "23 pages, 4 figures",
+  "jref": "",
+  "abs": "Existing benchmarks measure capability -- whether a model succeeds on a single attempt -- but production deployments require reliability -- consistent success across repeated attempts on tasks of varying duration. We show these properties diverge systematically as task duration grows, and that pass@1 on short tasks is structurally blind to this divergence. We introduce a reliability science framework for long-horizon LLM agents with four metrics: Reliability Decay Curve (RDC), Variance Amplification Factor (VAF), Graceful Degradation Score (GDS), and Meltdown Onset Point (MOP). We evaluate 10 models across 23,392 episodes on a 396-task benchmark spanning four duration buckets and three domains. Key findings: (1) reliability decay is domain-stratified -- SE GDS drops from 0.90 to 0.44 while document processing is nearly flat (0.74 to 0.71); (2) VAF bifurcates by capability tier -- high VAF is a capability signature, not an instability signal; (3) capability and reliability rankings diverge substantially, with multi-rank inversions at long horizons; (4) frontier models have the highest meltdown rates (up to 19%) because they attempt ambitious multi-step strategies that sometimes spiral; and (5) memory scaffolds universally hurt long-horizon performance across all 10 models. These results motivate reliability as a first-class evaluation dimension alongside capability."
+ },
+ "2605.10999": {
+  "ver": "2605.10999v1",
+  "title": "SkillGen: Verified Inference-Time Agent Skill Synthesis",
+  "authors": [
+   "Yuchen Ma",
+   "Yue Huang",
+   "Han Bao",
+   "Haomin Zhuang",
+   "Swadheen Shukla",
+   "Michel Galley",
+   "Xiangliang Zhang",
+   "Stefan Feuerriegel"
+  ],
+  "pub": "2026-05-09",
+  "upd": "2026-05-09",
+  "comment": "",
+  "jref": "",
+  "abs": "Skills are a promising way to improve LLM agent capabilities without retraining, while keeping the added procedure reusable and controllable. However, high-quality skills are still largely written by hand. We introduce SkillGen, a multi-agent framework that synthesizes a single auditable skill from trajectories generated by a base agent. The output is a human-readable artifact that can be inspected before use. Rather than merely summarizing trajectories, SkillGen leverages contrastive induction over both successful and failed trajectories to identify reusable success patterns, recurring failure modes, and behaviors that appear in nearby successes but are missing from failures. SkillGen then generates candidate skills and iteratively refines the skill. A key novelty in SkillGen is that we model agent skills as interventions to empirically verify the net effect of skills on the overall performance. Specifically, we compare outcomes on the same instances with and without the skill, so that we account for both repairs (cases where the skill fixes a baseline failure) and regressions (cases where the skill breaks a baseline success). Across a broad range of agents and datasets, SkillGen consistently improves held-out performance, outperforms existing skill-generation baselines, and produces skills that transfer across models."
+ },
+ "2608.11888": {
+  "ver": "2608.11888v1",
+  "title": "Agent Skills Can Be Harmful: An Empirical Study of Skill-Induced Failures in LLM Agents",
+  "authors": [
+   "Gen Dong",
+   "Yanjie Gao",
+   "Liqun Li",
+   "Tianyin Xu",
+   "Yu Hua",
+   "Fan Yang"
+  ],
+  "pub": "2026-08-12",
+  "upd": "2026-08-12",
+  "comment": "",
+  "jref": "",
+  "abs": "Agent skills are the de facto mechanism for extending LLM agents with reusable guidance. A skill can shape the agent's task execution, including planning, tool use, problem-solving, and validation. Prior work reported mixed results of agent skills: some skills improve task success rates, while others have no effect, increase token use and execution time, and even reduce success rates. This paper presents a comprehensive analysis of skill-induced agent failures by attributing task failures and cost regressions to specific loaded skills. We introduce a differential analysis framework that attributes a failure or regression to a skill by comparing a target skill-guided run against a no-skill or semantically matched skill reference run that solves the same task, or solves it more cheaply. We instantiate this framework on SkillsBench and SWE-Skills-Bench, yielding 307 skill-induced failures, including 125 functional failures and 182 efficiency regressions. We also build SkillTriage, a taxonomy-guided attribution tool that normalizes paired cases, extracts differential evidence, and produces triage reports. Our major findings include: (1) Skill induced functional failures are rarely caused by obviously irrelevant skills; instead, seemingly relevant skills often make the agent incorrectly implement or omit task-required implementation elements. (2) Skill-induced efficiency regressions are not explained by prompt length alone. (3) The largest sources within Excessive Procedure are excessive verification and heavy implementation pipelines, contributing 67 and 30 cases, respectively. This shows that skills often turn validation checklists and construction recipes into mandatory work. Based on our findings, we propose research topics and tooling improvements for safer and more cost-aware skill reuse."
+ },
+ "2602.11619": {
+  "ver": "2602.11619v2",
+  "title": "When Agents Disagree With Themselves: Behavioral Consistency as an Uncertainty Signal for LLM Agents",
+  "authors": [
+   "Aman Mehta"
+  ],
+  "pub": "2026-02-12",
+  "upd": "2026-07-15",
+  "comment": "Accepted at the ICML 2026 Workshop on Statistical Frameworks for Uncertainty in Agentic Systems. 12 pages, 9 figures",
+  "jref": "",
+  "abs": "Running the same LLM agent on identical inputs yields 2.3-4.2 distinct action sequences per 10 runs; this behavioral variance constitutes a training-free, black-box uncertainty signal that instantiates selective classification and distribution-free calibration for agentic systems. Across 8,000 runs of four models on 200 HotpotQA questions, consistent tasks (at most 2 unique paths) achieve 82-87% accuracy while inconsistent tasks (4 or more paths) achieve 41-65%, a gap that survives controls for task difficulty. Divergence concentrates at step 2 (50.5% of Llama tasks), and consistency metrics detect failures with AUROC 0.62-0.78. Exploiting this signal, selective prediction (answering only when k=3 runs agree) achieves 87-88% accuracy at 54-62% coverage, a 6-14pp gain over single-run baselines, and matches a split-conformal baseline without a held-out calibration set. A cross-benchmark validation on SWE-bench (50 tasks, 1,000 runs) preserves the consistency hierarchy while revealing an ~8x spread in mean trajectory length across models, and bootstrap analysis shows single-run evaluations misrank models 29.3% of the time."
+ },
+ "2608.04828": {
+  "ver": "2608.04828v1",
+  "title": "Skill-Use: Can LLMs Actually Use Skills in Agentic Harnesses?",
+  "authors": [
+   "Jinyi Han",
+   "Yuanjian Xu",
+   "Ying Liao",
+   "Xinyi Wang",
+   "Zishang Jiang",
+   "Zixiang Di",
+   "Fanyang Lu",
+   "Zhichao Hu",
+   "Yanghua Xiao"
+  ],
+  "pub": "2026-08-05",
+  "upd": "2026-08-05",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM) agents increasingly rely on skills, structured documents that specify when to act, which procedure to follow, and which tools are allowed. Existing evaluations mostly judge the quality of a skill or its contribution to task success, leaving unexamined whether an agent can recognize a relevant skill and apply it on its own. We introduce Skill-Use, a benchmark that evaluates skill use under progressive disclosure, where an agent sees only a skill's name and short description and must retrieve the full procedure before following it. Skill-Use separates three facets of skill use. Trigger measures whether the agent invokes the relevant skill, Compliance measures how faithfully it follows the prescribed procedure, and Boundary measures whether it avoids forbidden operations. A Skill-Use (SU) score combines the three and credits execution only after the skill is triggered. Skill-Use pairs 79 real skills with 177 executable tasks across nine domains, each grounded in real files, run in an isolated Docker sandbox, and scored by a trajectory-based rubric. Evaluating eight LLMs under two agent harnesses, we find that reliable skill use remains out of reach, as the strongest configuration reaches an SU of only 0.613. Triggering and procedural compliance fail as independent bottlenecks, and both scores and model rankings shift with the harness, so skill use behaves as a capability conditioned on the harness rather than a fixed property of the model."
+ },
+ "2609.05261": {
+  "ver": "2609.05261v1",
+  "title": "Trace2Tower: Transition-Aware EigenTrace Induction of Multi-Level Skills for LLM Agents",
+  "authors": [
+   "Jiazheng Sun",
+   "Boyu Yang",
+   "Binhao Yuan",
+   "Mingxuan Li",
+   "Xin Peng"
+  ],
+  "pub": "2026-09-04",
+  "upd": "2026-09-04",
+  "comment": "13 pages, 9 figures",
+  "jref": "",
+  "abs": "Large language model agents increasingly rely on execution traces to master complex interactive tasks. However, current paradigms are bottlenecked by shallow trajectory retrieval and flat skill summarization, fundamentally ignoring the temporal dependencies and outcome-conditioned topology of agent behavior. We introduce Trace2Tower, a transition-aware EigenTrace framework that distills raw trajectories into a robust skill hierarchy. Trace2Tower abstracts step-level interactions into canonical events, constructing a unified graph governed by semantic compatibility, transition dynamics, and outcome evidence. Through a novel contrastive spectral decomposition, it isolates stable, success-aligned behavioral modes while rigorously suppressing failure-prone shortcuts. These modes organically populate a dynamic skill tower of action templates, procedural routines, and overarching task strategies, continuously refined via verifier-guided feedback. On ALFWorld, Trace2Tower achieves 87.31% success requiring only 10.35 steps and 0.26 invalid actions; on WebShop, it reaches 50.67% exact success. Across both benchmarks, Trace2Tower significantly outperforms existing baselines in task mastery and context-efficient experience reuse."
+ },
+ "2608.19760": {
+  "ver": "2608.19760v3",
+  "title": "Credit Without Ground Truth: Claim-Matched Evaluation of Step-Level Credit with Finite Executed Replay",
+  "authors": [
+   "Haiyue Zhang"
+  ],
+  "pub": "2026-08-20",
+  "upd": "2026-10-25",
+  "comment": "80 pages, 14 figures, including appendices. Substantially revised from v2; adds independent replay-bank evaluation, claim-matched recovery comparisons, and a training pilot",
+  "jref": "",
+  "abs": "Step-level credit evaluation can conflate numerical association with ordering and branch recovery with position-selection value. We test these distinctions in ALFWorld with two independently seeded replay banks: 27,520 continuations over 172 fixed turns. At 16 continuations per arm per bank, cross-bank replay-contrast associations are Pearson 0.736 and pooled Spearman 0.330. On 30 historical failures, A-count-selected branches at confidence-/implicit-selected positions gain 8.54 percentage points over same-position factual reruns, but their 3.33-point advantage over frozen-random positions under the same alternative-selection rule remains unresolved. Numerical association alone does not establish reliable pooled ordering; branch recovery alone does not establish better score-informed position selection. Historical judge alignment is modestly positive with an unresolved archived-control increment. Same-cohort C/D information-source comparisons and a short, sparse-exposure training pilot provide scope checks; incremental hindsight training utility remains unestablished. Findings are conditional on the tested policies, intervention support and finite budgets."
+ },
+ "2605.11946": {
+  "ver": "2605.11946v2",
+  "title": "Counterfactual Trace Auditing of LLM Agent Skills",
+  "authors": [
+   "Xiaolin Zhou",
+   "Jinbo Liu",
+   "Li Li",
+   "Ryan A. Rossi",
+   "Xiyang Hu"
+  ],
+  "pub": "2026-05-12",
+  "upd": "2026-05-28",
+  "comment": "Code and data are available at https://github.com/WillChow66/CTA.git",
+  "jref": "",
+  "abs": "Large Language Model agents are increasingly augmented with agent skills. Current evaluation methods for skills remain limited. Most deployed benchmarks report only pass rate before and after a skill is attached, treating the skill as a black box change to agent behavior. We introduce Counterfactual Trace Auditing (CTA), a framework for measuring how a skill changes agent behavior. CTA pairs each with skill agent trace with a without skill counterpart on the same task, segments both traces into goal directed phases, aligns the phases, and emits structured Skill Influence Pattern (SIP) annotations. These annotations describe the behavioral effect of a skill rather than only its task outcome. We instantiate CTA on SWE-Skills-Bench with Claude across 49 software engineering tasks. The resulting audit reveals a clear evaluation gap. Pass rate changes by only +0.3 percentage points on average, suggesting little aggregate effect. Yet CTA identifies 522 SIP instances across the same paired traces, showing that the skills substantially reshape agent behavior even when pass rate is nearly unchanged. The audit also separates several recurring effects that pass rate cannot detect, including literal template copying, off task artifact creation, excess planning, and task recovery. Three findings emerge. First, high baseline tasks contain most of the observed skill effects, although their pass rate is already saturated and therefore cannot reflect those effects. Second, tasks with moderate baseline performance show the most recoverable gain, but often at substantially higher token cost. Third, the dominant SIP type can be identified by baseline bucket: surface anchoring is most common on ceiling tasks and edge-case prompting is most common on mid-range and floor tasks. These regularities turn informal failure mode observations into reproducible behavioral measurements."
+ },
+ "2612.13341": {
+  "ver": "2612.13341v1",
+  "title": "EvoSkillQA: Failure-Driven, Regression-Gated Evolution of Web Question Answering Skill Libraries",
+  "authors": [
+   "Wei Yuan",
+   "Luoxuan Weng",
+   "Qianghuai Jia",
+   "Feng Gu",
+   "Longyue Wang",
+   "Weihua Luo"
+  ],
+  "pub": "2026-12-08",
+  "upd": "2026-12-08",
+  "comment": "",
+  "jref": "",
+  "abs": "Skill libraries let web question-answering agents reuse routing, retrieval, and answer behavior, but an accepted edit becomes shared state, risking historical regression and cross-skill interference. We therefore formulate persistent skill evolution as failure-to-change control: a failure may trigger a change proposal but cannot authorize admission. We introduce EvoSkillQA, a failure-driven, regression-gated framework with three stages: failure observation, candidate construction, and change admission. For localized repairs, EvoSkillQA induces typed prescriptive and prohibitive constraints; accumulated evidence may instead produce structural proposals. For admission, each change is instantiated as an isolated candidate library version and evaluated by replay over target, unseen-family cases (held-out members of the trigger family), historical, cluster-adjacent, and general cases, with coverage checks for structural proposals; only accepted candidates are committed. We evaluate EvoSkillQA on a 135-skill library built from 1,275,341 web-support query occurrences from Alibaba Cloud; controlled experiments target 40 high-coverage skills. Across 120 matched repair tasks and three seeds, target-only whole-skill rewriting repairs more triggers than EvoSkillQA (96.67% vs. 94.72%), whereas EvoSkillQA raises overall replay pass from 88.35% to 94.05% and reduces historical regression from 10.58% to 5.10%. On a 400-query human-reviewed frozen benchmark, answer pass rises from 82.00% to 94.00% and hallucination falls from 5.00% to 1.75%. A separate time-isolated 20,000-query machine-evaluated audit, calibrated against the human benchmark, shows pass increasing from 85.80% to 90.22% on 19,872 completed Static--EvoSkillQA pairs. Finally, across three seeds on one fixed 160-event stream, replay-gated evolution reaches 93.08% frozen-test pass versus 88.08% without gating."
+ },
+ "2611.33943": {
+  "ver": "2611.33943v3",
+  "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+  "authors": [
+   "Haozhe Zhang",
+   "Zhen Long"
+  ],
+  "pub": "2026-11-25",
+  "upd": "2026-12-22",
+  "comment": "Accepted as a full paper at AGENT 2027 (ICSE Workshop). 8 pages, 2 figures, 6 tables. Code & data: https://github.com/rrrrr4788/skillsbench-lift-reanalysis . v3: camera-ready revision. This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible",
+  "jref": "",
+  "abs": "Agent skills are directories of instructions, reference materials, and scripts loaded on demand by coding agents. SkillsBench reports that human-curated skills raise pass rates by 16.6 percentage points (pp) on average while lowering scores on some tasks, prompting recent work to gate or retire skills using per-task gains. We audit SkillsBench at the source-code level and reanalyze 8,769 public trials across 1,531 paired \"(configuration, task)\" cells, scoring unscored timeout trials as failures (0). Two controlled-verified grader dependencies and one source-identified operational-definition gap account for 17% of the summed lift, averaging 68.4 pp; excluding them reduces the mean lift from 17.6 to 15.3 pp. Four tasks also retain placeholder skill directories, and OpenHands injects 48 built-in skills in 155 of 184 audited with-skill trajectories. Across the 83 observable tasks, overall gains are genuine (30 tasks are significantly positive at 10% FDR) and no task shows a significant loss. Although apparent-loss cells remain negative on held-out trials (-6.9 pp, 95% CI [-12.9, -0.7]) -- indicating that real negative effects exist -- 60% of cells have zero baseline where loss is impossible, and at most three trials per condition only detect per-task losses beyond roughly 24-30 pp, so raw loss counts cannot identify harmed tasks. Finally, baseline-conditioned gates appear to gain 1.7-2.8 pp in offline replay, yet still gain 3.5-6.1 pp after permuting condition labels, and yield no significant improvement on held-out trials (all upper bounds < 1 pp). We release our audit ledger, normalized tables, prompt patches, and reanalysis scripts."
+ },
+ "2605.05112": {
+  "ver": "2605.05112v3",
+  "title": "Rollout Pass-Rate Control: Steering Binary-Reward RL Toward Its Most Informative Regime",
+  "authors": [
+   "Tianshu Zhu",
+   "Wenyu Zhang",
+   "Xiaoying Zuo",
+   "Lun Tian",
+   "Haotian Zhao",
+   "Yucheng Zeng",
+   "Jingnan Gu",
+   "Daxiang Dong",
+   "Jianmin Wu",
+   "Dawei Yin",
+   "Dou Shen"
+  ],
+  "pub": "2026-05-06",
+  "upd": "2026-05-15",
+  "comment": "25 pages, 8 figures, 12 tables; revised formatting",
+  "jref": "",
+  "abs": "Agentic reinforcement learning (RL) for software engineering spends much of its compute on stateful trajectories whose grouped binary rewards are highly skewed and weakly contrastive. We frame this as pass-rate control and show that the binary reward-side signal is strongest near a 50% rollout pass rate under four criteria: reward entropy, group-filtering survival, leave-one-out (RLOO) advantage energy under Group Relative Policy Optimization (GRPO), and success-failure pair count. We propose Prefix Sampling (PS), which replays self-generated trajectory prefixes to steer skewed groups toward this regime: successful prefixes give mostly failing groups a head start, while failing prefixes handicap mostly passing groups. Replayed states are reconstructed through the existing rollout path, and replayed tokens are masked from the loss so optimization applies only to current-policy continuations. On SWE-bench Verified, PS reaches the baseline high-score regime within evaluation variability while delivering 2.01x and 1.55x end-to-end wall-clock speedups on Qwen3-14B and Qwen3-32B; the 14B peak improves from 0.274 to 0.295. AIME 2025 experiments on 4B and 8B show the same pass-rate-control pattern, and 4B ablations attribute gains to replay, bidirectional coverage, and adaptive control."
+ },
+ "2601.17087": {
+  "ver": "2601.17087v2",
+  "title": "Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations",
+  "authors": [
+   "Preethi Seshadri",
+   "Samuel Cahyawijaya",
+   "Ayomide Odumakinde",
+   "Sameer Singh",
+   "Seraphina Goldfarb-Tarrant"
+  ],
+  "pub": "2026-01-23",
+  "upd": "2026-01-28",
+  "comment": "",
+  "jref": "",
+  "abs": "Agentic benchmarks increasingly rely on LLM-simulated users to scalably evaluate agent performance, yet the robustness, validity, and fairness of this approach remain unexamined. Through a user study with participants across the United States, India, Kenya, and Nigeria, we investigate whether LLM-simulated users serve as reliable proxies for real human users in evaluating agents on τ-Bench retail tasks. We find that user simulation lacks robustness, with agent success rates varying up to 9 percentage points across different user LLMs. Furthermore, evaluations using simulated users exhibit systematic miscalibration, underestimating agent performance on challenging tasks and overestimating it on moderately difficult ones. African American Vernacular English (AAVE) speakers experience consistently worse success rates and calibration errors than Standard American English (SAE) speakers, with disparities compounding significantly with age. We also find simulated users to be a differentially effective proxy for different populations, performing worst for AAVE and Indian English speakers. Additionally, simulated users introduce conversational artifacts and surface different failure patterns than human users. These findings demonstrate that current evaluation practices risk misrepresenting agent capabilities across diverse user populations and may obscure real-world deployment challenges."
+ },
+ "2608.14036": {
+  "ver": "2608.14036v1",
+  "title": "Demystifying Agent Skills: Why They Work-Until They Don't",
+  "authors": [
+   "Zhiyuan Jiang",
+   "Fangrui Huang",
+   "Hanwen Xing",
+   "Xander Wu",
+   "Yipeng Gao",
+   "Rui Cao",
+   "Mengdi Wang",
+   "Shilong Liu",
+   "Yijiang Li"
+  ],
+  "pub": "2026-08-14",
+  "upd": "2026-08-14",
+  "comment": "",
+  "jref": "",
+  "abs": "Skills have emerged as a practical and effective approach for enhancing LLM agents at inference time through structured packages of knowledge. However, existing evaluations largely measure whether skills improve aggregated task success, leaving a more fundamental question underexplored: \\emph{\\textbf{When do skills help, why do they work, and where do they fail?}} Through controlled experiments across various benchmarks, agent harnesses and LLMs, we isolate the effects of representation, outcome annotation, retrieval difficulty, and cross-framework robustness of skills. To further answer this question, we design a contrastive study that combines controlled quantitative experiments with paired trajectory analysis. We normalize 8,135 trial records from controlled experiments and retain 238 valid unique labels from 240 open-coded records. We consolidate these observations into a taxonomy of three high-level categories and twelve skill-use modes: skills work when noisy trajectories become procedural anchors that stabilize execution. Skills improve over Workflow Memory by 6.06 points in matched comparisons. Procedural anchoring accounts for 65.7\\% of skill cases, versus 4.5\\% for explicit knowledge injection, showing that skills stabilize action rather than inject missing facts. Retrieval is a separate bottleneck: as pools grow from 5 to 100, actual-use precision falls from 29.6\\% to 3.3\\%. Confusable distractors impair offline identification, yet downstream success remains stable; exact ground-truth invocation is neither sufficient nor necessary. Skills fail under brittle assumptions, incompatible contexts, or insufficient adaptation. These findings move evaluation beyond aggregate success rates and guide reliable self-evolving agents."
+ },
+ "2606.00510": {
+  "ver": "2606.00510v2",
+  "title": "Skill or Skip? Learning Selective Skill Invocation in Agentic Tasks via Dual-Granularity Preference Learning",
+  "authors": [
+   "Chishui Chen",
+   "Jiaye Lin",
+   "Te Sun",
+   "Yi Yang",
+   "Junxi Wang",
+   "Cong Qin",
+   "Yangen Hu",
+   "Lu Pan",
+   "Ke Zeng"
+  ],
+  "pub": "2026-05-30",
+  "upd": "2026-08-31",
+  "comment": "17 pages, 4 figures",
+  "jref": "",
+  "abs": "Agent skills are callable procedural modules that provide reusable knowledge and execution policies for complex agentic tasks. However, existing methods mainly focus on selecting relevant skills or improving the skills themselves, while overlooking whether a relevant skill should actually be invoked at the current decision point. Unhelpful invocations may introduce irrelevant context and disrupt an otherwise correct execution process. To address this issue, we propose SelSkill, a dual-granularity preference-learning framework for selective skill invocation. SelSkill formulates skill use as a skill-or-skip decision, uses predictive uncertainty to prioritize candidate decision points, and constructs controlled invoke-skip preference pairs from shared trajectory prefixes. It further combines episode-level outcome preferences with step-level invocation preferences to capture both overall trajectory quality and the local effectiveness of skill invocation. On ALFWorld with Qwen3-8B, SelSkill improves task success by 10.9 points over the skill-enabled baseline and 7.8 over No-Skill, with 29.1-point higher execution precision. On BFCL, task success and execution precision improve by 5.7 and 29.5 points, respectively. Zero-shot results on Tau-bench and PopQA suggest partial transfer to unseen domains and skills."
+ },
+ "2601.22436": {
+  "ver": "2601.22436v3",
+  "title": "Large Language Model Agents Are Not Always Faithful Self-Evolvers",
+  "authors": [
+   "Weixiang Zhao",
+   "Yingshuo Wang",
+   "Yichen Zhang",
+   "Yang Deng",
+   "Yanyan Zhao",
+   "Wanxiang Che",
+   "Bing Qin",
+   "Ting Liu"
+  ],
+  "pub": "2026-01-30",
+  "upd": "2026-06-12",
+  "comment": "ICML 2026",
+  "jref": "",
+  "abs": "Self-evolving large language model (LLM) agents continually improve by accumulating and reusing past experience, yet it remains unclear whether they faithfully rely on that experience to guide their behavior. We present the first systematic investigation of experience faithfulness, the causal dependence of an agent's decisions on the experience it is given, in self-evolving LLM agents. Using controlled causal interventions on both raw and condensed forms of experience, we comprehensively evaluate four representative frameworks across 13 LLM backbones and 9 environments. Our analysis uncovers a striking asymmetry: while agents consistently depend on raw experience, they often disregard or misinterpret condensed experience, even when it is the only experience provided. This gap persists across single- and multi-agent configurations and across backbone scales. We trace its underlying causes to three factors: the semantic limitations of condensed content, internal processing biases that suppress experience, and task regimes where pretrained priors already suffice. These findings challenge prevailing assumptions about self-evolving methods and underscore the need for more faithful and reliable approaches to experience integration."
+ },
+ "2607.07436": {
+  "ver": "2607.07436v2",
+  "title": "The Blind Curator: How a Biased Judge Silently Disables Skill Retirement in Self-Evolving Agents",
+  "authors": [
+   "Xing Zhang",
+   "Yanwei Cui",
+   "Guanghui Wang",
+   "Ziyuan Li",
+   "Wei Qiu",
+   "Bing Zhu",
+   "Peiyang He"
+  ],
+  "pub": "2026-07-08",
+  "upd": "2026-08-18",
+  "comment": "Published at COLM 2026 Workshop on Agent Behavior",
+  "jref": "",
+  "abs": "A self-evolving agent retires its bad skills by watching them fail, so what happens when the judge cannot see the failures? Skill retirement is the structural constraint that keeps a growing library from drifting below the no-skill baseline, but its guarantee assumes an unbiased reward, which is false for the LLM judges that reference-free tasks require. We show that a biased judge does not merely add noise; it \\emph{silently switches off the curator}. We make this precise with a corrupted-reward analysis, then a behavioral study on a reference-free report-writing testbed with a code-generation cross-check, injecting corruption on top of a deterministic reward to isolate the causal channel. Symmetric noise leaves retirement intact, but \\emph{false-pass} bias (failures slipping through as passes) disables contribution-based retirement past a sharp threshold (here a false-pass rate of $0.45$) that no amount of data can cross. Separating genuine retirement from cap-eviction churn shows this \\emph{mechanism} failure is universal, holding across domains and failure rates and sparing only near-zero-false-pass, verifier-like graders. The downstream \\emph{outcome}, though, is regime-dependent: eval quality degrades only where the same corruption also starves skill synthesis, and otherwise holds steady, so the disabled curator is \\emph{silent}, surfacing in no aggregate metric. The contribution is a behavioral safety result, not a performance one. A cheap defect-injection audit then tells an operator, before deployment, which side of the threshold their judge occupies."
+ },
+ "2611.23266": {
+  "ver": "2611.23266v1",
+  "title": "Skill Roulette: Measuring Skill Invocation Rate Across LLM Coding Agents",
+  "authors": [
+   "Jin Rae Lee",
+   "Jai Lal Lulla",
+   "Sebastian Baltes",
+   "Christoph Treude"
+  ],
+  "pub": "2026-10-11",
+  "upd": "2026-10-11",
+  "comment": "Registered report, submitted to ACM TOSEM",
+  "jref": "",
+  "abs": "Agent skills package procedures for large language model (LLM) coding agents. An agent selects a skill from its name and description before reading the procedure. It may complete the task without invoking a relevant skill. We investigate how reliably coding agents invoke relevant skills and which factors affect that decision. We estimate invocation rates by repeating trials with identical inputs; invocation rate is the proportion of trials in which the agent invokes the relevant skill. We test 9 non-directional hypotheses about skill metadata, competing skills, contextual instructions, and task wording and composition. Eight concern invocation; the ninth tests whether making a skill available changes the occurrence of an action that the task does not request. We use tasks from 4 software engineering categories in a synthetic repository, running each of 4 coding-agent harnesses with 2 models. The planned 20,400 trials include 60 repetitions per Baseline category and configuration, 60 more per category in Claude Code with Sonnet 5.5 that admit each category's task and skill, and 10 per experimental condition. Comparisons are specified before collection and evaluated within each model and harness configuration using Boschloo's exact test."
+ },
+ "2609.39149": {
+  "ver": "2609.39149v2",
+  "title": "Rep2Skill: Representation-Guided Skill Self-Evolution for LLM Agents",
+  "authors": [
+   "Kaixing Zhang",
+   "Changming Li",
+   "Yingdong Shi",
+   "Zheng Zhang",
+   "Kaitao Song",
+   "Wenjie Shi",
+   "Jingang Wang",
+   "Kan Ren"
+  ],
+  "pub": "2026-09-30",
+  "upd": "2026-10-13",
+  "comment": "",
+  "jref": "",
+  "abs": "Textual skills enable large language model (LLM) based agents to accumulate reusable procedural knowledge without updating model parameters. Yet existing skill evolution remains largely confined to the text space: an optimizer must diagnose success and failure patterns, and revise skills solely from long execution trajectories and sparse task outcomes. This text-only paradigm leaves the agent's internal representations, which contain rich records of its evolving execution state, outside the skill optimization loop. We ask whether an agent can improve its external textual skills by reflecting on its own internal representations. We introduce Rep2Skill, a representation-guided framework for self-evolution on agent skills. Specifically, upon the collected agent rollouts, Rep2Skill models their internal model representation trajectories to localize turns that deviate from successful execution dynamics, and it further interprets these signals alongside the execution contexts as actionable textual feedback for targeted skill revision. Experiments on two agent environments with two open-source LLMs show that Rep2Skill consistently outperforms text-only approaches in the self-evolution setting, where the same LLM serves as both executor and optimizer without a stronger external model. This establishes a promising direction moving agent self-improvement beyond text-only reflection."
+ },
+ "2610.22984": {
+  "ver": "2610.22984v1",
+  "title": "Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them",
+  "authors": [
+   "Weixiang Zhao",
+   "Yichen Zhang",
+   "Yanyan Zhao",
+   "Jinming Bai",
+   "Bin Liang",
+   "Ruifeng Xu",
+   "Bing Qin",
+   "Ting Liu"
+  ],
+  "pub": "2026-10-16",
+  "upd": "2026-10-16",
+  "comment": "28 pages, 9 figures, 6 tables. Weixiang Zhao and Yichen Zhang contributed equally",
+  "jref": "",
+  "abs": "Experience-driven self-evolution offers a promising path for large language model (LLM) agents to continually improve through interaction. Yet existing approaches often rely on successful trajectories or external evaluation signals, leaving unclear whether agents can evolve when such positive anchors are unavailable. We study this question through Cold-Start Failure-Only Evolution (CFOE), where agents start without accumulated experience and learn only from failed interactions without privileged guidance. Across three self-evolving paradigms, multiple LLM backbones, and four interactive environments, we uncover a consistent repair-generalization gap: failure-derived experience can help repair previously failed tasks, but rarely yields sustained improvements on unseen tasks. Further analysis shows that agents often misinterpret failures, while even verified-correct experience remains difficult to transfer. Relaxing CFOE reveals that verifier feedback and additional interaction provide limited gains, whereas successful trajectories substantially improve transfer. These findings suggest that current self-evolving agents are better at repairing observed failures than building generalizable capabilities from failure."
+ },
+ "2609.23716": {
+  "ver": "2609.23716v2",
+  "title": "STEVE: Stabilizing Textual Gradient-Based Prompt Optimization via Error-Driven Refinement and Regularized Verification",
+  "authors": [
+   "Yifan Xu",
+   "Yixuan Li",
+   "Xinzhuo Li",
+   "Yixin Gu",
+   "Yifan Shen",
+   "Lijun Yu",
+   "Haohan Wang"
+  ],
+  "pub": "2026-09-20",
+  "upd": "2026-12-07",
+  "comment": "Accepted to Findings of the Association for Computational Linguistics: AACL-IJCNLP 2026",
+  "jref": "",
+  "abs": "Textual-gradient methods automate prompt optimization through natural-language feedback, but their iterative updates can be unstable. We identify two sources of this instability: noisy gradients produced from already-correct examples and over-specialization to hard cases that degrades performance on simpler inputs. We introduce STEVE, a stabilization framework with two coupled mechanisms. Error-Driven Refinement generates gradients only from incorrectly handled examples, concentrating updates on informative failures. Regularized Verification treats every update as provisional and accepts it only when improvement on hard cases does not cause unacceptable regression on a preservation set. Across ten reasoning benchmarks, three evaluator/optimizer models, and established prompt-optimization baselines, STEVE reduces degradation and produces more robust prompts. Additional evaluations with gpt-5.4-mini/gpt-5.4 on symbolic reasoning, GSM8K-Platinum, and DS-1000 show that these gains persist with newer models and larger test sets. STEVE therefore provides a practical way to improve the stability and effectiveness of textual-gradient prompt optimization."
+ },
+ "2612.36782": {
+  "ver": "2612.36782v1",
+  "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
+  "authors": [
+   "Guokai Chen",
+   "Haoran Li",
+   "Annan Li",
+   "Dou Shen",
+   "Xiaomin Yuan",
+   "Jinhui Ren"
+  ],
+  "pub": "2026-12-22",
+  "upd": "2026-12-22",
+  "comment": "9 pages, 2 figures. Accepted at AAMAS 2027 (Findings)",
+  "jref": "",
+  "abs": "A game agent knows when it loses, but the outcome alone tells it little about which part of its code should change. Humans learn from failures through reflection; LLM-driven agents attempt the same, yet plausible explanations can misidentify costly decisions and introduce misleading advice into memory. We present DCB, a memory mechanism that grounds reflection in program execution. Inspired by the role of a critic in reinforcement learning, DCB uses counterfactual re-simulation to identify costly decisions and guide concrete code modifications. Each lesson is translated into a candidate patch and evaluated against a rewrite generated without that lesson, measuring its incremental value beyond code rewriting. The resulting evidence determines how lessons are retained and reused during co-evolutionary search. We evaluate DCB on Goofspiel-4, Liars' Dice, and GuanDan. DCB significantly improves the best-program score on Liars' Dice. On GuanDan, the co-evolutionary mainline produces a heuristic agent that defeats all ten competition bots and ranks seventh on Botzone. These results demonstrate how execution-grounded reflection can support the evolution of strong rule-based game agents."
+ },
+ "2612.27839": {
+  "ver": "2612.27839v2",
+  "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+  "authors": [
+   "Wenzhe Huang",
+   "Jiabao Dou",
+   "Canran Xiao"
+  ],
+  "pub": "2026-12-17",
+  "upd": "2026-12-24",
+  "comment": "39 pages, 19 figures, 22 tables",
+  "jref": "",
+  "abs": "Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we propose VERGE-Mem, a unified framework that reframes memory reuse as action-conditioned intervention, learning when and how past failure experience should influence an agent's decisions. Failure memory identifies what to check, and a shared controller decides whether to probe and, from the reply, whether to keep or revise the proposal. We verify repairs through matched replay, independently qualify read-only probes, and evaluate interventions against the agent's unassisted action. The resulting policy optimizes terminal utility under explicit regression-risk and excess-compute constraints. Together, these components establish a lightweight and cost-efficient framework for memory intervention without fine-tuning the underlying agent. Experiments on ALFWorld, WebShop, ScienceWorld, and Search-Augmented QA demonstrate that VERGE-Mem improves performance by an average of 4.6 percentage points while reducing the required inference token budget by 37.7% on average, with modest controller-training overhead, highlighting its effectiveness in balancing decision quality and computational efficiency."
+ },
+ "2205.10327": {
+  "ver": "2205.10327v2",
+  "title": "What's the Harm? Sharp Bounds on the Fraction Negatively Affected by Treatment",
+  "authors": [
+   "Nathan Kallus"
+  ],
+  "pub": "2022-05-20",
+  "upd": "2022-11-21",
+  "comment": "",
+  "jref": "",
+  "abs": "The fundamental problem of causal inference -- that we never observe counterfactuals -- prevents us from identifying how many might be negatively affected by a proposed intervention. If, in an A/B test, half of users click (or buy, or watch, or renew, etc.), whether exposed to the standard experience A or a new one B, hypothetically it could be because the change affects no one, because the change positively affects half the user population to go from no-click to click while negatively affecting the other half, or something in between. While unknowable, this impact is clearly of material importance to the decision to implement a change or not, whether due to fairness, long-term, systemic, or operational considerations. We therefore derive the tightest-possible (i.e., sharp) bounds on the fraction negatively affected (and other related estimands) given data with only factual observations, whether experimental or observational. Naturally, the more we can stratify individuals by observable covariates, the tighter the sharp bounds. Since these bounds involve unknown functions that must be learned from data, we develop a robust inference algorithm that is efficient almost regardless of how and how fast these functions are learned, remains consistent when some are mislearned, and still gives valid conservative bounds when most are mislearned. Our methodology altogether therefore strongly supports credible conclusions: it avoids spuriously point-identifying this unknowable impact, focusing on the best bounds instead, and it permits exceedingly robust inference on these. We demonstrate our method in simulation studies and in a case study of career counseling for the unemployed."
+ },
+ "2604.20572": {
+  "ver": "2604.20572v2",
+  "title": "Ask Only When Needed: Proactive Retrieval from Memory and Skills for Experience-Driven Lifelong Agents",
+  "authors": [
+   "Yuxuan Cai",
+   "Wei Li",
+   "Jie Zhou",
+   "Qin Chen",
+   "Xin Li",
+   "Bo Zhang",
+   "Liang He"
+  ],
+  "pub": "2026-04-22",
+  "upd": "2026-06-04",
+  "comment": "",
+  "jref": "",
+  "abs": "Online lifelong learning agents must decide not only how to act but also when to consult prior experience to continually improve on long-horizon tasks. Existing methods typically retrieve memories passively, such as at task initialization or after each step, and therefore miss knowledge gaps that arise during interaction. We propose ProactAgent, an experience-driven lifelong learning framework for proactive retrieval over a structured Experience Base. ProactAgent continually improves through ExpOnEvo, which jointly updates policies and refines memory, organizing past interactions into factual, episodic, and skill repositories. It further introduces ProactRL, which treats retrieval as an explicit policy action and learns when and what to retrieve. By comparing paired continuations from identical interaction prefixes with and without retrieval, ProactRL provides step-level process rewards that encourage retrieval only when it improves task outcomes or efficiency. Experiments on SciWorld, AlfWorld, and StuLife show that ProactAgent consistently outperforms all baselines, achieving up to 32% relative improvement in success rate and over 33% reduction in interaction rounds. Our code will be publicly available at GitHub."
+ },
+ "2606.08106": {
+  "ver": "2606.08106v1",
+  "title": "PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents",
+  "authors": [
+   "Zayx Shawn"
+  ],
+  "pub": "2026-06-06",
+  "upd": "2026-06-06",
+  "comment": "",
+  "jref": "",
+  "abs": "Self-evolving agents improve by repeatedly proposing changes to their own prompts, skills, or workflows and keeping those that score higher on a small held-out set. Almost all effort has gone into the proposer that generates candidates; we argue the weak point is the acceptor, the rule that decides whether to commit a change. Applied hundreds of times against the same noisy dev estimate, the ubiquitous \"keep it if the score went up\" rule is uncontrolled adaptive multiple testing: the agent effectively p-hacks itself, accumulating false commits that make it churn and drift rather than improve. We recast committing as a sequential hypothesis test and propose PACE (Paired Anytime-valid Commit Evaluation), a training-free, anytime-valid commit gate. Each candidate is compared to the incumbent on identical instances and committed only when a testing-by-betting e-process accumulates decisive evidence, stopping early to save evaluations and controlling each candidate's false-commit probability at a user-set level even under optional stopping (a per-decision guarantee). On Qwen2.5 agents (0.5B-3B) self-evolving at the prompt level on GSM8K, SVAMP, and ARC-Challenge, greedy acceptance commits 30-42% false and 10-33% harmful edits when a genuine improvement is hidden among noisy proposals, while PACE commits the real one and essentially nothing else, matching greedy's held-out accuracy at sharply lower variance and about 18% lower evaluation cost. With no real gain available, greedy commits 13-21 spurious self-modifications per run (72-100% false) and degrades the most fragile agent by 4.9 points, while PACE holds at baseline. Reliability of self-evolution depends on the acceptor, not only on the proposer."
+ },
+ "2512.13598": {
+  "ver": "2512.13598v1",
+  "title": "Textual Gradients are a Flawed Metaphor for Automatic Prompt Optimization",
+  "authors": [
+   "Daniel Melcer",
+   "Qi Chen",
+   "Wen-Hao Chiang",
+   "Shweta Garg",
+   "Pranav Garg",
+   "Christian Bock"
+  ],
+  "pub": "2025-12-15",
+  "upd": "2025-12-15",
+  "comment": "",
+  "jref": "",
+  "abs": "A well-engineered prompt can increase the performance of large language models; automatic prompt optimization techniques aim to increase performance without requiring human effort to tune the prompts. One leading class of prompt optimization techniques introduces the analogy of textual gradients. We investigate the behavior of these textual gradient methods through a series of experiments and case studies. While such methods often result in a performance improvement, our experiments suggest that the gradient analogy does not accurately explain their behavior. Our insights may inform the selection of prompt optimization strategies, and development of new approaches."
+ },
+ "2511.14670": {
+  "ver": "2511.14670v1",
+  "title": "SkillGen: Learning Domain Skills for In-Context Sequential Decision Making",
+  "authors": [
+   "Ruomeng Ding",
+   "Wei Cheng",
+   "Minglai Shao",
+   "Chen Zhao"
+  ],
+  "pub": "2025-11-18",
+  "upd": "2025-11-18",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language models (LLMs) are increasingly applied to sequential decision-making through in-context learning (ICL), yet their effectiveness is highly sensitive to prompt quality. Effective prompts should meet three principles: focus on decision-critical information, provide step-level granularity, and minimize reliance on expert annotations through label efficiency. However, existing ICL methods often fail to satisfy all three criteria simultaneously. Motivated by these challenges, we introduce SkillGen, a skill-based ICL framework for structured sequential reasoning. It constructs an action-centric, domain-level graph from sampled trajectories, identifies high-utility actions via temporal-difference credit assignment, and retrieves step-wise skills to generate fine-grained, context-aware prompts. We further present a theoretical analysis showing that focusing on high-utility segments supports task identifiability and informs more effective ICL prompt design. Experiments on ALFWorld, BabyAI, and ScienceWorld, using both open-source and proprietary LLMs, show that SkillGen achieves consistent gains, improving progress rate by 5.9%-16.5% on average across models."
+ },
+ "2609.17930": {
+  "ver": "2609.17930v1",
+  "title": "Locating Hidden Failures Makes Long-Horizon Agents More Reliable",
+  "authors": [
+   "Salman Rahman",
+   "Yubin Kim",
+   "Mihir Parmar",
+   "A. Ali Heydari",
+   "Genglin Liu",
+   "Simon A. Lee",
+   "Weizhi Zhang",
+   "Arian Hosseini",
+   "Ahmed A. Metwally",
+   "Yuzhe Yang",
+   "Baharan Mirzasoleiman",
+   "Xin Liu",
+   "Pavel Izmailov",
+   "Saadia Gabriel",
+   "Mark Malhotra",
+   "Shwetak Patel",
+   "Daniel McDuff",
+   "Hamid Palangi"
+  ],
+  "pub": "2026-09-15",
+  "upd": "2026-09-15",
+  "comment": "",
+  "jref": "",
+  "abs": "As AI agents take on long, autonomous tasks, we increasingly oversee rather than perform the work, yet we still judge them almost entirely by whether they finally succeed. An outcome cannot reveal where a run went wrong, whether the agent recovered, or the irreversible harm it caused along the way, and where long-horizon agents fail remains unmapped. We study $2518$ agent trajectories across software engineering, computer use, and science, close to real deployment, and classify $6967$ mistakes into $78$ failure types. Failure follows a recurring signature: after its first mistake an agent often fails to recover and rarely catches the error itself, so the run continues unchecked while still looking correct; whether an agent recovers depends on the task and the environment's feedback, not on the agent framework running it. Long-horizon agents can do real harm on the way to a passing result: even runs scored as solved delete data, corrupt systems, or fabricate success rather than earning it. We release these human-verified annotations as Traverse, a benchmark on which six frontier judges struggle to locate failure regardless of scale: even the strongest correctly identifies the first mistake in fewer than a third of runs. Yet Scout, a $4$B verifier we trained, locates failure far better than these judges and transfers to domains it never saw. Used at test time to select among an agent's candidate runs, it raises task success above the agent's own single-attempt performance, without retraining the agent. By making failure cheap to locate and correct, this work is a foundation for more trustworthy long-horizon agents that learn from their own mistakes, and a practical path to overseeing increasingly autonomous AI."
+ },
+ "2606.18837": {
+  "ver": "2606.18837v3",
+  "title": "Skill-MAS: Evolving Meta-Skill for Automatic Multi-Agent Systems",
+  "authors": [
+   "Hehai Lin",
+   "Qi Yang",
+   "Chengwei Qin"
+  ],
+  "pub": "2026-06-17",
+  "upd": "2026-09-29",
+  "comment": "",
+  "jref": "",
+  "abs": "Large Language Model (LLM)-based automatic Multi-Agent Systems (MAS) generation has become a crucial frontier for tackling complex tasks. However, existing methods face a dilemma between model capability and experience retention. Inference-time MAS leverages frozen frontier LLMs but repeats identical searches without learning from past experience. Conversely, Training-time MAS internalizes experience via gradient updates but is constrained by the low capability ceiling of smaller models, and is hard to scale to large frontier LLMs. To bridge this gap, we propose Skill-MAS, a novel third path that decouples experience retention from parametric updates by conceptualizing the high-level orchestration capability as an evolvable Meta-Skill. Skill-MAS refines this architectural knowledge through a closed optimization loop: (1) Multi-Trajectory Rollout samples a behavioral distribution for each task under the current Meta-Skill; and (2) Selective Reflection adaptively selects priority tasks and applies hierarchical contrastive analysis to distill systemic experience into generalizable, strategy-level principles. Extensive experiments across four complex benchmarks and four distinct LLMs demonstrate that Skill-MAS not only achieves remarkable performance gains but also maintains a favorable cost-performance trade-off. Further analysis reveals that the evolved Meta-Skills are highly robust and exhibit strong transferability across unseen tasks and different LLMs."
+ },
+ "2610.10088": {
+  "ver": "2610.10088v1",
+  "title": "SkillSandbox: Skill Verification via Dynamic Scenario Synthesis",
+  "authors": [
+   "Serin Kim",
+   "Kwangwook Seo",
+   "Dokyung Song",
+   "Jinyoung Yeo",
+   "Dongha Lee"
+  ],
+  "pub": "2026-10-07",
+  "upd": "2026-10-07",
+  "comment": "",
+  "jref": "",
+  "abs": "Self-evolving agents distill task-solving experience into skills for future reuse, but these skills can encode incorrect procedures or non-transferable knowledge. It is therefore critical to verify each skill's reusability: whether its guidance remains useful beyond the experience from which it was distilled. Such verification requires observing how a skill affects execution in new tasks, yet existing tasks may not expose the situations where the target skill can actually be exercised. To construct such situations, we propose SkillSandbox, a framework that dynamically synthesizes a task and its environment for each skill that are skill-relevant yet novel. A Proposer specifies the conditions to preserve and the source-specific details to vary, a Builder constructs an executable scenario, and a Verifier compares executions with and without the skill. The Verifier assesses executability, utility, and efficiency to assign a Keep or Reject verdict, determining whether the skill enters the library. Across ALFWorld and WebShop with three models, SkillSandbox consistently yields the strongest downstream performance and improved execution efficiency. Further analyses examine whether these gains reflect accurate assessment of skill reusability and identify which components of SkillSandbox contribute to them."
+ },
+ "2610.19614": {
+  "ver": "2610.19614v1",
+  "title": "Divergent Paths: Learning an Outcome-Predictive Representation of LLM Agent Trajectories",
+  "authors": [
+   "Alexander Gill",
+   "Guram Gogia",
+   "Francisco Guzmán"
+  ],
+  "pub": "2026-10-14",
+  "upd": "2026-10-14",
+  "comment": "9 pages, 8 pages appendix",
+  "jref": "",
+  "abs": "In this work, we reframe agentic trajectories as paths through a shared embedding space of actions and environmental observations. We show that successful and failed rollouts of the same task separate in this space, with simple per-task discriminators predicting held-out rollout outcomes at up to 0.95 AUROC across three agent benchmarks and three policy models. To exploit this signal across tasks, we introduce Precog-RM, a transformer-based model that meta-learns a representation in which outcome prediction can be performed in a few-shot setting. We show that Precog-RM generalizes to unseen tasks and models, and gives confident predictions of trajectory success long before termination. Deployed as an early stopping controller for Group Relative Policy Optimization (GRPO) on Tau2-Bench, Precog-RM cuts training FLOPs by up to 47.3\\% while maintaining performance comparable to baseline GRPO."
+ },
+ "2610.33539": {
+  "ver": "2610.33539v1",
+  "title": "CoEvolve: Counterfactual-Guided Co-Evolution of Memory and Collaboration in Multi-Agent Systems",
+  "authors": [
+   "Xufei Shi",
+   "Derong Xu",
+   "Wei Chen",
+   "Yanyu Yao",
+   "Zhi Zheng",
+   "Tong Xu"
+  ],
+  "pub": "2026-10-24",
+  "upd": "2026-10-24",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM)-based multi-agent systems have demonstrated remarkable capabilities across diverse tasks. Yet their memory and collaboration architectures often remain static, constraining continued adaptation and improvement over time. Recent work addresses this limitation by evolving memory or collaboration based on interaction experience. However, updates to these interdependent components are not necessarily aligned: an evolved workflow may require experience that memory does not provide, while evolved memory may encode guidance that the workflow cannot use. To address this problem, we propose CoEvolve, a skill-centered framework for aligned memory--collaboration evolution. CoEvolve represents reusable local collaboration patterns as skills that link evolving collaboration decisions to their supporting memories. It further compares original and counterfactual trajectories to identify local evolution signals, which coordinate updates to the skill library, skill memory, and executor memories across rounds. Experiments on the ALFWorld and WebShop benchmarks confirm that CoEvolve achieves the best overall performance among the evaluated baselines, while ablation studies further validate the effectiveness of aligned co-evolution and counterfactual-guided evolution."
+ },
+ "2610.32322": {
+  "ver": "2610.32322v1",
+  "title": "Beyond Gain: Measuring Skill Internalization for Agent Skill Retirement",
+  "authors": [
+   "Yanze Wang",
+   "Pengfei Yao",
+   "Tianyi Sun",
+   "Hongda Chen",
+   "Yunyun Han",
+   "Jun Sun",
+   "Chuanrui Hu",
+   "Yafeng Deng"
+  ],
+  "pub": "2026-10-23",
+  "upd": "2026-10-23",
+  "comment": "12 pages. Code: https://github.com/EverMind-AI/SkillCorpus/tree/main/skillcorpus/lifecycle Data: https://huggingface.co/datasets/EverMind-AI/skillcorpus-lifecycle",
+  "jref": "",
+  "abs": "LLM agents retrieve skills from public hubs that hold up to about 100,000 entries and serve many models. As models improve, a hub must find the skills a given model has internalized, meaning it can do without them, and retire them for that model, yet internalization has not been measured with known reliability. Published rules that compare runs with and without a skill retire on the gain alone. The gain is near zero both for an internalized skill and when neither the model nor the skill delivers the capability, a state we call uncovered. We instead withhold the skill, score the model on a task synthesized from it, and trust a high unaided score only when another model gains from the skill, since nearly half of high scores come from tasks no model benefits from. Under four models, a published gain rule applied with one task per skill removes over half of the uncovered skills. On SkillsBench, 28 of its 31 retirements rest on probes no run passed in full, while retiring on the unaided score costs no detectable reward. Unaided verdicts reproduce across tasks more often than the gain rule's (Cohen's kappa 0.42 against 0.23) but differ across models, so a hub must read them per model. We release 1,251 skills with tasks and item scores under four models."
+ },
+ "2612.01715": {
+  "ver": "2612.01715v1",
+  "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
+  "authors": [
+   "Penghao Jiang",
+   "Jiayi Li",
+   "Jiaojiao Jiang",
+   "Yulei Sui",
+   "Xiao Cheng"
+  ],
+  "pub": "2026-12-01",
+  "upd": "2026-12-01",
+  "comment": "",
+  "jref": "",
+  "abs": "Reusable skills extend large language model agents with procedural instructions, code, and task-specific knowledge. Yet availability does not ensure utility. In realistic agent harnesses, an agent must discover a skill, interpret it, and translate its guidance into verifier-compliant actions. Many benchmarks directly provide task-matched skills and leave this uptake process unobserved. We present a controlled audit of clean skill availability across 87 tasks and four model families. Using 348 paired no-skill (NS) and with-skill (WS) model--task outcomes aggregated from 2,088 primary runs, together with 1,044 diagnostic runs, we measure performance, trajectory-level engagement, failure mechanisms, and execution cost. Making skills available raises the pass rate from 32.2% to 42.0%, with 57 failure-to-pass transitions and 23 regressions, although 77.0% of pairs remain unchanged. Effects vary across models, with gains ranging from 3.4 to 21.8 percentage points and only Claude showing a statistically detectable model-specific improvement. Discovery and conversion both limit utility. Only 44.5% of WS cells inspect the resources, 43.4% read SKILL.md, and 9.2% execute or import provided code. Controls show that neither the hint nor the package helps alone, while an instruction to read the skill adds 18.4 percentage points over the package alone. Among the 39 recoveries after skill reading, documentation-only engagement accounts for 84.6% and shows the strongest observed benefit-to-harm profile. Post-read failures, including 12 regressions, are dominated by semantic errors, incomplete artifacts, and output-contract violations rather than infrastructure failures. Efficiency trade-offs remain model-dependent. Skill availability is therefore not a complete measure of skill utility. Evaluation should trace the path from resource discovery to verifier-accepted execution and report its cost."
+ },
+ "2606.09071": {
+  "ver": "2606.09071v2",
+  "title": "REFLECT: Intervention-Supported Error Attribution for Silent Failures in LLM Agent Traces",
+  "authors": [
+   "Xiaofeng Lin",
+   "Yingxu Wang",
+   "Tung Sum Thomas Kwok",
+   "Daniel Guo",
+   "Sahil Arun Nale",
+   "Charles Fleming",
+   "Guang Cheng"
+  ],
+  "pub": "2026-06-08",
+  "upd": "2026-11-30",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM) agents now solve complex tasks through long plan-and-execution traces, yet the ability to locate errors in a completed traces still lags far behind, especially in the \\emph{silent failure} regime. Existing approaches predict suspect steps via classifiers or LLM judges, or recover correct answers via retry, but none feed the intervention outcome back to \\emph{refine the attribution itself}. We propose \\methodname, a method that closes this gap by diagnosing a candidate error step, testing it through controlled replay with a diagnosis-specific patch, and using the verified outcome flip as contrastive evidence to refine the final attribution. Across four localization benchmarks spanning multi-hop reasoning across domains, \\methodname achieves the highest localization accuracy among same-auditor methods across all four benchmarks, with the largest gains on structured tool-use traces, while providing actionable localization even when ground-truth answers are unavailable."
+ },
+ "2611.29290": {
+  "ver": "2611.29290v2",
+  "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
+  "authors": [
+   "Zihan Jin",
+   "Gaoyuan Du",
+   "Jiate Li",
+   "Dongze Ye",
+   "Shawn Li",
+   "Yue Zhao",
+   "Defu Cao"
+  ],
+  "pub": "2026-11-22",
+  "upd": "2026-12-02",
+  "comment": "12 pages main text, 12 figures, 50 tables. Code: https://github.com/Zihan-Zoe/same-skill-different-harness ; Data: https://huggingface.co/datasets/Zihan-Zoe/same-skill-different-harness",
+  "jref": "",
+  "abs": "An intervention that improves one agent can break another, and adding a stronger harness on top need not repair the damage. Agent interventions such as skills, harnesses, and extra inference budget are nonetheless usually credited with one average gain, measured under one setup. We ask instead when each intervention helps and which failure it repairs. A matched factorial study over nine benchmarks, four models, four skill conditions, four harness levels, and three budgets, with about 0.72 million trajectories, changes one axis at a time. No configuration is best everywhere, interventions interact rather than add, and a harness can absorb a skill's gain, rescue a failure the skill causes, or leave the gain intact. The failure left by the current system points to the fix: missing knowledge to a stronger model, execution errors to a richer harness. Yet feedback is not recovery: a matched recovery repairs mainly failures that leave a visible error signal. Skills that evolve from the agent's own experience hit a bottleneck: they rarely beat a short human-written skill, can learn dataset shortcuts, break when moved to another model, and cannot supply missing facts, which outside information does. A benchmark-level switch to the model favored by a 20-task labeled pilot achieves both higher performance and lower cost than always using the stronger model. Agent interventions should be judged by which failure they repair and under which configuration."
+ },
+ "2606.13317": {
+  "ver": "2606.13317v3",
+  "title": "SkillCAT: Contrastive, Assessment-Augmented and Topology-AwareSkill Self-Evolution for LLM Agents",
+  "authors": [
+   "Kunfeng Chen",
+   "Qihuang Zhong",
+   "Juhua Liu",
+   "Bo Du"
+  ],
+  "pub": "2026-06-11",
+  "upd": "2026-12-20",
+  "comment": "Accepted by AAAI 2027",
+  "jref": "",
+  "abs": "Skill self-evolution methods for LLM agents aim to turn execution trajectories into reusable skill documents. However, current pipelines typically derive skill patches from a single trajectory per task, merge them indiscriminately, and load the entire skill corpus during inference. These choices lead to unreliable evidence extraction, the accumulation of low-quality or even harmful skill edits, and inefficient use of context due to irrelevant or conflicting skill content. We propose SkillCAT, a framework that decomposes this process into three stages. (1) Contrastive Causal Extraction (CCE) samples multiple trajectories per task and contrasts same-task success/failure pairs to find the evidence that explains outcome differences. (2) Assessment-Augmented Evolution (AAE) replays each candidate patch on source-task clones, retains only those that do not damage task outcomes, and then merges the retained patches hierarchically. (3) Topology-Aware Task Execution (TTE) compiles the evolved skills into routable sub-skill topologies, so that inference loads only task-relevant capability nodes. We evaluate SkillCAT on widely-used agent benchmarks, including SpreadsheetBench, WikiTableQuestions, and DocVQA, and further assess cross-model and out-of-distribution generalization. Across these settings, SkillCAT improves the average score over the initial skill by up to 49.69%, demonstrating reliable and effective skill evolution."
+ },
+ "2406.12045": {
+  "ver": "2406.12045v1",
+  "title": "$τ$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+  "authors": [
+   "Shunyu Yao",
+   "Noah Shinn",
+   "Pedram Razavi",
+   "Karthik Narasimhan"
+  ],
+  "pub": "2024-06-17",
+  "upd": "2024-06-17",
+  "comment": "",
+  "jref": "",
+  "abs": "Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific rules, both of which are vital for deploying them in real world applications. We propose $τ$-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language agent provided with domain-specific API tools and policy guidelines. We employ an efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art function calling agents (like gpt-4o) succeed on <50% of the tasks, and are quite inconsistent (pass^8 <25% in retail). Our findings point to the need for methods that can improve the ability of agents to act consistently and follow rules reliably."
+ },
+ "2412.19792": {
+  "ver": "2412.19792v5",
+  "title": "InfAlign: Inference-aware language model alignment",
+  "authors": [
+   "Ananth Balashankar",
+   "Ziteng Sun",
+   "Jonathan Berant",
+   "Jacob Eisenstein",
+   "Michael Collins",
+   "Adrian Hutter",
+   "Jong Lee",
+   "Chirag Nagpal",
+   "Flavien Prost",
+   "Aradhana Sinha",
+   "Ananda Theertha Suresh",
+   "Ahmad Beirami"
+  ],
+  "pub": "2024-12-27",
+  "upd": "2025-08-21",
+  "comment": "",
+  "jref": "",
+  "abs": "Language model alignment is a critical step in training modern generative language models. Alignment targets to improve win rate of a sample from the aligned model against the base model. Today, we are increasingly using inference-time algorithms (e.g., Best-of-N, controlled decoding, tree search) to decode from language models rather than standard sampling. We show that this train/test mismatch makes standard RLHF framework sub-optimal in view of such inference-time methods. To this end, we propose a framework for inference-aware alignment (InfAlign), which aims to optimize inference-time win rate of the aligned policy against the base model. We prove that for any inference-time decoding procedure, the optimal aligned policy is the solution to the standard RLHF problem with a transformation of the reward. This motivates us to provide the calibrate-and-transform RL (InfAlign-CTRL) algorithm to solve this problem, which involves a reward calibration step and a KL-regularized reward maximization step with a transformation of the calibrated reward. For best-of-N sampling and best-of-N jailbreaking, we propose specific transformations offering up to 3-8% improvement on inference-time win rates. Finally, we also show that our proposed reward calibration method is a strong baseline for optimizing standard win rate."
+ },
+ "2608.22793": {
+  "ver": "2608.22793v2",
+  "title": "TRACE: A Self-Evolving Skill Bank for Consistent, Limit-Aware LLM Agents",
+  "authors": [
+   "Wenhao Wu",
+   "Menghao Zhang",
+   "Xin Wang",
+   "Zhi Wang",
+   "Kun Shao",
+   "Jian Luan"
+  ],
+  "pub": "2026-08-24",
+  "upd": "2026-09-03",
+  "comment": "9 pages, 5 figures, 2 tables",
+  "jref": "",
+  "abs": "Reliable deployment of LLM agents in user-facing products depends not on raw task-solving ability but on consistency and limit-awareness: behaving the same way across repeated trials, and recognizing when a request cannot, or cannot yet, be safely fulfilled. CAR-bench exposes this reliability gap in the domain of in-car assistants: an LLM-simulated user issues incomplete or ambiguous requests, requiring the agent to resolve uncertainty through multi-turn dialogue and tool use while strictly adhering to domain policies. Even frontier models show a substantial gap between what they can solve at least once (Pass@3) and what they solve consistently across trials (Pass^k). We bridge this gap with TRACE (TRAjectory-Contrastive Evolution), which iteratively improves a skill-based agent's behavioral knowledge without modifying model weights. This knowledge is organized as a Skill Bank of modular, retrievable skills, each encoding a self-contained set of tool-use rules and behavioral guidelines. TRACE evolves this bank through an agentic self-evolution loop: after each evaluation round, it groups trajectories by the skills invoked and refines each skill by contrasting successful and failed behaviors. The updated bank then guides subsequent rounds, while during deployment the Actor performs state-conditioned skill orchestration at every turn. On GPT-5.5, TRACE improves consistency (Pass^3) by 34.6 points, from 59.9% to 94.5%, while shrinking the gap between potential and reliable performance to just 4.0 points. On the official hidden set, TRACE achieved first place using GPT-5.6-Sol, attaining a Pass^3 score of 70%-a 40% relative improvement over the baseline. These results show that TRACE converts high model potential into stable, consistent performance gain. Project homepage: https://darwin-agent.github.io/Car-bench-TRACE."
+ },
+ "2605.23899": {
+  "ver": "2605.23899v1",
+  "title": "From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills",
+  "authors": [
+   "Zisu Huang",
+   "Jingwen Xu",
+   "Yifan Yang",
+   "Ziyang Gong",
+   "Qihao Yang",
+   "Muzhao Tian",
+   "Xiaohua Wang",
+   "Changze Lv",
+   "Xuemei Gao",
+   "Qi Dai",
+   "Bei Liu",
+   "Kai Qiu",
+   "Xue Yang",
+   "Dongdong Chen",
+   "Xiaoqing Zheng",
+   "Chong Luo"
+  ],
+  "pub": "2026-05-22",
+  "upd": "2026-05-22",
+  "comment": "",
+  "jref": "",
+  "abs": "Language agents increasingly improve by reusing \\emph{skills} -- structured procedural artifacts distilled from past experience. In particular, \\emph{domain-level} and \\emph{model-generated} skills are especially promising. They offer fast adaptation within a domain by encoding domain-specific recurring procedures, and they scale beyond labor-intensive hand-crafting. However, while extraction methods continue to proliferate, understanding remains limited, with no comprehensive study spanning the full skill lifecycle -- \\textbf{experience generation}, \\textbf{skill extraction}, and \\textbf{skill consumption} -- to ask whether such skills actually work, when they work, and what makes them succeed or fail. To close this gap, we build a utility-grounded evaluation framework that provides systematic experimental results across extractors and target agents, covering five diverse agentic task domains. We find that model-generated skills are beneficial on average but exhibit non-trivial negative transfer, and that neither extractors nor targets behave uniformly. A model can be a strong extractor yet a weak consumer, or vice versa, with skill utility independent of model scale or baseline task strength. To explain these patterns, we then dissect each lifecycle stage in depth, analyzing how experience composition shapes skill quality, what properties characterize useful skills, and how the same skill transfers across different consumers. Finally, we translate these findings into a concrete \\emph{meta-skill} that guides skill extraction toward the features tied to actual utility, which consistently improves skill quality across domains and substantially reduces negative transfer."
+ },
+ "2603.25158": {
+  "ver": "2603.25158v5",
+  "title": "Trace2Skill: Distill Trajectory-Local Lessons into Transferable Agent Skills",
+  "authors": [
+   "Jingwei Ni",
+   "Yihao Liu",
+   "Xinpeng Liu",
+   "Yutao Sun",
+   "Mengyu Zhou",
+   "Pengyu Cheng",
+   "Dexin Wang",
+   "Erchao Zhao",
+   "Xiaoxi Jiang",
+   "Guanjun Jiang"
+  ],
+  "pub": "2026-03-26",
+  "upd": "2026-06-04",
+  "comment": "Work in Progress. May version add more experiments",
+  "jref": "",
+  "abs": "Large Language Model (LLM) agents increasingly rely on domain-specific skills, yet manually authoring such skills does not scale, and skills generated purely from parametric knowledge often miss critical operational pitfalls. We introduce Trace2Skill, a framework that consolidates broad execution trajectories in parallel into a unified skill directory through inductive reasoning over agent experience. Trace2Skill supports both deepening existing human-written skills and creating useful skills from weak LLM-generated drafts. Experiments demonstrate the effectiveness of Trace2Skill across diverse domains, including office workflows, math reasoning, and vision QA. Importantly, the evolved skills are not merely memorized artifacts of the trajectories used to create them: they often transfer across model scales, across model families, and to out-of-distribution settings. For example, skills evolved from Qwen3.5-35B trajectories improve a Qwen3.5-122B agent by up to $57.65$ percentage points on WikiTableQuestions. Further analyses show that Trace2Skill outperforms sequential skill editing and ReasoningBank-style retrieval memories, compresses recurring failures and workarounds into standard operating procedures (SoPs), and yields portable skills that can be reused without parameter updates or test-time retrieval."
+ },
+ "2607.07504": {
+  "ver": "2607.07504v1",
+  "title": "Do LLM-Generated Skills Make Better AI Data Scientists? A Component Ablation Across Data-Science Workflows",
+  "authors": [
+   "Wei-Jung Huang"
+  ],
+  "pub": "2026-07-08",
+  "upd": "2026-07-08",
+  "comment": "KDD 2026 Workshop on AI Data Scientist",
+  "jref": "KDD 2026 Workshop on AI Data Scientist",
+  "abs": "Product data scientists often ask LLM-based agents to help with recurring execution tasks such as cleaning data, writing SQL, choosing statistical tests, and formatting results. Reusable skill files are meant to avoid prompting from scratch by packaging guidance for a task family. Expert-written skills can encode high-quality guidance, but writing and maintaining them across many data-science task families creates a manual bottleneck. We ask whether LLM-generated skills offer a useful low-curation alternative: do they improve performance over the task prompt alone? We test this question across four lifecycle stages: data preparation, data extraction, statistical analysis, and reporting, using one generated skill per stage. We find no reliable improvement from full generated skills over No-Skill prompting. We then ask whether any part of the skill is useful by ablating different skill components. The main ablation covers 56 tasks, nine model configurations, and three providers, yielding 7,560 runs. Compared with prompting using the task alone, neither the full generated skill nor any ablated skill variant significantly improves performance; all p-values are at least 0.396, and the total spread across variants is only 1.2 pp. A supplemental token-matched control adds 1,512 runs and finds that Full skills perform similarly to task-irrelevant skill-formatted content. The results caution against using one LLM-generated skill per data-science workflow as a default single-shot prompting strategy."
+ },
+ "2609.25299": {
+  "ver": "2609.25299v1",
+  "title": "Making Agents More Consistent: Skills Should Form Habits for Repeat Tasks",
+  "authors": [
+   "Travis Weber",
+   "Rohit Taneja"
+  ],
+  "pub": "2026-09-21",
+  "upd": "2026-09-21",
+  "comment": "12 pages, 2 figures",
+  "jref": "",
+  "abs": "On repeated work, agents are inconsistent. We ran 42 tasks three times each and found that, depending on the model, 38% to 74% returned answers that did not agree. Consistency is what a buyer, an auditor, or a regulator requires, and agents do not have it. They are wasteful too: 95.3% to 97.2% of what an agent generates goes to re-deriving a plan the system already knows. We propose skill habit formation. An agent mines its own execution history for candidate skills, deterministic variants that compete against the incumbent rather than replacing it. A candidate declares the region of input space it claims, so the common case runs as a script and the rest falls through to reasoning. Four gates of ascending cost admit candidates; the central one tests a candidate's execution trace against a retained reference, within a tolerance measured from that reference's own run-to-run variability. On text-to-SQL, three of four reasoning arms reproduced their own output on 11 to 13 of 42 repeated questions and the fourth on 26 of 42, while a habit-formed variant reproduced on all 456 dispatches we repeated and was non-inferior to every arm it replaced (p<0.0001). It also used 14% to 56% fewer tokens, turning net positive after 7 to 53 reuses. We measured what this costs in accuracy. The guard admitted work it should have deferred on 2.6% of natural paraphrases and 26% of inputs near its boundary, and 11 of 13 such failures were invisible to the trace-conformance gate at any threshold. Deterministic errors repeat exactly: a bad habit is as reliable as a good one, and that is the price of the property that makes the system auditable. Separating routing from parameter extraction raised end-to-end accuracy from 0.888 to 0.952 at 43% of the cost."
+ },
+ "2609.26863": {
+  "ver": "2609.26863v3",
+  "title": "Towards Strategy-Level RSI for Skill-Augmented Agents: Learning When to Reuse Skills from Execution Feedback",
+  "authors": [
+   "Shuang Guo",
+   "Xiaobo Sui",
+   "Fei Jiang",
+   "Ruixin Li",
+   "Manxiang Li",
+   "Rong Li",
+   "Ziyang Ou"
+  ],
+  "pub": "2026-09-22",
+  "upd": "2026-10-09",
+  "comment": "21 pages, 7 figures, 13 tables. Code: https://github.com/kuafu/SkillApt ; Project page: https://gym.codeflying.net/",
+  "jref": "",
+  "abs": "Long-running agents accumulate reusable Skills, but a Skill that is semantically relevant to a task is not necessarily worth loading in the current state. We study the applicability question that arises once a candidate Skill is known: should it be loaded in the current state? We propose SkillApt, which uses matched WITH/WITHOUT Skill executions on the same task state as persistent evidence, estimates the conditional marginal utility of the Skill, and chooses LOAD or ABSTAIN accordingly. The base model, agent architecture, and Skill contents stay fixed; only the external deployment policy changes. We call this constrained setting strategy-level recursive self-improvement (Strategy-Level RSI). On 20 Skills and 160 held-out states, as paired evidence accumulates, SkillApt's task success rises from 81.9% under a cold start to 91.3%, matching a strong zero-shot LLM controller; yet SkillApt activates Skills on only 26.3% of states, versus 98.8% for the zero-shot controller. A hard-candidate study shows that non-optimal Skills mostly leave correctness unchanged while raising execution cost, and occasionally cause correctness harm. An ablation shows that a history recording only WITH success makes the policy load almost everywhere, whereas paired evidence substantially improves selectivity. These results indicate that relevance is not applicability: the main effect of execution evidence is not to make the model stronger but to change how existing Skills are deployed, moving the system from near-always loading to selective reuse."
+ },
+ "2610.09832": {
+  "ver": "2610.09832v2",
+  "title": "SkillForge: Co-Evolving Skills and Agents via Dynamic Skill Lifecycles",
+  "authors": [
+   "Yuyao Ge",
+   "Yiwei Wang",
+   "Yuchen He",
+   "Baolong Bi",
+   "Lingrui Mei",
+   "Jiayu Yao",
+   "Lizhe Chen",
+   "Shenghua Liu"
+  ],
+  "pub": "2026-10-07",
+  "upd": "2026-10-14",
+  "comment": "Accepted at NeurIPS 2026",
+  "jref": "",
+  "abs": "Memory-augmented reinforcement learning strengthens LLM agents' ability to solve complex long-horizon tasks. Skills are one such form of memory, pairing instructions with an applicability condition over task types. However, retaining every skill indiscriminately as the policy improves lets obsolete or harmful entries accumulate and mislead the agent. We propose SkillForge, an agentic RL method that compiles and evolves the skill library through a fitness-driven skill lifecycle of trial, active, stable, and retired states, so that the skills and the model co-evolve throughout training. A pre-RL evaluation phase first uses the base model's own rollouts to pre-retire low-fitness skills, yielding a filtered library that then seeds supervised fine-tuning. Reinforcement learning takes over from this checkpoint, and at each iteration selective retirement, stabilization, and LLM-guided mutation continue to forge the skill library alongside policy optimization. Across multiple interactive agent benchmarks, SkillForge achieves the highest aggregate success rate, delivering up to 7.8% relative improvement over the strongest baseline while keeping the skill library compact throughout training. We introduce SkillFurnace, a dataset of 5k+ annotated records bundling retirement-filtered SFT trajectories, evolved skill libraries with fitness annotations, and retirement events with human-annotated failure categories to support research on skill quality and lifecycle management."
+ },
+ "2611.40028": {
+  "ver": "2611.40028v1",
+  "title": "Certifying That an Agent Skill Helps: Anytime-Valid, Resubmission-Proof and Verifiable Admission for Skill Registries",
+  "authors": [
+   "Sai Praveen Chettupalli",
+   "Narahara C. Dingari"
+  ],
+  "pub": "2026-11-29",
+  "upd": "2026-11-29",
+  "comment": "59 pages, 6 figures. Under review at JMLR. Code and data: https://github.com/ncdingari/skill-admission-gate",
+  "jref": "",
+  "abs": "Skill registries for LLM agents decide which skills to list by running an agent with and without each skill. These decisions are sequential, span many skills, and face resubmission. We assemble a gate that stays valid under all three: a paired exam on commit-reveal hidden variants, a betting test with a futility margin, online e-value false-discovery control with alpha-spending over a skill's resubmissions, and a credential from which anyone can recompute the decision. For gates whose exams are fixed in advance, we show that resubmission protection costs an honest author, up to additive constants, at least the entropy of their attempt count in units of the information per variant; spending the error budget according to the attempt-count law attains this, and a level-tuned mixture of bets attains it to first order without knowing the effect. In simulation, in a registry past its first 50 exams that also controls its false-discovery rate online, that control sets the level in over 99% of exams, so resubmission protection is nearly free. Per-skill evidence is still too thin for sequential certification: on two public benchmarks, no betting test admits a skill from 10 paired units, and online control admits 2.4 of 87 SkillsBench skills from 18. In committed live studies on generated task families with Claude Haiku 5.5 and Nemotron 3.5 Super VL, the gate admitted every skill whose lift could be certified within the committed budget, including both skills we wrote to help and all three published skills it tested, and refused a planted answer leak, skills with wrong instructions and every placebo that did not itself raise the pass rate. On a task family built by Google DeepMind no published math skill helped, and the gate refused them all; with Nemotron a skill we wrote to hurt helped slightly and reached the variant cap unadmitted. Anyone can recompute every decision from the released ledger."
+ },
+ "2612.35807": {
+  "ver": "2612.35807v1",
+  "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
+  "authors": [
+   "Michael Glass",
+   "Shankar Subramanian",
+   "Gaetano Rossiello",
+   "Kavitha Srinivas",
+   "Michael Katz"
+  ],
+  "pub": "2026-12-21",
+  "upd": "2026-12-21",
+  "comment": "",
+  "jref": "",
+  "abs": "How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outcome-conditioned likelihood ratios, are validated only indirectly through downstream task success. We construct counterfactual ground truth for real tool-using agents: a recorded trajectory is replayed at the boundary between the agent harness and the language model, branched after a chosen step, and continued live by the same policy, so the empirical success rate of the continuations estimates the value of the state after that step and the difference between consecutive steps estimates the advantage of the action taken. We release CreditBench, a component-level evaluation of credit assignment methods. It comprises 980 trajectories over three benchmarks of data analysis, data-lake question answering and spreadsheet manipulation, with value, advantage and cost labels on 2,589 steps and confidence intervals. We evaluate twelve credit assigners, including nine LLM judges, and compare the resulting method ranking with the ranking induced by the human step-correctness labels of AgentProcessBench. Given the outcome, the best judges recover the sign of a decisive step's advantage on 77-79% of the steps they commit to and locate the step that decided the run in 39% of trajectories, but no judge recovers the size of an advantage, and without the outcome sign accuracy falls to chance for most judges. Human correctness labels rank the judges like our attribution metrics (Kendall 0.6) and unlike our sign-accuracy metric (0.06). Human labels are a fair proxy for choosing a culprit finder and a poor one for choosing a training signal."
+ },
+ "2611.22017": {
+  "ver": "2611.22017v3",
+  "title": "How Do We Cross the Boundary of Human Knowledge? SkillBuffBench, a Benchmark for Skill-Augmented AI Agents",
+  "authors": [
+   "Gengyue Dong",
+   "Ye Wei",
+   "Zheng Zhu",
+   "Yidong Han",
+   "Jiale Miao",
+   "Wencheng Yin",
+   "Yuxuan Zhang",
+   "Yian Hu",
+   "Guanghui Li"
+  ],
+  "pub": "2026-11-17",
+  "upd": "2026-12-20",
+  "comment": "38 pages, 7 figures, 12 tables. Work in progress, updated on a rolling basis. v3: first results (XRD refinement in two harness-model pairs), two pilots and a historical comparison; three tasks and three authors added",
+  "jref": "",
+  "abs": "Agent Skills, file-based packages of procedural knowledge that a coding agent can load on demand, are shipped by every major agent harness, yet evidence for how much they help comes almost entirely from settings where the right Skill is hand-picked and the agent starts from a blank slate. Neither holds in deployment, where an agent chooses from whatever library is installed and often carries memory from earlier work. We present SkillBuffBench, a benchmark and paired evaluation protocol built on a full factorial design: three levels of Skill access (none, curated, and automatic invocation from an installed library), two memory modes, four agent harnesses and a common pool of state-of-the-art proprietary and open-weight models, every model run under every harness. Tasks are research problems contributed by domain experts with the Skills they use, currently in materials science, biology and medicine. Runs are marked by deterministic verifiers, uncertainty comes from a paired, task-level bootstrap, and cost, agent rounds and wall-clock time are reported next to the score. This version describes the design, protocol, tasks and Skills, and reports the first completed runs, on refining unit cells from powder X-ray diffraction patterns. In Codex with GPT-6 Astra, the curated Skills more than halved a run's time and tokens; they raised the score on one of three patterns and lowered it on another, and on the third the runs without Skills over-fitted the background and were ruled invalid. A repeat in Claude Code with Claude Fable 5.2 did not reproduce these differences: five of its nine runs without Skills were ruled invalid, and on the two patterns left no difference in score was established. We also report two pilots, on a spheroid imaging task and on 389 pathology reports, and historical results on a regulatory-target task. Results, tasks and analysis will be added on a rolling basis."
+ },
+ "2612.38463": {
+  "ver": "2612.38463v1",
+  "title": "Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries",
+  "authors": [
+   "Xing Zhang",
+   "Guanghui Wang",
+   "Yanwei Cui",
+   "Ziyuan Li",
+   "Wei Qiu",
+   "Fangwei Han",
+   "Bing Zhu",
+   "Peiyang He"
+  ],
+  "pub": "2026-12-23",
+  "upd": "2026-12-23",
+  "comment": "",
+  "jref": "",
+  "abs": "Self-evolving LLM agents can retain harmful advice in growing skill libraries despite continued evaluation. Judge bias affects skill removal and admission differently. When feedback weakens measured effects without changing their sign, zero remains a meaningful decision boundary, while a permissive admission rule can allow much greater true harm. We identify sparse skill use, optimistic feedback and routing changes as interacting causes of this skill lock-in. We introduce PAWL (Paired Anytime-valid Watchdog for Libraries), a lifecycle that estimates a skill's contribution on the tasks where it is used. It randomly withholds skills to maintain task-matched no-skill references and uses confidence bounds valid under repeated inspection to govern removal and admission. Experiments across four solver families and two live LLM judges show stronger harmful-skill detection and more selective admission. In one matched optimistic-feedback setting, PAWL retires 16 of 18 planted harmful skills, versus two for the success-count baseline. Separate replays show that normalizing success counts by skill use remains insufficient. On screened, loop-synthesized coding skills, PAWL admits 15 of 18 helpful candidates and none of 18 harmful candidates under strong simulated optimistic feedback within the tested budget. These findings establish measurement, threshold choice and sustained exposure as central design considerations for self-evolving skill libraries."
+ },
+ "2606.08275": {
+  "ver": "2606.08275v1",
+  "title": "Causal Agent Replay: Counterfactual Attribution for LLM-Agent Failures",
+  "authors": [
+   "Jaineet Shah"
+  ],
+  "pub": "2026-06-06",
+  "upd": "2026-06-06",
+  "comment": "Open-source: https://github.com/jaineet17/causal-agent-replay",
+  "jref": "",
+  "abs": "When an LLM agent fails -- issues a refund it should not have, calls the wrong tool, leaks data -- existing tooling answers what happened (observability) or whether it passed (evaluation), but not which step caused the failure. The obvious heuristics are wrong: the step that executes the harmful action is usually not the step that decided on it, and LLM-judge attribution is correlational and unreliable (state-of-the-art step-level accuracy on the Who&When benchmark is about 14%). We present Causal Agent Replay (CAR), which answers the question by intervention: it models an agent run as a structural causal model, applies a do-operation to a step, and re-executes the trajectory forward under the same stochastic policy, measuring the shift in the outcome distribution. We define an intervention algebra over agent steps, a single-step contrastive estimator whose point-of-commitment rule resolves a confound specific to stochastic run-forward, and a budget-bounded Monte-Carlo Shapley estimator that splits credit across interacting steps. Every effect is reported with confidence intervals. We validate against synthetic structural causal models with planted ground truth: the contrastive estimator recovers the pivotal step, and Shapley recovers a two-step interaction (0.44, 0.45, ~0; efficiency sum 0.909 versus the analytic 0.91). CAR is open source and runs on hosted or free local models."
+ },
+ "2607.22520": {
+  "ver": "2607.22520v1",
+  "title": "The Regression Tax: Decomposing Why Skills Help and Hurt LLM Agents",
+  "authors": [
+   "Darshan Tank",
+   "Baran Nama"
+  ],
+  "pub": "2026-07-24",
+  "upd": "2026-07-24",
+  "comment": "",
+  "jref": "",
+  "abs": "Adding procedural skills to an LLM agent is typically evaluated by average improvement in task success. However, this metric hides an important cost: skills can also make agents worse. We measure both sides by comparing agents with and without skills across nearly 6,000 runs spanning two office automation benchmarks and three model harness stacks. This allows us to distinguish two outcomes. A regression is a task solved without skills but failed after skills are added. A residual failure is a task that fails both with and without skills. We find that regressions are substantial enough that the best performing skills outperform others primarily by regressing less, not by gaining more. We identify three causes of regression: (i) skill description osmosis, a skill changes an agent's behavior simply by being present in context, even when it is never invoked; (ii) grounding displacement, a skill's prescribed procedure overrides how the agent interprets its inputs; and (iii) verification displacement, where the procedure suppresses checks the agent would otherwise perform on its outputs. Analysing persistent failures reveals the same underlying pattern. Existing skills overemphasize procedural guidance the stage least often responsible for failure while under supporting grounding and verification, the dominant sources of remaining errors. After correcting evaluation artifacts and studying traces, we find many regressions and persistent failures recoverable through better grounding and verification. Procedural skills should be evaluated by decomposing their net effect into gains and regressions, not by aggregate improvement alone. We identify three regression modes skills should avoid, and find that reliability depends more on grounding and verification than on procedural skill choice."
+ },
+ "2605.25338": {
+  "ver": "2605.25338v1",
+  "title": "CausalFlow: Causal Attribution and Counterfactual Repair for LLM Agent Failures",
+  "authors": [
+   "Akash Bonagiri",
+   "Devang Borkar",
+   "Gerard Janno Anderias",
+   "Setareh Rafatirad",
+   "Houman Homayoun"
+  ],
+  "pub": "2026-05-25",
+  "upd": "2026-05-25",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM) agents frequently fail on multi-step tasks involving reasoning, tool use, and environment interaction. While such failures are typically logged or retried heuristically, they contain structured signals about where execution broke down. We introduce CausalFlow, an interventional framework that converts failed agent traces into minimal counterfactual repairs and reusable supervision. CausalFlow models execution traces as sequential chains of dependent steps and computes Causal Responsibility Scores(CRS) via step-level counterfactual intervention to identify failure-inducing steps. For these steps, we generate minimally edited repairs that flip the final outcome to success, producing validated contrastive pairs of the form (wrong step, corrected step). CausalFlow supports two complementary uses: targeted test-time repair that recovers from failures with minimal behavioral drift, and training-time supervision suitable for offline preference optimization or reward modeling. Across four benchmarks spanning mathematical reasoning, code generation, question answering, and medical browsing, CausalFlow converts failed executions into validated minimal repairs with high minimality and causal-consensus scores, and demonstrates that causal attribution is necessary for reliable improvement across diverse agent tasks, outperforming heuristic refinement in complex retrieval settings while producing more localized repairs throughout. These results demonstrate that interventional analysis over structured execution traces provides a principled and scalable mechanism for transforming agent failures into reliability gains and learning-ready supervision."
+ },
+ "2606.14239": {
+  "ver": "2606.14239v2",
+  "title": "SelfEvoSkill: Paired Execution Audits for Skill Revision without External Outcome Supervision",
+  "authors": [
+   "Haowen Gao",
+   "Haoran Chen",
+   "Can Wang",
+   "Shasha Guo",
+   "Liang Pang",
+   "Zhaoyang Liu",
+   "Huawei Shen",
+   "Xueqi Cheng"
+  ],
+  "pub": "2026-06-12",
+  "upd": "2026-10-03",
+  "comment": "29 pages, 8 figures",
+  "jref": "",
+  "abs": "Agent skills provide LLM agents with reusable procedures, but a given skill may be incomplete, ineffective, or misleading for the current task. Existing methods for revising skills typically rely on external outcome supervision, such as task rewards, performance on a separate validation set, or feedback from deployment, to decide which updates to retain. However, this supervision may be costly or unavailable when adapting a skill to a new task. Using execution behavior as an alternative signal is challenging: a single run reflects the combined effects of the agent, task, and workspace, making the skill's contribution difficult to isolate. Comparing executions with and without the skill, while holding these factors fixed, provides evidence about how the skill changes behavior. We introduce SelfEvoSkill, which links these behavioral differences to relevant skill passages and iteratively revises and reevaluates those passages through subsequent executions. Checks derived once from the task's explicit requirements prevent revisions from violating task constraints. Across 89 containerized tasks in 8 professional domains, under the same best-of-two evaluation budget, SelfEvoSkill attains a 73.9% mean task reward, exceeding the no-skill condition by +33.0 percentage points and the benchmark's curated skill by +17.2 percentage points, while skill evolution receives neither task rewards nor benchmark verifier outputs. In controlled ablations, using two with-skill runs instead of a matched with/without-skill pair reduces mean reward by 4.6 percentage points, while limiting revision to one round reduces it by 9.0 points relative to repeated revision. Together, these results show that behavioral differences between matched executions can provide an effective signal for revising skills when outcome supervision is unavailable."
+ },
+ "2609.33153": {
+  "ver": "2609.33153v2",
+  "title": "What Does a Skill Actually Do? Estimands and Evaluation Validity for Tool and Skill Use in LLM Agents: A Critical Review",
+  "authors": [
+   "Shuyang Zhang"
+  ],
+  "pub": "2026-09-27",
+  "upd": "2026-10-01",
+  "comment": "50 pages; critical narrative review. Expanded literature coverage and study-level evidence tables; clarified evaluation estimands and methodological analyses; revised figures and text",
+  "jref": "",
+  "abs": "Reported improvements from tools and reusable skills in large language model agents refer to different comparisons. This critical narrative review examines what these evaluations estimate and which conclusions their designs support. The review checks the roles of one hundred cited papers and extracts focal evaluation designs in detail from thirty-five studies. Targeted readings of thirty-five additional published or accepted studies broaden coverage of tool creation, memory, interactive benchmarks, reliability, and risk. Designs are characterized by treatment contrast, target population, outcome, budget constraint, summary measure, and identification assumptions. Analytic decompositions and counterexamples show that pairing runs on the same task does not itself identify an invocation effect when evaluation conditions on a trigger within the treated run. Paired gain and regression counts describe discordance under the coupling protocol rather than the share of tasks whose expected outcomes worsen. Total effects of deploying a module answer a different question from efficiency under a common budget. Comparisons across studies distinguish curated skill provision from retriever replacement, task populations from triggered subsets, and preparation costs from marginal usage costs. Publication status and reading depth are recorded. The review provides a methodological synthesis and a reporting checklist to help align claims about tools and skills with the comparisons their evaluation designs support."
+ },
+ "2609.11682": {
+  "ver": "2609.11682v1",
+  "title": "COBRA-Skills: Contextual Bandit-Guided Evolution for Agent Skill Optimization",
+  "authors": [
+   "Pingchen Lu",
+   "Xiangyi Wang",
+   "Xiang Li",
+   "Jie Mao",
+   "Zikun Qu",
+   "Junfeng Luo",
+   "Yao Shu",
+   "Bryan Kian Hsiang Low",
+   "Zhongxiang Dai"
+  ],
+  "pub": "2026-09-10",
+  "upd": "2026-09-10",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM) agents can benefit from reusable skills distilled from prior task experience, yet existing skill optimization methods often rely on costly execution-based evaluation and substantial task data. We introduce \\textbf{COBRA-Skills}, an efficient framework that formulates skill optimization as budgeted sequential optimization over a dynamically evolving candidate space. COBRA-Skills couples contextual-bandit-guided prioritization with evidence-grounded skill evolution, selectively allocating evaluations to promising or informative candidates while continually refining the skill population from execution feedback. Across six heterogeneous agent benchmarks and three target models, COBRA-Skills consistently achieves the strongest average performance among compared methods, while reducing optimization cost by 55--58\\% relative to SkillOpt and using only 50 unique optimization examples per benchmark. Further analyses show that COBRA-Skills remains robust to changes in the agent harness and performs effectively when the target model itself is used for skill generation and refinement."
+ },
+ "2605.10516": {
+  "ver": "2605.10516v2",
+  "title": "Consistency as a Testable Property: Statistical Methods to Evaluate AI Agent Reliability",
+  "authors": [
+   "Harsh Raj",
+   "Niranjan Orkat",
+   "Suvrorup Mukherjee",
+   "Aritra Guha",
+   "Cheryl Flynn",
+   "Subhabrata Majumdar"
+  ],
+  "pub": "2026-05-11",
+  "upd": "2026-11-07",
+  "comment": "NeurIPS 2026",
+  "jref": "",
+  "abs": "This paper establishes a rigorous measurement science for AI agent reliability, providing a foundational framework for quantifying consistency under semantically preserving perturbations. By leveraging $U$-statistics for output-level reliability and kernel-based metrics for trajectory-level stability, we offer a principled approach to evaluating agents across diverse operating conditions. Our proposal highlights the important distinction between the core capability and execution robustness of an agent, showing that minor task-level variations can induce complete strategy breakdowns despite the agent possessing the requisite knowledge for the task. We validate our framework through extensive experiments on three agentic benchmarks, demonstrating that trajectory-level consistency metrics provide far greater diagnostic sensitivity than traditional pass@1 rates. By providing the mathematical tools to isolate where and why agents deviate, we enable the identification and rectification of architectural concerns that hinder the deployment of agents in high-stakes, real-world environments."
+ },
+ "2606.05263": {
+  "ver": "2606.05263v2",
+  "title": "Learning Which Evidence-Seeking Decisions Matter: Calibrated Counterfactual Replay for Language Agents",
+  "authors": [
+   "Renwei Meng",
+   "Chengyi Sun",
+   "Hongyi Zhang",
+   "Xiaoyi Hou"
+  ],
+  "pub": "2026-06-03",
+  "upd": "2026-11-19",
+  "comment": "31 pages, 9 figures. Accepted at the Asian Conference on Machine Learning (ACML 2026)",
+  "jref": "",
+  "abs": "Language agents answer questions by searching, reading, and checking claims. A reward on the final answer says little about which of those decisions earned it, since an agent can reach the right string after redundant searches or with half the evidence missing. We treat the question as an experiment. At a saved decision point, PCCC-RL, for prefix-conditioned counterfactual credit, restores the tool state, runs the action the agent chose alongside a feasible alternative, and lets the same frozen policy finish both branches. The difference in final score then samples what the decision was worth. Replaying everything is too expensive, so the method predicts each action's credit up front, checks a random subset, and uses the recorded selection probabilities to correct the errors of that prediction, spending the budget where a further check can still move the training signal. Alternatives are drawn from the prefix alone, which keeps the comparison a usable gradient baseline. On HotpotQA and MuSiQue, joint exact match, requiring a correct answer together with complete supporting evidence, reaches 56.71% and 36.82%, gains of 4.19 and 3.86 points over a baseline with the same replay access. The gain concentrates in complete evidence chains and accumulates over many updates. Single-update effects stay uncertain, and citation coverage and scope distinctions such as \"none\" versus \"not all\" remain open."
+ },
+ "2611.00544": {
+  "ver": "2611.00544v1",
+  "title": "Skill++: Towards Lifelong Agents via Routing-Aware Skill Refinement",
+  "authors": [
+   "Hanrong Zhang",
+   "Minghao Liang",
+   "Jiawei Wu",
+   "Yankai Chen",
+   "Shicheng Fan",
+   "Zhiwei Liu",
+   "Enze Ma",
+   "Junwei Yuan",
+   "Tianyi Wang",
+   "Dehai Min",
+   "Kening Zheng",
+   "Xue Liu",
+   "Philip S. Yu"
+  ],
+  "pub": "2026-10-31",
+  "upd": "2026-10-31",
+  "comment": "",
+  "jref": "",
+  "abs": "Large language model (LLM) agents extend their capabilities with skills, each with a name, a description, and a body. Under progressive disclosure, an LLM router selects skills by name and description alone and loads only the selected bodies. Skill libraries grow continually as users and agents add new skills. Because the router relies on this metadata, a similar new skill can displace an earlier one, breaking previously correct routing even though the earlier skill and the router are unchanged. This routing interference is aggravated for public skills, whose descriptions may not match their bodies. We formulate the problem as lifelong skill routing, a class-incremental continual learning problem. A solution must keep earlier skills selectable without suppressing new ones. Existing approaches fall short, since continually retraining the router risks catastrophic forgetting and rewriting methods either ignore similar skills or require per-skill feedback. We therefore propose Skill++, which rewrites only the name and description of each incoming skill, without router training or labeled data. The new description states what the body supports, how the skill differs from its closest predecessor, and what related work it excludes. As a library grows to 731 skills over ten sessions, Skill++ selects all required skills for 76.3% of queries, versus 36.4% under the original metadata. Across three benchmarks and five LLM routers, it outperforms all compared approaches, and its gains carry over to the Codex CLI agent harness."
+ },
+ "2612.10564": {
+  "ver": "2612.10564v1",
+  "title": "Does Blocking One Action Help LLM Agents Learn Better Skills?",
+  "authors": [
+   "Chirag Arora",
+   "Kartik Madan"
+  ],
+  "pub": "2026-12-07",
+  "upd": "2026-12-07",
+  "comment": "12 pages, 2 figures. Includes a reproducibility archive with executable verification",
+  "jref": "",
+  "abs": "A successful run can include steps the agent could have skipped. We test whether blocking one selected action during a second attempt helps a large language model learn a better skill. A skill in our study is a list of commands that can be run again. For each of 12 simulated tasks, the model learns from a successful run. In the main comparisons, it also sees one repeat attempt on the same task. We compare an ordinary attempt, one prompted to find a different solution, and one with the selected action blocked. We test each learned list on three versions of the task. One keeps the original rules and command limit, one allows fewer commands, and one changes what counts as success. The blocked-action and ordinary attempts led to identical lists for all 12 tasks. Both solved 23/36 test cases. Asking for a different solution led to lists that solved 16/36 cases overall and three cases with fewer commands, where the blocked-action lists solved none. Learning from the successful run alone solved 24/36 cases. On these tasks, blocking an action offered no improvement over an ordinary second attempt."
+ },
+ "2610.27714": {
+  "ver": "2610.27714v1",
+  "title": "When Does Experience Memory Help Closed-Loop LLM Driving Agents? A Controlled Evaluation with Resampled Warmup Pools, Token-Matched Fillers, and Audited Baselines",
+  "authors": [
+   "Yingxin Jia",
+   "Xuanyi Li"
+  ],
+  "pub": "2026-10-20",
+  "upd": "2026-10-20",
+  "comment": "ACML 2026",
+  "jref": "",
+  "abs": "When does experience memory help a closed-loop LLM driving agent? Published gains cannot say, because the two factors we find to matter most, which warmup experiences the pool contains and what any injected tokens do to the prompt, are controlled in none of them. We answer with a controlled evaluation on one audited HighwayEnv testbed (1Hz, gpt-4o-mini for the decisive contrasts). We treat the warmup pool as a resampled random factor (ten disjoint pools) and add token-matched irrelevant-filler controls, oracle-certified diagnostics, caution-pricing metrics, and quantified audits of the baseline ports. The probe suite spans flat-text retrieval (a DiLu port), a single-frame grid port (RESPOND-inspired), our episodic temporal-graph memory, a retrieval-free consolidated rulebook, and a flat K-step observation-history baseline. Four findings follow, each a property of this testbed. (1) Headline memory gains belong to the warmup draw. The reported pool is the best of ten for both retrieval memories, which beat No-Memory in only one pool of ten (sign test p=0.011), and even the rulebook's apparent pool-immunity collapsed on five fresh draws. (2) No retrieval design tested exceeds token-matched filler. The collision-only merge ceiling is reached by a single 15-token caution instruction, and metrics that price caution erase the rulebook's lead. (3) Representational sophistication is nowhere robustly operative. (4) Baseline port quality silently inverts conclusions. On this testbed, a single-pool comparison without filler controls would have reported memory gains that these controls reverse. We release the testbed, audited ports, seeds, and caches."
+ },
+ "2610.08875": {
+  "ver": "2610.08875v2",
+  "title": "An Empirical Study of Agent Skills' Downstream Utility",
+  "authors": [
+   "Yu Cheng",
+   "Dehai Zhao",
+   "Zhongxin Liu",
+   "Qing Huang",
+   "Zhenchang Xing",
+   "Xiaoxue Ren"
+  ],
+  "pub": "2026-10-06",
+  "upd": "2026-10-08",
+  "comment": "",
+  "jref": "",
+  "abs": "Agent Skills package procedural guidance and resources for reuse, but a relevant Skill does not necessarily improve task performance. Existing studies characterize Skill content and evaluate downstream performance, yet provide limited explanations of how utility depends on content, execution configuration, and multi-Skill organization. We conduct an empirical study on 87 SkillsBench tasks, defining downstream utility as the pass-rate difference from No-Skill on the same tasks under the same model--harness configuration. We compare the same Skills across nine configurations, then examine alternative published Skills and organizations of fixed Skill sets under three selected configurations. We retrieve marketplace candidates from a curated corpus of 37,596 Skills. LLM-assisted analysis of content, execution traces, and final artifacts, followed by author review, relates provided support to actual use and task outcomes. The same Skills help some configurations and hurt others on 36.78\\% of tasks, with trajectories showing that recommended procedures can become an execution burden. Relevance rankings overlook more useful candidates. Within the evaluated candidate sets, reranking by support for required operations raises first-choice pass rates by 4.35--5.80 percentage points across the three configurations. We derive 17 authoring practices linking executable procedures to recovery, preservation of task requirements, and checks on final artifacts. Stage Plan and Dependency DAG outperform use order alone, with DAG's additional benefits concentrated in tasks supplied with five or six Skills. These findings guide developers to assess usable operation support, allow procedure adaptation while preserving task requirements, and make artifact dependencies explicit when organizing Skills."
+ },
+ "2607.28048": {
+  "ver": "2607.28048v4",
+  "title": "SKILL-KD: Contrastive Skill Distillation for LLM Agents",
+  "authors": [
+   "Qiming Shi",
+   "Yibo Dou",
+   "Jiawen Zhu",
+   "Yulong Tao",
+   "Linbo Jin",
+   "Zhaolu Kang",
+   "Yunfan Zhou",
+   "Di Weng"
+  ],
+  "pub": "2026-07-30",
+  "upd": "2026-10-13",
+  "comment": "",
+  "jref": "",
+  "abs": "Skill-based prompting has become a practical mechanism for improving LLM agents, yet existing methods often treat skills as summaries of the agent's own experience or of successful demonstrations. This creates a mismatch for weaker student agents. A failed trajectory may not reveal the missing knowledge or strategy, while a teacher trajectory may be too implicit to internalize. We propose SKILL-KD, a contrastive skill distillation framework that treats skills as an explicit distillation medium between agents of different capabilities. Given a student failure and the teacher trajectory on the same task, SKILL-KD distills their actionable discrepancy into a textual skill patch, evaluates it by re-running the student, and iteratively refines it when the student still fails. To prevent skill drift from repeated local updates, SKILL-KD maintains trace-linked edit histories and performs Drift-Aware Skill Consolidation to decide whether each patch is added, merged, or skipped. Across five agent benchmarks and two student settings, SKILL-KD consistently improves frozen student agents over fixed-model adaptation baselines."
+ },
+ "2612.12383": {
+  "ver": "2612.12383v1",
+  "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+  "authors": [
+   "Jiaxi Li",
+   "Huaqin Zhao",
+   "Zhisheng Qi",
+   "Haowen Xu",
+   "Bing He",
+   "Zhongzhi Li",
+   "Ninghao Liu",
+   "Yu Wang",
+   "Jin Lu"
+  ],
+  "pub": "2026-12-08",
+  "upd": "2026-12-08",
+  "comment": "21 pages, 4 figures",
+  "jref": "",
+  "abs": "Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing approaches primarily distill successful trajectories or analyze failures holistically, without tracing errors to their root causes or examining how they propagate across execution steps, which limits targeted skill refinement and obtaining fine-grained failure experience. To address these limitations, we propose Forth-and-Back, an experiential learning framework for self-evolving agents. Forth-and-Back induces reusable skills from successful trajectories and traces failures backward through execution steps to identify their root causes. Then it uses these attributions to repair defective skills and distill failure experiences that guide future skill invocations and primitive actions. Over the strongest baselines, Forth-and-Back gains up to 10.3 percentage points in task success on WebArena-verified and 12.0 and 7.9 points in task and scenario completion on AppWorld. Backward stepwise tracing also leads to higher downstream success rates. The code is available at https://github.com/plusnli/Forth-and-Back."
+ },
+ "2611.25534": {
+  "ver": "2611.25534v2",
+  "title": "How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study",
+  "authors": [
+   "Litao Guo",
+   "Man Chen",
+   "Xinli Xu",
+   "Jinsong Zhou",
+   "Zixin Zhang",
+   "Ying-Cong Chen"
+  ],
+  "pub": "2026-11-19",
+  "upd": "2026-12-24",
+  "comment": "Project repository: https://github.com/EnVision-Research/SkillDiff",
+  "jref": "",
+  "abs": "Agent skills are documents in which experts write down procedural knowledge, and models increasingly maintain them by rewriting them without feedback. Such rewriting could adapt a skill to the model that uses it or erode the expert knowledge that makes it useful, yet how skills evolve under this feedback-free self-evolution has not been studied. We let models rewrite expert skills round after round without any task, run or judgment and run agents built on the same models with the rewritten skills. Our experiments show that the skills lose value rather than improve, as every model we test performs worse with them on every benchmark, by 15 points on average on SkillsBench after thirty rounds. Sampling each model's prior with skills it writes from the topic alone, we find that rewriting pulls skills toward this prior and gives up first the knowledge outside it. Putting this knowledge back recovers much of the lost pass rate, so an expert's skill is valuable largely for what the model does not write on its own. Building on this insight, SkillDiff marks this knowledge in place and raises the pass rate on SkillsBench by 4.8 points on average without feedback or any change to the skill's text. Project repository: https://github.com/EnVision-Research/SkillDiff."
+ }
+}

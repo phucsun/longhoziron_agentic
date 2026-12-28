@@ -1,0 +1,18 @@
+('TOP dài', 6) 1714362
+('TRỘI, nhóm đọc-ghi (đề xuất)', 'có sửa') 240
+('TRỘI, nhóm đọc-ghi (đề xuất)', 'không bằng R(t) nào với một t chung') 83
+('đọc-ghi, sớm nhất', 'có sửa') 240
+('đọc-ghi, sớm nhất', 'không bằng R(t) nào với một t chung') 87
+('đồng ghi, hai thời điểm', 'có sửa') 240
+('đồng ghi, hai thời điểm', 'không bằng R(t) nào với một t chung') 77
+('τ sớm nhất (f5c)', 'có sửa') 240
+('τ sớm nhất (f5c)', 'không bằng R(t) nào với một t chung') 101
+1400 0 nhóm ('item', 'I7') số ô 9 nhân chứng khớp cả nhóm 1 trong đó tự vi phạm 1 / 173
+1402 19 nhóm ('item', 'I0') số ô 35 nhân chứng khớp cả nhóm 41 trong đó tự vi phạm 41 / 175
+1404 19 nhóm ('item', 'I0') số ô 35 nhân chứng khớp cả nhóm 42 trong đó tự vi phạm 42 / 148
+1405 16 nhóm ('item', 'I0') số ô 15 nhân chứng khớp cả nhóm 1 trong đó tự vi phạm 1 / 157
+1405 19 nhóm ('item', 'I0') số ô 35 nhân chứng khớp cả nhóm 68 trong đó tự vi phạm 68 / 135
+1408 0 nhóm ('item', 'I7') số ô 15 nhân chứng khớp cả nhóm 2 trong đó tự vi phạm 2 / 144
+gốc | TRỘI, nhóm đọc-ghi (đề xuất): gỡ 45.7, phá 0.24, vi phạm 6 | đa số, nhóm đọc-ghi: gỡ 46.3, phá 0.31, vi phạm 2 | một nghiệm, nhóm đọc-ghi: gỡ 45.2, phá 1.18, vi phạm 4 | H1 9.2 [3.8;14.9] | H3 phá -0.9 [-1.9;-0.1] | H4 gỡ -0.6 [-1.0;-0.2]
+120 mẫu cuối | TRỘI, nhóm đọc-ghi (đề xuất): gỡ 46.7, phá 0.24, vi phạm 5 | đa số, nhóm đọc-ghi: gỡ 47.3, phá 0.21, vi phạm 2 | một nghiệm, nhóm đọc-ghi: gỡ 46.3, phá 0.87, vi phạm 4 | H1 10.2 [4.2;16.3] | H3 phá -0.6 [-1.4;-0.1] | H4 gỡ -0.6 [-0.9;-0.3]
+đảo thứ tự | TRỘI, nhóm đọc-ghi (đề xuất): gỡ 45.7, phá 0.24, vi phạm 6 | đa số, nhóm đọc-ghi: gỡ 46.3, phá 0.31, vi phạm 2 | một nghiệm, nhóm đọc-ghi: gỡ 46.0, phá 0.45, vi phạm 0 | H1 9.2 [3.8;14.9] | H3 phá -0.2 [-0.6;0.1] | H4 gỡ -0.6 [-1.0;-0.2]

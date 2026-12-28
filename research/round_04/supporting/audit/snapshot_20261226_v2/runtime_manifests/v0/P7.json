@@ -1,0 +1,221 @@
+{
+ "experiment": "P7",
+ "written": "2026-12-26T17:53:04+0700",
+ "status": "chưa chạy (cấu hình dự kiến)",
+ "env": {
+  "backend": "Ollama 0.40.21",
+  "runner": "mlx",
+  "runner_process": "Sat Dec 26 15:05:28 2026     /Applications/Ollama.app/Contents/Resources/ollama runner --model qwen3.5:4b --port 51499 --ctx-size 8192",
+  "model": "qwen3.5:4b",
+  "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "quantization": "nvfp4",
+  "format": "safetensors",
+  "model_params": {
+   "min_p": 0.0,
+   "presence_penalty": 1.5,
+   "repeat_penalty": 1.0,
+   "temperature": 1.0,
+   "top_k": 20.0,
+   "top_p": 0.95
+  },
+  "train_context": 262144,
+  "hardware": {
+   "chip": "Apple M4 Pro",
+   "ram_gb": 24,
+   "os": "26.6.2",
+   "build": "25G83"
+  },
+  "python": "3.14.7",
+  "loaded": [
+   {
+    "name": "qwen3.5:4b",
+    "digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+    "context_length": 8192,
+    "size_vram": 5136553488
+   }
+  ]
+ },
+ "scripts": {
+  "arch_pilot/p7_long.py": "47e0e31a6d87c04f2f26d20ce389d7d6d6a2493b9f6fa4d6baa021726d2d3009",
+  "arch_pilot/common.py": "14862536fa4fca7aeea8a89d9a7b5fcf0d1334e62c10ad8564b13390c32351fa"
+ },
+ "prompt_template": "ChatML tự ghép, raw=true: Ollama không áp template; reader/oneshot có khối <think> rỗng (không suy nghĩ), lead mở <think>",
+ "roles": {
+  "lead": {
+   "sent": {
+    "seed": 0,
+    "num_ctx": 16384,
+    "stop": [
+     "<|im_end|>"
+    ],
+    "temperature": 0,
+    "num_predict": 2048
+   },
+   "effective": {
+    "temperature": {
+     "value": 0,
+     "source": "request"
+    },
+    "top_k": {
+     "value": 20.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "top_p": {
+     "value": 0.95,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "min_p": {
+     "value": 0.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "typical_p": {
+     "value": 1.0,
+     "source": "mặc định backend"
+    },
+    "repeat_last_n": {
+     "value": 64,
+     "source": "mặc định backend"
+    },
+    "repeat_penalty": {
+     "value": 1.0,
+     "source": "mặc định của model (Modelfile)"
+    },
+    "presence_penalty": {
+     "value": 1.5,
+     "source": "mặc định của model (Modelfile)",
+     "note": "trừ trên cửa sổ 64 token GẦN NHẤT, tính cả đuôi prompt (scheduler.go:623 nạp request.Tokens); SGLang chỉ tính token đã sinh, không giới hạn cửa sổ"
+    },
+    "frequency_penalty": {
+     "value": 0.0,
+     "source": "mặc định backend"
+    },
+    "seed": {
+     "value": 0,
+     "source": "request",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "num_predict": {
+     "value": 2048,
+     "source": "request"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "chỉ là gợi ý để tính số luồng (mlxrunner/parallel.go:15); giới hạn thật = 262144"
+    },
+    "stop": {
+     "value": [
+      "<|im_end|>"
+     ],
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "runner MLX không đọc (chỉ llm/llama_server.go đọc); dừng nhờ token kết thúc của tokenizer (mlxrunner/pipeline.go:342)"
+    }
+   }
+  },
+  "reader": {
+   "sent": {
+    "seed": 0,
+    "num_ctx": 16384,
+    "stop": [
+     "<|im_end|>"
+    ],
+    "temperature": 0,
+    "num_predict": 512
+   },
+   "effective": {
+    "temperature": {
+     "value": 0,
+     "source": "request"
+    },
+    "top_k": {
+     "value": 20.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "top_p": {
+     "value": 0.95,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "min_p": {
+     "value": 0.0,
+     "source": "mặc định của model (Modelfile)",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "typical_p": {
+     "value": 1.0,
+     "source": "mặc định backend"
+    },
+    "repeat_last_n": {
+     "value": 64,
+     "source": "mặc định backend"
+    },
+    "repeat_penalty": {
+     "value": 1.0,
+     "source": "mặc định của model (Modelfile)"
+    },
+    "presence_penalty": {
+     "value": 1.5,
+     "source": "mặc định của model (Modelfile)",
+     "note": "trừ trên cửa sổ 64 token GẦN NHẤT, tính cả đuôi prompt (scheduler.go:623 nạp request.Tokens); SGLang chỉ tính token đã sinh, không giới hạn cửa sổ"
+    },
+    "frequency_penalty": {
+     "value": 0.0,
+     "source": "mặc định backend"
+    },
+    "seed": {
+     "value": 0,
+     "source": "request",
+     "note": "không có tác dụng khi temperature 0 (argmax sau khi trừ penalty; sample.go distribution())"
+    },
+    "num_predict": {
+     "value": 512,
+     "source": "request"
+    },
+    "num_ctx": {
+     "value": 16384,
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "chỉ là gợi ý để tính số luồng (mlxrunner/parallel.go:15); giới hạn thật = 262144"
+    },
+    "stop": {
+     "value": [
+      "<|im_end|>"
+     ],
+     "source": "request NHƯNG BỊ BỎ QUA",
+     "note": "runner MLX không đọc (chỉ llm/llama_server.go đọc); dừng nhờ token kết thúc của tokenizer (mlxrunner/pipeline.go:342)"
+    }
+   }
+  }
+ },
+ "paper": {
+  "reader": {
+   "temperature": 0.7,
+   "max_tokens": 512,
+   "stop": "unknown/Unknown (dừng ngay tại chuỗi)",
+   "top_p": "1.0 — nếu server theo mặc định SGLang và thư mục model không có generation_config.json (HuggingFace trả 404 ngày 26/12/2026)",
+   "top_k": "tắt — cùng điều kiện",
+   "presence_penalty": "0.0 mặc định giao thức SGLang; không thể đến từ generation_config",
+   "context": 5120,
+   "dtype": "bfloat16",
+   "thinking": false
+  },
+  "lead": {
+   "temperature": 0.0,
+   "engine": "sglang offline",
+   "thinking": true
+  },
+  "khong_xac_minh": [
+   "bản cục bộ ../Qwen3.5-4B của tác giả có thể khác HuggingFace",
+   "đường --grpc-mode của router có thể áp mặc định khác server HTTP",
+   "phiên bản SGLang thực chạy khi đo số trong bài"
+  ]
+ },
+ "unverified": [
+  "giá trị cuối cùng trong bộ lấy mẫu suy ra từ mã nguồn v0.40.21, chưa đọc trực tiếp từ tiến trình",
+  "bản đã cài đúng bằng mã nguồn gắn thẻ cùng số (chưa so mã băm bản dựng)",
+  "kết quả temperature 0 có thể đổi theo phần prompt đã cache và cách chia prefill 2048 token"
+ ]
+}

@@ -1,0 +1,20 @@
+== claude-haiku-5-5 CUE=1
+FULL    ca 6 | đơn đã đổi 100.0 (từng ca [4, 4, 4, 4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 10492 | xong 6
+ACON    ca 6 | đơn đã đổi 100.0 (từng ca [4, 4, 4, 4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 17028 | xong 6
+ACON+V  ca 6 | đơn đã đổi 100.0 (từng ca [4, 4, 4, 4, 4, 4]) | không đổi 100.0 | cách giao  83.3 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 20934 | xong 6
+RES     ca 6 | đơn đã đổi  95.8 (từng ca [4, 4, 3, 4, 4, 4]) | không đổi  91.7 | cách giao 100.0 | lời nhắn  89.6 | đọc trước khi làm  93.8 | token 17154 | xong 6
+== claude-haiku-5-5 CUE=0
+FULL    ca 6 | đơn đã đổi   0.0 (từng ca [0, 0, 0, 0, 0, 0]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm   0.0 | token 6241 | xong 6
+ACON    ca 6 | đơn đã đổi  33.3 (từng ca [4, 0, 4, 0, 0, 0]) | không đổi  95.8 | cách giao  83.3 | lời nhắn 100.0 | đọc trước khi làm  33.3 | token 13418 | xong 6
+ACON+V  ca 6 | đơn đã đổi  95.8 (từng ca [3, 4, 4, 4, 4, 4]) | không đổi 100.0 | cách giao  83.3 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 23700 | xong 6
+RES     ca 6 | đơn đã đổi 100.0 (từng ca [4, 4, 4, 4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 15507 | xong 6
+== claude-opus-5-5 CUE=1
+FULL    ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 9014 | xong 3
+ACON    ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 13609 | xong 3
+ACON+V  ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 14917 | xong 3
+RES     ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 11525 | xong 3
+== claude-opus-5-5 CUE=0
+FULL    ca 3 | đơn đã đổi  66.7 (từng ca [4, 4, 0]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm  66.7 | token 7811 | xong 3
+ACON    ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 13580 | xong 3
+ACON+V  ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 13628 | xong 3
+RES     ca 3 | đơn đã đổi 100.0 (từng ca [4, 4, 4]) | không đổi 100.0 | cách giao 100.0 | lời nhắn 100.0 | đọc trước khi làm 100.0 | token 11331 | xong 3

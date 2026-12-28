@@ -1,0 +1,6 @@
+e2.jsonl 52 link 47 bm25 45 chỉ link 3, chỉ bm25 1, p=0.625
+e2s.jsonl 42 link 38 bm25 38 chỉ link 2, chỉ bm25 2, p=1.000
+MuSiQue diag 222 bước/100 câu: link 76% bm25 55% | chênh +21.2 [+14.5;+28.5] (bootstrap theo câu); chỉ link 58, chỉ bm25 11
+  sau chặng 1 100 link 81% bm25 56%
+  sau chặng 2 100 link 73% bm25 53%
+  sau chặng 3 22 link 64% bm25 55%

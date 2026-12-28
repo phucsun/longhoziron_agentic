@@ -1,0 +1,475 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /Users/phuc/Phúc/QACI/LongHorizonAI
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2b2e6-62fd-76d3-b21f-09776f5f2a62
+--------
+user
+Bạn là nhà nghiên cứu thiết kế phương pháp. Chỉ đọc. Không sửa file, không gọi tác nhân khác. Đây là lượt thiết kế ĐỘC LẬP: người điều phối cũng đang tự thiết kế và sẽ không nói cho bạn biết ý mình. Đừng đóng vai người bác bỏ; hãy chủ động phát triển phương pháp.
+
+Mục tiêu: một method paper có đóng góp cấp thuật toán, kiến trúc hoặc cách đặt bài toán cho tác tử LLM truy hồi và suy luận nhiều bước, đủ sức vào main track NeurIPS, ICML, ICLR, AAAI, IJCAI, ACL, EMNLP. Prompt mới, ngưỡng, top-k, if-else, retry, thêm bước kiểm KHÔNG phải đóng góp. Được phép train nhẹ: LoRA, mạng nhỏ, bộ ước lượng học được. Phần cứng: Mac M4 Pro 24GB và một RTX 5060 Ti 16GB. Không API trả phí. Không bó buộc vào PARSER.
+Câu hỏi dẫn đường: nếu cài hoàn hảo và chỉnh tốt phương pháp gốc, với model mạnh, thì hạn chế nào VẪN còn vì chính kiến trúc hay cách đặt bài toán?
+
+Quan sát đã đo (chi tiết ở research/round_04/42_*.md, 43_*.md, IMPLEMENTATION_AUDIT.md, research_log.md):
+- Hệ lead + reader: lead chỉ nhận mảnh JSON do reader trích. Trên câu hỏi 2 chặng, chốt sai thực thể trung gian hiếm; nhiều lỗi còn lại là đã đưa đúng đoạn nhưng reader nói không có, hoặc lead không trả lời được.
+- Model 4B kém ở việc phát hiện thiếu bằng chứng trên dữ liệu thật; hai model lớn làm đúng gần như tất cả trên 20 cặp mẫu nhân tạo.
+- Tra lại theo đáp án dự kiến làm tăng đoạn chỉ chứa đáp án sai khi đáp án đó sai (10%→19%).
+- Trên 100 câu MuSiQue 3–4 chặng, ngữ cảnh 16K token, mô phỏng truy hồi top-6: 56 câu có đoạn cần thiết được lấy về trước khi biết thực thể nối tới nó.
+Tập xác nhận 397 câu MuSiQue: không được mở.
+
+Đề xuất 2–3 hướng. Mỗi hướng, ngắn gọn:
+1 phương pháp gốc và nơi đăng (nói rõ mức chắc chắn) 2 kiến trúc gốc, sơ đồ chữ 3 hạn chế cấu trúc còn lại dù cài hoàn hảo 4 bằng chứng 5 insight 6 cơ chế tính toán mới, sơ đồ chữ 7 công thức và giả mã, độ phức tạp 8 khác gì về thuật toán so với gốc 9 vì sao hơn 10 bài gần nhất và nguy cơ mất tính mới 11 thử nghiệm nhỏ nhất, kèm kết quả bác bỏ 12 chi phí trên phần cứng này 13 lập luận mạnh nhất chống lại chính nó 14 bỏ hết heuristic thì còn lại đóng góp gì; bản đơn giản hơn có đạt tương đương không; model mạnh hơn thì hạn chế còn không.
+Cuối cùng xếp hạng và nói bạn sẽ đặt cược vào hướng nào. Nếu có quyền tra web thì kiểm bài gần nhất; nếu không, ghi "chưa xác minh". Không bịa bài. Tối đa 1.800 từ, tiếng Việt.
+
+codex
+Tôi sẽ chỉ đọc các ghi chú được chỉ định và tra cứu bài liên quan trên web. Tôi sẽ tránh tập xác nhận 397 câu và không gọi tác nhân khác.
+exec
+/bin/zsh -lc 'ls research/round_04/{42*,43*,IMPLEMENTATION*}; ls research_log.md; tail -22 research_log.md' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ exited 1 in 0ms:
+research/round_04/42_close_dissection.md
+research/round_04/43_verify_before_accept.md
+research/round_04/IMPLEMENTATION_AUDIT.md
+ls: research_log.md: No such file or directory
+tail: research_log.md: No such file or directory
+
+exec
+/bin/zsh -lc 'find research -name research_log.md; for f in research/round_04/{42*,43*,IMPLEMENTATION*}; do head -20 "$f"; tail -7 "$f"; done' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+research/round_04/research_log.md
+research/round_03/research_log.md
+# 42 · Mổ CLOSE: giữ gì, bỏ gì, thay bằng gì
+
+> **Đính chính 26/12, 20:47.** Hàm gán nguồn quá lỏng: 14% số đoạn không đạt quy tắc chặt. Đã sửa và chạy lại mọi phân tích. Kết luận về CLOSE không đổi. Số câu trả lời khi còn thiếu đoạn vàng là **68** (E2) và **55** (B1), không phải 52 và 42. 5 đoạn theo liên kết bù đủ 62 và 50 câu; BM25 bù đủ 60 và 50. Các bảng bên dưới giữ số cũ; số mới ở `supporting/close/*.txt`, số cũ ở `supporting/close/truoc_sua_nguon/`. Trong 68/55 câu đó, 61/50 câu lead đã tự trả lời; số còn lại hết lượt. Bước tiếp theo ở tài liệu 43.
+>
+> **Sau phản biện Codex 53.** Mức REJECT cho luật dừng CLOSE hạ thành **không ưu tiên, theo mô phỏng trên log**: mốc trần mở đoạn dùng thông tin quỹ đạo gốc còn truy vấn hay không, và chưa khớp token. Cần vòng kín mới bác bỏ được. Số câu mất nguồn, tính đúng như `loop.py`, là 18 (V1), 12 (V2, chỉ đổi thời điểm), 6 (V2, tính cả đoạn đã mở); không phải 17, 6, 2. Chặn số bước chỉ đúng nếu kiểm sau từng truy vấn; mã kiểm sau từng lượt.
+26/12/2026. **Chưa qua phản biện Codex.** Mọi số là **thăm dò trên log**, không phải kết quả vòng kín. Mã: `supporting/close/`.
+
+## 1. Kết luận
+| | Quyết định | Căn cứ |
+|---|---|---|
+| CLOSE như **luật dừng thích nghi** | **REJECT ở E2, theo thước mất nguồn** (kết quả loại C) | luật cố định "trần 4–5 vòng rồi xem thêm 5 đoạn BM25" ngang hoặc tốt hơn mọi bản CLOSE |
+| Trạng thái "đã cạn" như **tín hiệu** | giữ làm hiểu biết | sau vòng hụt, còn đoạn điểm cao chưa có: 35% sau đó tìm được đoạn vàng; đã hết: 6% (B1: 32% và 8%) |
+| **Xem nguồn trước khi nhận đáp án** | **REFINE**, đã viết mã và khoá phép thử DEV-1 (hướng B) | nhắm nhóm "trả lời sớm" mà luật dừng không chạm tới |
+| Liên kết thực thể để chọn đoạn | **HOLD** | mốc BM25 viết truy vấn tốt đã ngang nó |
+
+Phần *luật dừng* của ý tưởng ban đầu không còn đủ tiềm năng. Phần còn sống là câu hỏi khác: **lead nhận đáp án khi chưa xem đoạn quyết định.**
+
+## 2. Tám câu hỏi về CLOSE
+| Câu hỏi | Trả lời từ trace |
+|---|---|
+- *Phụ, nếu chính không đạt:* T5-ans so B1F không kém quá 5 điểm (cận dưới > −5) và giảm ≥25% token.
+- Không đạt cả hai: dừng hướng này.
+
+## 9. Cái gì chuyển được sang hướng khác
+1. 93% vòng hụt hỏi lại nhu cầu cũ: vấn đề là *lead không biết đã tìm rồi*, không phải thiếu lượt.
+2. So luật dừng phải cho mốc cố định *cùng số đoạn nguồn*. Thiếu mốc đó, V3 trông như thắng.
+3. So cách chọn đoạn phải thử vài cách viết truy vấn cho BM25.
+# 43 · Vì sao agent nhận đáp án sai, và sửa ở đâu
+
+26/12/2026. Mọi số ở đây là **thăm dò**, đo trên dữ liệu phát triển: 256 câu E2 (HotpotQA, 2Wiki) và 100 câu MuSiQue `diag`. Tập xác nhận 397 câu chưa mở. Chưa có kết quả vòng kín nào cho phương pháp mới.
+
+## 1. Kết luận
+1. **Nguyên nhân không đồng nhất.** Trong 16 câu trả lời sai còn sửa được, khoảng một nửa là nhận khi mảnh chưa đủ, nửa còn lại có đủ mảnh nhưng dùng sai hoặc lệch cách chấm.
+2. **Phần do kiến trúc:** không bước nào so *những điều câu hỏi cần* với *những điều mảnh nói*. Lead chỉ nhìn các mảnh đã có, nên mắt xích thiếu không hiện ra.
+3. **Chưa có bộ phát hiện "còn thiếu" nào dùng model 4B được chứng minh là có ích.** Hỏi model 4B còn thiếu gì khi nó đã thấy mảnh: báo thiếu 35/100, thấy cả đáp án thì 9/100. Cho nó lập danh sách từ *câu hỏi trước*, có một ví dụ mẫu: 79/83, báo nhầm 22/83 khi đã đủ. **Nhưng luật đếm "dưới 3 mảnh" đạt 78/83 và 0/83** (95/100 và 0/100 trên đủ tập), nên phép đo tĩnh này chưa chứng minh model phát hiện được gì. Chờ quỹ đạo thật.
+4. **Model không giỏi chỉ ra *tra ở đâu*.** Mục nó nêu kéo được đúng đoạn 36/83; truy vấn bằng thực thể cầu nối 81/83.
+5. **Nhắm truy hồi không cần LLM, trong điều kiện thuận lợi.** Nếu biết đúng thực thể cầu nối, lấy nó làm truy vấn và bỏ câu hỏi gốc tăng độ phủ nguồn thiếu từ 78% lên 95% trên MuSiQue. Trên quỹ đạo thật 2 chặng thì chưa hơn.
+6. Độ phủ chưa phải độ chính xác. DEV-2 sẽ cho biết model có dùng được nguồn đó không.
+
+Đã qua phản biện Codex 53, 54 (gán nhãn mù), 55, 56 và 57.
+
+## 2. Agent nhận đáp án sai vì sao
+**Nhãn.** Claude gán 16 ca (biết là sai). Codex gán mù 40 ca, trộn 16 câu sai với 24 câu đúng. Nhãn sáu nguyên nhân chỉ trùng 5/16, nên **không dùng để đếm từng loại**. Gộp thành hai nhóm (chưa đủ = a, b, c, e; đủ = d, f và không gán) thì đọc được. 16 ca này đã được chọn từ 50 câu sai, nên không suy ra tỉ lệ chung.
+
+| Nhóm | Claude | Codex | Hai bên cùng gán |
+|---|---|---|---|
+| Mảnh chưa đủ mà vẫn nhận | 8 | 9 | 6: 2wiki-8486, hqa-63, 2wiki-11395, 2wiki-320, hqa-125, hqa-192 |
+| Câu hỏi | Phép | Điều làm ta đổi ý |
+|---|---|---|
+| Xem nguồn trước khi nhận có hơn chỉ nhắc nghĩ lại? | DEV-1 | ans − check < 2 điểm: chưa nói được truy hồi có ích |
+| Tra theo đáp án sắp nhận có hơn truy vấn chung? | DEV-2 | độ phủ trên quỹ đạo thật không hơn |
+| Đưa đúng nguồn thì model có sửa được không? | DEV-2, T5-orac | orac − check < 4 điểm |
+| Bộ phát hiện thiếu có giá trị không? | `gate_real.py` | không hơn "luôn xem" **hoặc** không hơn luật đếm mảnh |
+| Model yếu hay thiết kế yếu? | `size_test.py` | như mục 8 |
+# IMPLEMENTATION_AUDIT · kiểm toán mã và thí nghiệm vòng 4
+Cập nhật 26/12/2026, E2 ở 166–168/256 câu. Không tuyên bố mã hoàn toàn đúng; chỉ nêu cái đã kiểm và cách kiểm.
+
+**Kết luận:** kết quả E2 và các kết luận đang dùng vẫn đứng vững. Có 1 lỗi CRITICAL, nằm ở mã P7 bổ sung **chưa chạy**, đã sửa. **Bổ sung sau:** phát hiện sai lệch cấu hình số 9, chạm mọi thí nghiệm dùng Ollama; kết luận về mức độ đọc sót của reader chờ phép thử độ nhạy. B1, P4, micro, P7, P8 được phép chạy tiếp theo hàng đợi.
+
+## 1. Lỗi đã tìm thấy
+| # | Mức | Nơi | Lỗi và nguyên nhân | Ảnh hưởng, chiều lệch | Sửa, test hồi quy | Ai tìm |
+|---|---|---|---|---|---|---|
+| 1 | CRITICAL | `p7_supp.py` (kéo theo `norag.py`, `gain_read.py`), chỉ ở chế độ p7 | Tách chunk bằng nhãn `Document` trong khi chunk mang nhãn `Paragraph`: kho còn 607 thay vì 19.200 đoạn | Chưa có kết quả nào bị nhiễm. Nếu chạy: phá hỏng mọi số BM25 mức đoạn ở 112K | Đã sửa; `CheDoP7` | Codex 26 |
+| 2 | MAJOR | `p8_closed.py` | R5 trả tới 10 đoạn thay vì 5 | P8 chưa chạy | Đã sửa; `test_hoi_quy_R5_dung_5` | Codex 25 |
+| 3 | MAJOR | `p8_closed.py`, phần 112K | "No answer found" chứa "no" nên câu không trả lời được tính đúng khi đáp án là "no" | P8 chưa chạy; lợi cho bên hay bỏ trả lời | Đã sửa; `test_p8_an.py` | Claude |
+| 4 | MAJOR | `p8_closed.py` `an()` | Thiếu mẫu vẫn in như có phán quyết | P8 chưa chạy | Chặn, khoá 116 ID; `test_p8_an.py` | Codex 26–28 |
+| 5 | MAJOR | `common.py` | Một lần mất kết nối làm chết script và treo cả hàng đợi sau | P4→P8 chưa chạy | Thử lại 4 lần, có in log; đã thử bằng máy chủ giả | Claude |
+| 6 | MINOR | `run.py` `answer()` | Thẻ `<answer>` lồng nhau: tách khác mã gốc | 1 câu (hqa-30), điểm không đổi | Giữ nguyên trong E2/B1 để so ghép cặp; P8 chấm lại từ trace theo mã gốc | Cả hai |
+| 7 | MINOR | `run.py` `chunks()` | Chunk đầu đếm thừa 1 token so với mã gốc | 4/266 tài liệu khi thử cùng bộ đếm | Không sửa giữa chừng; ghi là sai lệch | Cả hai |
+| 9 | MAJOR (độ trung thành) | Cấu hình Ollama của `qwen3.5:4b`, mọi lời gọi từ E2 trở đi | Ollama tự đặt `presence_penalty` 1,5, top_k 20, top_p 0,95; mã ta không ghi đè, mã gốc không đặt penalty | Có tác dụng thật: đặt về 0 thì 3/8 phản hồi reader và 3/3 phản hồi lead khác E2. Chiều lệch chưa biết; nghi làm giảm trích nguyên văn, tức **dìm reader** | Không sửa giữa hàng đợi (mọi nhánh dùng chung). Đo bằng `sensitivity/` | Claude, sau audit lần 1 |
+| 8 | MINOR | `e2.py` `gold_chunk` | Lệch 1 | Không phân tích nào dùng trường này | Không dùng trường này | Codex 26 |
+
+Hai test của tôi ban đầu quá yếu (đổi ngưỡng RA hay quên cập nhật sổ vẫn qua). Codex phát hiện bằng đột biến; giờ cả ba đột biến đều bị bắt.
+
+| P4 | VALID | đủ 60 câu, 0 lỗi; kiểm lại bằng luật gán chặt cho cùng kết luận |
+| `actions/loop.py` bản trước 20:47 | SUPERSEDED (CRITICAL) | gán nguồn quá lỏng; lượt xem lại ở lượt trần không đưa đoạn. Chưa phép vòng kín nào dùng nó |
+| `actions/loop.py` hiện tại | VALID theo test | parity 255/256 và 256/256; Codex 55 xác nhận các sửa của lượt 53. Nhánh T5-last: Codex 56 thấy sai thứ tự mảnh, đã sửa |
+| `ax1.py`, `an_ax.py` | VALID theo test, PENDING chạy | Codex 55: O/N đúng số đoạn cả 256 câu |
+| `an_dev1.py`, `an_dev2.py` | VALID theo test, Codex 56 đã kiểm và các điểm nêu ra đã sửa | đã sửa độ phủ dùng thông tin tương lai, kiểm phần đầu, ID trùng, xung đột quy tắc |
+| `close/fair_cap.py` | PARTIALLY VALID (MAJOR) | mốc trần dùng thông tin tương lai; quyết định về CLOSE hạ thành HOLD |
+| `verify/ent.py`, `simple.py`, `gap_mq.py`, `dense.py` | VALID, thăm dò | Codex 55 tái lập 173, 211, 210, 208 trên 222 (BM25); `dense.py` chưa được kiểm |
+
+exec
+/bin/zsh -lc 'head -15 research/round_04/43*; tail -9 research/round_04/research_log.md' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+# 43 · Vì sao agent nhận đáp án sai, và sửa ở đâu
+
+26/12/2026. Mọi số ở đây là **thăm dò**, đo trên dữ liệu phát triển: 256 câu E2 (HotpotQA, 2Wiki) và 100 câu MuSiQue `diag`. Tập xác nhận 397 câu chưa mở. Chưa có kết quả vòng kín nào cho phương pháp mới.
+
+## 1. Kết luận
+1. **Nguyên nhân không đồng nhất.** Trong 16 câu trả lời sai còn sửa được, khoảng một nửa là nhận khi mảnh chưa đủ, nửa còn lại có đủ mảnh nhưng dùng sai hoặc lệch cách chấm.
+2. **Phần do kiến trúc:** không bước nào so *những điều câu hỏi cần* với *những điều mảnh nói*. Lead chỉ nhìn các mảnh đã có, nên mắt xích thiếu không hiện ra.
+3. **Chưa có bộ phát hiện "còn thiếu" nào dùng model 4B được chứng minh là có ích.** Hỏi model 4B còn thiếu gì khi nó đã thấy mảnh: báo thiếu 35/100, thấy cả đáp án thì 9/100. Cho nó lập danh sách từ *câu hỏi trước*, có một ví dụ mẫu: 79/83, báo nhầm 22/83 khi đã đủ. **Nhưng luật đếm "dưới 3 mảnh" đạt 78/83 và 0/83** (95/100 và 0/100 trên đủ tập), nên phép đo tĩnh này chưa chứng minh model phát hiện được gì. Chờ quỹ đạo thật.
+4. **Model không giỏi chỉ ra *tra ở đâu*.** Mục nó nêu kéo được đúng đoạn 36/83; truy vấn bằng thực thể cầu nối 81/83.
+5. **Nhắm truy hồi không cần LLM, trong điều kiện thuận lợi.** Nếu biết đúng thực thể cầu nối, lấy nó làm truy vấn và bỏ câu hỏi gốc tăng độ phủ nguồn thiếu từ 78% lên 95% trên MuSiQue. Trên quỹ đạo thật 2 chặng thì chưa hơn.
+6. Độ phủ chưa phải độ chính xác. DEV-2 sẽ cho biết model có dùng được nguồn đó không.
+
+Đã qua phản biện Codex 53, 54 (gán nhãn mù), 55, 56 và 57.
+
+## 2. Agent nhận đáp án sai vì sao
+- DEV-2 bản 1 thay bằng bản 2 trước khi chạy.
+
+## 26/12/2026 · micro xong (thăm dò)
+- M2: gắn tên đoạn nguồn vào mảnh thiếu chủ ngữ, 36 câu: strict −5,6 [−13,9; 0], sửa 0 hỏng 2; so nhãn trung tính cùng độ dài −2,8 [−11,1; +5,6]. Không ủng hộ "mất chủ ngữ" là nguyên nhân chính.
+- M1: hai ca reader hỏng; truy vấn một quan hệ chạy đúng với cả hai prompt, truy vấn ghép của lead thì 0/6 với prompt gốc. Gợi ý lỗi nằm ở cách lead viết truy vấn; mới 2 ca.
+
+## 26/12/2026 · Chốt tài liệu 43
+- plan2 (83/100 câu): 4B báo thiếu 79/83, nhầm 22/83. Đối chứng đếm mảnh "<3": 78/83 và 0/83; đủ 100 câu: 95 và 0 → bộ phát hiện HOLD. Claude và Codex 57 cùng tìm ra đối chứng này.
+- Xếp hàng: DEV-2; gate_real (E2, Q, DEV); size_test (gemma3 4B so 12B).
+
+web search: 
+web search: 
+web search: 
+web search: multi hop retrieval question answering cached graph passages Beam Retrieval EMNLP 2024 iterative retrieval IRCoT
+web search: 
+web search: 
+web search: 
+web search: RAG confirmation bias answer conditioned retrieval debias counterfactual query hypothesis evidence bias
+web search: Baleen condensed retrieval multi hop QA venue
+web search: query agnostic KV cache compression future queries learned attention output distillation
+web search: 
+web search: 
+web search: 
+web search: 
+web search: agent memory compression future queries training question generation retrieval passages hindsight memory agent
+web search: site:aclanthology.org IRCoT interleaving retrieval ACL 2023
+web search: site:aclanthology.org FLARE active retrieval augmented generation predicted sentence
+web search: "confirmation bias" query generation RAG retrieval biased queries answer leakage mitigation
+web search: 
+web search: 
+web search: 
+web search: site:proceedings.neurips.cc Baleen condensed retrieval condensed context
+web search: learned bloom filters adaptive query distribution retrieval document indexing future queries site:arxiv.org
+web search: site:arxiv.org multi-hop QA memory compression future queries agent memory training future utility
+codex
+Tài liệu 42 cho thấy BM25 đã ngang cách chọn đoạn theo liên kết ở phép thử trên log. Tôi sẽ dùng BM25 làm đối chứng chính và tách hai câu hỏi thực nghiệm, liệu cần giữ đoạn cũ và liệu truy vấn có làm lệch bằng chứng.
+web search: 
+web search: 
+web search: RAG confirmation bias retrieval query variants claim verification biased queries scientific facts reinforcing beliefs arxiv
+web search: agent memory eviction cost re retrieval refetchability multi hop QA cache retrieval recoverability RAG
+web search: 
+web search: information gain query selection multi-hop RAG expected information gain answer hypotheses retrieval agent arxiv
+codex
+# Hai hướng thiết kế độc lập
+
+Tôi đề xuất chuyển trọng tâm sang **thông tin mà kiến trúc buộc phải đánh mất hoặc làm sai lệch trong quá trình suy luận**. Đây là hai hạn chế có thể phát biểu thành bài toán toán học, kể cả khi LLM có năng lực suy luận rất tốt.
+
+Tôi đã đọc các ghi chú được chỉ định, kiểm tra tài liệu liên quan trên web, không sửa file và không mở tập 397 câu. Các kết quả thực nghiệm đề xuất dưới đây đều chưa chạy.
+
+---
+
+# 1. Memory with Retrieval Recourse — Bộ nhớ có tính đến khả năng tìm lại
+
+**Đặt cược lớn nhất của tôi.**
+
+### 1. Phương pháp gốc
+
+[Baleen, NeurIPS 2021](https://proceedings.neurips.cc/paper_files/paper/2021/file/e8b1cbd05f6e6a358a81dee52493dd06-Paper.pdf). Đã xác minh nơi đăng.
+
+### 2. Kiến trúc gốc
+
+```text
+Question → Retrieve → Condense → Retrieve → Condense → Answer
+                         ↑                     ↑
+                    compact context       compact context
+```
+
+Mỗi chặng nén bằng chứng đã lấy thành ngữ cảnh nhỏ để phục vụ chặng sau.
+
+### 3. Hạn chế cấu trúc
+
+Khi ngân sách bộ nhớ hữu hạn, hệ thống phải quyết định giữ gì **trước khi biết truy vấn tương lai**.
+
+Hai đoạn hữu ích ngang nhau có thể mang giá trị lưu trữ hoàn toàn khác nhau. Một đoạn dễ tìm lại khi biết tên thực thể. Đoạn kia chỉ xuất hiện nhờ một truy vấn tình cờ ở chặng đầu.
+
+Hàm mục tiêu đánh giá độ liên quan hiện tại không biểu diễn sự khác biệt này.
+
+### 4. Bằng chứng
+
+- 56/100 câu MuSiQue có nguồn cần thiết xuất hiện trước khi biết cầu nối.
+- Tài liệu 43 cho thấy khi biết cầu nối, BM25 có thể tăng độ phủ từ 78% lên 95%.
+
+Hai quan sát kết hợp tạo ra câu hỏi mới. Trong 56 câu đó, **bao nhiêu nguồn thực sự cần được nhớ vì không thể tìm lại với ngân sách còn lại?**
+
+Chưa có số liệu trả lời.
+
+### 5. Insight
+
+Giá trị của bộ nhớ là mức tổn thất kỳ vọng nếu quên, sau khi đã cho phép tác tử tối ưu việc truy hồi lại.
+
+Đây là bài toán tối ưu ngẫu nhiên hai giai đoạn (*stochastic optimization with recourse*).
+
+### 6. Cơ chế mới
+
+```text
+Retrieved passages
+        ↓
+Future-query distribution
+        ↓
+Simulated future retrieval
+        ↓
+Joint memory allocation
+        ↓
+Retained evidence + actual future retrieval
+        ↓
+Reasoning
+```
+
+Học phân phối các truy vấn tương lai từ quỹ đạo huấn luyện. Với mỗi tương lai giả định, mô phỏng những nguồn có thể lấy lại. Tối ưu tập bộ nhớ chung cho các tương lai đó.
+
+Trong huấn luyện, dùng decomposition và supporting paragraphs của MuSiQue để tạo nhãn. Khi suy luận chỉ dùng trạng thái hiện tại.
+
+### 7. Công thức và giả mã
+
+Gọi \(E_z\) là tập bằng chứng cần thiết trong tương lai \(z\), \(R_z\) là tập có thể tìm lại, \(M\) là bộ nhớ.
+
+\[
+M^*=\arg\max_{c(M)\le B}
+\mathbb E_z
+[\mathbf1(E_z\subseteq M\cup R_z)].
+\]
+
+Đặt \(D_z=E_z\setminus R_z\). Khi đó:
+
+\[
+F(M)=\sum_z p_z\mathbf1[D_z\subseteq M].
+\]
+
+```python
+scenarios = predict_future(state)
+for z in scenarios:
+    recovered = simulate_retrieval(z, budget)
+    D[z] = required(z) - recovered
+
+memory = solve_budgeted_set_selection(D, probabilities)
+```
+
+Với \(n\) đoạn và \(S\) kịch bản, biểu diễn chính xác bằng ILP gồm \(n+S\) biến nhị phân và \(O(nS)\) ràng buộc. Trường hợp tổng quát NP-hard. Thử nghiệm nhỏ giải chính xác, sau đó distill sang mạng chọn tập.
+
+Ước lượng \(D_z\) trực tiếp bằng mạng dự đoán tập là phương án tránh sinh nhiều quỹ đạo lúc chạy.
+
+### 8. Khác biệt thuật toán
+
+Baleen học nén ngữ cảnh. Phương pháp này tối ưu **khả năng hoàn thành chuỗi bằng chứng sau khi được phép tìm lại**, có tính đến sự bổ sung giữa các đoạn.
+
+Ví dụ, hai đoạn cùng cần cho một chuỗi có thể vô dụng riêng lẻ nhưng rất giá trị khi giữ chung. Xếp hạng từng đoạn độc lập không biểu diễn được điều đó.
+
+### 9. Vì sao có thể hơn
+
+- Giải phóng bộ nhớ khỏi nguồn dễ tái tạo.
+- Bảo vệ nguồn chưa liên quan nhưng khó phục hồi.
+- Phân bổ bộ nhớ theo xác suất hoàn thành toàn bộ chuỗi.
+
+Có thể xây dựng phản ví dụ chứng minh chính sách giữ theo relevance có tỷ lệ xấp xỉ tiến về 0.
+
+### 10. Bài gần nhất và nguy cơ mất tính mới
+
+- [MEM1](https://arxiv.org/abs/2506.15841) học quản lý bộ nhớ bằng RL.
+- [MEMENTO](https://arxiv.org/abs/2612.10360) giữ KV hữu ích cho truy vấn tương lai.
+- [MEGRAG](https://arxiv.org/abs/2608.02195) biểu diễn bằng chứng nhiều chặng bằng đồ thị.
+
+Nguy cơ cao nếu chỉ dự đoán future relevance. Phần cần bảo vệ là tối ưu tập bằng chứng có tính đến khả năng truy hồi lại dưới ngân sách hữu hạn. Chưa xác minh được rằng chưa có công trình trùng trực tiếp.
+
+### 11. Thử nghiệm nhỏ nhất
+
+Trên 100 câu `diag`, dùng oracle decomposition để cô lập giới hạn kiến trúc.
+
+So sánh cùng ngân sách bộ nhớ và truy hồi:
+
+1. BM25 trên toàn bộ lịch sử đã lấy.
+2. Giữ theo relevance hiện tại.
+3. Giữ theo oracle future relevance.
+4. Giữ theo oracle future relevance nhân xác suất không tìm lại.
+5. Tối ưu tập \(D_z\).
+
+Đo complete-support recall và số token.
+
+**Bác bỏ:** nếu phần lớn nguồn xuất hiện sớm đều dễ tìm lại, hoặc phương án 5 không hơn phương án 4 đáng kể ngay với oracle. Khi đó không đáng phát triển bộ tối ưu tập.
+
+### 12. Chi phí
+
+BM25 và ILP chạy CPU trên Mac. Mạng dự đoán dùng encoder 100–300M tham số, huấn luyện trên GPU 16GB. LLM 4B–8B lượng tử hóa chạy cục bộ. Không cần RL toàn mô hình.
+
+### 13. Phản biện mạnh nhất
+
+Lưu toàn văn mọi đoạn vào RAM rồi tìm lại bằng BM25 gần như miễn phí. Nếu giải pháp này ngang phương pháp mới về cả chất lượng và chi phí, giả định khan hiếm bộ nhớ thiếu sức thuyết phục.
+
+Phải tính riêng ngân sách RAM, truy cập, mã hóa và token đọc. Không được cấm baseline lưu lịch sử để tạo lợi thế.
+
+### 14. Bỏ hết heuristic còn gì?
+
+Còn hàm mục tiêu hai giai đoạn và bài toán chọn tập có tính bổ sung. Model mạnh vẫn phải quyết định dưới bất định về tương lai. Tuy nhiên, nếu baseline độc lập hoặc lịch sử BM25 đạt tương đương, tôi sẽ bỏ hướng này.
+
+---
+
+# 2. Selection-Aware Evidence Inference — Suy luận có mô hình hóa cách bằng chứng được chọn
+
+### 1. Phương pháp gốc
+
+[FLARE, EMNLP 2023](https://aclanthology.org/2023.emnlp-main.495/) và [IRCoT, ACL 2023](https://aclanthology.org/2023.acl-long.557/). Đã xác minh.
+
+### 2. Kiến trúc gốc
+
+```text
+Reasoning → Tentative hypothesis → Query → Evidence
+    ↑                                       │
+    └───────────────────────────────────────┘
+```
+
+FLARE dùng nội dung dự đoán để truy hồi. IRCoT dùng bước suy luận đã sinh.
+
+### 3. Hạn chế cấu trúc
+
+Giả thuyết hiện tại ảnh hưởng đến quá trình lấy mẫu bằng chứng. Vì thế, nguồn tìm được có chứa giả thuyết chưa chắc cung cấp nhiều thông tin xác nhận nó.
+
+Một retriever hoàn hảo về độ liên quan vẫn có thể khuếch đại hiện tượng này.
+
+### 4. Bằng chứng
+
+Quan sát 10%→19% cho thấy truy vấn chứa đáp án sai thay đổi phân phối đoạn được lấy về. Chưa chứng minh nó làm giảm độ chính xác cuối cùng.
+
+### 5. Insight
+
+Mỗi truy vấn là một phép đo có thiên lệch riêng. Cần học phân phối kết quả của phép đo khi giả thuyết đúng và khi giả thuyết sai.
+
+### 6. Cơ chế mới
+
+```text
+Candidate hypotheses → Query actions
+          ↓                  ↓
+      Belief state     Retrieval channel
+          ↑                  ↓
+          └── Likelihood-ratio update
+```
+
+Huấn luyện mô hình nhỏ dự đoán kết quả truy hồi có điều kiện theo hành động truy vấn và tính đúng của giả thuyết.
+
+Kết quả gồm hỗ trợ, phản bác, chỉ đồng xuất hiện và không liên quan.
+
+### 7. Công thức và giả mã
+
+Với giả thuyết \(H\), truy vấn \(a\), quan sát \(o\):
+
+\[
+b'(h)\propto b(h)P_\theta(o\mid h,a,s).
+\]
+
+Chọn truy vấn bằng thông tin tương hỗ kỳ vọng:
+
+\[
+a^*=\arg\max_a I_\theta(H;O\mid a,s).
+\]
+
+```python
+belief = initial_distribution(question)
+for step in budget:
+    a = maximize_expected_information(belief, actions)
+    obs = encode(retrieve(a))
+    belief *= channel(obs, hypotheses, a, state)
+    belief = normalize(belief)
+```
+
+Với \(A\) hành động, \(H\) giả thuyết và \(C\) loại quan sát, tính điểm \(O(AHC)\) mỗi lượt, ngoài chi phí truy hồi.
+
+Phải điều kiện hóa theo lịch sử và nguồn đã thấy để tránh đếm bằng chứng lặp nhiều lần.
+
+### 8. Khác biệt thuật toán
+
+Đưa retriever vào mô hình xác suất như một kênh quan sát phụ thuộc hành động. Cùng một đoạn có thể dẫn đến mức cập nhật khác nhau tùy truy vấn đã tạo ra nó.
+
+### 9. Vì sao có thể hơn
+
+Một đoạn nhắc tên ứng viên sau truy vấn chứa chính tên đó có thể xuất hiện thường xuyên ngay cả khi ứng viên sai. Likelihood ratio gần 1 sẽ tự làm giảm giá trị xác nhận.
+
+Truy vấn chứa giả thuyết vẫn hữu ích khi thực sự có sức phân biệt.
+
+### 10. Bài gần nhất và nguy cơ mất tính mới
+
+[CoRM-RAG](https://arxiv.org/abs/2605.01302) đã học đánh giá bằng chứng trước truy vấn thiên lệch. [InfoGain-RAG](https://arxiv.org/abs/2509.12765) đã dùng information gain để xếp hạng và lọc tài liệu.
+
+Bayesian experimental design cũng là nền tảng lâu đời. Tính mới phải nằm ở việc ước lượng kênh truy hồi phụ thuộc hành động từ các truy vấn can thiệp ghép cặp và dùng nó xuyên suốt suy luận nhiều chặng.
+
+### 11. Thử nghiệm nhỏ nhất
+
+Tạo cặp ứng viên đúng/sai cùng loại từ tập train. Với mỗi cặp, chạy truy vấn trung tính, truy vấn chứa ứng viên đúng và ứng viên sai.
+
+So sánh:
+
+- BM25 trung tính.
+- Truy hồi đối xứng cho cả hai ứng viên.
+- Bộ phân loại bằng chứng không biết truy vấn.
+- Bộ ước lượng kênh biết truy vấn.
+
+Đo Brier score, accuracy và tỷ lệ đổi từ đúng sang sai. Tách thực thể giữa train/test.
+
+**Bác bỏ:** nếu truy hồi đối xứng đơn giản đạt tương đương, hoặc biết hành động truy vấn không cải thiện dự báo ngoài mẫu.
+
+### 12. Chi phí
+
+Khoảng 5.000–20.000 câu train, mỗi câu ba truy vấn BM25. Encoder nhỏ hoặc MLP trên embedding đóng băng. Phù hợp GPU 16GB. Đây là dự toán, chưa benchmark.
+
+### 13. Phản biện mạnh nhất
+
+Nếu reader hiểu hoàn hảo quan hệ ngữ nghĩa, đồng xuất hiện sai không có giá trị xác nhận ngay từ đầu. Khi đó thiên lệch truy hồi chủ yếu làm lãng phí ngân sách, còn lợi ích hiệu chỉnh posterior có thể rất nhỏ.
+
+### 14. Bỏ hết heuristic còn gì?
+
+Còn mô hình kênh quan sát và quy tắc chọn hành động theo information gain. Model mạnh vẫn chịu hạn chế về những nguồn có thể quan sát, nhưng chưa chắc cần bộ hiệu chỉnh riêng. Phải thử trên model mạnh ngay ở pilot.
+
+---
+
+# Xếp hạng
+
+| Tiêu chí | Hướng 1 | Hướng 2 |
+|---|---|---|
+| Hạn chế còn với model mạnh | Cao | Trung bình |
+| Liên hệ dữ liệu đã đo | Cao | Khá cao |
+| Tiềm năng đóng góp thuật toán | Cao | Khá cao |
+| Rủi ro trùng ý tưởng | Trung bình | Cao |
+| Khả thi phần cứng | Cao | Cao |
+| Khả năng bị baseline đơn giản đánh bại | Cao | Cao |
+
+**Tôi đặt cược vào hướng 1.** Phép thử đầu tiên tôi sẽ làm là đo giá trị oracle của việc nhớ có tính đến khả năng tìm lại, trên đúng 100 câu thăm dò.
+
+Nếu vượt được cả BM25 toàn lịch sử lẫn oracle chấm điểm từng đoạn độc lập, ta có cơ sở để phát triển một method paper với ba đóng góp gắn kết gồm cách đặt bài toán, thuật toán chọn tập và bộ ước lượng học được. Nếu không vượt được, có thể dừng sớm trước khi tốn công huấn luyện.
+tokens used
+14,382

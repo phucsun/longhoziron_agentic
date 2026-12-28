@@ -1,0 +1,6132 @@
+[
+ {
+  "id": "3hop1__841091_339990_54675",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Knob Mountain >> located in the administrative territorial entity",
+   "#1 >> located in the administrative territorial entity",
+   "what mountain can you see from portland #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Knob Mountain >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what mountain can you see from portland #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Knob Mountain >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "Oregon",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what mountain can you see from portland Oregon",
+    "value": "Tualatin Mountains",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__341156_49925_13759_736921",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "Daraga Church >> religion",
+   "who wanted #1 to reform and address",
+   "Where did #2 preach a sermon on Marian devotion a month before his death?",
+   "#3 >> located in the administrative territorial entity"
+  ],
+  "thiếu": [
+   {
+    "need": "Daraga Church >> religion",
+    "value": "Catholic Church",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who wanted Catholic Church to reform and address",
+    "value": "Martin Luther",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did Martin Luther preach a sermon on Marian devotion a month before his death?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> located in the administrative territorial entity",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Daraga Church >> religion",
+    "value": "Roman Catholic Church",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who wanted Roman Catholic Church to reform and address",
+    "value": "Martin Luther",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did Martin Luther preach a sermon on Marian devotion a month before his death?",
+    "value": "Wittenberg",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Wittenberg >> located in the administrative territorial entity",
+    "value": "Saxony-Anhalt",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__324448_831637_91775",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "USS Prevail >> operator",
+   "list of destroyer classes of #1 >> operator",
+   "what does seal stand for in #2 seals"
+  ],
+  "thiếu": [
+   {
+    "need": "USS Prevail >> operator",
+    "value": "United States Navy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "list of destroyer classes of United States Navy >> operator",
+    "value": "U.S. Navy",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what does seal stand for in U.S. Navy seals",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "USS Prevail >> operator",
+    "value": "United States Navy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "list of destroyer classes of United States Navy >> operator",
+    "value": "U.S. Navy",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what does seal stand for in U.S. Navy seals",
+    "value": "Sea, Air, and Land",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__9285_5188_86687",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "What was the nobilities commonwealth?",
+   "Despite being headquartered in #1 , the top-ranking operatives of the Warsaw Pact were from which country?",
+   "when did the #2 agree to a unified germany inside of nato"
+  ],
+  "thiếu": [
+   {
+    "need": "What was the nobilities commonwealth?",
+    "value": "Poland",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Despite being headquartered in Poland , the top-ranking operatives of the Warsaw Pact were from which country?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when did the #2 agree to a unified germany inside of nato",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What was the nobilities commonwealth?",
+    "value": "Polish–Lithuanian Commonwealth",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Despite being headquartered in Polish–Lithuanian Commonwealth , the top-ranking operatives of the Warsaw Pact were from which country?",
+    "value": "the USSR",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did the the USSR agree to a unified germany inside of nato",
+    "value": "May 1990",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__140786_2053_52946",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Where can you find the show Just Men!?",
+   "Along with ABC and #1 , what other major broadcaster is based in New York?",
+   "when is celebrity big brother coming to #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Where can you find the show Just Men!?",
+    "value": "NBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with ABC and NBC , what other major broadcaster is based in New York?",
+    "value": "CBS",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when is celebrity big brother coming to CBS",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where can you find the show Just Men!?",
+    "value": "NBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with ABC and NBC , what other major broadcaster is based in New York?",
+    "value": "CBS",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when is celebrity big brother coming to CBS",
+    "value": "February 7, 2018",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__79039_131926_87157",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "where is the home of the juicy lucy",
+   "Which is the body of water by #1 ?",
+   "what is the direction of flow of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "where is the home of the juicy lucy",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "where is the home of the juicy lucy",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of Mississippi River",
+    "value": "southwards",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__830700_538202_84283",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Shake What God Gave Ya >> performer",
+   "#1 >> record label",
+   "who is the owner of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Shake What God Gave Ya >> performer",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "James Otto >> record label",
+    "value": "Warner Bros. Nashville",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the owner of Warner Bros. Nashville",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Shake What God Gave Ya >> performer",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "James Otto >> record label",
+    "value": "Warner Bros. Records",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the owner of Warner Bros. Records",
+    "value": "Warner Music Group",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__106900_443779_52195",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What is the country Dahsyat is from?",
+   "#1 –Timor Leste Commission of Truth and Friendship >> country",
+   "who is the president of newly declared independent country #2"
+  ],
+  "thiếu": [
+   {
+    "need": "What is the country Dahsyat is from?",
+    "value": "Indonesia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "East Timor",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country East Timor",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What is the country Dahsyat is from?",
+    "value": "Indonesia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "East Timor",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country East Timor",
+    "value": "Francisco Guterres",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__159803_89752_75165",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "In which location were trading practices threatened?",
+   "what is the largest state in #1",
+   "what is the population of the state of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "In which location were trading practices threatened?",
+    "value": "New England",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest state in New England",
+    "value": "Maine",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the population of the state of Maine",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "In which location were trading practices threatened?",
+    "value": "New England",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest state in New England",
+    "value": "Maine",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the population of the state of Maine",
+    "value": "1,335,907",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__136016_87694_64412",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "What is Leeds Minster named after?",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "when did #2 become its own country"
+  ],
+  "thiếu": [
+   {
+    "need": "What is Leeds Minster named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when did #2 become its own country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What is Leeds Minster named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Vatican City become its own country",
+    "value": "11 February 1929",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__446612_160545_34754",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Ercole Manfredi >> place of death",
+   "Where is #1 located?",
+   "What does the U.S. believe caused #2 to help Japan?"
+  ],
+  "thiếu": [
+   {
+    "need": "Ercole Manfredi >> place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where is #1 located?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "What does the U.S. believe caused #2 to help Japan?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Ercole Manfredi >> place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where is #1 located?",
+    "value": "Bangkok",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": true
+   },
+   {
+    "need": "What does the U.S. believe caused #2 to help Japan?",
+    "value": "blackmail",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__127821_157828_162309",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What language is Olivera Marković in?",
+   "#1 is the co-official language of what country?",
+   "When did #2 first attend the Olympics games as an independent team?"
+  ],
+  "thiếu": [
+   {
+    "need": "What language is Olivera Marković in?",
+    "value": "Serbian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Serbian is the co-official language of what country?",
+    "value": "Kosovo",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Kosovo first attend the Olympics games as an independent team?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What language is Olivera Marković in?",
+    "value": "Serbian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Serbian is the co-official language of what country?",
+    "value": "Kosovo",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Kosovo first attend the Olympics games as an independent team?",
+    "value": "2016",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__128516_30587_83479",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What city is WEDR located?",
+   "What ocean is #1 adjacent to?",
+   "what was germany's main goal in the battle of the #2"
+  ],
+  "thiếu": [
+   {
+    "need": "What city is WEDR located?",
+    "value": "Miami",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What ocean is Miami adjacent to?",
+    "value": "Atlantic Ocean",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what was germany's main goal in the battle of the Atlantic Ocean",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What city is WEDR located?",
+    "value": "Miami",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What ocean is Miami adjacent to?",
+    "value": "Atlantic Ocean",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what was germany's main goal in the battle of the Atlantic Ocean",
+    "value": "to stem the flow of merchant shipping that enabled Britain to keep fighting",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__131783_131926_87157",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Which state is The Minikahda Club located?",
+   "Which is the body of water by #1 ?",
+   "what is the direction of flow of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Which state is The Minikahda Club located?",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Which state is The Minikahda Club located?",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of Mississippi River",
+    "value": "southwards",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Falling Out >> performer",
+   "#1 >> place of birth",
+   "what is the name of the castle in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Falling Out >> performer",
+    "value": "Serena Ryder",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Serena Ryder >> place of birth",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Falling Out >> performer",
+    "value": "Serena Ryder",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Serena Ryder >> place of birth",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Toronto",
+    "value": "Casa Loma",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__145924_131905_41948",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "In what city did Caspar Voght die?",
+   "Which is the body of water by #1 ?",
+   "Besides #2 and the Irish Channel, what else was lowered in the last cold phase?"
+  ],
+  "thiếu": [
+   {
+    "need": "In what city did Caspar Voght die?",
+    "value": "Hamburg",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Hamburg ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Besides #2 and the Irish Channel, what else was lowered in the last cold phase?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "In what city did Caspar Voght die?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #1 ?",
+    "value": "North Sea",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "Besides North Sea and the Irish Channel, what else was lowered in the last cold phase?",
+    "value": "English Channel",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__844109_720914_41132",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "The Entombment >> creator",
+   "#1 >> place of death",
+   "How many times did plague occur in #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "The Entombment >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "How many times did plague occur in #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The Entombment >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "Venice",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "How many times did plague occur in Venice ?",
+    "value": "22",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__617062_127905_48717",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Jim Wilson >> member of sports team",
+   "What league was Cleveland #1 ?",
+   "who was the second pick in the 1999 #2 draft"
+  ],
+  "thiếu": [
+   {
+    "need": "Jim Wilson >> member of sports team",
+    "value": "Indians",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What league was Cleveland Indians ?",
+    "value": "Major League Baseball",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who was the second pick in the 1999 Major League Baseball draft",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Jim Wilson >> member of sports team",
+    "value": "Indians",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What league was Cleveland Indians ?",
+    "value": "Major League Baseball",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who was the second pick in the 1999 Major League Baseball draft",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__106845_5188_86687",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Which was the country for A Generation?",
+   "Despite being headquartered in #1 , the top-ranking operatives of the Warsaw Pact were from which country?",
+   "when did the #2 agree to a unified germany inside of nato"
+  ],
+  "thiếu": [
+   {
+    "need": "Which was the country for A Generation?",
+    "value": "Poland",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Despite being headquartered in Poland , the top-ranking operatives of the Warsaw Pact were from which country?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when did the #2 agree to a unified germany inside of nato",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Which was the country for A Generation?",
+    "value": "Poland",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Despite being headquartered in Poland , the top-ranking operatives of the Warsaw Pact were from which country?",
+    "value": "the USSR",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did the the USSR agree to a unified germany inside of nato",
+    "value": "May 1990",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__128554_39743_24526",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "What city is WIRR located?",
+   "In which of #1 's regions is Richmond?",
+   "What is the average winter daytime temperature in the #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "What city is WIRR located?",
+    "value": "Virginia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "In which of Virginia 's regions is Richmond?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the average winter daytime temperature in the #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What city is WIRR located?",
+    "value": "Virginia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "In which of Virginia 's regions is Richmond?",
+    "value": "Piedmont",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the average winter daytime temperature in the Piedmont ?",
+    "value": "upper 40s–lower 50s °F",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996",
+  "k": 3,
+  "n": 4,
+  "plan": [
+   "which is the biggest state in usa by population",
+   "someone who went to #1 during the gold rush",
+   "#2 >> work location",
+   "#3 >> shares border with"
+  ],
+  "thiếu": [
+   {
+    "need": "which is the biggest state in usa by population",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "Samuel Brannan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Samuel Brannan >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "which is the biggest state in usa by population",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "Samuel Brannan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Samuel Brannan >> work location",
+    "value": "Sacramento",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Sacramento >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__158139_19788_15107",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Where do suicides by young females at a greater rate elderly females?",
+   "Which religion is widely practiced in #1 ?",
+   "What percentage of Eritrea is estimated to adhere to #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Where do suicides by young females at a greater rate elderly females?",
+    "value": "South-East Asia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which religion is widely practiced in South-East Asia ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What percentage of Eritrea is estimated to adhere to #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where do suicides by young females at a greater rate elderly females?",
+    "value": "South-East Asia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which religion is widely practiced in South-East Asia ?",
+    "value": "Islam",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What percentage of Eritrea is estimated to adhere to Islam ?",
+    "value": "48%",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__483634_720378_15538",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Howard Mill >> located in the administrative territorial entity",
+   "#1 >> located in the administrative territorial entity",
+   "When did #2 reinstate the death penalty?"
+  ],
+  "thiếu": [
+   {
+    "need": "Howard Mill >> located in the administrative territorial entity",
+    "value": "Lake County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Lake County >> located in the administrative territorial entity",
+    "value": "Oregon",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Oregon reinstate the death penalty?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Howard Mill >> located in the administrative territorial entity",
+    "value": "Lake County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Lake County >> located in the administrative territorial entity",
+    "value": "Oregon",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Oregon reinstate the death penalty?",
+    "value": "1984",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__37608_32392_823060_610794",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "Where was Representative Thomas Tucker from?",
+   "What city became the state capital of #1 ?",
+   "#2 >> shares border with",
+   "#3 >> located in the administrative territorial entity"
+  ],
+  "thiếu": [
+   {
+    "need": "Where was Representative Thomas Tucker from?",
+    "value": "South Carolina",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city became the state capital of South Carolina ?",
+    "value": "Columbia",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> located in the administrative territorial entity",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where was Representative Thomas Tucker from?",
+    "value": "South Carolina",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city became the state capital of South Carolina ?",
+    "value": "Columbia",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> located in the administrative territorial entity",
+    "value": "Richland County",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__145494_698949_157828_162309",
+  "k": 3,
+  "n": 4,
+  "plan": [
+   "At what location did Béla Linder die?",
+   "#1 >> original language of film or TV show",
+   "#2 is the co-official language of what country?",
+   "When did #3 first attend the Olympics games as an independent team?"
+  ],
+  "thiếu": [
+   {
+    "need": "At what location did Béla Linder die?",
+    "value": "Belgrade",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Belgrade >> original language of film or TV show",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 is the co-official language of what country?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "When did #3 first attend the Olympics games as an independent team?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "At what location did Béla Linder die?",
+    "value": "Belgrade",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Belgrade >> original language of film or TV show",
+    "value": "Belgrade",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Belgrade is the co-official language of what country?",
+    "value": "Kosovo",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Kosovo first attend the Olympics games as an independent team?",
+    "value": "2016",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__241001_568433_51423",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Arna Selznick >> employer",
+   "#1 >> headquarters location",
+   "what is the name of the castle in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Arna Selznick >> employer",
+    "value": "Dancingmonkeys",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Dancingmonkeys >> headquarters location",
+    "value": "Oakville",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Oakville",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Arna Selznick >> employer",
+    "value": "Dancingmonkeys",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Dancingmonkeys >> headquarters location",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__94201_642284_131926_87157",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "The designer for Southeast Library was?",
+   "#1 >> place of death",
+   "Which is the body of water by #2 ?",
+   "what is the direction of flow of #3"
+  ],
+  "thiếu": [
+   {
+    "need": "The designer for Southeast Library was?",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Ralph Rapson >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "what is the direction of flow of #3",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The designer for Southeast Library was?",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Ralph Rapson >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "what is the direction of flow of #3",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__145087_32392_823060_610794",
+  "k": 3,
+  "n": 4,
+  "plan": [
+   "What was Velma Barfield's city of birth?",
+   "What city became the state capital of #1 ?",
+   "#2 >> shares border with",
+   "#3 >> located in the administrative territorial entity"
+  ],
+  "thiếu": [
+   {
+    "need": "What was Velma Barfield's city of birth?",
+    "value": "rural South Carolina",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city became the state capital of rural South Carolina ?",
+    "value": "Columbia",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> located in the administrative territorial entity",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What was Velma Barfield's city of birth?",
+    "value": "rural South Carolina",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city became the state capital of rural South Carolina ?",
+    "value": "Columbia",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> located in the administrative territorial entity",
+    "value": "Richland County",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__139773_88110_21193",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Where can you find the show The Rachel Maddow Show?",
+   "what do the letters ms in #1 stand for",
+   "What is used in #2 's CAB format?"
+  ],
+  "thiếu": [
+   {
+    "need": "Where can you find the show The Rachel Maddow Show?",
+    "value": "MSNBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what do the letters ms in MSNBC stand for",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is used in #2 's CAB format?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where can you find the show The Rachel Maddow Show?",
+    "value": "MSNBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what do the letters ms in MSNBC stand for",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is used in #2 's CAB format?",
+    "value": "LZX",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__136016_87694_124169",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "What is Leeds Minster named after?",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "On what date did Governor of #2 end?"
+  ],
+  "thiếu": [
+   {
+    "need": "What is Leeds Minster named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of #2 end?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What is Leeds Minster named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of Vatican City end?",
+    "value": "1952",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__462960_160545_34751",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Pao Sarasin >> place of birth",
+   "Where is #1 located?",
+   "What year did #2 form an alliance with Japan?"
+  ],
+  "thiếu": [
+   {
+    "need": "Pao Sarasin >> place of birth",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where is #1 located?",
+    "value": "Bangkok",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "What year did Bangkok form an alliance with Japan?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Pao Sarasin >> place of birth",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where is #1 located?",
+    "value": "Bangkok",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "What year did Bangkok form an alliance with Japan?",
+    "value": "1941",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__694534_160088_821792",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "MacGruder and Loud >> creator",
+   "What nationality was #1 ?",
+   "Growing Up #2 >> author"
+  ],
+  "thiếu": [
+   {
+    "need": "MacGruder and Loud >> creator",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What nationality was #1 ?",
+    "value": "American",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "Growing Up American >> author",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "MacGruder and Loud >> creator",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What nationality was #1 ?",
+    "value": "American",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "Growing Up American >> author",
+    "value": "Min Zhou",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__622145_42197_18397",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Boris Lagutin >> country of citizenship",
+   "Who argued that the #1 had itself become an imperialist power?",
+   "Where did #2 declare that he would intervene in the Korean conflict?"
+  ],
+  "thiếu": [
+   {
+    "need": "Boris Lagutin >> country of citizenship",
+    "value": "USSR",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who argued that the USSR had itself become an imperialist power?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where did #2 declare that he would intervene in the Korean conflict?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Boris Lagutin >> country of citizenship",
+    "value": "Soviet Union",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "Who argued that the #1 had itself become an imperialist power?",
+    "value": "Mao Zedong",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "Where did Mao Zedong declare that he would intervene in the Korean conflict?",
+    "value": "Politburo",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__302383_503371_21711",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Codo >> located in the administrative territorial entity",
+   "Martin of #1 >> place of death",
+   "When was the Palau de la Generalitat in #2 constructed?"
+  ],
+  "thiếu": [
+   {
+    "need": "Codo >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Codo >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "the 15th century",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__103890_10659_23296",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Where was Ágnes Konkoly from?",
+   "Along with #1 , where did many expelled French Jews relocate to?",
+   "Who invaded #2 after the Nazi’s?"
+  ],
+  "thiếu": [
+   {
+    "need": "Where was Ágnes Konkoly from?",
+    "value": "Hungary",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with Hungary , where did many expelled French Jews relocate to?",
+    "value": "Poland and Hungary",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who invaded Poland and Hungary after the Nazi’s?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where was Ágnes Konkoly from?",
+    "value": "Hungary",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with Hungary , where did many expelled French Jews relocate to?",
+    "value": "Poland",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who invaded Poland after the Nazi’s?",
+    "value": "Soviet",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__813285_774554_124169",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Quadragesimo Anno >> author",
+   "#1 >> place of death",
+   "On what date did Governor of #2 end?"
+  ],
+  "thiếu": [
+   {
+    "need": "Quadragesimo Anno >> author",
+    "value": "Pope Pius XI",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pope Pius XI >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of #2 end?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Quadragesimo Anno >> author",
+    "value": "Pius XI",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pius XI >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of #2 end?",
+    "value": "1952",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__120881_2053_52946",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Who released Stand Against Fear?",
+   "Along with ABC and #1 , what other major broadcaster is based in New York?",
+   "when is celebrity big brother coming to #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Who released Stand Against Fear?",
+    "value": "NBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with ABC and NBC , what other major broadcaster is based in New York?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when is celebrity big brother coming to #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Who released Stand Against Fear?",
+    "value": "NBC",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Along with ABC and NBC , what other major broadcaster is based in New York?",
+    "value": "CBS",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when is celebrity big brother coming to CBS",
+    "value": "February 7, 2018",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__88342_49853_128008_92225",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "when do they give out the mlb mvp award",
+   "what team has the most #1 titles",
+   "Which is the league of #2 ?",
+   "when is opening day of #3 season"
+  ],
+  "thiếu": [
+   {
+    "need": "when do they give out the mlb mvp award",
+    "value": "after the World Series",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what team has the most after the World Series titles",
+    "value": "the New York Yankees",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the league of the New York Yankees ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when is opening day of #3 season",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "when do they give out the mlb mvp award",
+    "value": "after the World Series",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what team has the most after the World Series titles",
+    "value": "the New York Yankees",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the league of the New York Yankees ?",
+    "value": "Major League Baseball",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when is opening day of Major League Baseball season",
+    "value": "March 29, 2018",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__346812_15840_36014",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Drac's Night Out >> platform",
+   "What is the abbreviation of #1 ?",
+   "What was Nintendo's limit on games per developer per year on the #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Drac's Night Out >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Nintendo's limit on games per developer per year on the NES ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Drac's Night Out >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Nintendo's limit on games per developer per year on the NES ?",
+    "value": "five",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__275261_443779_52195",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Pantar >> country",
+   "#1 –Timor Leste Commission of Truth and Friendship >> country",
+   "who is the president of newly declared independent country #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Pantar >> country",
+    "value": "Indonesia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "Indonesia and East Timor",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country Indonesia and East Timor",
+    "value": "Susilo Bambang Yudhoyono",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo thiếu": false,
+  "đủ": [
+   {
+    "need": "Pantar >> country",
+    "value": "Indonesia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "East Timor",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country East Timor",
+    "value": "Francisco Guterres",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__354480_834494_34099",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Eric Marcus Municipal Airport >> location",
+   "#1 >> contains administrative territorial entity",
+   "How long are #2 's city council terms?"
+  ],
+  "thiếu": [
+   {
+    "need": "Eric Marcus Municipal Airport >> location",
+    "value": "Pima County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pima County >> contains administrative territorial entity",
+    "value": "Tucson",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "How long are Tucson 's city council terms?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Eric Marcus Municipal Airport >> location",
+    "value": "Pima County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pima County >> contains administrative territorial entity",
+    "value": "Tucson",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "How long are Tucson 's city council terms?",
+    "value": "four-year",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__135794_87694_64412",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Who is the San Pietro in Montorio named after?",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "when did #2 become its own country"
+  ],
+  "thiếu": [
+   {
+    "need": "Who is the San Pietro in Montorio named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Rome",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Rome become its own country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Who is the San Pietro in Montorio named after?",
+    "value": "Saint Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Vatican City become its own country",
+    "value": "11 February 1929",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__21282_692112_236857",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Which German chancellor was criticized by The Sun?",
+   "#1 >> country of citizenship",
+   "Women's football in #2 >> country"
+  ],
+  "thiếu": [
+   {
+    "need": "Which German chancellor was criticized by The Sun?",
+    "value": "Angela Merkel",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Angela Merkel >> country of citizenship",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Women's football in #2 >> country",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Which German chancellor was criticized by The Sun?",
+    "value": "Angela Merkel",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Angela Merkel >> country of citizenship",
+    "value": "East Germany",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Women's football in East Germany >> country",
+    "value": "GDR",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__222979_40769_64047",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Scion >> owned by",
+   "Name a luxury division of #1 .",
+   "when did #2 rx 350 change body style"
+  ],
+  "thiếu": [
+   {
+    "need": "Scion >> owned by",
+    "value": "Toyota",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Name a luxury division of Toyota .",
+    "value": "Lexus",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Lexus rx 350 change body style",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Scion >> owned by",
+    "value": "Toyota",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Name a luxury division of Toyota .",
+    "value": "Lexus",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Lexus rx 350 change body style",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__145427_106426_157788",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Which city was the birthplace of You Wenhui?",
+   "Which was the country for The Longest Night in #1 ?",
+   "What is one railway line in #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Which city was the birthplace of You Wenhui?",
+    "value": "Shanghai",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which was the country for The Longest Night in Shanghai ?",
+    "value": "Japan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is one railway line in Japan ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Which city was the birthplace of You Wenhui?",
+    "value": "Shanghai",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which was the country for The Longest Night in Shanghai ?",
+    "value": "Japan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is one railway line in Japan ?",
+    "value": "Yamanote Line loop",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__847684_339990_54675",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Lorenz Park >> located in the administrative territorial entity",
+   "#1 >> located in the administrative territorial entity",
+   "what mountain can you see from portland #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Lorenz Park >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what mountain can you see from portland #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Lorenz Park >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "Oregon",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what mountain can you see from portland Oregon",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__84887_538202_84283",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "who sings i just got started lovin you",
+   "#1 >> record label",
+   "who is the owner of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "who sings i just got started lovin you",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "James Otto >> record label",
+    "value": "Warner Bros. Records",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the owner of Warner Bros. Records",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "who sings i just got started lovin you",
+    "value": "James Otto",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "James Otto >> record label",
+    "value": "Warner Bros. Records",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the owner of Warner Bros. Records",
+    "value": "Warner Music Group",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__469478_15840_36014",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Sunman >> platform",
+   "What is the abbreviation of #1 ?",
+   "What was Nintendo's limit on games per developer per year on the #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Sunman >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Nintendo's limit on games per developer per year on the NES ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Sunman >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Nintendo's limit on games per developer per year on the NES ?",
+    "value": "five",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__86965_488922_4093",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "who is elected for a six year term",
+   "#1 >> country",
+   "What is the term for prime minister in #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "who is elected for a six year term",
+    "value": "Senate",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Senate >> country",
+    "value": "Pakistan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the term for prime minister in Pakistan ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "who is elected for a six year term",
+    "value": "Senate",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Senate >> country",
+    "value": "Pakistan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the term for prime minister in Pakistan ?",
+    "value": "Wazir-e-Azam",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__73796_87694_64412",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "who was the apostle that was crucified upside down",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "when did #2 become its own country"
+  ],
+  "thiếu": [
+   {
+    "need": "who was the apostle that was crucified upside down",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Vatican City become its own country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "who was the apostle that was crucified upside down",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Vatican City become its own country",
+    "value": "11 February 1929",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__844109_720914_27537",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "The Entombment >> creator",
+   "#1 >> place of death",
+   "Why did Roncalli leave #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "The Entombment >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Why did Roncalli leave #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The Entombment >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "Venice",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Why did Roncalli leave Venice ?",
+    "value": "for the conclave in Rome",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__632623_160713_77246",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Rabwah >> country",
+   "What was the majority religion in the area of British India that become India when #1 was created?",
+   "what is the meaning of #2 in arabic dictionary"
+  ],
+  "thiếu": [
+   {
+    "need": "Rabwah >> country",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when #1 was created?",
+    "value": "Hindu",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "what is the meaning of Hindu in arabic dictionary",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Rabwah >> country",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when #1 was created?",
+    "value": "Muslim",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "what is the meaning of Muslim in arabic dictionary",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__47210_53706_795904_580996",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "where did the valley girl accent come from",
+   "someone who went to #1 during the gold rush",
+   "#2 >> work location",
+   "#3 >> shares border with"
+  ],
+  "thiếu": [
+   {
+    "need": "where did the valley girl accent come from",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "where did the valley girl accent come from",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "Samuel Brannan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Samuel Brannan >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__604991_339990_15538",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Frozen Run >> located in the administrative territorial entity",
+   "#1 >> located in the administrative territorial entity",
+   "When did #2 reinstate the death penalty?"
+  ],
+  "thiếu": [
+   {
+    "need": "Frozen Run >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When did #2 reinstate the death penalty?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Frozen Run >> located in the administrative territorial entity",
+    "value": "Columbia County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Columbia County >> located in the administrative territorial entity",
+    "value": "Oregon",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Oregon reinstate the death penalty?",
+    "value": "1984",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "The designer for Southeast Library was?",
+   "#1 >> place of death",
+   "Which is the body of water by #2 ?",
+   "What treaty ceded territory to the US extending west to #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "The designer for Southeast Library was?",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Ralph Rapson >> place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #2 ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "What treaty ceded territory to the US extending west to #3 ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The designer for Southeast Library was?",
+    "value": "Ralph Rapson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Ralph Rapson >> place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #2 ?",
+    "value": "Mississippi River",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   },
+   {
+    "need": "What treaty ceded territory to the US extending west to Mississippi River ?",
+    "value": "Treaty of Paris",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__31995_24918_24939",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Where were Steven Spielberg's granparents from?",
+   "Who visited the #1 while the protests were taking place?",
+   "Who met with #2 on November 22?"
+  ],
+  "thiếu": [
+   {
+    "need": "Where were Steven Spielberg's granparents from?",
+    "value": "Ukraine",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who visited the Ukraine while the protests were taking place?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Who met with #2 on November 22?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where were Steven Spielberg's granparents from?",
+    "value": "Ukraine",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who visited the Ukraine while the protests were taking place?",
+    "value": "Gorbachev",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who met with Gorbachev on November 22?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__593288_720914_41132",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Violante >> creator",
+   "#1 >> place of death",
+   "How many times did plague occur in #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Violante >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "How many times did plague occur in #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Violante >> creator",
+    "value": "Titian",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Titian >> place of death",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "How many times did plague occur in #2 ?",
+    "value": "22",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__222497_309482_80702",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Al gran sole carico d'amore >> composer",
+   "#1 >> work location",
+   "what is the name of the famous bridge in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Al gran sole carico d'amore >> composer",
+    "value": "Luigi Nono",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Luigi Nono >> work location",
+    "value": "Teatro alla Scala",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the famous bridge in Teatro alla Scala",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Al gran sole carico d'amore >> composer",
+    "value": "Luigi Nono",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Luigi Nono >> work location",
+    "value": "Venice",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the famous bridge in Venice",
+    "value": "Rialto Bridge",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__186307_503371_21711",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Jaulín >> located in the administrative territorial entity",
+   "Martin of #1 >> place of death",
+   "When was the Palau de la Generalitat in #2 constructed?"
+  ],
+  "thiếu": [
+   {
+    "need": "Jaulín >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Jaulín >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "the 15th century",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__635099_131926_87157",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Write This Down >> location of formation",
+   "Which is the body of water by #1 ?",
+   "what is the direction of flow of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Write This Down >> location of formation",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of Mississippi River",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Write This Down >> location of formation",
+    "value": "Minneapolis",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the direction of flow of Mississippi River",
+    "value": "southwards",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__68802_89752_75165",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "where is the house from the family stone",
+   "what is the largest state in #1",
+   "what is the population of the state of #2"
+  ],
+  "thiếu": [
+   {
+    "need": "where is the house from the family stone",
+    "value": "small New England town",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest state in small New England town",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the population of the state of #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "where is the house from the family stone",
+    "value": "New England",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest state in New England",
+    "value": "Maine",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the population of the state of Maine",
+    "value": "1,335,907",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__365934_87694_64412",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Mantua Cathedral >> named after",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "when did #2 become its own country"
+  ],
+  "thiếu": [
+   {
+    "need": "Mantua Cathedral >> named after",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Peter ’s basilica the head of the catholic religion is located in",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when did #2 become its own country",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Mantua Cathedral >> named after",
+    "value": "Peter",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "st. Peter ’s basilica the head of the catholic religion is located in",
+    "value": "Vatican City",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Vatican City become its own country",
+    "value": "11 February 1929",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__40316_497223_15840_36002",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "The Los Angeles Rams are an example of what kind of sports team?",
+   "#1 >> platform",
+   "What is the abbreviation of #2 ?",
+   "What were the Genesis's advantages over the #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "The Los Angeles Rams are an example of what kind of sports team?",
+    "value": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angele",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angele >> platform",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "What were the Genesis's advantages over the #3 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The Los Angeles Rams are an example of what kind of sports team?",
+    "value": "Professional sports teams",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Professional sports teams >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What were the Genesis's advantages over the NES ?",
+    "value": "built on 16-bit architectures and offered improved graphics and sound",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__228_237521_291682",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Who influenced Beyonce?",
+   "#1 : The Life of an Icon >> cast member",
+   "#2 >> spouse"
+  ],
+  "thiếu": [
+   {
+    "need": "Who influenced Beyonce?",
+    "value": "Michael Jackson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Michael Jackson : The Life of an Icon >> cast member",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Who influenced Beyonce?",
+    "value": "Michael Jackson",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Michael Jackson : The Life of an Icon >> cast member",
+    "value": "Whitney Houston",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Whitney Houston >> spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__567737_141375_458768_33637",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "Study in Brown >> record label",
+   "What company is #1 part of?",
+   "#2 >> headquarters location",
+   "How many ethnic minorities were looked at differently in #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Study in Brown >> record label",
+    "value": "EmArcy Records",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What company is EmArcy Records part of?",
+    "value": "Mercury Record Company",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Mercury Record Company >> headquarters location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "How many ethnic minorities were looked at differently in #3 ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Study in Brown >> record label",
+    "value": "EmArcy Records",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What company is EmArcy Records part of?",
+    "value": "Universal Music Group",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Universal Music Group >> headquarters location",
+    "value": "Santa Monica",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "How many ethnic minorities were looked at differently in Santa Monica ?",
+    "value": "two",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__525129_315334_131926_13165",
+  "k": 3,
+  "n": 4,
+  "plan": [
+   "Lots More Blues, Rags and Hollers >> performer",
+   "#1 >> location of formation",
+   "Which is the body of water by #2 ?",
+   "What treaty ceded territory to the US extending west to #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Lots More Blues, Rags and Hollers >> performer",
+    "value": "Koerner, Ray & Glover",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Koerner, Ray & Glover >> location of formation",
+    "value": "Minneapolis",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What treaty ceded territory to the US extending west to Mississippi River ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Lots More Blues, Rags and Hollers >> performer",
+    "value": "Koerner, Ray & Glover",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Koerner, Ray & Glover >> location of formation",
+    "value": "Minneapolis",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What treaty ceded territory to the US extending west to Mississippi River ?",
+    "value": "Treaty of Paris",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__622497_160088_73916",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "The Wild Women of Chastity Gulch >> producer",
+   "What nationality was #1 ?",
+   "what is the average yearly income for an #2"
+  ],
+  "thiếu": [
+   {
+    "need": "The Wild Women of Chastity Gulch >> producer",
+    "value": "Aaron Spelling",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What nationality was Aaron Spelling ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the average yearly income for an #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The Wild Women of Chastity Gulch >> producer",
+    "value": "Aaron Spelling",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What nationality was Aaron Spelling ?",
+    "value": "American",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the average yearly income for an American",
+    "value": "$72,641",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__160324_131905_41948",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Where was the Atlantic Hotel located at?",
+   "Which is the body of water by #1 ?",
+   "Besides #2 and the Irish Channel, what else was lowered in the last cold phase?"
+  ],
+  "thiếu": [
+   {
+    "need": "Where was the Atlantic Hotel located at?",
+    "value": "Hamburg",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Hamburg ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Besides #2 and the Irish Channel, what else was lowered in the last cold phase?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where was the Atlantic Hotel located at?",
+    "value": "Hamburg",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Hamburg ?",
+    "value": "North Sea",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Besides North Sea and the Irish Channel, what else was lowered in the last cold phase?",
+    "value": "most of the North Sea",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__843207_755530_88011",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Sonata pian' e forte >> composer",
+   "#1 >> place of death",
+   "where is the bridge of sighs located in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Sonata pian' e forte >> composer",
+    "value": "Giovanni Gabrieli",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Giovanni Gabrieli >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "where is the bridge of sighs located in #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Sonata pian' e forte >> composer",
+    "value": "Giovanni Gabrieli",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Giovanni Gabrieli >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "where is the bridge of sighs located in #2",
+    "value": "Venice",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__342858_131850_159767_81096",
+  "k": 3,
+  "n": 4,
+  "plan": [
+   "Yuma >> located in the administrative territorial entity",
+   "Which state is #1 Library District located?",
+   "what city is both the largest city and the state capital of #2 ?",
+   "who won the indy car race in #3"
+  ],
+  "thiếu": [
+   {
+    "need": "Yuma >> located in the administrative territorial entity",
+    "value": "Yuma County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which state is Yuma County Library District located?",
+    "value": "Arizona",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what city is both the largest city and the state capital of Arizona ?",
+    "value": "Phoenix",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who won the indy car race in Phoenix",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Yuma >> located in the administrative territorial entity",
+    "value": "Yuma County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which state is Yuma County Library District located?",
+    "value": "Arizona",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what city is both the largest city and the state capital of Arizona ?",
+    "value": "Phoenix",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who won the indy car race in Phoenix",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__132798_40769_64047",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What company made Toyopet Master?",
+   "Name a luxury division of #1 .",
+   "when did #2 rx 350 change body style"
+  ],
+  "thiếu": [
+   {
+    "need": "What company made Toyopet Master?",
+    "value": "Toyota",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Name a luxury division of Toyota .",
+    "value": "Lexus",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Lexus rx 350 change body style",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What company made Toyopet Master?",
+    "value": "Toyota",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Name a luxury division of Toyota .",
+    "value": "Lexus",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did Lexus rx 350 change body style",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__106688_160713_77246",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What country released Mushkil?",
+   "What was the majority religion in the area of British India that become India when #1 was created?",
+   "what is the meaning of #2 in arabic dictionary"
+  ],
+  "thiếu": [
+   {
+    "need": "What country released Mushkil?",
+    "value": "Pakistan",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the meaning of #2 in arabic dictionary",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What country released Mushkil?",
+    "value": "Pakistan",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+    "value": "Hindu",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the meaning of Hindu in arabic dictionary",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__19768_19788_15107",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Which region has the 2nd largest rain-forest in the world?",
+   "Which religion is widely practiced in #1 ?",
+   "What percentage of Eritrea is estimated to adhere to #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Which region has the 2nd largest rain-forest in the world?",
+    "value": "Southeast Asia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which religion is widely practiced in Southeast Asia ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What percentage of Eritrea is estimated to adhere to #2 ?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Which region has the 2nd largest rain-forest in the world?",
+    "value": "Southeast Asia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which religion is widely practiced in Southeast Asia ?",
+    "value": "Islam",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What percentage of Eritrea is estimated to adhere to Islam ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__465684_160545_60577",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Bodindecha >> place of birth",
+   "Where is #1 located?",
+   "where did they film the beach in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Bodindecha >> place of birth",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where is #1 located?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "where did they film the beach in #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Bodindecha >> place of birth",
+    "value": "Chao Phraya Bodindecha (, , 1777–1849), personal name Sing Sinhaseni (), was one of the most prominent political and military figures of the early Bangkok Rattanakosin Kingdom.",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where is Chao Phraya Bodindecha (, , 1777–1849), personal name Sing Sinhaseni (), was one of the most prominent political and military figures of the early Bangkok Rattanakosin Kingdom. located?",
+    "value": "Bang Bon (Thai: บางบอน, pronounced [bāːŋ bɔ̄ːn]) is one of the 50 districts (khet) of Bangkok, Thailand. Its neighbours, clockwise from north, are Bang Khae, Phasi Charoen, Chom Thong, and Bang Khun T",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "where did they film the beach in Bang Bon (Thai: บางบอน, pronounced [bāːŋ bɔ̄ːn]) is one of the 50 districts (khet) of Bangkok, Thailand. Its neighbours, clockwise from north, are Bang Khae, Phasi Charoen, Chom Thong, and Bang Khun T",
+    "value": "Controversy arose during the making of the film due to 20th Century Fox's bulldozing and landscaping of the natural beach setting of Ko Phi Phi Leh to make it more ``paradise - like ''. The production",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__672543_503371_21711",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Piedratajada >> located in the administrative territorial entity",
+   "Martin of #1 >> place of death",
+   "When was the Palau de la Generalitat in #2 constructed?"
+  ],
+  "thiếu": [
+   {
+    "need": "Piedratajada >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Piedratajada >> located in the administrative territorial entity",
+    "value": "Aragon",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin of Aragon >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was the Palau de la Generalitat in #2 constructed?",
+    "value": "the 15th century",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__376309_160713_77246",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Garlat >> country",
+   "What was the majority religion in the area of British India that become India when #1 was created?",
+   "what is the meaning of #2 in arabic dictionary"
+  ],
+  "thiếu": [
+   {
+    "need": "Garlat >> country",
+    "value": "Pakistan",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the meaning of #2 in arabic dictionary",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Garlat >> country",
+    "value": "Pakistan",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the meaning of #2 in arabic dictionary",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__51465_53706_795904_580996",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "where do the most billionaires live in america",
+   "someone who went to #1 during the gold rush",
+   "#2 >> work location",
+   "#3 >> shares border with"
+  ],
+  "thiếu": [
+   {
+    "need": "where do the most billionaires live in america",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "where do the most billionaires live in america",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "Samuel Brannan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Samuel Brannan >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__102461_24918_24991",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What was Andrey Dashkov birth country?",
+   "Who visited the #1 while the protests were taking place?",
+   "What went down after #2 departed from the Kremlin?"
+  ],
+  "thiếu": [
+   {
+    "need": "What was Andrey Dashkov birth country?",
+    "value": "Ukraine",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who visited the Ukraine while the protests were taking place?",
+    "value": "Gorbachev",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What went down after Gorbachev departed from the Kremlin?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What was Andrey Dashkov birth country?",
+    "value": "Ukraine",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who visited the Ukraine while the protests were taking place?",
+    "value": "Gorbachev",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What went down after Gorbachev departed from the Kremlin?",
+    "value": "Soviet flag",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__617062_127905_46748",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Jim Wilson >> member of sports team",
+   "What league was Cleveland #1 ?",
+   "longest win streak in #2 history"
+  ],
+  "thiếu": [
+   {
+    "need": "Jim Wilson >> member of sports team",
+    "value": "Indians",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What league was Cleveland Indians ?",
+    "value": "Major League Baseball",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "longest win streak in Major League Baseball history",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Jim Wilson >> member of sports team",
+    "value": "Indians",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What league was Cleveland Indians ?",
+    "value": "Major League Baseball",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "longest win streak in Major League Baseball history",
+    "value": "26",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__862117_792411_51423",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "The Speckless Sky >> performer",
+   "#1 >> place of birth",
+   "what is the name of the castle in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "The Speckless Sky >> performer",
+    "value": "Jane Siberry",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Jane Siberry >> place of birth",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "The Speckless Sky >> performer",
+    "value": "Jane Siberry",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Jane Siberry >> place of birth",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__390673_228453_10972",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Kentucky Tavern >> manufacturer",
+   "#1 >> headquarters location",
+   "When did #2 elect it's first black Mayor?"
+  ],
+  "thiếu": [
+   {
+    "need": "Kentucky Tavern >> manufacturer",
+    "value": "Sazerac Company",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Sazerac Company >> headquarters location",
+    "value": "Bardstown, Kentucky",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Bardstown, Kentucky elect it's first black Mayor?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Kentucky Tavern >> manufacturer",
+    "value": "Sazerac Company",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Sazerac Company >> headquarters location",
+    "value": "Bardstown, Kentucky",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Bardstown, Kentucky elect it's first black Mayor?",
+    "value": "1970s",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__90327_73181_68042",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "the members of american cabinet are appointed after the approval of",
+   "what is the majority political party in the #1 now",
+   "when did the #2 gain control of the house"
+  ],
+  "thiếu": [
+   {
+    "need": "the members of american cabinet are appointed after the approval of",
+    "value": "nominated by the President and then presented to the Senate for confirmation or rejection",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the majority political party in the nominated by the President and then presented to the Senate for confirmation or rejection now",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "when did the #2 gain control of the house",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "the members of american cabinet are appointed after the approval of",
+    "value": "nominated by the President and then presented to the Senate for confirmation or rejection",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the majority political party in the nominated by the President and then presented to the Senate for confirmation or rejection now",
+    "value": "Republicans",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "when did the Republicans gain control of the house",
+    "value": "the 2010 election",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__764280_834494_34053",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Drexel Heights >> located in the administrative territorial entity",
+   "#1 >> contains administrative territorial entity",
+   "What was #2 's wettest year?"
+  ],
+  "thiếu": [
+   {
+    "need": "Drexel Heights >> located in the administrative territorial entity",
+    "value": "Pima County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pima County >> contains administrative territorial entity",
+    "value": "Tucson",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Tucson 's wettest year?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Drexel Heights >> located in the administrative territorial entity",
+    "value": "Pima County",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pima County >> contains administrative territorial entity",
+    "value": "Tucson",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What was Tucson 's wettest year?",
+    "value": "1905",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "What religion is discussed in this sentence?",
+   "who was the first convert to the faith called #1",
+   "What is #2 's spouse's name?"
+  ],
+  "thiếu": [
+   {
+    "need": "What religion is discussed in this sentence?",
+    "value": "Islam",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who was the first convert to the faith called Islam",
+    "value": "Zayd ibn Harithah",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is Zayd ibn Harithah 's spouse's name?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What religion is discussed in this sentence?",
+    "value": "Islam",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who was the first convert to the faith called Islam",
+    "value": "Ali",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is Ali 's spouse's name?",
+    "value": "Khawlah bint Ja'far",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__72247_497223_15840_36002",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "who chooses where the super bowl is held",
+   "#1 >> platform",
+   "What is the abbreviation of #2 ?",
+   "What were the Genesis's advantages over the #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "who chooses where the super bowl is held",
+    "value": "the NFL",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "the NFL >> platform",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "What were the Genesis's advantages over the #3 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "who chooses where the super bowl is held",
+    "value": "the NFL",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "the NFL >> platform",
+    "value": "NES",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of NES ?",
+    "value": "NES",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What were the Genesis's advantages over the NES ?",
+    "value": "built on 16-bit architectures and offered improved graphics and sound",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__145290_443779_52195",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Where was Satyo Husodo born?",
+   "#1 –Timor Leste Commission of Truth and Friendship >> country",
+   "who is the president of newly declared independent country #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Where was Satyo Husodo born?",
+    "value": "Indonesia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Indonesia –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country #2",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Where was Satyo Husodo born?",
+    "value": "February 22, 1983",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "February 22, 1983 –Timor Leste Commission of Truth and Friendship >> country",
+    "value": "Indonesia and East Timor",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who is the president of newly declared independent country Indonesia and East Timor",
+    "value": "Francisco Guterres",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__152562_5274_458768_33633",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "What was the record label of Vilaiyaadu Mankatha?",
+   "What company is the only group larger than #1 ?",
+   "#2 >> headquarters location",
+   "What date did the explorer reach #3 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "What was the record label of Vilaiyaadu Mankatha?",
+    "value": "Sony Music Entertainment",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What company is the only group larger than Sony Music Entertainment ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> headquarters location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "What date did the explorer reach #3 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What was the record label of Vilaiyaadu Mankatha?",
+    "value": "Sony Music Entertainment",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What company is the only group larger than Sony Music Entertainment ?",
+    "value": "Universal Music Group",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Universal Music Group >> headquarters location",
+    "value": "Santa Monica",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What date did the explorer reach Santa Monica ?",
+    "value": "August 3, 1769",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__406043_831637_91775",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "USS Peril >> operator",
+   "list of destroyer classes of #1 >> operator",
+   "what does seal stand for in #2 seals"
+  ],
+  "thiếu": [
+   {
+    "need": "USS Peril >> operator",
+    "value": "United States Navy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "list of destroyer classes of United States Navy >> operator",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "what does seal stand for in #2 seals",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "USS Peril >> operator",
+    "value": "United States Navy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "list of destroyer classes of United States Navy >> operator",
+    "value": "U.S. Navy",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what does seal stand for in U.S. Navy seals",
+    "value": "Sea, Air, and Land",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "4hop1__31050_725495_49925_349426",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "What religion was the general population converted to?",
+   "#1 in Lesotho >> part of",
+   "who wanted #2 to reform and address",
+   "#3 >> spouse"
+  ],
+  "thiếu": [
+   {
+    "need": "What religion was the general population converted to?",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Roman Catholicism in Lesotho >> part of",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "who wanted #2 to reform and address",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What religion was the general population converted to?",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Roman Catholicism in Lesotho >> part of",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "who wanted #2 to reform and address",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__93661_59747_211319_557671",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "where did they film season 8 of the walking dead",
+   "what is the largest city in #1 by population",
+   "#2 >> located in the administrative territorial entity",
+   "#3 >> shares border with"
+  ],
+  "thiếu": [
+   {
+    "need": "where did they film season 8 of the walking dead",
+    "value": "Georgia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest city in Georgia by population",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> located in the administrative territorial entity",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "where did they film season 8 of the walking dead",
+    "value": "Georgia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the largest city in Georgia by population",
+    "value": "Atlanta",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Atlanta >> located in the administrative territorial entity",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__159467_725495_49925_349426",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "What Christina denomination makes up 12.6% of Christians?",
+   "#1 in Lesotho >> part of",
+   "who wanted #2 to reform and address",
+   "#3 >> spouse"
+  ],
+  "thiếu": [
+   {
+    "need": "What Christina denomination makes up 12.6% of Christians?",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Roman Catholicism in Lesotho >> part of",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "who wanted #2 to reform and address",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> spouse",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "What Christina denomination makes up 12.6% of Christians?",
+    "value": "Roman Catholicism",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Roman Catholicism in Lesotho >> part of",
+    "value": "Catholic Church",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "who wanted Catholic Church to reform and address",
+    "value": "Martin Luther",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Martin Luther >> spouse",
+    "value": "Katharina von Bora",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__337705_132457_47686",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Never Too Loud >> performer",
+   "What city was #1 formed in?",
+   "where do greyhound buses leave from in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Never Too Loud >> performer",
+    "value": "Danko Jones",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city was Danko Jones formed in?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "where do greyhound buses leave from in #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Never Too Loud >> performer",
+    "value": "Danko Jones",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What city was Danko Jones formed in?",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "where do greyhound buses leave from in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "k": 2,
+  "n": 4,
+  "plan": [
+   "Don Werner >> place of birth",
+   "#1 >> capital of",
+   "#2 >> shares border with",
+   "#3 >> capital"
+  ],
+  "thiếu": [
+   {
+    "need": "Don Werner >> place of birth",
+    "value": "Appleton",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Appleton >> capital of",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> capital",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Don Werner >> place of birth",
+    "value": "Appleton",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Appleton >> capital of",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> capital",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__671542_665330_47686",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Darlings >> performer",
+   "#1 >> location of formation",
+   "where do greyhound buses leave from in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Darlings >> performer",
+    "value": "Kevin Drew",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Kevin Drew >> location of formation",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "where do greyhound buses leave from in #2",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Darlings >> performer",
+    "value": "Kevin Drew",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Kevin Drew >> location of formation",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "where do greyhound buses leave from in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__57467_53706_795904_580996",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "who has the most seats in house of representative",
+   "someone who went to #1 during the gold rush",
+   "#2 >> work location",
+   "#3 >> shares border with"
+  ],
+  "thiếu": [
+   {
+    "need": "who has the most seats in house of representative",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "#2 >> work location",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "#3 >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "who has the most seats in house of representative",
+    "value": "California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "someone who went to California during the gold rush",
+    "value": "Samuel Brannan",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Samuel Brannan >> work location",
+    "value": "Sacramento",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Sacramento >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__353661_629431_124169",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Sacerdotii Nostri Primordia >> author",
+   "#1 >> place of death",
+   "On what date did Governor of #2 end?"
+  ],
+  "thiếu": [
+   {
+    "need": "Sacerdotii Nostri Primordia >> author",
+    "value": "Pope John XXIII",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pope John XXIII >> place of death",
+    "value": "3 June 1963",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of 3 June 1963 end?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Sacerdotii Nostri Primordia >> author",
+    "value": "Pope John XXIII",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Pope John XXIII >> place of death",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "On what date did Governor of #2 end?",
+    "value": "1952",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "4hop1__860115_798482_131926_89261",
+  "k": 1,
+  "n": 4,
+  "plan": [
+   "Elizabeth Berg >> place of birth",
+   "#1 >> shares border with",
+   "Which is the body of water by #2 ?",
+   "where does #3 empty into the gulf of mexico"
+  ],
+  "thiếu": [
+   {
+    "need": "Elizabeth Berg >> place of birth",
+    "value": "Saint Paul",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Saint Paul >> shares border with",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by #2 ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   },
+   {
+    "need": "where does #3 empty into the gulf of mexico",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Elizabeth Berg >> place of birth",
+    "value": "Saint Paul",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Saint Paul >> shares border with",
+    "value": "Minneapolis",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which is the body of water by Minneapolis ?",
+    "value": "Mississippi River",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "where does Mississippi River empty into the gulf of mexico",
+    "value": "the Mississippi River Delta",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__239036_15840_36002",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Xexyz >> platform",
+   "What is the abbreviation of #1 ?",
+   "What were the Genesis's advantages over the #2 ?"
+  ],
+  "thiếu": [
+   {
+    "need": "Xexyz >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What were the Genesis's advantages over the NES ?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Xexyz >> platform",
+    "value": "Nintendo Entertainment System",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the abbreviation of Nintendo Entertainment System ?",
+    "value": "NES",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What were the Genesis's advantages over the NES ?",
+    "value": "built on 16-bit architectures and offered improved graphics and sound",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ },
+ {
+  "id": "3hop1__671542_665330_51423",
+  "k": 2,
+  "n": 3,
+  "plan": [
+   "Darlings >> performer",
+   "#1 >> location of formation",
+   "what is the name of the castle in #2"
+  ],
+  "thiếu": [
+   {
+    "need": "Darlings >> performer",
+    "value": "Kevin Drew",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Kevin Drew >> location of formation",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Darlings >> performer",
+    "value": "Kevin Drew",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Kevin Drew >> location of formation",
+    "value": "Toronto",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "what is the name of the castle in Toronto",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ],
+  "báo đủ": true
+ },
+ {
+  "id": "3hop1__662413_42197_18397",
+  "k": 1,
+  "n": 3,
+  "plan": [
+   "Kirill Eskov >> country of citizenship",
+   "Who argued that the #1 had itself become an imperialist power?",
+   "Where did #2 declare that he would intervene in the Korean conflict?"
+  ],
+  "thiếu": [
+   {
+    "need": "Kirill Eskov >> country of citizenship",
+    "value": "USSR",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who argued that the USSR had itself become an imperialist power?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Where did #2 declare that he would intervene in the Korean conflict?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ],
+  "báo thiếu": true,
+  "đủ": [
+   {
+    "need": "Kirill Eskov >> country of citizenship",
+    "value": "USSR",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who argued that the USSR had itself become an imperialist power?",
+    "value": "Mao Zedong",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did Mao Zedong declare that he would intervene in the Korean conflict?",
+    "value": "the Politburo",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ],
+  "báo đủ": false
+ }
+]

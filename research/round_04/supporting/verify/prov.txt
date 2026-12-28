@@ -1,0 +1,16 @@
+e2.jsonl
+INQ    đúng  11 sai   3 | tỉ lệ sai 21%
+QUOTE  đúng  82 sai  28 | tỉ lệ sai 25%
+FIELD  đúng   9 sai   6 | tỉ lệ sai 40%
+LEAD   đúng  80 sai  13 | tỉ lệ sai 14%
+mảnh có trường answer vượt câu trích 200 / 779 | mảnh không nêu tên đoạn nguồn 331 / 777 | câu sai mà đoạn đã trích chứa đáp án vàng ở phần bị cắt 5 ['2wiki-8486', 'hqa-103', 'hqa-125', 'hqa-160', 'hqa-190']
+FIELD sai: [('hqa-31', 'Japan'), ('2wiki-1269', 'Based on the document evidence, Catherin'), ('2wiki-6883', 'Daigo'), ('2wiki-11395', 'Bangladeshi'), ('hqa-153', 'Harry Connick Jr., who performed the son'), ('2wiki-6455', 'England')]
+LEAD sai: [('hqa-19', 'Robert Erskine Childers was from England'), ('hqa-25', 'Lee Hazlewood was the writer of "These B'), ('hqa-32', 'Charles Nungesser and François Coli were'), ('hqa-47', 'Mikhail Gorbachev, a former Soviet state'), ('2wiki-7305', 'According to historical records, Charles'), ('hqa-62', 'Virginia Woolf was born earlier. She was'), ('hqa-82', 'Rostker v. Goldberg held that the practi'), ('hqa-137', 'Stapleton Cotton (1st Viscount Combermer'), ('hqa-143', 'Ian Watkins was the musician who was inc'), ('hqa-180', 'The Drop-In podcast hosted by Will Malna'), ('hqa-185', 'Season 3'), ('hqa-190', 'The Oregon Ducks. Joe Walker played coll'), ('2wiki-6211', 'The place of burial of Henry Sellon Bone')]
+e2s.jsonl
+INQ    đúng  13 sai   3 | tỉ lệ sai 19%
+QUOTE  đúng  84 sai  28 | tỉ lệ sai 25%
+FIELD  đúng   9 sai   3 | tỉ lệ sai 25%
+LEAD   đúng  83 sai  16 | tỉ lệ sai 16%
+mảnh có trường answer vượt câu trích 423 / 1035 | mảnh không nêu tên đoạn nguồn 449 / 1028 | câu sai mà đoạn đã trích chứa đáp án vàng ở phần bị cắt 8 ['2wiki-10748', '2wiki-8486', '2wiki-4050', '2wiki-4681', 'hqa-103', 'hqa-125', 'hqa-160', 'hqa-190']
+FIELD sai: [('2wiki-10748', 'Albert Pyun, the director of Nemesis 2: '), ('2wiki-1269', 'French'), ('hqa-153', 'Harry Connick Jr., the singer who perfor')]
+LEAD sai: [('hqa-19', 'Robert Erskine Childers was from England'), ('hqa-25', 'Lee Hazlewood was the writer of "These B'), ('hqa-32', 'Charles Nungesser and François Coli were'), ('hqa-47', 'Mikhail Gorbachev, a former Soviet state'), ('2wiki-7305', 'According to historical records, Charles'), ('2wiki-4050', 'Based on the available information, the '), ('hqa-62', 'Virginia Woolf was born earlier. She was'), ('2wiki-4543', 'Based on the information available, Edua'), ('2wiki-4681', 'Based on the available documents, the sp'), ('hqa-82', 'Rostker v. Goldberg held that the practi'), ('hqa-137', 'Stapleton Cotton (1st Viscount Combermer'), ('hqa-143', 'Ian Watkins was the musician who was inc'), ('2wiki-7999', 'Based on the available information in th'), ('2wiki-6455', 'Britain (England)'), ('hqa-178', 'Based on the search results, there are t'), ('hqa-185', 'Season 3')]

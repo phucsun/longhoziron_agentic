@@ -1,0 +1,16 @@
+350 ca
+4260 ô cần sửa đã chứng nhận
+596   trong đó đồng ghi với ô mơ hồ
+259 ca có trạng thái nửa vời
+5823 không sửa | ô sai ngay
+4258 không sửa | ô chứng nhận sai ngay
+8966 không sửa | ô sai sau 30 sự kiện
+287 không sửa | ô từng đúng bị hỏng lại
+1567 sửa từng ô | ô sai ngay
+2 sửa từng ô | ô chứng nhận sai ngay
+1982 sửa từng ô | ô sai sau 30 sự kiện
+19 sửa từng ô | ô từng đúng bị hỏng lại
+2163 chỉ sửa nhóm trọn vẹn | ô sai ngay
+598 chỉ sửa nhóm trọn vẹn | ô chứng nhận sai ngay
+2841 chỉ sửa nhóm trọn vẹn | ô sai sau 30 sự kiện
+119 chỉ sửa nhóm trọn vẹn | ô từng đúng bị hỏng lại

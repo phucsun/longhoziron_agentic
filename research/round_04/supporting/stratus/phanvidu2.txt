@@ -1,0 +1,11 @@
+A. Thứ tự thời điểm bù (x: agent đặt 1 -> u=x -> y=f(u,x); bù trả x=0)
+  số hàm Boolean mà bù muộn gần đích hơn bù giữa: 4 /16; XOR: [0, 1, 0]
+  sớm bất định, giữa là sớm nhất xác định, cuối trội YẾU (hoà khi đích = 1; Codex 91 ghi nhầm là nghiêm ngặt ở cả hai thế giới): f(0,0) trong {0,1}, giữa 2, cuối 0; sai số giữa [2, 1] cuối [0, 1]
+  sớm bất định vẫn hơn muộn chắc chắn: ghi 0 sai tối đa 1 ; bù muộn y=4 sai [4, 3]
+B. Cùng xác định, hậu quả dài hạn đảo: điều khiển p, lưu trữ a,b; 5 đơn sau chép p
+  sửa 1 ô (p): lệch ngay 2 sau 5 đơn 2 | sửa 2 ô (a,b): lệch ngay 1 sau 5 đơn 6 → sửa nhiều ô hơn, hại hơn
+C. Trội với MỌI trọng số >=0 (Hamming) <=> mọi ô bị đổi đều CHẮC CHẮN đang sai (giá trị hiện tại không thuộc tập đích khả dĩ)
+  vét cạn 10512 bài, bất đồng 0
+  hệ quả: đích trong {5,7}, hiện tại 9: đổi thành 5 trội theo Hamming; nhưng hiện tại 6 -> 100 cũng "trội" theo Hamming, trong khi sai số tuyệt đối tăng từ 1 lên 93-95
+D. Ghép lịch sử từ hai lần chạy đã chứng nhận (hai ô agent). Điều kiện K: mọi (giá trị đọc, giá trị ghi) trong bản ghép đều đã có ở một lần chạy đã chứng nhận
+  30425 bản ghép mới; thoả K 1814, trong đó không phải thực thi 0 (K đủ); là thực thi dù không thoả K 1794, trong đó không dựng được cơ chế phản chứng 0 (K cần khi phải đúng với mọi cơ chế khớp hai lần chạy)

@@ -1,0 +1,32 @@
+R5 thiếu 0 / 116 câu xác nhận => đủ mẫu
+R5 14K câu CHƯA xem 116 | B1 75.9 R5 75.9 | chênh Sub_EM +0.0 [-6.9; +7.8] thắng 10 thua 10 | strict -2.6 [-10.3; +5.2] thắng 9 thua 12
+     không trả lời = sai: -6.9 [-14.7; +0.9] thắng 7 thua 15
+     strict từ thẻ answer (chính cho strict): -8.6 [-16.4; -0.9] thắng 6 thua 16 | không trả lời B1 8 R5 21
+     chỉ thẻ answer, không cứu bằng gold: -6.0 [-13.8; +1.7] thắng 7 thua 14 | gold cứu B1 1 R5 8 | context_full B1 0 R5 2
+     hqa 58 +0.0 [-12.1; +12.1] thắng 7 thua 7
+     2wiki 58 +0.0 [-8.6; +8.6] thắng 3 thua 3
+     mỗi câu: lượt reader B1 15 R5 0 | token reader vào 0 | truy vấn B1 4 R5 4 | ngữ cảnh lead cuối 3850 | token lead vào không cache 22409 | giây 59
+R5 14K mọi câu 256 | B1 78.9 R5 74.6 | chênh Sub_EM -4.3 [-9.4; +0.4] thắng 15 thua 26 | strict -4.3 [-9.4; +0.8] thắng 17 thua 28
+     không trả lời = sai: -11.7 [-17.2; -6.2] thắng 11 thua 41
+     strict từ thẻ answer (chính cho strict): -10.9 [-16.4; -5.5] thắng 13 thua 41 | không trả lời B1 17 R5 50
+     chỉ thẻ answer, không cứu bằng gold: -10.9 [-16.4; -5.9] thắng 11 thua 39 | gold cứu B1 1 R5 18 | context_full B1 0 R5 5
+     hqa 128 -5.5 [-12.5; +1.6] thắng 8 thua 15
+     2wiki 128 -3.1 [-9.4; +3.1] thắng 7 thua 11
+     mỗi câu: lượt reader B1 14 R5 0 | token reader vào 0 | truy vấn B1 4 R5 4 | ngữ cảnh lead cuối 4099 | token lead vào không cache 24457 | giây 49
+RA thiếu 0 / 116 câu xác nhận => đủ mẫu
+RA 14K câu CHƯA xem 116 | B1 75.9 RA 75.9 | chênh Sub_EM +0.0 [-6.0; +6.0] thắng 6 thua 6 | strict +0.9 [-4.3; +6.9] thắng 6 thua 5
+     không trả lời = sai: +0.0 [-5.2; +5.2] thắng 5 thua 5
+     strict từ thẻ answer (chính cho strict): +0.0 [-5.2; +5.2] thắng 5 thua 5 | không trả lời B1 8 RA 9
+     chỉ thẻ answer, không cứu bằng gold: +0.0 [-5.2; +5.2] thắng 5 thua 5 | gold cứu B1 1 RA 1 | context_full B1 0 RA 0
+     hqa 58 +1.7 [-6.9; +10.3] thắng 4 thua 3
+     2wiki 58 -1.7 [-8.6; +5.2] thắng 2 thua 3
+     mỗi câu: lượt reader B1 15 RA 5 | token reader vào 18921 | truy vấn B1 4 RA 4 | ngữ cảnh lead cuối 2063 | token lead vào không cache 8594 | giây 40
+RA 14K mọi câu 116 | B1 75.9 RA 75.9 | chênh Sub_EM +0.0 [-6.0; +6.0] thắng 6 thua 6 | strict +0.9 [-4.3; +6.9] thắng 6 thua 5
+     không trả lời = sai: +0.0 [-5.2; +5.2] thắng 5 thua 5
+     strict từ thẻ answer (chính cho strict): +0.0 [-5.2; +5.2] thắng 5 thua 5 | không trả lời B1 8 RA 9
+     chỉ thẻ answer, không cứu bằng gold: +0.0 [-5.2; +5.2] thắng 5 thua 5 | gold cứu B1 1 RA 1 | context_full B1 0 RA 0
+     hqa 58 +1.7 [-6.9; +10.3] thắng 4 thua 3
+     2wiki 58 -1.7 [-8.6; +5.2] thắng 2 thua 3
+     mỗi câu: lượt reader B1 15 RA 5 | token reader vào 18921 | truy vấn B1 4 RA 4 | ngữ cảnh lead cuối 2063 | token lead vào không cache 8594 | giây 40
+RA − R5 116 / 116 câu (đủ mẫu) +0.0 [-6.9; +6.9] thắng 9 thua 9 | dấu hai phía p = 1
+112K 20 / 24 câu | 14 (Sub_EM) 14 (strict) 14 (Sub_EM) 14 (strict) (đọc hết trước, R5 sau; chỉ thẻ answer; không trả lời = sai) | giây 737.1 71.5

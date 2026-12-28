@@ -1,0 +1,15 @@
+1 chặng 2 Titian → Venice | EXT2 [] | BIND đoán **Venice** | BIND chặt NONE
+2 chặng 2 Ralph Rapson → Minneapolis | EXT2 [] | BIND đoán **Minneapolis.** The text never says whe | BIND chặt NONE
+4 chặng 2 Serena Ryder → Toronto | EXT2 [] | BIND đoán **Toronto** | BIND chặt NONE
+4 chặng 3 Toronto → Casa Loma | EXT2 [('Toronto', 'Casa Loma', True)] | BIND đoán Casa Loma | BIND chặt Casa Loma
+5 chặng 2 Appleton → Outagamie County | EXT2 [] | BIND đoán **Wisconsin** | BIND chặt NONE
+5 chặng 3 Outagamie County → Brown County | EXT2 [] | BIND đoán **Brown County** | BIND chặt NONE
+5 chặng 4 Brown County → Green Bay | EXT2 [] | BIND đoán Green Bay | BIND chặt NONE
+11 chặng 2 Aragon → Barcelona | EXT2 [] | BIND đoán **Barcelona** | BIND chặt NONE
+12 chặng 2 Giovanni Gabrieli → Venice | EXT2 [] | BIND đoán Venice | BIND chặt NONE
+13 chặng 2 California → Samuel Brannan | EXT2 [] | BIND đoán Samuel Brannan | BIND chặt NONE
+13 chặng 3 Samuel Brannan → Sacramento | EXT2 [] | BIND đoán Sacramento | BIND chặt Sacramento
+13 chặng 4 Sacramento → Rio Linda | EXT2 [] | BIND đoán **Rio Linda** | BIND chặt NONE
+16 chặng 2 Angela Merkel → East Germany | EXT2 [('Angela Merkel', 'Germany', True)] | BIND đoán Germany | BIND chặt Germany
+cạnh ngụ ý 13 | EXT2 bắt 2 | BIND đoán 12 | BIND chặt 3 | bảng 321 → 442 trong đó suggested 142
+gọi {'tin': 627263, 'tout': 37922, 'calls': 90}

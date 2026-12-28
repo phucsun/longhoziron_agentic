@@ -1,0 +1,390 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /Users/phuc/Phúc/QACI/LongHorizonAI
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2b2f5-1972-7ff3-8362-31ea0e40a47e
+--------
+user
+Bạn là nhà nghiên cứu thiết kế phương pháp, làm ĐỘC LẬP; người điều phối cũng đang tự thiết kế và không cho bạn biết ý mình. Chỉ đọc, không sửa file, không gọi tác nhân khác. Hãy phát triển, không chỉ bác bỏ.
+Hướng đã chốt: đọc văn bản dài bằng nhiều worker, worker gửi quan hệ còn để ngỏ biến (chủ thể, giá trị, nguồn) thay vì đáp án, rồi nối. Gốc: Chain-of-Agents (NeurIPS 2024), LLM×MapReduce (ACL 2025).
+Sự thật đã kiểm:
+- Bản ngây thơ KHÔNG mới: SLIDERS (arXiv 2604.22294) và DocSage (arXiv 2603.11798) trích song song theo lược đồ của câu hỏi rồi truy vấn SQL; HOLMES, SR-RAG (Findings ACL 2026), ORACLE dùng biểu diễn quan hệ hoặc logic; SpecHop (NeurIPS 2026) giảm độ sâu bằng suy đoán; semantic operators (LOTUS, PVLDB 2025), QUEST tối ưu chi phí trích.
+- Thí nghiệm hư cấu, model mạnh, 3 chặng, 40 dữ kiện cạnh tranh mỗi chặng, 6 câu mỗi ô: Chain-of-Agents đúng 6/6 ở cả thứ tự xuôi và ngược; LLM×MapReduce nguyên bản 0/6; bỏ luật vứt mảnh "[NO INFORMATION]" thì 6/6 khi 4 cạnh tranh, 0/6 khi 40; quan hệ để ngỏ rồi nối bằng mã 6/6, ít hơn CoA khoảng 1/3 token.
+- MuSiQue 16K: dữ kiện cạnh tranh ít; biết chủ thể thì BM25 đưa đoạn cần vào top 5 ở 207/219 chặng.
+Có thể đọc: research/round_04/44_architecture_proposal.md (bản nháp cũ của người điều phối, mục 4 còn sơ sài), research/round_04/supporting/strong/.
+Nhiệm vụ:
+1 Suy luận nhiều chặng có buộc thực thi tuần tự không? Tách bốn loại phụ thuộc: logic, thông tin, thực thi, truyền thông. Nêu định lý hoặc phản ví dụ, trích đúng kết quả đã có (ví dụ Beame, Koutris, Suciu PODS 2013) thay vì tự nhận.
+2 Điểm yếu cấu trúc nặng nhất của "trích để ngỏ rồi nối", kể cả với model mạnh.
+3 MỘT cơ chế thuật toán cốt lõi vượt qua điểm yếu đó, có công thức, giả mã, phân tích chi phí (đọc, token truyền, độ sâu, bộ nhớ) và xác suất đúng khi trích sót hoặc sai.
+4 So từng bước với SLIDERS, DocSage, QUEST và nửa nối (semi-join), magic sets, adaptive query processing: phần nào đã có, phần nào còn lại.
+5 Trả lời phản biện "đây chỉ là trích thông tin song song rồi nối cơ sở dữ liệu" trong tối đa 5 câu có thể bảo vệ bằng thí nghiệm.
+6 Thí nghiệm tự nhiên nhỏ nhất đủ bác bỏ, trên MacBook với model 4B. Đối chứng mạnh nhất phải thắng.
+7 Khi nào nên bỏ hướng này.
+Tối đa 1.500 từ, tiếng Việt. Không bịa bài; chưa kiểm thì ghi chưa xác minh.
+
+codex
+Tôi sẽ đọc các tệp bạn cho phép và kiểm tra bài gốc để phân biệt kết quả đã biết với phần đề xuất mới. Tôi sẽ làm độc lập và chỉ đọc.
+exec
+/bin/zsh -lc 'head -100 research/round_04/44_architecture_proposal.md; ls research/round_04/supporting/strong/' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+# Tài liệu 44 · Đề xuất cấp kiến trúc: đọc song song bằng quan hệ để ngỏ
+
+*26/12/2026. Hai bên thiết kế độc lập trước (Codex lượt 61), rồi gộp. Bản này là đề xuất, chưa phải kết quả. Số đo nằm ở mục 5.*
+
+## 1. Kết luận ngắn
+<!--KETLUAN-->
+
+## 2. Phương pháp gốc
+**Chain-of-Agents** (CoA, [NeurIPS 2024](https://arxiv.org/abs/2406.02818)). **Đối thủ cùng loại:** [LLM×MapReduce](https://aclanthology.org/2025.acl-long.1341) (ACL 2025, main, có mã).
+
+Ý gốc của CoA: chia văn bản dài thành đoạn, mỗi worker đọc một đoạn rồi chuyền bản tóm tắt cho worker sau, để suy luận nối qua các đoạn.
+
+```text
+CoA (gốc)            c1 ─► W1 ─tóm tắt─► W2 ◄─ c2 ─tóm tắt─► W3 ◄─ c3 ─► Manager ─► đáp án
+LLM×MapReduce        c1 ─► W1 ┐
+(gốc)                c2 ─► W2 ┼─ {trích, lý lẽ, đáp án, điểm}; "NO INFORMATION" thì bỏ ─► Reduce ─► đáp án
+                     c3 ─► W3 ┘
+Đề xuất              câu hỏi ─► kế hoạch: r1(a,x) ∧ r2(x,y) ∧ r3(y,?)
+                     c1 ─► W1 ┐  mỗi worker trả MỌI bộ (chủ thể, giá trị, nguồn)
+                     c2 ─► W2 ┼─ khớp r1, r2 hay r3, biến để ngỏ ─► bảng T1,T2,T3 ─► phép nối ─► đáp án
+                     c3 ─► W3 ┘                                         │
+                              ▲────── đọc có gắn biến, chỉ khi cần ─────┘
+```
+
+## 3. Hạn chế do kiến trúc
+Bài CoA (mục 3.1) viết: nếu các worker độc lập thì *"it is impossible to answer hop two while the answer of hop one is held by another worker"*. Vì vậy họ chọn đọc nối tiếp.
+
+Câu đó ngầm giả định **thứ worker gửi đi là đáp án**. Từ giả định này sinh ra hai hệ quả:
+
+- **Đọc nối tiếp** thì phải nén trước khi biết cái gì quan trọng.
+- **Đọc độc lập** thì worker thấy dữ kiện chặng sau nhưng không nhận ra nó liên quan, nên trả "không có thông tin".
+
+**Mệnh đề 1 (chặn dưới, không phụ thuộc model).** Có `m` dữ kiện cùng quan hệ `r2(x_i, y_i)` tới trước dữ kiện `r1(a, x_j)`. Mọi hệ đọc một lượt, chỉ chuyền bộ nhớ, và trả lời đúng với xác suất ≥ 2/3 với mọi `j` phải chuyền Ω(m) bit.
+*Lý do:* đây là bài INDEX một chiều. Người thứ nhất giữ `m` bit `y_i ∈ {0,1}`, người thứ hai giữ chỉ số `j`. Model mạnh tới đâu cũng không thoát.
+*Phạm vi:* chỉ nói về bộ nhớ khi dữ kiện tới ngược thứ tự và có cạnh tranh. Nếu `m` nhỏ, giữ hết là đủ, hạn chế này không cắn.
+
+**Mệnh đề 2 (cách thoát).** Đặt `E(c)` là tập bộ `(quan hệ, chủ thể, giá trị, nguồn)` có trong đoạn `c`. Trạng thái `T(D) = ⋃ E(c)` có tính giao hoán và kết hợp. Suy ra: kết quả không phụ thuộc thứ tự đọc, các worker chạy song song, và nếu trích đủ thì phép nối trên `T` ra đúng đáp án dù mỗi chặng nằm ở một worker khác nhau.
+Nói cách khác, điều CoA gọi là "không thể" sẽ làm được khi đổi *kiểu* thông điệp, không cần đổi model.
+
+## 4. Thuật toán
+Giá phải trả là số bộ `n_j` của quan hệ `r_j` có thể lớn ("sinh ra ở" có ở khắp nơi). Đây là chỗ cần một quyết định thật sự: **để ngỏ** (đọc một lần, lưu `n_j` bộ) hay **gắn biến** (chờ biết `x` rồi đọc lại `ρ_j` đoạn). Ý này trùng với đề xuất độc lập của Codex: giá trị của việc nhớ phụ thuộc vào việc có tìm lại được không.
+
+```text
+min_{S ⊆ {1..k}}  Σ_{j∈S} n̂_j·w  +  Σ_{j∉S} ρ̂_j·c_đọc      với  Σ_{j∈S} n̂_j ≤ B
+```
+
+`w` là token cho một bộ, `c_đọc` là token đọc một đoạn, `B` là ngân sách lưu, `n̂_j` ước lượng dần từ các đoạn đã đọc.
+
+```text
+ĐỌC-NỐI(q, D, B):
+  r1..rk ← kế hoạch(q)                         # nguyên tử có biến, hằng lấy từ câu hỏi
+  S ← mọi quan hệ;  T ← ∅
+  với từng lô đoạn (song song):
+      T ← T ∪ {(j,u,v,nguồn,p) : j ∈ S}
+      cập nhật n̂; nếu Σ n̂_j·w vượt B: giải bài chọn S, bỏ bảng j ∉ S
+  lặp:
+      A ← phép nối trên T; điểm(phép gán) = Π p(bộ) · khớp_thực_thể
+      nếu có phép gán đủ mọi quan hệ: trả đáp án có tổng điểm lớn nhất
+      j ← quan hệ đầu tiên đã biết chủ thể mà không có bộ nào khớp
+      đọc có gắn biến cho r_j(x̂, ?), thêm vào T; hết đoạn thì báo thiếu r_j
+```
+
+- **Đủ bằng chứng** = tồn tại phép nối đầy đủ. **Thiếu gì** = quan hệ rỗng. **Mâu thuẫn** = hai phép nối khác đáp án. Ba cơ chế từng làm rời (dừng, phát hiện thiếu, chọn truy vấn) nay đọc ra từ cùng một trạng thái.
+- **Chi phí** với `N` đoạn, `k` chặng: CoA `N` bước nối tiếp. PARSER tới `k·N` lượt đọc. Đề xuất `N` lượt đọc song song (độ sâu 1) cộng phần đọc gắn biến.
+- **Phần học được:** bộ trích quan hệ để ngỏ, LoRA 4B. MuSiQue train có sẵn câu hỏi con, đáp án và đoạn nguồn từng chặng, nên không cần model thầy.
+
+## 5. Bằng chứng tới lúc này
+<!--SOLIEU-->
+
+## 6. Bảng so sánh các hướng
+| Hướng | Gốc | Cấp | Hạn chế có thật? | Model mạnh thì sao | Rủi ro trùng | Quyết định |
+|---|---|---|---|---|---|---|
+| **Đọc-nối, quan hệ để ngỏ** | CoA, LLM×MapReduce | 4 | xem mục 5 | chặn dưới vẫn đúng khi `m` lớn | trung bình–cao | <!--QD--> |
+| Bộ nhớ tính tới khả năng tìm lại (Codex 1) | Baleen, NeurIPS 2021 | 3–5 | chưa đo | còn | trung bình | gộp vào bước chọn `S` |
+| Suy luận có tính cách chọn bằng chứng (Codex 2) | FLARE, IRCoT | 3 | đồng xuất hiện sai tăng 10%→19%, chưa thấy hại độ đúng | có thể mất | cao (CoRM-RAG, InfoGain-RAG) | HOLD |
+| Giữ khối lượng "không có bằng chứng" trên cây | BeamAggR, ACL 2024 | 3 | chốt sai cầu nối hiếm trên câu 2 chặng | | cao; có thể trùng bản gốc nếu họ đếm phiếu Unknown | không làm riêng |
+| Trích lại đoạn tới sớm | S2G-RAG, ACL 2026 | 3 | model mạnh giữ được 27/30 | gần như mất | cao (MemReread) | không làm riêng |
+| Học giá trị phản thực của hành động | S2G-RAG | 3 | | | rất cao ([DynaKRAG](https://arxiv.org/abs/2607.06507)) | HOLD |
+
+## 7. Bài gần nhất và phần còn lại của mình
+| Bài | Đã có | Chưa thấy trong phần đã đọc |
+|---|---|---|
+| [SR-RAG](https://aclanthology.org/2026.findings-acl.1922.pdf), Findings ACL 2026 | truy vấn có biến, phép thế, kiểm chứng ký hiệu | đọc song song, chọn gắn hay để ngỏ |
+| [HOLMES](https://arxiv.org/abs/2406.06027) | đồ thị trích theo câu hỏi | trạng thái phân tán, chi phí theo lượt đọc |
+| [ORACLE](https://arxiv.org/abs/2508.01424) | câu hỏi thành logic bậc nhất | đọc tài liệu theo biến để ngỏ |
+| [Chow-Liu cho CoA](https://arxiv.org/abs/2603.09835), preprint | chỉ ra CoA phụ thuộc thứ tự, chọn thứ tự tốt hơn | bỏ hẳn sự phụ thuộc |
+| [EGAS](https://neurips.cc/virtual/2026/160062), NeurIPS 2026 | tập ẩn số, nhiều tác tử song song | mới đọc tóm tắt, **phải đọc toàn văn** |
+
+"Biểu diễn bằng biến" **không** phải điểm mới. Phần có thể bảo vệ là: (a) chỉ ra và bác giả định của CoA kèm chặn dưới; (b) trạng thái giao hoán cho tác tử đọc; (c) thuật toán chọn gắn hay để ngỏ theo chi phí. Chưa đủ căn cứ nói "đầu tiên".
+
+## 8. Bảy phép thử
+| Phép thử | Trả lời |
+|---|---|
+| Bỏ hết heuristic | Còn kiểu thông điệp, phép nối, bài toán chọn `S` |
+| Thay cơ chế gì | Tóm tắt nối tiếp → bảng quan hệ giao hoán |
+| Bản đơn giản hơn | "Giữ mọi dữ kiện có thể khớp" (KEEP, KEEPX), và lưu hết rồi BM25 lại. **Đây là mối nguy lớn nhất** |
+| Model mạnh hơn | Mệnh đề 1 không phụ thuộc model, nhưng chỉ cắn khi `m` lớn |
+| Tổng quát | Hỏi đáp dài, kiểm chứng nhiều chặng, đọc mã nguồn, nhật ký |
+| Nhân quả | Đảo thứ tự đoạn, giữ nguyên nội dung |
+| Phản biện "gom heuristic" | Có chặn dưới, có tính bất biến kiểm được, có hàm chi phí |
+CRITERIA_ORD1.md
+CRITERIA_SUP1.md
+CRITERIA_UR1.md
+__pycache__
+an_sup1.py
+buildA.py
+buildC.py
+build_musique_BO.py
+early.json
+early.py
+extr.py
+extr_claude.json
+extr_claude.jsonl
+extr_claude.txt
+extr_qwen.txt
+extr_qwen3.5_4b.json
+extr_qwen3.5_4b.jsonl
+hopmap.py
+metric_room.py
+mr_prompts.json
+nj.py
+ord1.py
+ord1_claude.jsonl
+ord1_claude.txt
+ord1_claude_4-40.json
+ord1_claude_4-40_MR.json
+ord1_claude_4-40_MRK.json
+ord1_claude_MR.jsonl
+ord1_claude_MR.txt
+ord1_claude_MRK.txt
+ord1_claude_thu.jsonl
+ord1_qwen.txt
+ord1_qwen3.5_4b.jsonl
+premise.py
+raw_claude_A.jsonl
+raw_claude_C.jsonl
+raw_codex_C.jsonl
+raw_qwen3.5_4b_C.jsonl
+run_claude_A.txt
+run_claude_C.txt
+run_codex_C.txt
+run_strong.py
+scale.py
+scale.txt
+setA.json
+setB_musique_BO_nhan_on.copy.json
+setB_musique_BO_nhan_on.json
+setC.json
+ur1.py
+ur1_claude.json
+ur1_claude.jsonl
+ur1_claude.txt
+ur1_qwen.txt
+ur1_qwen3.5_4b.jsonl
+
+web search: 
+web search: 
+web search: 
+web search: Beame Koutris Suciu 2013 path query k rounds tuple MPC log lower bound
+web search: 
+web search: 
+web search: 
+web search: 
+web search: Beame Koutris Suciu 2013 path query k rounds tuple MPC log lower bound
+web search: site:arxiv.org SLIDERS 2604.22294
+web search: QUEST optimizing LLM extraction query cost text database predicates
+web search: site:arxiv.org DocSage 2603.11798
+web search: 
+web search: https://arxiv.org/abs/2604.22294
+web search: 
+web search: https://arxiv.org/abs/2603.11798
+web search: 
+web search: https://arxiv.org/abs/1306.5972
+web search: 
+web search: 
+web search: 
+web search: https://arxiv.org/abs/1306.5972
+web search: https://arxiv.org/abs/2603.11798
+web search: https://arxiv.org/abs/2604.22294
+web search: 
+web search: 'correction' in https://arxiv.org/pdf/2603.11798
+codex
+# Đề xuất độc lập — Nối quan hệ với một cạnh còn khuyết
+
+**Luận điểm:** Có thể song song hóa việc tìm bằng chứng cho nhiều chặng. Vấn đề nghiên cứu đáng theo đuổi là làm sao dùng chính cấu trúc suy luận để phát hiện và phục hồi bằng chứng mà các worker độc lập đã bỏ sót, trong ngân sách đọc lại hữu hạn.
+
+## 1. Nhiều chặng có buộc thực thi tuần tự?
+
+Cần tách bốn loại phụ thuộc.
+
+| Phụ thuộc | Điều gì phụ thuộc vào điều gì? | Có bắt buộc tuần tự? |
+|---|---|---|
+| Logic | Kết luận cần đồng thời thỏa nhiều tiền đề | Không |
+| Thông tin | Biết \(x\) giúp xác định đoạn nào chứa \(r(x,y)\) | Có, nếu muốn truy xuất chọn lọc bằng \(x\) |
+| Thực thi | Một thao tác cần kết quả của thao tác trước mới chạy được | Tùy kế hoạch thực thi |
+| Truyền thông | Các máy phải trao đổi đủ thông tin để ghép bằng chứng | Tùy giới hạn tải, bộ nhớ và số vòng |
+
+**Phản ví dụ.** Cho truy vấn
+
+\[
+Q(z)=\exists x,y:\ R(a,x)\land S(x,y)\land T(y,z).
+\]
+
+Ba worker trích độc lập ba quan hệ. Một máy nhận cả ba bảng rồi nối. Độ sâu suy luận logic là ba chặng, độ sâu đọc bằng LLM là một vòng. Với \(h\) quan hệ đã có, cây nối cân bằng có độ sâu toán tử \(O(\log h)\), dù bảng trung gian có thể rất lớn.
+
+**Kết quả đã có.** [Beame, Koutris, Suciu, PODS 2013](https://arxiv.org/abs/1306.5972) xét \(p\) máy, tải nhận mỗi máy \(O(N/p^{1-\varepsilon})\) bit. Với truy vấn hội đầy đủ, không tự nối, trong mô hình một vòng, điều kiện cần là
+
+\[
+\varepsilon\ge 1-1/\tau^*(Q),
+\]
+
+với \(\tau^*\) là số phủ đỉnh phân số. Chặn dưới nhiều vòng của họ áp dụng cho mô hình MPC dựa trên bộ dữ liệu, có hạn chế định tuyến.
+
+Không được suy rộng kết quả đó thành chặn dưới cho mọi LLM, hoặc cho truy vấn chỉ cần một đáp án có hằng đầu vào. Phản ví dụ trên trả giá bằng việc tập trung dữ liệu về một máy.
+
+## 2. Điểm yếu cấu trúc nặng nhất
+
+**Phép nối không phân biệt được dữ kiện không tồn tại với dữ kiện chưa được trích.**
+
+Worker đọc một đoạn chứa 100 quan hệ hợp lệ, chưa biết chủ thể nào sẽ được sử dụng. Nó phải xuất gần hết hoặc chấp nhận nguy cơ bỏ đúng cạnh cần thiết. Model mạnh vẫn chịu giới hạn độ dài đầu ra và chi phí truyền.
+
+Nghiêm trọng hơn, một cạnh sai có thể tạo thành đường suy luận hoàn chỉnh, trong khi đường đúng bị đứt. Hệ thống nhìn thấy một đáp án duy nhất và không có lý do nội tại để đọc lại.
+
+Nếu mỗi cạnh đúng được giữ độc lập với xác suất \(0{,}95\), xác suất giữ nguyên đường mười chặng chỉ còn \(0{,}599\). Tăng precision của những bộ đã xuất không tự phục hồi những bộ vắng mặt.
+
+Đây là lý do tôi sẽ nghiên cứu **sự thiếu hụt của toàn đường suy luận**.
+
+## 3. Một cơ chế cốt lõi — Nối cho phép khuyết một cạnh
+
+Với truy vấn chuỗi \(R_1,\ldots,R_h\), worker xuất tối đa \(b\) bộ mỗi đoạn, kèm vị trí nguồn. Giữ văn bản gốc và chỉ mục BM25 tại nơi đọc.
+
+Ngoài phép nối đầy đủ, tính mọi cách hoàn thành truy vấn nếu cho phép **đúng một quan hệ chưa được chứng minh**.
+
+Với vị trí \(i\), đặt
+
+\[
+L_i=\pi_{x_{i-1}}(R_1\Join\cdots\Join R_{i-1}),
+\]
+
+\[
+U_i=\pi_{x_i}(R_{i+1}\Join\cdots\Join R_h).
+\]
+
+\(L_1=\{a\}\). Tại cạnh cuối, \(U_h\) là biến tự do.
+
+Mỗi cặp \(u\in L_i,v\in U_i\) chưa có \(R_i(u,v)\) là một giả thuyết kiểm tra được. Ví dụ đã biết A làm việc tại B, đồng thời C đặt trụ sở tại D. Ta có thể hỏi trực tiếp liệu B có thuộc C hay không, dù lần đọc đầu chưa từng trích quan hệ đó.
+
+Không dựng tích Descartes. Dùng chỉ mục đoạn chứa đồng thời hai đầu mút để sinh ứng viên, thêm truy xuất một đầu cho cạnh biên hoặc trường hợp bí danh.
+
+Với yêu cầu đọc lại \(e\), ưu tiên
+
+\[
+s(e)=
+\frac{\widehat P(e\text{ đúng}\mid\text{nguồn})
+\cdot \widehat P(\text{phần đường còn lại đúng})
+\cdot w(e)}
+{c_{\rm read}(e)+\lambda c_{\rm transmit}(e)}.
+\]
+
+\(w(e)\) là trọng số của đáp án mà cạnh này có thể phục hồi, giảm khi nhiều yêu cầu cùng hỗ trợ một đáp án. Ước lượng xác suất trên tập phát triển riêng.
+
+```text
+T ← trích song song, giới hạn b bộ/đoạn
+P ← các đường đầy đủ trong T
+F ← tính các tập đầu mút bằng quét xuôi và ngược
+H ← sinh yêu cầu kiểm tra cạnh khuyết từ F và chỉ mục
+H ← H ∪ yêu cầu kiểm tra cạnh của đường thắng hiện tại
+A ← chọn theo s(e) trong ngân sách B
+V ← đọc song song nguồn của A với đầu mút đã gắn
+T ← thêm cạnh được chứng minh, loại cạnh bị bác có bằng chứng
+trả đường có bằng chứng tốt nhất hoặc từ chối
+```
+
+Việc kiểm tra vẫn diễn ra khi đã có đáp án. Đây là điều kiện thiết yếu để bắt đường sai hoàn chỉnh.
+
+### Chi phí
+
+Gọi \(N\) là token văn bản, \(n\) số đoạn, \(M\le nb\) số bộ, \(H\) số ứng viên thực sự sinh ra, \(k\) số yêu cầu được chọn, \(\ell\) độ dài đoạn đọc lại, \(t\) kích thước bộ.
+
+| Đại lượng | Chi phí |
+|---|---|
+| Token văn bản đọc bằng LLM | \(N+O(k\ell)\) |
+| Token truyền dữ kiện và yêu cầu | \(O(Mt+kt)\), nếu nguồn lưu cục bộ |
+| Độ sâu LLM | Hai vòng, chưa tính lập kế hoạch chung |
+| Bộ nhớ | \(O(N+M+H)\), kể cả chỉ mục |
+| Tính toán ký hiệu | \(O(M+H\log k)\) cộng chi phí tra chỉ mục, với chuỗi và tập đầu mút băm |
+
+Trường hợp xấu \(H=\Theta(M^2)\). Cần đo cả số lượt duyệt danh sách chỉ mục. Hai vòng logic trên MacBook không bảo đảm giảm thời gian thực.
+
+### Xác suất đúng
+
+Giả sử một đường đúng duy nhất, mỗi cạnh bị sót độc lập với xác suất \(p\). Khi có đúng một cạnh sót, gọi \(q\) là xác suất có điều kiện sinh, chọn và phục hồi thành công cạnh đó. Khi ấy
+
+\[
+P_{\rm giữ}\ge(1-p)^h+hp(1-p)^{h-1}q.
+\]
+
+Nếu \(\delta\) chặn xác suất kiểm tra làm mất đường đúng hoặc đường sai thắng, thì
+
+\[
+P_{\rm đúng}\ge\max(0,P_{\rm giữ}-\delta).
+\]
+
+Với \(h=5,p=0{,}1,q=0{,}8\), khả năng giữ đường tăng từ 59,0% lên ít nhất 85,3%, trước khi tính \(\delta\).
+
+Đây là phân tích có điều kiện. Khi lỗi tương quan, thay hai số hạng nhị thức bằng xác suất thực nghiệm có 0 và 1 cạnh sót. Hai cạnh cùng mất là điểm mù rõ ràng.
+
+## 4. Phần nào đã có?
+
+| Công trình | Phần đã có | Phần cần chứng minh thêm |
+|---|---|---|
+| [SLIDERS](https://arxiv.org/abs/2604.22294) | Trích bằng chứng, nguồn, SQL đối soát lặp | Dùng đường khuyết để quyết định đọc lại nguồn nào |
+| [DocSage](https://arxiv.org/abs/2603.11798) | Lược đồ nối được, bảng, sửa lỗi theo bất định | Phục hồi bộ chưa từng xuất dù các bộ hiện có đều tự tin |
+| [QUEST](https://arxiv.org/abs/2507.06515) | Chỉ mục đoạn, tối ưu chi phí trích theo từng tài liệu | Giá trị đọc lại phụ thuộc khả năng hoàn thành đường xuyên tài liệu |
+| Semi-join | Truyền miền khóa và loại bộ không khớp | Giữ khóa không khớp làm yêu cầu tìm bằng chứng |
+| Magic sets | Lan truyền ràng buộc từ truy vấn xuống quan hệ | Ghép ràng buộc hai phía quanh cạnh vắng để gọi lại LLM |
+| Adaptive query processing | Đổi kế hoạch theo kết quả quan sát | Chọn kiểm tra theo nguy cơ mất đường đúng |
+
+Phép nối thiếu cạnh có họ hàng gần với abduction, why-not provenance và sửa cơ sở dữ liệu. **Chưa xác minh tính mới** đối với ba dòng này. Đóng góp khả dĩ nằm ở chính sách phân bổ lượt đọc dưới lỗi trích và ngân sách, không nằm ở phép đại số riêng lẻ.
+
+## 5. Trả lời phản biện trong bốn câu
+
+Trích song song và nối SQL là đối chứng trực tiếp của chúng tôi. Thuật toán dùng những đường suy luận thiếu một cạnh để tạo yêu cầu đọc mới, kể cả khi bảng hiện tại đã cho đáp án duy nhất. Với cùng ngân sách, chúng tôi dự đoán nó phục hồi nhiều đường đúng hơn đọc lại theo độ tự tin hoặc truy xuất xuôi. Nếu bỏ phép sinh đường khuyết mà kết quả không giảm, đóng góp này thất bại.
+
+## 6. Thí nghiệm tự nhiên nhỏ nhất
+
+Dùng Qwen3.5-4B trên MacBook, 48 câu MuSiQue 16K ba hoặc bốn chặng, chọn trước theo cấu trúc câu hỏi, không chọn theo lỗi model. Cho mọi phương pháp cùng phân rã câu hỏi chuẩn, che đáp án trung gian và đoạn hỗ trợ.
+
+Chạy bốn phương pháp.
+
+1. Trích đầy đủ rồi nối.
+2. Trích giới hạn rồi đọc lại theo độ tự tin.
+3. **Truy xuất xuôi BM25 top 5 theo chủ thể vừa tìm được, giữ nhiều ứng viên và kiểm chứng nguồn.**
+4. Cơ chế đề xuất.
+
+Đối chứng 3 bắt buộc phải thắng được về hiệu quả chi phí, vì số liệu 207/219 của bạn cho thấy nó rất mạnh.
+
+Đặt cùng trần token, đo thêm thời gian thực, token sinh, đáp án đúng kèm đủ nguồn, số cạnh sót được cứu và đường sai được tạo. Dùng chung kết quả trích ban đầu cho 2 và 4. Không tiêm lỗi trong phép thử chính.
+
+48 câu đủ sàng lọc cơ chế, chưa đủ tuyên bố ưu thế nhỏ. Báo cáo từng cặp thắng–thua và khoảng tin cậy.
+
+## 7. Khi nào bỏ?
+
+- Dưới 5/48 câu có đúng một cạnh sót có thể phục hồi. Bỏ MuSiQue làm nơi chứng minh cơ chế này.
+- Có đủ trường hợp nhưng truy xuất xuôi phục hồi ngang hoặc tốt hơn với chi phí thấp hơn.
+- Lợi ích biến mất khi đối chứng cũng được đọc lại cùng ngân sách.
+- Lỗi chủ yếu đến từ phân rã sai, đồng nhất thực thể sai hoặc nhiều cạnh cùng mất.
+- Công trình trước đã thực hiện cùng chính sách và không còn dự đoán thực nghiệm riêng.
+
+**Quyết định của tôi:** Chưa đặt cược vào kiến trúc đọc song song nói chung. Đặt cược vào giả thuyết hẹp hơn, có thể bác bỏ được rằng hai nửa đường suy luận cung cấp tín hiệu tìm bằng chứng bị mất tốt hơn truy xuất từ một phía.
+tokens used
+13,856

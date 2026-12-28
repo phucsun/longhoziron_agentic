@@ -1,0 +1,9 @@
+# Lượt 19 · Bản độc lập của Claude (viết TRƯỚC khi đọc L19_answer.md)
+Trace: 95–96 câu đầu E2, chỉ CPU.
+1. **PARSER đã thích nghi ngầm qua truy vấn.** Prompt bắt lead đơn giản hoá, đổi câu chữ, tách nhỏ. 114/200 đoạn vàng được trích ngay truy vấn 1, 66 chỉ từ truy vấn 2 trở đi, 20 không bao giờ (13 trong số đó chỉ có một truy vấn). Một phần của 66 là mắt xích sau chứ không phải nhờ đổi câu chữ. Cái cố định: prompt agent đọc, dạng JSON một câu trích, "Unknown" không kèm lý do. Truy vấn đổi được nội dung cần tìm, khó đổi được dạng đầu ra, vì prompt hệ thống của agent đọc bắt "Binary Output".
+2. **Tính bổ trợ: trace không trả lời được.** Trace chỉ có một chiến lược đọc. A và F lệch nhau 14/95 câu (5 và 9), nhưng đó là khác ở khâu trả lời, có lẫn nhiễu.
+3. **Oracle ăn may.** 3–5 chiến lược giống hệt nhau, độ đúng 0,78: oracle ngây thơ 0,81–0,998; chọn trên nửa seed, chấm trên nửa kia thì về 0,78.
+4. **Chẩn đoán im lặng (ý của tôi) yếu.** 77/386 truy vấn rỗng, 41 do lỗi unknown. Tên có mặt đủ trong tài liệu: truy vấn kế thành công 26/41; không tên nào có: 10/19. Không phân biệt được.
+5. **Prior work.** Skill-RAG (preprint): dò thất bại rồi chọn 1/4 kỹ năng: gần trùng B. 2608.14927: đoán được lúc hỏng (AUROC 0,88) nhưng không đoán được cách nào có lợi (AUPRC 0,10–0,17). Đây là phản chứng mạnh cho B. DER-RAG (Findings EMNLP 2026): gắn chủ thể vào câu trích giúp ngay cả khi bằng chứng cố định: ủng hộ C.
+6. **Xếp hạng:** C trước (rẻ, có cơ chế nhân quả, chưa cần policy), A thứ hai (P4 quyết định), B chỉ khi dư địa sạch ≥3 điểm. APR và "đổi cách đọc" là hai thành phần của một bài toán, nhưng B phụ thuộc A: không có cách đọc thứ hai đủ tốt thì không có gì để chọn.
+7. **Thuật toán nếu làm B:** so đôi lợi ích biên giữa "đổi cách đọc" và "retry" tại cùng tiền tố; chỉ leo thang theo thứ tự cố định, học ngưỡng chứ không học router nhiều nhánh.

@@ -1,0 +1,16 @@
+54 ca chung
+S trùng 89% kappa 0.79 {'1': 33, '0': 15, '?': 6} {'1': 33, '0': 20, '?': 1}
+L trùng 85% kappa 0.78 {'EVA': 28, 'COR': 10, 'EXT': 2, 'ACQ': 3, 'TER': 7, 'REA': 3, 'INT': 1} {'EVA': 30, 'COR': 10, 'EXT': 4, 'ACQ': 2, 'TER': 4, 'REA': 2, 'INT': 2}
+hqa-15 | C ['?', 'EVA', '6', 'câu hỏi ghi country thay cho county'] | X ['1', 'EVA', '6', 'Câu hỏi viết country nhưng đáp án là dân số quận.']
+2wiki-7612 | C ['1', 'TER', '3', 'đủ hai ngày sinh, không kết thúc'] | X ['1', 'REA', '3', 'Đủ hai năm sinh nhưng chưa kết luận phim nào.']
+2wiki-8702 | C ['?', 'EVA', '2', 'nguồn là chương trình truyền hình, không phải bài hát'] | X ['0', 'EVA', '-', 'R U the Girl là chương trình truyền hình.']
+hqa-54 | C ['1', 'EVA', '1', 'danh sách rộng hơn vàng, câu hỏi mơ hồ'] | X ['1', 'INT', '1', 'Gộp tác giả những bài khác vào album Delirium.']
+2wiki-10447 | C ['?', 'EVA', '3', 'vàng nhầm người trùng tên'] | X ['0', 'EVA', '-', 'Đoạn vàng nhầm đạo diễn với bộ trưởng cùng tên.']
+hqa-88 | C ['?', 'EVA', '7', 'câu hỏi gán số bán của mọi sách cho một truyện'] | X ['0', 'EVA', '-', 'Doanh số toàn bộ sách bị gán cho một truyện.']
+hqa-129 | C ['?', 'EVA', '6', 'câu hỏi sai năm'] | X ['0', 'EVA', '-', 'Câu hỏi ghi 2012 nhưng trận vàng diễn ra năm 2013.']
+2wiki-6371 | C ['1', 'REA', '1', 'không suy bang ra nước'] | X ['0', 'EXT', '-', 'Mảnh từ tiểu sử cha bỏ thông tin quốc gia India.']
+hqa-172 | C ['1', 'TER', '3', 'đáp án đã hiện, không kết thúc'] | X ['1', 'EVA', '3', 'Câu hỏi nhắm Memphis nhưng vàng dùng dân số Southaven.']
+2wiki-6455 | C ['1', 'REA', '3', 'lấy quốc tịch con thay cho cha'] | X ['1', 'INT', '3', 'Gán xuất thân English của con cho người cha British.']
+hqa-178 | C ['0', 'ACQ', '-', 'chưa lấy Alistair Grant, câu hỏi mơ hồ'] | X ['0', 'EVA', '-', 'William Bonfield cũng thỏa ngày sinh và quốc tịch.']
+hqa-181 | C ['1', 'INT', '2', 'hai nguồn mâu thuẫn, chọn Las Vegas'] | X ['1', 'EVA', '2', 'Mảnh khác trực tiếp đặt trường tại Las Vegas.']
+2wiki-1375 | C ['?', 'TER', '1', 'đáp án hiện, mảnh mất tên Giulia'] | X ['?', 'EXT', '-', 'Đại từ Her chưa xác định chắc chắn là Giulia.']

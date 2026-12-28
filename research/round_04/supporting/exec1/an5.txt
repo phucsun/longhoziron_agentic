@@ -1,0 +1,6 @@
+DRIFT  FREE  đúng 6/6 | tốt 3/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 2.5 | nhịp cuối TB 11 | token 12222
+DRIFT  TNR   đúng 6/6 | tốt 3/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 2.0 | nhịp cuối TB 6 | token 7370
+DRIFT  HINT  đúng 6/6 | tốt 3/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 3.0 | nhịp cuối TB 10 | token 11893
+SHARED FREE  đúng 4/6 | tốt 1/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 2.2 | nhịp cuối TB 8 | token 9000
+SHARED TNR   đúng 4/6 | tốt 1/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 2.3 | nhịp cuối TB 8 | token 9721
+SHARED HINT  đúng 6/6 | tốt 3/3 xấu 3/3 | có nhóm đối chứng 6 | số lần đổi TB 4.8 | nhịp cuối TB 14 | token 17045

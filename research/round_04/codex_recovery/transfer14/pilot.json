@@ -1,0 +1,1 @@
+{"mode":"scripted","paid_enabled":false,"local":{"model":"ollama/gemma3:4b","base_url":"http://127.0.0.1:11434"},"cloud":{"model":"gpt-4o","input_usd_per_million":2.5,"output_usd_per_million":10,"max_calls":4,"max_input_per_call":6000,"max_output_per_call":800,"retries":0,"tools_charged":false},"campaign_usd":0}

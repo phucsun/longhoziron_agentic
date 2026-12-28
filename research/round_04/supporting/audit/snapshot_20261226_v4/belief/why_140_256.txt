@@ -1,0 +1,20 @@
+DƯ ĐỊA thứ tự: đang đọc 1.051 (đích trích được, 88 vòng), 1.274 (đích chứa đoạn, 144 vòng); tối thiểu 1. Vòng đã trúng ngay chunk đầu: 83/88, 114/144
+DƯ ĐỊA dừng: 447 vòng; 187 vòng đã đủ bằng chứng, 68 vòng thiếu nhưng đọc hết vẫn hụt, 192 vòng trúng được. Ngưỡng 0,1 đọc 1.41 chunk/vòng; oracle 0.43. Phần đọc thừa theo loại vòng (chunk/vòng toàn bộ): đủ rồi 0.32, vô vọng 0.30, trúng được 0.79
+H3 nhu cầu (oracle) giữ nguyên giữa hai vòng liền nhau còn thiếu: 63/144
+THỨ TỰ so với quên lịch sử (đích trích được || đích chứa đoạn)
+  giữ nguyên lịch sử                                         -0.011 [-0.037;+0.000] thắng 1 thua 0 || -0.010 [-0.027;+0.000] thắng 2 thua 0
+  ORACLE: chỉ giữ bằng chứng khi CÙNG nhu cầu                -0.011 [-0.037;+0.000] thắng 1 thua 0 || -0.010 [-0.027;+0.000] thắng 2 thua 0
+  chỉ giữ khi truy vấn giống ≥0,4 (chạy được)                -0.011 [-0.037;+0.000] thắng 1 thua 0 || -0.010 [-0.027;+0.000] thắng 2 thua 0
+  ORACLE: tiên nghiệm đúng đoạn, bỏ BM25                     +0.068 [-0.019;+0.156] thắng 4 thua 16 || -0.274 [-0.394;-0.163] thắng 30 thua 0
+THÔNG TIN trong lần im lặng trước: tỉ số trúng thật / dự đoán của mô hình chỉ-BM25, trên chunk vòng trước im lặng (1 = không có tin)
+  1 y hệt (sau khi bỏ từ phụ)          chunk   15, câu   4: trúng   0, dự đoán    2.3, tỉ số 0.00 [0.00;0.00]
+  2 thêm từ                            chunk    3, câu   2: trúng   1, dự đoán    1.1, tỉ số 0.95 [0.00;1.08]
+  3 bớt từ                             chunk   34, câu  12: trúng   7, dự đoán    5.9, tỉ số 1.19 [0.69;1.66]
+  4 sửa một phần                       chunk   76, câu  25: trúng  12, dự đoán   11.1, tỉ số 1.08 [0.64;1.60]
+  5 đổi hẳn                            chunk  178, câu  57: trúng  31, dự đoán   22.6, tỉ số 1.37 [1.08;1.69]
+  6 quay lại truy vấn cũ               chunk   31, câu   9: trúng   5, dự đoán    5.4, tỉ số 0.92 [0.47;1.37]
+  CÙNG nhu cầu (oracle)                chunk  137, câu  35: trúng  20, dự đoán   20.7, tỉ số 0.96 [0.66;1.32]
+  KHÁC nhu cầu (oracle)                chunk  200, câu  64: trúng  36, dự đoán   27.7, tỉ số 1.30 [1.04;1.59]
+  sau vòng có tin                      chunk  300, câu  75: trúng  46, dự đoán   40.3, tỉ số 1.14 [0.92;1.40]
+  sau vòng không chunk nào có tin      chunk   37, câu   8: trúng  10, dự đoán    8.1, tỉ số 1.24 [0.82;1.84]
+  tất cả                               chunk  337, câu  77: trúng  56, dự đoán   48.4, tỉ số 1.16 [0.93;1.39]

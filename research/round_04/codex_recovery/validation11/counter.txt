@@ -1,0 +1,1 @@
+Counter({('00', True, True): 393, ('01', True, True): 393, ('11', True, False): 393, ('10', True, True): 202, ('10', True, False): 191, ('00', False, False): 16, ('01', False, False): 16, ('10', False, False): 16, ('11', False, False): 16})

@@ -1,0 +1,9 @@
+ô hư hại 2874 | còn lại: trội 1561 đa số 1544 một chương trình LLM 1237 | nhóm có hư hại 1112
+loại nhóm (theo tập cơ chế V) | nhóm | ô hư hại | còn: trội | đa số | LLM | mode của mẫu không TOP | mode từng ô | nhóm có đáp án đúng trong mẫu
+không có mẫu          | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0
+mọi mẫu có TOP        | 500 | 1499 | 1297 | 1297 | 1092 | 1499 | 1208 | 0
+một phần mẫu có TOP   | 77 | 291 | 234 | 234 | 52 | 67 | 47 | 61
+nhất trí              | 425 | 727 | 0 | 0 | 43 | 0 | 0 | 425
+không nhất trí        | 111 | 357 | 30 | 13 | 42 | 13 | 11 | 111
+nhóm một phần TOP: tỉ lệ mẫu có TOP, tứ phân vị [0.0, 0.02, 0.05, 0.19, 0.98]
+nhất quán toàn cục (một cơ chế trong V giải thích mọi nhóm đã sửa): trội 87 đa số 88 / 240

@@ -1,0 +1,7 @@
+Counter({('all vs one', 0): 294, 'bad hidden': 231, 'unique': 186, 'drift contradictions': 85, ('bad drift writes', 0): 8, ('bad drift writes', 1): 7, ('all vs one', 1): 5, 'bad healthy': 3, ('bad drift writes', 3): 3, ('all vs one', -1): 1, ('bad drift writes', 2): 1})
+joint 0 3 0 47 143
+joint 2 1 79 58 182
+joint 2 3 81 85 195
+independent 0 3 0 33 103
+independent 2 1 103 50 163
+independent 2 3 105 75 175

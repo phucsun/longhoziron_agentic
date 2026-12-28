@@ -1,0 +1,88 @@
+p7 20 câu | 77 truy vấn | chunk/câu 25.4 | đoạn vàng bắc cầu 25 / 52 | câu không trích được đoạn vàng nào 0
+-- ngaunhien
+    1% đọc   4% | lượt vàng   2 | đoạn vàng duy nhất   4 | tuyệt đối trên mọi đoạn vàng   4 | bắc cầu   5 | câu còn đủ 0/15 | prefill lạnh   4% ấm(chunk khác nhau)   4%
+    5% đọc   8% | lượt vàng  11 | đoạn vàng duy nhất  15 | tuyệt đối trên mọi đoạn vàng  13 | bắc cầu  14 | câu còn đủ 1/15 | prefill lạnh   8% ấm(chunk khác nhau)   6%
+   10% đọc  12% | lượt vàng  10 | đoạn vàng duy nhất  15 | tuyệt đối trên mọi đoạn vàng  13 | bắc cầu  14 | câu còn đủ 0/15 | prefill lạnh  12% ấm(chunk khác nhau)   8%
+   25% đọc  27% | lượt vàng  18 | đoạn vàng duy nhất  24 | tuyệt đối trên mọi đoạn vàng  21 | bắc cầu  24 | câu còn đủ 1/15 | prefill lạnh  27% ấm(chunk khác nhau)  15%
+   50% đọc  51% | lượt vàng  54 | đoạn vàng duy nhất  70 | tuyệt đối trên mọi đoạn vàng  62 | bắc cầu  81 | câu còn đủ 5/15 | prefill lạnh  51% ấm(chunk khác nhau)  21%
+   75% đọc  76% | lượt vàng  74 | đoạn vàng duy nhất  83 | tuyệt đối trên mọi đoạn vàng  73 | bắc cầu  76 | câu còn đủ 8/15 | prefill lạnh  76% ấm(chunk khác nhau)  24%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- chunk
+    1% đọc   4% | lượt vàng  59 | đoạn vàng duy nhất  67 | tuyệt đối trên mọi đoạn vàng  60 | bắc cầu  62 | câu còn đủ 4/15 | prefill lạnh   4% ấm(chunk khác nhau)   2%
+    5% đọc   8% | lượt vàng  87 | đoạn vàng duy nhất  93 | tuyệt đối trên mọi đoạn vàng  83 | bắc cầu  86 | câu còn đủ 12/15 | prefill lạnh   8% ấm(chunk khác nhau)   3%
+   10% đọc  12% | lượt vàng  98 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu  95 | câu còn đủ 14/15 | prefill lạnh  12% ấm(chunk khác nhau)   5%
+   25% đọc  27% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)  12%
+   50% đọc  51% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  52% ấm(chunk khác nhau)  18%
+   75% đọc  76% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  77% ấm(chunk khác nhau)  23%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- doan
+    1% đọc   4% | lượt vàng  62 | đoạn vàng duy nhất  72 | tuyệt đối trên mọi đoạn vàng  63 | bắc cầu  67 | câu còn đủ 7/15 | prefill lạnh   4% ấm(chunk khác nhau)   2%
+    5% đọc   8% | lượt vàng  84 | đoạn vàng duy nhất  91 | tuyệt đối trên mọi đoạn vàng  81 | bắc cầu  86 | câu còn đủ 11/15 | prefill lạnh   8% ấm(chunk khác nhau)   4%
+   10% đọc  12% | lượt vàng  86 | đoạn vàng duy nhất  91 | tuyệt đối trên mọi đoạn vàng  81 | bắc cầu  86 | câu còn đủ 11/15 | prefill lạnh  12% ấm(chunk khác nhau)   5%
+   25% đọc  27% | lượt vàng  98 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  11%
+   50% đọc  51% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  52% ấm(chunk khác nhau)  18%
+   75% đọc  76% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  77% ấm(chunk khác nhau)  23%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- phandu
+    1% đọc   4% | lượt vàng  40 | đoạn vàng duy nhất  76 | tuyệt đối trên mọi đoạn vàng  67 | bắc cầu  71 | câu còn đủ 8/15 | prefill lạnh   4% ấm(chunk khác nhau)   2%
+    5% đọc   8% | lượt vàng  50 | đoạn vàng duy nhất  96 | tuyệt đối trên mọi đoạn vàng  85 | bắc cầu  95 | câu còn đủ 13/15 | prefill lạnh   8% ấm(chunk khác nhau)   5%
+   10% đọc  12% | lượt vàng  52 | đoạn vàng duy nhất  96 | tuyệt đối trên mọi đoạn vàng  85 | bắc cầu  95 | câu còn đủ 13/15 | prefill lạnh  12% ấm(chunk khác nhau)   6%
+   25% đọc  27% | lượt vàng  73 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  12%
+   50% đọc  51% | lượt vàng  84 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  52% ấm(chunk khác nhau)  19%
+   75% đọc  76% | lượt vàng  96 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  77% ấm(chunk khác nhau)  23%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- phandu+cauhoi
+    1% đọc   4% | lượt vàng  37 | đoạn vàng duy nhất  72 | tuyệt đối trên mọi đoạn vàng  63 | bắc cầu  62 | câu còn đủ 6/15 | prefill lạnh   4% ấm(chunk khác nhau)   2%
+    5% đọc   8% | lượt vàng  49 | đoạn vàng duy nhất  93 | tuyệt đối trên mọi đoạn vàng  83 | bắc cầu  90 | câu còn đủ 12/15 | prefill lạnh   8% ấm(chunk khác nhau)   4%
+   10% đọc  12% | lượt vàng  50 | đoạn vàng duy nhất  96 | tuyệt đối trên mọi đoạn vàng  85 | bắc cầu  95 | câu còn đủ 13/15 | prefill lạnh  12% ấm(chunk khác nhau)   6%
+   25% đọc  27% | lượt vàng  71 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  11%
+   50% đọc  51% | lượt vàng  82 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  52% ấm(chunk khác nhau)  17%
+   75% đọc  76% | lượt vàng  93 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  78% ấm(chunk khác nhau)  23%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- oracle
+    1% đọc   4% | lượt vàng  44 | đoạn vàng duy nhất  87 | tuyệt đối trên mọi đoạn vàng  77 | bắc cầu  86 | câu còn đủ 11/15 | prefill lạnh   4% ấm(chunk khác nhau)   2%
+    5% đọc   8% | lượt vàng  52 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh   8% ấm(chunk khác nhau)   4%
+   10% đọc  12% | lượt vàng  52 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  12% ấm(chunk khác nhau)   5%
+   25% đọc  27% | lượt vàng  54 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)   9%
+   50% đọc  51% | lượt vàng  78 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  53% ấm(chunk khác nhau)  14%
+   75% đọc  76% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  78% ấm(chunk khác nhau)  20%
+  100% đọc 100% | lượt vàng 100 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh 100% ấm(chunk khác nhau)  26%
+-- ngưỡng thích nghi (số chunk thay đổi theo truy vấn)
+  doan α=0.9 đọc   5% | lượt vàng  68 | đoạn vàng duy nhất  80 | tuyệt đối trên mọi đoạn vàng  71 | bắc cầu  76 | câu còn đủ 9/15 | prefill lạnh   5% ấm(chunk khác nhau)   3%
+  doan α=0.7 đọc   7% | lượt vàng  81 | đoạn vàng duy nhất  89 | tuyệt đối trên mọi đoạn vàng  79 | bắc cầu  81 | câu còn đủ 10/15 | prefill lạnh   7% ấm(chunk khác nhau)   3%
+  doan α=0.5 đọc  11% | lượt vàng  86 | đoạn vàng duy nhất  96 | tuyệt đối trên mọi đoạn vàng  85 | bắc cầu  90 | câu còn đủ 13/15 | prefill lạnh  12% ấm(chunk khác nhau)   6%
+  doan α=0.3 đọc  29% | lượt vàng  90 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu  95 | câu còn đủ 14/15 | prefill lạnh  29% ấm(chunk khác nhau)  14%
+  phandu α=0.9 đọc   3% | lượt vàng  41 | đoạn vàng duy nhất  80 | tuyệt đối trên mọi đoạn vàng  71 | bắc cầu  76 | câu còn đủ 9/15 | prefill lạnh   3% ấm(chunk khác nhau)   3%
+  phandu α=0.7 đọc   5% | lượt vàng  46 | đoạn vàng duy nhất  89 | tuyệt đối trên mọi đoạn vàng  79 | bắc cầu  81 | câu còn đủ 10/15 | prefill lạnh   5% ấm(chunk khác nhau)   3%
+  phandu α=0.5 đọc   9% | lượt vàng  50 | đoạn vàng duy nhất  96 | tuyệt đối trên mọi đoạn vàng  85 | bắc cầu  90 | câu còn đủ 13/15 | prefill lạnh   9% ấm(chunk khác nhau)   6%
+  phandu α=0.3 đọc  26% | lượt vàng  58 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu  95 | câu còn đủ 14/15 | prefill lạnh  26% ấm(chunk khác nhau)  14%
+phần dư − BM25 đoạn, đoạn vàng duy nhất (điểm, CI95 theo câu): {0.05: '+4.3 [+0.0;+10.5]', 0.1: '+4.3 [+0.0;+10.5]', 0.25: '+0.0 [+0.0;+0.0]', 0.5: '+0.0 [+0.0;+0.0]'}
+  lịch sử ĐẾM dem phạt 0.1 @25%: đọc  27% | lượt vàng  97 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn -2.2 [-7.5;+0.0]
+  lịch sử ĐẾM doandem phạt 0.1 @25%: đọc  27% | lượt vàng  91 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  11% | phần dư hơn +0.0 [+0.0;+0.0]
+  lịch sử ĐẾM dem phạt 0.3 @25%: đọc  27% | lượt vàng  89 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn -2.2 [-7.5;+0.0]
+  lịch sử ĐẾM doandem phạt 0.3 @25%: đọc  27% | lượt vàng  88 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn +0.0 [+0.0;+0.0]
+  lịch sử ĐẾM dem phạt 0.5 @25%: đọc  27% | lượt vàng  66 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn -2.2 [-7.5;+0.0]
+  lịch sử ĐẾM doandem phạt 0.5 @25%: đọc  27% | lượt vàng  63 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn +0.0 [+0.0;+0.0]
+  lịch sử ĐẾM dem phạt 1 @25%: đọc  27% | lượt vàng  51 | đoạn vàng duy nhất 100 | tuyệt đối trên mọi đoạn vàng  88 | bắc cầu 100 | câu còn đủ 15/15 | prefill lạnh  28% ấm(chunk khác nhau)  13% | phần dư hơn -2.2 [-7.5;+0.0]
+  lịch sử ĐẾM doandem phạt 1 @25%: đọc  27% | lượt vàng  50 | đoạn vàng duy nhất  98 | tuyệt đối trên mọi đoạn vàng  87 | bắc cầu 100 | câu còn đủ 14/15 | prefill lạnh  28% ấm(chunk khác nhau)  12% | phần dư hơn +0.0 [+0.0;+0.0]
+phần dư − BM25 chunk, bắc cầu: {0.05: '+9.5 [+0.0;+23.8]', 0.1: '+0.0 [-14.3;+13.6]', 0.25: '+0.0 [+0.0;+0.0]', 0.5: '+0.0 [+0.0;+0.0]'}
+p7 20 câu | reader đọc hết: đoạn vàng 88% bắc cầu 84% đủ câu 15/20 | token đọc/câu 377851
+chỉ câu hỏi gốc, một lần k=1: đoạn vàng 35% bắc cầu 8% đủ câu 0/20 | token vào lead/câu 95
+chỉ câu hỏi gốc, một lần k=2: đoạn vàng 52% bắc cầu 12% đủ câu 3/20 | token vào lead/câu 207
+chỉ câu hỏi gốc, một lần k=3: đoạn vàng 58% bắc cầu 20% đủ câu 4/20 | token vào lead/câu 310
+chỉ câu hỏi gốc, một lần k=5: đoạn vàng 65% bắc cầu 32% đủ câu 8/20 | token vào lead/câu 546
+chỉ câu hỏi gốc, một lần k=10: đoạn vàng 69% bắc cầu 36% đủ câu 10/20 | token vào lead/câu 1093
+mỗi truy vấn, có lặp k=1: đoạn vàng 65% bắc cầu 56% đủ câu 7/20 | token vào lead/câu 429
+mỗi truy vấn, có lặp k=2: đoạn vàng 87% bắc cầu 76% đủ câu 14/20 | token vào lead/câu 904
+mỗi truy vấn, có lặp k=3: đoạn vàng 88% bắc cầu 80% đủ câu 15/20 | token vào lead/câu 1382
+mỗi truy vấn, có lặp k=5: đoạn vàng 94% bắc cầu 92% đủ câu 18/20 | token vào lead/câu 2384
+mỗi truy vấn, có lặp k=10: đoạn vàng 96% bắc cầu 92% đủ câu 19/20 | token vào lead/câu 4225
+mỗi truy vấn, bỏ đã đưa k=1: đoạn vàng 75% bắc cầu 72% đủ câu 11/20 | token vào lead/câu 410
+mỗi truy vấn, bỏ đã đưa k=2: đoạn vàng 90% bắc cầu 84% đủ câu 16/20 | token vào lead/câu 849
+mỗi truy vấn, bỏ đã đưa k=3: đoạn vàng 92% bắc cầu 88% đủ câu 17/20 | token vào lead/câu 1311
+mỗi truy vấn, bỏ đã đưa k=5: đoạn vàng 94% bắc cầu 92% đủ câu 18/20 | token vào lead/câu 2279
+mỗi truy vấn, bỏ đã đưa k=10: đoạn vàng 96% bắc cầu 92% đủ câu 19/20 | token vào lead/câu 4428
+p7 top-3: lượt trích vàng của reader nằm ngoài top-3: 13/90 | cả câu: đoạn vàng chỉ reader có 4, chỉ BM25 có 4 | số câu reader thêm được 4/20
+p7 top-5: lượt trích vàng của reader nằm ngoài top-5: 2/90 | cả câu: đoạn vàng chỉ reader có 1, chỉ BM25 có 4 | số câu reader thêm được 1/20
+(7428, 'Grodan Boll film composer music score', ['Thomas Funck'])
+(1084, 'Neil Lloyd Macky or Domenico Cosselli birth date death date lifespan', ['Domenico Cosselli'])

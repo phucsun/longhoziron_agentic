@@ -1,0 +1,28 @@
+PROG 900 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 901 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 902 mẫu 4 khớp 4 đúng [0, 0, 0, 0] | 2 kết quả | bất đồng | luật mới trong phản thực [] | sai/phá [(1, 0), (1, 0), (1, 0), (0, 1)]
+PROG 903 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 904 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 905 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 906 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 907 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 908 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+PROG 909 mẫu 4 khớp 4 đúng [1, 1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0), (0, 0)]
+  PROG thống nhất: 9 hạt, mẫu đúng 36/36, hạt đúng 9
+  PROG bất đồng: 1 hạt, mẫu đúng 0/4
+  PROG thiếu mẫu: 0 hạt, mẫu đúng 0/0
+  PROG tổng đúng 36/40 token ra 3179
+DIRECT_H 900 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 901 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 902 mẫu 3 khớp 3 đúng [1, 1, 0] | 2 kết quả | bất đồng | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (1, 0)]
+DIRECT_H 903 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 904 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 905 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 906 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 907 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 908 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+DIRECT_H 909 mẫu 3 khớp 3 đúng [1, 1, 1] | 1 kết quả | thống nhất | luật mới trong phản thực [] | sai/phá [(0, 0), (0, 0), (0, 0)]
+  DIRECT_H thống nhất: 9 hạt, mẫu đúng 27/27, hạt đúng 9
+  DIRECT_H bất đồng: 1 hạt, mẫu đúng 2/3
+  DIRECT_H thiếu mẫu: 0 hạt, mẫu đúng 0/0
+  DIRECT_H tổng đúng 29/30 token ra 5056

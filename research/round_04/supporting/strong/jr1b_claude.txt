@@ -1,0 +1,24 @@
+câu có chặng nhiều tham chiếu 0
+3hop1__593288_720914_4 | 22 | FULL1[22] SEQ1[22 times] OPEN0[NONE] OPENL1[22 times] FWD1[22 times] TWO1[22 times] | đứt [(2, 'Venice', 'Venice', 1)] D [0, 0, 0, 0] hoán vị 1
+4hop1__94201_642284_13 | Treaty of Paris | FULL1[Treaty of Paris] SEQ1[Treaty of Paris] OPEN0[NONE] OPENL1[Treaty of Paris] FWD1[Treaty of Paris] TWO1[Treaty of Paris] | đứt [(2, 'Minneapolis', 'Minneapolis', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__136016_87694_12 | 1952 | FULL0[Leeds Minster: St Pete] SEQ0[22 February 2001] OPEN0[NONE] OPENL1[1952] FWD1[1952] TWO1[1952] | đứt [(2, 'Vatican City', 'Vatican City', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__254856_400692_5 | Casa Loma | FULL1[Casa Loma] SEQ0[NONE] OPEN0[NONE] OPENL1[Casa Loma] FWD0[NONE] TWO0[NONE] | đứt [(2, 'Millbrook, Ontario', 'Toronto', 0), (3, 'NONE', 'Casa Loma', 0)] D [0, 0, 0, 0] hoán vị 1
+4hop1__668178_765799_2 | Green Bay | FULL1[Green Bay] SEQ1[Green Bay] OPEN0[NONE] OPENL1[Green Bay] FWD1[Green Bay] TWO0[Wisconsin] | đứt [(2, 'Outagamie County', 'Outagamie County', 0), (3, 'The text suggests ', 'Brown County', 0), (4, 'Wisconsin', 'Green Bay', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__136016_87694_64 | 11 February 1929 | FULL0[Leeds Minster → Saint ] SEQ1[11 February 1929] OPEN0[NONE] OPENL1[11 February 1929] FWD1[11 February 1929] TWO1[11 February 1929] | đứt [(2, 'Vatican City', 'Vatican City', 1)] D [0, 0, 0, 0] hoán vị 1
+4hop1__40316_497223_15 | built on 16-bit architecture | FULL1[Improved graphics and ] SEQ0[Improved graphics and ] OPEN0[16-bit architecture wi] OPENL0[16-bit architecture wi] FWD0[16-bit architecture wi] TWO0[16-bit architecture wi] | đứt [] D [0, 0, 0, 0] hoán vị 1
+3hop1__159728_91191_15 | Khawlah bint Ja'far | FULL1[Fatimah] SEQ0[Elizabeth Bennet] OPEN0[NONE] OPENL1[Fatimah] FWD0[Elizabeth Bennet] TWO0[Elizabeth Bennet] | đứt [(1, 'Christianity', 'Islam', 1), (2, 'NONE', 'Ali', 1), (3, 'Elizabeth Bennet', "Khawlah bint Ja'fa", 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__106688_160713_7 | the country of India | FULL1[The country of India] SEQ1[The country of India] OPEN0[NONE] OPENL1[India] FWD1[The country of India] TWO1[The country of India] | đứt [(2, 'Hindu', 'Hindu', 0), (3, 'The country of Ind', 'the country of Ind', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__222979_40769_64 | Sales began worldwide in Apr | FULL1[April 2012] SEQ1[April 2012] OPEN1[2012] OPENL1[2012] FWD1[2012] TWO1[2012] | đứt [] D [1, 0, 1, 0] hoán vị 1
+3hop1__672543_503371_2 | built in the 15th century | FULL1[15th century] SEQ1[15th century] OPEN0[NONE] OPENL1[15th century] FWD1[15th century] TWO1[15th century] | đứt [(2, 'Palau de la Genera', 'Barcelona', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__843207_755530_8 | passes over the Rio di Palaz | FULL1[Over the Rio di Palazz] SEQ1[Over the Rio di Palazz] OPEN0[NONE] OPENL0[Over the Rio di Palazz] FWD1[Over the Rio di Palazz] TWO1[Over the Rio di Palazz] | đứt [(2, 'Venice', 'Venice', 0), (3, 'Over the Rio di Pa', 'passes over the Ri', 0)] D [0, 0, 0, 0] hoán vị 1
+4hop1__61681_53706_795 | Rio Linda | FULL1[Rio Linda] SEQ0[NONE] OPEN0[NONE] OPENL0[Kentucky] FWD0[NONE] TWO0[NONE] | đứt [(1, 'NONE', 'California', 0), (2, 'Samuel Brannan', 'Samuel Brannan', 0), (3, 'San Francisco', 'Sacramento', 0), (4, 'NONE', 'Rio Linda', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__337705_132457_4 | Toronto Coach Terminal | FULL1[Toronto Coach Terminal] SEQ1[Toronto Coach Terminal] OPEN1[Toronto Coach Terminal] OPENL1[Toronto Coach Terminal] FWD1[Toronto Coach Terminal] TWO1[Toronto Coach Terminal] | đứt [] D [0, 1, 1, 0] hoán vị 1
+3hop1__79039_131926_87 | rises in northern Minnesota  | FULL1[Southwards] SEQ1[Southwards] OPEN0[NONE] OPENL1[southwards] FWD1[southwards] TWO1[southwards] | đứt [(1, 'Minneapolis', 'Minneapolis', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__21282_692112_23 | GDR | FULL1[East Germany] SEQ1[East Germany] OPEN0[NONE] OPENL0[Merkel is a German cit] FWD1[East Germany] TWO1[East Germany] | đứt [(2, 'Germany', 'East Germany', 1)] D [0, 0, 0, 0] hoán vị 1
+FULL khoá 13 nới 14 độ sâu 1.0 token vào 24565
+SEQ khoá 8 nới 11 độ sâu 3.25 token vào 6226
+OPEN khoá 2 nới 2 độ sâu 1.0 token vào 27728
+OPENL khoá 11 nới 12 độ sâu 2.0 token vào 29174
+FWD khoá 12 nới 12 độ sâu 2.44 token vào 30475
+TWO khoá 11 nới 11 độ sâu 2.44 token vào 30563
+chỗ đứt 23 gợi ý chứa vàng 9 | đọc lại trúng FWD 15 / 23 TWO 13 / 23 | câu có R=1 2 câu có D_i khác 0 2

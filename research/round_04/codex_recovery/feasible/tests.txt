@@ -1,0 +1,12 @@
+test_conditioning (__main__.Test.test_conditioning) ... ok
+test_data (__main__.Test.test_data) ... ok
+test_differential (__main__.Test.test_differential) ... ok
+test_dynamic (__main__.Test.test_dynamic) ... ok
+test_guards (__main__.Test.test_guards) ... ok
+test_missing_branch (__main__.Test.test_missing_branch) ... ok
+test_numeric_renderer (__main__.Test.test_numeric_renderer) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.714s
+
+OK

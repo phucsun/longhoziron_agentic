@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/stratus/ghep/hoi.py", line 52, in <module>
+    Q=[r for r in R if r[0]==cd];q={r[1]:r for r in Q};S=list(q);print('\n##',cd,'|',len(S),'cơ chế, ô hư hại',sum(r[2] for r in Q),'| số lần gọi có đầu vào đổi TB',round(sum(r[4] for r in Q)/len(Q),1),'| h0 sai trên cùng đầu vào: trong nhóm được hỏi',sum(r[5] for r in Q),'ngoài nhóm',sum(r[6] for r in Q));print('ô còn sai sau khi hỏi 0/1/2/3/5 lần, tổng')
+                                                                                                                                                                           ~~~~~~~~~~~~~~~~~~~~^~~~~~~
+ZeroDivisionError: division by zero

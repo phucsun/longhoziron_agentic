@@ -1,0 +1,45 @@
+nền chỉ-điểm logit cv: 1.127 chunk/vòng, AUC vòng≥2 0.823
+
+(1) H1/H2/H3/H4: trong mẫu so với ngoài mẫu
+  M0  logit trong mẫu  -0.6% [-0.8;+0.3]  AUC 0.838
+  M0  logit cv         +0.0% [+0.0;+0.0]  AUC 0.823
+  M0  logit nửa        +0.1%  AUC 0.828
+  M0  gbdt  trong mẫu  +10.9% [+6.8;+19.1]  AUC 0.838
+  M0  gbdt  cv         +4.2% [+1.4;+10.8]  AUC 0.825
+  M0  gbdt  nửa        +8.1%  AUC 0.827
+  G   logit trong mẫu  -7.8% [-15.2;+3.7]  AUC 0.917
+  G   logit cv         -6.0% [-14.2;+5.6]  AUC 0.914
+  G   logit nửa        -5.1%  AUC 0.911
+  G   gbdt  trong mẫu  -15.7% [-23.5;-4.2]  AUC 0.927
+  G   gbdt  cv         -7.3% [-16.2;+2.7]  AUC 0.913
+  G   gbdt  nửa        -1.8%  AUC 0.906
+  SO  logit trong mẫu  +5.1% [-2.1;+16.2]  AUC 0.844
+  SO  logit cv         +8.8% [+1.9;+21.8]  AUC 0.837
+  SO  logit nửa        +11.4%  AUC 0.837
+  SO  gbdt  trong mẫu  +1.0% [-8.7;+10.6]  AUC 0.849
+  SO  gbdt  cv         +8.6% [-0.8;+18.4]  AUC 0.831
+  SO  gbdt  nửa        +8.5%  AUC 0.837
+  VB  logit trong mẫu  +2.2% [-3.0;+10.3]  AUC 0.832
+  VB  logit cv         +4.0% [-2.7;+13.2]  AUC 0.827
+  VB  logit nửa        +5.2%  AUC 0.825
+  VB  gbdt  trong mẫu  -0.8% [-6.5;+10.4]  AUC 0.862
+  VB  gbdt  cv         +11.3% [+2.3;+25.6]  AUC 0.830
+  VB  gbdt  nửa        +11.1%  AUC 0.838
+  HET logit trong mẫu  -8.3% [-16.5;+4.3]  AUC 0.921
+  HET logit cv         -6.0% [-13.9;+6.1]  AUC 0.914
+  HET logit nửa        -3.1%  AUC 0.909
+  HET gbdt  trong mẫu  -18.3% [-26.4;-7.5]  AUC 0.933
+  HET gbdt  cv         -5.3% [-13.2;+9.7]  AUC 0.913
+  HET gbdt  nửa        -1.7%  AUC 0.909
+
+(2) H1 đường học (TB 4 lần rút câu huấn luyện, so M0 cùng cỡ)
+  30 câu: {'G': 1.9, 'HET': 14.4}
+  61 câu: {'G': -2.4, 'HET': 4.4}
+  123 câu: {'G': -2.8, 'HET': -2.4}
+
+(3) H5 đích khác: P(còn thiếu) × điểm M0
+  G logit -9.1% [-12.6;-0.0] AUC 0.890
+  G gbdt -5.7% [-11.7;+5.4] AUC 0.894
+  HET logit -8.1% [-13.7;+1.8] AUC 0.880
+  HET gbdt -4.3% [-12.3;+7.4] AUC 0.889
+  oracle miss -21.0% [-27.9;-14.3]

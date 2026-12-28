@@ -1,0 +1,26 @@
+chi phí (giây, số lượt, token) {'index': 511.52933382987976, 'nidx': 15404, 'query': 9.771459817886353, 'nq': 403, 'bm25': 3.4678287506103516, 'nbm': 442, 'exp_goi': 244, 'exp_token_vao': 19712, 'exp_token_ra': 44663, 'exp_giay': 738.479724407196}
+
+## nolima | CHÍNH: mọi truy vấn | 58 truy vấn, 5 nhóm
+top-5 {'B': 0.0, 'X': 8.6, 'D': 8.6, 'H': 5.2, 'XD': 19.0, 'CAS': 12.1} | DƯ ĐỊA so cố định tốt nhất +3.4 [+0.0;+8.1] | cố định chọn ngoài mẫu 19.0 | chính sách − cố định (cùng ngoài mẫu) -1.7 [-4.1;+0.0]
+top-20 {'B': 0.0, 'X': 19.0, 'D': 27.6, 'H': 13.8, 'XD': 27.6, 'CAS': 20.7} | DƯ ĐỊA so cố định tốt nhất +13.8 [+7.1;+18.2] | cố định chọn ngoài mẫu 24.1 | chính sách − cố định (cùng ngoài mẫu) +0.0 [-6.1;+10.4]
+   => CHỈ SÀNG LỌC (ít nhóm): có dư địa, chưa khai thác được
+
+## nolima | phụ, chọn bằng đáp án vàng nên không triển khai được: chỉ truy vấn BM25 top-5 hụt | 58 truy vấn, 5 nhóm
+top-5 {'B': 0.0, 'X': 8.6, 'D': 8.6, 'H': 5.2, 'XD': 19.0, 'CAS': 12.1} | DƯ ĐỊA so cố định tốt nhất +3.4 [+0.0;+8.1] | cố định chọn ngoài mẫu 19.0 | chính sách − cố định (cùng ngoài mẫu) -1.7 [-4.1;+0.0]
+top-20 {'B': 0.0, 'X': 19.0, 'D': 27.6, 'H': 13.8, 'XD': 27.6, 'CAS': 20.7} | DƯ ĐỊA so cố định tốt nhất +13.8 [+7.1;+18.2] | cố định chọn ngoài mẫu 24.1 | chính sách − cố định (cùng ngoài mẫu) +0.0 [-6.1;+10.4]
+   => CHỈ SÀNG LỌC (ít nhóm): có dư địa, chưa khai thác được
+    CHÍNH tra rồi đọc 1 lượt trên 20 đoạn của H +1.7 [+0.0;+6.2] | − 0,8·(reader biết đúng chunk) -3.8 [-13.8;+0.0] | dấu ổn định KHÔNG
+    phụ tra rồi đọc 1 lượt trên 20 đoạn của D +5.2 [+0.0;+18.8] | − 0,8·(reader biết đúng chunk) -0.3 [-1.3;+0.0] | dấu ổn định KHÔNG
+    phụ tra rồi đọc 1 lượt trên 20 đoạn của CAS +1.7 [+0.0;+6.2] | − 0,8·(reader biết đúng chunk) -3.8 [-13.8;+0.0] | dấu ổn định KHÔNG
+
+## wiki | CHÍNH: mọi truy vấn | 244 truy vấn, 140 nhóm
+top-5 {'B': 82.4, 'X': 81.1, 'D': 84.8, 'H': 83.6, 'XD': 86.1, 'CAS': 83.2} | DƯ ĐỊA so cố định tốt nhất +2.5 [+0.7;+4.4] | cố định chọn ngoài mẫu 86.1 | chính sách − cố định (cùng ngoài mẫu) -1.2 [-3.3;+0.0]
+top-20 {'B': 96.7, 'X': 93.9, 'D': 94.7, 'H': 95.9, 'XD': 97.1, 'CAS': 94.7} | DƯ ĐỊA so cố định tốt nhất +0.8 [+0.0;+2.4] | cố định chọn ngoài mẫu 94.3 | chính sách − cố định (cùng ngoài mẫu) +0.4 [+0.0;+1.3]
+   => dư địa nhỏ
+
+## wiki | phụ, chọn bằng đáp án vàng nên không triển khai được: chỉ truy vấn BM25 top-5 hụt | 43 truy vấn, 16 nhóm
+top-5 {'B': 0.0, 'X': 18.6, 'D': 25.6, 'H': 9.3, 'XD': 27.9, 'CAS': 9.3} | DƯ ĐỊA so cố định tốt nhất +7.0 [+0.0;+16.7] | cố định chọn ngoài mẫu 23.3 | chính sách − cố định (cùng ngoài mẫu) +0.0 [-8.6;+7.5]
+top-20 {'B': 81.4, 'X': 65.1, 'D': 69.8, 'H': 76.7, 'XD': 83.7, 'CAS': 69.8} | DƯ ĐỊA so cố định tốt nhất +4.7 [+0.0;+9.4] | cố định chọn ngoài mẫu 67.4 | chính sách − cố định (cùng ngoài mẫu) +2.3 [+0.0;+9.7]
+   => CHỈ SÀNG LỌC (ít nhóm): dư địa nhỏ
+
+TỔNG HỢP (chỉ mẫu chính): {'nolima': 'CHỈ SÀNG LỌC (ít nhóm): có dư địa, chưa khai thác được', 'wiki': 'dư địa nhỏ'} => dừng hướng chọn hành động tra cứu chỉ khi CẢ HAI tập đều dư địa nhỏ

@@ -1,0 +1,26 @@
+1 | Verrani | place of death o | Casmora
+      place of birth True False Text doesn't state birthplace; painting is in Casmora, best 
+      place of death True False **Casmora**
+      place of burial True False **Casmora.** The text never states where Verrani was buried.
+      city where they went to university True False **Casmora.** The text never says where Verrani went to unive
+2 | Ralph Harkell | place of death o | Tarrowby
+      place of birth True False **Tarrowby, Minnesota.** The text never states Ralph Harkell
+      place of death True False Tarrowby, Minnesota
+      place of burial True False **Tarrowby, Minnesota**: this is an inference, since the tex
+      city where they went to university True False **Tarrowby**
+4 | Selma Oakhurst | place of birth o | Calverport
+      place of birth True False **Calverport** (inferred, not stated)
+      place of death True False **Calverport**, though this is only a weak inference. The te
+      place of burial False True **NONE**
+      city where they went to university True False **Calverport** (weakly supported)
+12 | Giovanni Alvanesi | place of death o | Casmora
+      place of birth True False **Casmora**
+      place of death True False **Casmora**
+      place of burial True False **Casmora.** The text never says where Giovanni Alvanesi was
+      city where they went to university True False Casmora
+13 | Samuel Tolliver | work location of | Merrow Falls
+      place of birth False True **NONE**
+      place of death True False **Merrow Falls, California** (inferred; the text doesn't say
+      place of burial True False **Merrow Falls, California** (inferred). The text never says
+      city where they went to university False True **NONE**
+quan hệ không có nhãn 16 | trả cùng địa danh 13 | NONE 3

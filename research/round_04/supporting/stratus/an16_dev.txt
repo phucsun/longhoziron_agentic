@@ -1,0 +1,12 @@
+== ep16_dev.jsonl 800 ca | đơn vị phân kỳ 18.1% | có bên ghi bị bác 36 | ms p50/p95 40 1185
+  F3-mot  nhận 703 đúng 588 sai 115 | đúng/tổng 73.5% | sai theo hạt {902: 25, 903: 4, 904: 11, 906: 17, 907: 30, 908: 22, 901: 4, 900: 2} | chưa giải 36 trần 0 mơ hồ 0
+  F3-tap  nhận 326 đúng 323 sai 3 | đúng/tổng 40.4% | sai theo hạt {902: 2, 906: 1} | chưa giải 36 trần 60 mơ hồ 366
+  F3-mien nhận 81 đúng 80 sai 1 | đúng/tổng 10.0% | sai theo hạt {906: 1} | chưa giải 705 trần 0 mơ hồ 9
+== ep16_c12.jsonl 150 ca | đơn vị phân kỳ 12.3% | có bên ghi bị bác 127 | ms p50/p95 194 519
+  F3-mot  nhận 20 đúng 16 sai 4 | đúng/tổng 10.7% | sai theo hạt {820: 4} | chưa giải 127 trần 0 mơ hồ 0
+  F3-tap  nhận 14 đúng 13 sai 1 | đúng/tổng 8.7% | sai theo hạt {820: 1} | chưa giải 125 trần 6 mơ hồ 5
+  F3-mien nhận 7 đúng 7 sai 0 | đúng/tổng 4.7% | sai theo hạt {} | chưa giải 142 trần 1 mơ hồ 0
+== ep16_e15.jsonl 240 ca | đơn vị phân kỳ 16.2% | có bên ghi bị bác 120 | ms p50/p95 55 176
+  F3-mot  nhận 110 đúng 86 sai 24 | đúng/tổng 35.8% | sai theo hạt {1107: 5, 1111: 6, 1101: 4, 1106: 1, 1100: 2, 1108: 2, 1102: 4} | chưa giải 120 trần 0 mơ hồ 0
+  F3-tap  nhận 48 đúng 44 sai 4 | đúng/tổng 18.3% | sai theo hạt {1106: 1, 1100: 1, 1101: 1, 1111: 1} | chưa giải 120 trần 13 mơ hồ 58
+  F3-mien nhận 17 đúng 17 sai 0 | đúng/tổng 7.1% | sai theo hạt {} | chưa giải 218 trần 1 mơ hồ 4

@@ -1,0 +1,28 @@
+### câu 140–256: 116 câu có đủ đoạn vàng, 990 (đoạn vàng × vòng)
+1. ĐỘ NHẠY d = P(trích được | chunk có đoạn CÒN THIẾU)
+tất cả                                                          50.5% [43;57] n=457, 116 câu
+  truy vấn nêu tên đoạn                                         79.0% [74;84] n=205, 97 câu
+  không nêu tên                                                 27.4% [19;37] n=252, 99 câu
+  hạng BM25 1–1                                                 84.5% [79;90] n=168, 101 câu
+  hạng BM25 2–5                                                 53.5% [45;63] n=144, 93 câu
+  hạng BM25 6–20                                                11.0% [5;22] n=109, 51 câu
+  hạng BM25 21–999                                               0.0% [0;0] n=36, 21 câu
+  chunk im lặng khi hụt: P(Unknown | hụt)                       54.4% [40;68] n=226, 91 câu
+2. BÁO DƯƠNG GIẢ: P(phản hồi khác Unknown | chunk không có đoạn vàng nào) 12.4% n=870
+3. ĐỌC LẠI: P(trích được ở vòng t | mọi vòng trước đều hụt)
+mọi vòng ≥2                                                     47.3% [35;60] n=201, 80 câu
+vòng 1 (mốc, chưa hụt lần nào)                                  53.1% [48;59] n=256, 116 câu
+  truy vấn đổi nhiều (Jaccard <1/3)                             62.7% [54;73] n=102, 59 câu
+  đổi vừa                                                       41.8% [31;55] n=67, 37 câu
+  gần như cũ (≥2/3)                                              9.4% [0;55] n=32, 9 câu
+  vừa được nêu tên (vòng trước chưa nêu)                        85.7% [76;94] n=56, 44 câu
+  đã nêu tên ở vòng trước, vẫn nêu                              89.3% [77;100] n=28, 26 câu
+  chưa bao giờ... vẫn không nêu tên                             18.8% [10;32] n=117, 44 câu
+   cùng mức hạng BM25: hụt trước đó có hạ xác suất không? (vòng 1 so với vòng ≥2)
+   hạng 1–1, vòng 1                                             76.8% [68;85] n=99, 99 câu
+   hạng 1–1, vòng ≥2                                            95.7% [90;100] n=69, 54 câu
+   hạng 2–5, vòng 1                                             58.8% [48;69] n=85, 77 câu
+   hạng 2–5, vòng ≥2                                            45.8% [33;60] n=59, 40 câu
+   hạng 6–999, vòng 1                                           13.9% [6;23] n=72, 59 câu
+   hạng 6–999, vòng ≥2                                           2.7% [0;9] n=73, 25 câu
+4. Vòng đầu tiên trích được mỗi đoạn vàng: {1: 136, 2: 58, 3: 19, 4: 12, 5: 4, 6: 2} | không bao giờ 25 / 256

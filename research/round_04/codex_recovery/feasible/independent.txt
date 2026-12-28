@@ -1,0 +1,18 @@
+n 1 damage 914 base 53
+46 20 919
+guard 0.435 2.545 5.005
+plain 3.153 3.153 5.005
+guard minus plain -0.608 -2.263 0.853
+grammar 0.0 0.0 5.005
+guard minus grammar 2.545 0.736 4.728
+S 3.043 2.512 5.005
+guard minus S 0.033 -1.591 1.634
+n 3 damage 914 base 15
+15 9 920
+guard 0.217 0.58 1.63
+plain 1.63 1.63 1.63
+guard minus plain -1.051 -1.983 -0.343
+grammar 0.112 0.112 1.63
+guard minus grammar 0.467 -0.223 1.42
+S 1.95 1.304 1.63
+guard minus S -0.725 -1.907 0.313

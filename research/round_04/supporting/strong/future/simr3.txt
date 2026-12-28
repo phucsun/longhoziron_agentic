@@ -1,0 +1,6 @@
+n=150 bỏ 0 (tối ưu=0) chia sẻ=1 lệch=1 ngân sách=25% | TOP2 +133.8% [97;177] | COST +70.5% [54;90] | COST+ +15.6% [10;22] | GREEDY +2.4% [0;6] 
+n=150 bỏ 0 (tối ưu=0) chia sẻ=1 lệch=0 ngân sách=25% | TOP2 +46.3% [38;55] | COST +42.1% [35;51] | COST+ +10.0% [7;13] | GREEDY +0.7% [0;1] 
+n=150 bỏ 0 (tối ưu=0) chia sẻ=0 lệch=1 ngân sách=25% | TOP2 +142.0% [97;195] | COST +139.7% [97;197] | COST+ +81.7% [50;132] | GREEDY +0.3% [0;1] 
+n=150 bỏ 0 (tối ưu=0) chia sẻ=1 lệch=1 ngân sách=50% | TOP2 +86.5% [60;120] | COST +36.4% [26;49] | COST+ +15.2% [8;25] | GREEDY +0.2% [0;1] 
+n=150 bỏ 0 (tối ưu=0) chia sẻ=1 lệch=0 ngân sách=50% | TOP2 +37.9% [33;43] | COST +26.0% [23;29] | COST+ +12.3% [10;15] | GREEDY +0.3% [0;1] 
+n=150 bỏ 0 (tối ưu=0) chia sẻ=0 lệch=1 ngân sách=50% | TOP2 +95.1% [74;119] | COST +53.6% [38;72] | COST+ +27.0% [20;36] | GREEDY +0.2% [0;0] 

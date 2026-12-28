@@ -1,0 +1,18 @@
+1 đứt@2 [] | cũ 12 mới 15 | chú giải SIS [('Étienne Ficquet', 'Paris'), ('Jake Porter', 'Los Angeles'), ('Christian Ackermann', 'Tallinn (inferred: the text says he was active in Tallinn until his death, not where he died)')]
+2 đứt@2 [] | cũ 16 mới 29 | chú giải SISS [('Eyup', 'Constantinople'), ('NONE', 'NONE'), ('David Daube', 'Berkeley, California')]
+3 đứt@2 [] | cũ 5 mới 10 | chú giải SAA [('NONE', 'NONE'), ('Peter', 'Vatican City'), ('Peter', 'Vatican City')]
+4 đứt@2 [] | cũ 11 mới 21 | chú giải SII [('NONE', 'NONE'), ('Claus von Stauffenberg', 'Stauffenberg castle of Jettingen'), ('Fletcher Steele', 'Rochester, New York, United States')]
+5 đứt@2 [] | cũ 74 mới 63 | chú giải SIII [('Province of Toledo', 'Toledo'), ('East Timor', 'Dili'), ('Protectorate of Nigeria', 'Lagos')]
+6 đứt@2 [] | cũ 9 mới 10 | chú giải SAS [('Peter', 'Vatican City'), ('Peter', 'Vatican City'), ('NONE', 'NONE')]
+7 đứt@2 [] | cũ 33 mới 34 | chú giải AASS [('NEC Home Electronics', 'PC Engine (launched in North America as the TurboGrafx-16)'), ('Sega Enterprises', 'Mega Drive (launched in North America as the Genesis)'), ('Power Macintosh', 'PowerPC')]
+8 đúng ['fatimah', 'khawlah bint ja far'] | cũ 40 mới 19 | chú giải ASS []
+9 đứt@3 [] | cũ 4 mới 8 | chú giải SAA [('Al-Hind', 'the country of India')]
+10 đứt@3 [] | cũ 9 mới 10 | chú giải SSA [('NONE', 'NONE')]
+11 đứt@2 [] | cũ 2 mới 8 | chú giải AIA [('NONE', 'NONE'), ('NONE', 'NONE')]
+12 đứt@2 [] | cũ 6 mới 12 | chú giải SIA [('Albert Eichhorn', 'Braunschweig'), ('Vladimir Rapoport', 'Moscow'), ('Simon Sabiani', 'Barcelona, Spain')]
+13 đứt@3 [] | cũ 41 mới 60 | chú giải SWII [('Samuel Brannan', 'San Francisco'), ('Charles Augustus Rosenheimer Campbell', 'San Antonio, Texas'), ('NONE', 'NONE')]
+14 đứt@2 [] | cũ 6 mới 11 | chú giải SSS [('Metropolitan Transport Corporation', 'Chennai (Madras)'), ('Pallavan Transport Corporation', 'Madras (Chennai)'), ('NONE', 'NONE')]
+15 đúng ['southwards'] | cũ 25 mới 28 | chú giải ASS []
+16 đứt@2 [] | cũ 28 mới 33 | chú giải SIA [('Sophia', 'Saudi Arabia'), ('John Oponjo Benjamin', 'Sierra Leone'), ('Albert Bedouce', 'France')]
+EXT3 duy nhất đúng 2 chứa đúng 2
+gọi {'tin': 445691, 'tout': 23014, 'calls': 64}

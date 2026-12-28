@@ -1,0 +1,4 @@
+Bạn là cộng tác viên độc lập. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc; không sửa file, không gọi tác nhân hay model.
+Đọc research/round_04/supporting/codex_raw/L101_answer.md (phản biện trước của bạn), rồi kiểm phần đã sửa trong research/round_04/supporting/stratus: CRITERIA_EXEC27.md, ghep/it_ct.py, ghep/doi.py (nhánh TGTA, run), ghep/chamdoi.py, ghep/hoi.py, ghep/doichung.py, ghep/doichung.txt.
+Đã làm: TGTA thay TGT0 (mọi lần gọi có đầu vào đổi); chặn thiếu Z0, chặn đổi nhánh/chế độ; loại h0 không khớp; IND3 lưu code, 122 bản đã lưu chạy lại trùng r; thêm đối chứng hoán vị và tín hiệu có sẵn; tính V(i) bạn đề xuất trên cùng kho, không hơn bất đồng cục bộ (doichung.txt, hàng có chữ V).
+Nhiệm vụ: chỉ nêu lỗi CHẶN KHOÁ (đổi được phán quyết xác nhận), kèm dòng mã và sửa tối thiểu. Nếu không có, nói rõ "không thấy lỗi chặn". Thêm tối đa 3 góp ý không chặn. Ngắn, tiếng Việt.

@@ -1,0 +1,21 @@
+
+## 1106 ['limit', 'inactive', 'xa', 'san', 'dat'] v 2 ngoài miền 1 | ngoại lệ đã mở: [] 
+lệch [['item', 'I0', 'stock', 'thật', 74, 'ra', 62], ['ord', 'R58', 'status', 'thật', 'limit', 'ra', 'ok'], ['ord', 'R58', 'total', 'thật', 0, 'ra', 1276]]
+lệch đầu tiên 58 shop {'order': 'R58', 'item': 'I0', 'qty': 12} 
+  P  : ['["item", "I0", "stock", 62]', '["ord", "R58", "status", "ok"]', '["ord", "R58", "total", 1276]'] 
+  thật: ['["ord", "R58", "status", "limit"]', '["ord", "R58", "total", 0]'] 
+  hàng [{'I0': {'cat': 'bath', 'cost': 78, 'price': 112, 'stock': 74, 'active': 1}}] [{'margin': 55, 'reorder_point': 15}]
+
+## 1111 ['inactive', 'phi', 'xa', 'san', 'dat'] v 6 ngoài miền 1 | ngoại lệ đã mở: [] 
+lệch [['ord', 'R38', 'total', 'thật', 170, 'ra', 139]]
+lệch đầu tiên 38 shop {'order': 'R38', 'item': 'I8', 'qty': 1} 
+  P  : ['["ord", "R38", "total", 139]'] 
+  thật: ['["ord", "R38", "total", 170]'] 
+  hàng [{'I8': {'cat': 'tool', 'cost': 90, 'price': 139, 'stock': 40, 'active': 1}}] [{'margin': 50, 'reorder_point': 20}]
+
+## 1100 ['het', 'phi', 'san', 'dat'] v 11 ngoài miền 1 | ngoại lệ đã mở: ['reorder', 'repricer'] 
+lệch [['item', 'I3', 'stock', 'thật', 21, 'ra', 0], ['item', 'I5', 'stock', 'thật', 31, 'ra', 2], ['po', 'P54-I3', 'qty', 'thật', 21, 'ra', None], ['po', 'P54-I3', 'item', 'thật', 'I3', 'ra', None]]
+lệch đầu tiên 54 reorder {} 
+  P  : [] 
+  thật: ['["item", "I3", "stock", 30]', '["item", "I5", "stock", 40]', '["po", "P54-I3", "item", "I3"]'] 
+  hàng [{'I3': {'cat': 'bath', 'cost': 140, 'price': 224, 'stock': 9, 'active': 1}}, {'I5': {'cat': 'tool', 'cost': 118, 'price': 171, 'stock': 11, 'active': 1}}] [{'margin': 60, 'reorder_point': 15}, {'margin': 45, 'reorder_point': 20}]

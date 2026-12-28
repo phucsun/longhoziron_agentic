@@ -1,0 +1,8 @@
+ca | hàm sai theo số lần nhánh ít chứng thực nhất xuất hiện trong D: {'chưa từng thấy': 6, '>=4 lần': 6, '1 lần': 6} | số ô: {'chưa từng thấy': 20, '>=4 lần': 10, '1 lần': 12}
+    [(1302, 'reorder', 'nhập+tối thiểu', 0), (1306, 'shop', 'bán+phí', 5), (1307, 'reorder', 'nhập+trần', 1), (1309, 'reorder', 'nhập', 1), (1309, 'repricer', 'giá', 16), (1310, 'shop', 'bán+phí', 0)]
+    ca mọi bản đúng, nhánh ít chứng thực nhất: [(1300, (1, 'nhập')), (1301, (2, 'bán+phí')), (1303, (1, 'nhập+tối thiểu')), (1304, (1, 'nhập')), (1305, (4, 'giá+sàn')), (1308, (8, 'nhập')), (1311, (1, 'bán+phí'))]
+sau | hàm sai theo số lần nhánh ít chứng thực nhất xuất hiện trong D: {'1 lần': 12, 'chưa từng thấy': 15, '2-3 lần': 3} | số ô: {'1 lần': 48, 'chưa từng thấy': 48, '2-3 lần': 12}
+    [(1300, 'shop', 'bán+phí', 1), (1302, 'reorder', 'nhập+tối thiểu', 0), (1304, 'reorder', 'nhập', 0), (1304, 'repricer', 'giá+xả+sàn', 1), (1305, 'repricer', 'giá+sàn', 1), (1306, 'shop', 'bán+phí', 2), (1307, 'reorder', 'nhập', 0), (1309, 'reorder', 'nhập', 0), (1309, 'repricer', 'giá', 1), (1310, 'repricer', 'giá+xả+sàn', 0)]
+    ca mọi bản đúng, nhánh ít chứng thực nhất: [(1301, (1, 'giá+sàn')), (1303, (1, 'nhập')), (1308, (4, 'nhập')), (1311, (3, 'bán'))]
+độ dài, bản sai trừ trung vị bản LLM đúng | ca | thiếu bản đúng để so: 12 | {'ast': 'dài hơn 3/3', 'nen': 'dài hơn 3/3', 'hang': 'dài hơn 3/3', 'nhanh': 'dài hơn 2/3'}
+độ dài, bản sai trừ trung vị bản LLM đúng | sau | thiếu bản đúng để so: 12 | {'ast': 'dài hơn 7/12', 'nen': 'dài hơn 9/12', 'hang': 'dài hơn 7/12', 'nhanh': 'dài hơn 5/12'}

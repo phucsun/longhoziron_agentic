@@ -1,0 +1,7 @@
+p=0 a=0 d=0 | câu có tín hiệu LOO 1.00 Shapley 1.00 | độ nhạy LOO 1.00 Shapley 1.00 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.00 cạnh khác thiếu 0.00 phép nối 0.00
+p=0 a=0 d=0.5 | câu có tín hiệu LOO 0.89 Shapley 1.00 | độ nhạy LOO 0.40 Shapley 0.90 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.60 cạnh khác thiếu 0.00 phép nối 0.00
+p=0.25 a=0 d=0 | câu có tín hiệu LOO 0.42 Shapley 0.42 | độ nhạy LOO 0.53 Shapley 0.53 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.00 cạnh khác thiếu 0.47 phép nối 0.00
+p=0 a=0.27 d=0 | câu có tín hiệu LOO 0.39 Shapley 0.39 | độ nhạy LOO 0.39 Shapley 0.39 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.00 cạnh khác thiếu 0.00 phép nối 0.61
+p=0.25 a=0.27 d=0 | câu có tín hiệu LOO 0.16 Shapley 0.16 | độ nhạy LOO 0.21 Shapley 0.21 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.00 cạnh khác thiếu 0.47 phép nối 0.33
+p=0.25 a=0.27 d=0.5 | câu có tín hiệu LOO 0.32 Shapley 0.32 | độ nhạy LOO 0.23 Shapley 0.31 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.14 cạnh khác thiếu 0.31 phép nối 0.32
+p=0.05 a=0.05 d=0.5 | câu có tín hiệu LOO 0.79 Shapley 0.84 | độ nhạy LOO 0.40 Shapley 0.76 | chính xác LOO 1.00 | LOO=0 oan: trùng 0.47 cạnh khác thiếu 0.06 phép nối 0.08

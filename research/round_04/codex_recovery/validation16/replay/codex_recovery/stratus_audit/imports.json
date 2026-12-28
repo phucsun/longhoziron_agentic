@@ -1,0 +1,4480 @@
+{
+ "codex_recovery/checks.py": [
+  "json",
+  "mutate",
+  "paired",
+  "random",
+  "replay",
+  "sys",
+  "witness"
+ ],
+ "codex_recovery/dev.py": [
+  "ast",
+  "builtins",
+  "it_ct",
+  "itertools",
+  "json",
+  "os",
+  "pathlib",
+  "re",
+  "replay",
+  "sys"
+ ],
+ "codex_recovery/feasible/c5.py": [
+  "common",
+  "functools"
+ ],
+ "codex_recovery/feasible/c6.py": [
+  "c5",
+  "mutate"
+ ],
+ "codex_recovery/feasible/c7.py": [
+  "c6"
+ ],
+ "codex_recovery/feasible/c8.py": [
+  "c6"
+ ],
+ "codex_recovery/feasible/c9.py": [
+  "c6"
+ ],
+ "codex_recovery/feasible/common.py": [
+  "collections",
+  "dev",
+  "exec21",
+  "inspect",
+  "itertools",
+  "json",
+  "mutate",
+  "pathlib",
+  "random",
+  "replay",
+  "statistics",
+  "sys",
+  "time",
+  "witness"
+ ],
+ "codex_recovery/feasible/diagnose.py": [
+  "ast",
+  "common"
+ ],
+ "codex_recovery/feasible/final_checks.py": [
+  "c5",
+  "common",
+  "metrics"
+ ],
+ "codex_recovery/feasible/independent.py": [
+  "c6",
+  "metrics",
+  "that",
+  "tran"
+ ],
+ "codex_recovery/feasible/independent_locked.py": [
+  "c6",
+  "metrics",
+  "that",
+  "tran"
+ ],
+ "codex_recovery/feasible/info.py": [
+  "common",
+  "independent",
+  "math"
+ ],
+ "codex_recovery/feasible/metrics.py": [
+  "c5",
+  "common"
+ ],
+ "codex_recovery/feasible/oracle.py": [
+  "common"
+ ],
+ "codex_recovery/feasible/rootcause.py": [
+  "ast",
+  "common"
+ ],
+ "codex_recovery/feasible/summarize.py": [
+  "common"
+ ],
+ "codex_recovery/feasible/test_cycle.py": [
+  "ast",
+  "c7",
+  "c8",
+  "independent",
+  "unittest",
+  "witness"
+ ],
+ "codex_recovery/influence.py": [
+  "ast",
+  "collections",
+  "dev",
+  "itertools",
+  "json",
+  "mutate",
+  "random",
+  "replay",
+  "sys"
+ ],
+ "codex_recovery/multitrace/base.py": [
+  "c6",
+  "independent",
+  "pathlib",
+  "sys"
+ ],
+ "codex_recovery/multitrace/fp.py": [
+  "base"
+ ],
+ "codex_recovery/multitrace/learn.py": [
+  "base",
+  "math"
+ ],
+ "codex_recovery/multitrace/refine.py": [
+  "learn"
+ ],
+ "codex_recovery/multitrace/run.py": [
+  "learn"
+ ],
+ "codex_recovery/multitrace/stats.py": [
+  "base"
+ ],
+ "codex_recovery/multitrace/test_new.py": [
+  "concurrent.futures",
+  "learn"
+ ],
+ "codex_recovery/mutate.py": [
+  "ast",
+  "collections",
+  "dev",
+  "json",
+  "quyetdinh",
+  "random",
+  "replay"
+ ],
+ "codex_recovery/paired.py": [
+  "collections",
+  "json",
+  "random",
+  "statistics",
+  "summary",
+  "sys"
+ ],
+ "codex_recovery/raw_check.py": [
+  "inspect",
+  "mutate",
+  "paired",
+  "replay",
+  "witness"
+ ],
+ "codex_recovery/replay.py": [
+  "copy",
+  "functools",
+  "itertools",
+  "json",
+  "random"
+ ],
+ "codex_recovery/report.py": [
+  "json",
+  "random",
+  "statistics",
+  "sys"
+ ],
+ "codex_recovery/reproduce.py": [
+  "json",
+  "pathlib",
+  "subprocess",
+  "sys",
+  "time"
+ ],
+ "codex_recovery/summary.py": [
+  "collections",
+  "json",
+  "random",
+  "statistics",
+  "sys"
+ ],
+ "codex_recovery/test_replay.py": [
+  "ast",
+  "checks",
+  "dev",
+  "itertools",
+  "json",
+  "mutate",
+  "pathlib",
+  "random",
+  "replay",
+  "unittest",
+  "witness"
+ ],
+ "codex_recovery/transfer.py": [
+  "collections",
+  "mutate",
+  "replay",
+  "witness"
+ ],
+ "codex_recovery/witness.py": [
+  "ast",
+  "collections",
+  "dev",
+  "itertools",
+  "json",
+  "mutate",
+  "random",
+  "replay",
+  "sys"
+ ],
+ "supporting/actions/agree.py": [
+  "collections"
+ ],
+ "supporting/actions/an_ax.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/actions/ax1.py": [
+  "json",
+  "loop",
+  "os",
+  "sys",
+  "time"
+ ],
+ "supporting/actions/full.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "sys"
+ ],
+ "supporting/actions/gate_fit.py": [
+  "est",
+  "json",
+  "math",
+  "os",
+  "sys"
+ ],
+ "supporting/actions/loop.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "links",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/actions/packet.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/actions/parity.py": [
+  "hashlib",
+  "json",
+  "loop",
+  "sys"
+ ],
+ "supporting/actions/reopen.py": [
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/actions/savings.py": [
+  "json",
+  "random",
+  "statistics"
+ ],
+ "supporting/actions/summary.py": [
+  "collections",
+  "json"
+ ],
+ "supporting/actions/test_ax.py": [
+  "an_ax",
+  "ax1",
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "random",
+  "tempfile"
+ ],
+ "supporting/actions/test_loop.py": [
+  "json",
+  "loop",
+  "re"
+ ],
+ "supporting/actions/trigger.py": [
+  "ax1",
+  "json",
+  "loop"
+ ],
+ "supporting/arch_pilot/common.py": [
+  "hashlib",
+  "json",
+  "os",
+  "random",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/arch_pilot/comp.py": [
+  "collections",
+  "common",
+  "random"
+ ],
+ "supporting/arch_pilot/cost.py": [
+  "collections",
+  "common",
+  "statistics"
+ ],
+ "supporting/arch_pilot/decomp_dump.py": [
+  "common"
+ ],
+ "supporting/arch_pilot/gain_read.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/arch_pilot/gate.py": [
+  "common",
+  "random"
+ ],
+ "supporting/arch_pilot/gate2.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/arch_pilot/gate_nolima.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "re",
+  "string",
+  "sys"
+ ],
+ "supporting/arch_pilot/headroom_fix.py": [
+  "random"
+ ],
+ "supporting/arch_pilot/headroom_power.py": [
+  "random"
+ ],
+ "supporting/arch_pilot/longlen.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/arch_pilot/micro.py": [
+  "common"
+ ],
+ "supporting/arch_pilot/miss_rival.py": [
+  "contextlib",
+  "io",
+  "sys"
+ ],
+ "supporting/arch_pilot/miss_signal.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/arch_pilot/norag.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/arch_pilot/norag112.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/arch_pilot/p1_replay.py": [
+  "common"
+ ],
+ "supporting/arch_pilot/p2_setquery.py": [
+  "common",
+  "random"
+ ],
+ "supporting/arch_pilot/p4_setreader.py": [
+  "common"
+ ],
+ "supporting/arch_pilot/p5a_p6.py": [
+  "common",
+  "math"
+ ],
+ "supporting/arch_pilot/p6.py": [
+  "contextlib",
+  "io",
+  "p5a_p6",
+  "trigger"
+ ],
+ "supporting/arch_pilot/p7_long.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/arch_pilot/p7_supp.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/arch_pilot/p8_closed.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/arch_pilot/p8_sau.py": [
+  "collections",
+  "json",
+  "p8_closed"
+ ],
+ "supporting/arch_pilot/redun.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/arch_pilot/residual.py": [
+  "contextlib",
+  "io"
+ ],
+ "supporting/arch_pilot/silence.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/arch_pilot/silent.py": [
+  "collections",
+  "common",
+  "math"
+ ],
+ "supporting/arch_pilot/stall.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/arch_pilot/states.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/arch_pilot/subject.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/arch_pilot/trigger.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/fidelity_e2.py": [
+  "cfgx",
+  "json",
+  "os",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/p4_recheck.py": [
+  "common",
+  "os",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/penalty_probe.py": [
+  "contextlib",
+  "io",
+  "os",
+  "random",
+  "urllib.request"
+ ],
+ "supporting/audit/recompute_coverage.py": [
+  "json",
+  "math",
+  "re",
+  "sys",
+  "test_correctness"
+ ],
+ "supporting/audit/replay_e2.py": [
+  "collections",
+  "e2",
+  "json",
+  "os",
+  "re",
+  "shutil",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/audit/replay_fg.py": [
+  "contextlib",
+  "io",
+  "os"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/common.py": [
+  "hashlib",
+  "json",
+  "os",
+  "random",
+  "re",
+  "run",
+  "sys",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/comp.py": [
+  "collections",
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/cost.py": [
+  "collections",
+  "common",
+  "statistics"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/decomp_dump.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/gain_read.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/gate.py": [
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/gate2.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/headroom_fix.py": [
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/headroom_power.py": [
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/longlen.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/micro.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/norag.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/norag112.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p1_replay.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p2_setquery.py": [
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p4_setreader.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p7_long.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p7_supp.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/p8_closed.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/redun.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/residual.py": [
+  "contextlib",
+  "io"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/silence.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/silent.py": [
+  "collections",
+  "common",
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/stall.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/states.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/subject.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/arch_pilot/trigger.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/build_data.py": [
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/diagnose.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/e2.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/e2_an.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/get_hqa.py": [
+  "concurrent.futures",
+  "json",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/mid.py": [
+  "json",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/oracle.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/run.py": [
+  "argparse",
+  "concurrent.futures",
+  "json",
+  "os",
+  "re",
+  "string",
+  "threading",
+  "time",
+  "transformers",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226/parser_pilot/sa.py": [
+  "json",
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/common.py": [
+  "hashlib",
+  "json",
+  "os",
+  "random",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/comp.py": [
+  "collections",
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/cost.py": [
+  "collections",
+  "common",
+  "statistics"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/decomp_dump.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/gain_read.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/gate.py": [
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/gate2.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/gate_nolima.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "re",
+  "string",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/headroom_fix.py": [
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/headroom_power.py": [
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/longlen.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/micro.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/miss_rival.py": [
+  "contextlib",
+  "io",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/miss_signal.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/norag.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/norag112.py": [
+  "p7_supp",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p1_replay.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p2_setquery.py": [
+  "common",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p4_setreader.py": [
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p7_long.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p7_supp.py": [
+  "collections",
+  "common",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/p8_closed.py": [
+  "collections",
+  "common",
+  "math",
+  "random",
+  "run",
+  "time"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/redun.py": [
+  "collections",
+  "common",
+  "contextlib",
+  "io",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/residual.py": [
+  "contextlib",
+  "io"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/silence.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/silent.py": [
+  "collections",
+  "common",
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/stall.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/states.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/subject.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/arch_pilot/trigger.py": [
+  "collections",
+  "common"
+ ],
+ "supporting/audit/snapshot_20261226_v2/cfgx/cfgx.py": [
+  "hashlib",
+  "json",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "sens",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/cfgx/test_cfgx.py": [
+  "cfgx",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/p9/p9.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "run",
+  "string",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/p9/test_p9.py": [
+  "contextlib",
+  "io",
+  "os",
+  "p9",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/build_data.py": [
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/diagnose.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/e2.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/e2_an.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/get_hqa.py": [
+  "concurrent.futures",
+  "json",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/mid.py": [
+  "json",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/oracle.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/run.py": [
+  "argparse",
+  "concurrent.futures",
+  "json",
+  "os",
+  "re",
+  "string",
+  "threading",
+  "time",
+  "transformers",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/parser_pilot/sa.py": [
+  "json",
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v2/recov/recov.py": [
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "p9",
+  "random",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/recov/test_recov.py": [
+  "contextlib",
+  "io",
+  "os",
+  "random",
+  "recov"
+ ],
+ "supporting/audit/snapshot_20261226_v2/runtime_manifests/make_manifest.py": [
+  "hashlib",
+  "json",
+  "os",
+  "platform",
+  "re",
+  "subprocess",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/sensitivity/sens.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v2/sensitivity/test_an.py": [
+  "contextlib",
+  "io",
+  "os",
+  "sens",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/bel.py": [
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/carry_fit.py": [
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/obs_e2.py": [
+  "collections",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/ref_codex.py": [
+  "fractions"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/test_bel.py": [
+  "bel",
+  "fractions",
+  "math",
+  "random",
+  "ref_codex",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/test_carry2.py": [
+  "carry2",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/test_small.py": [
+  "itertools"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/v1/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/v1/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/v1/obs_e2.py": [
+  "collections",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/v1/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/belief/v2/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/cfgx/cfgx.py": [
+  "hashlib",
+  "json",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "sens",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v3/cfgx/test_cfgx.py": [
+  "cfgx",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v3/recov/recov.py": [
+  "hashlib",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "p9",
+  "random",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v3/recov/test_recov.py": [
+  "contextlib",
+  "io",
+  "os",
+  "random",
+  "recov"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/accum.py": [
+  "carry_fit",
+  "collections",
+  "contextlib",
+  "filt",
+  "io",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/bel.py": [
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/c58.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/carry_fit.py": [
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/filt.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "contextlib",
+  "io",
+  "itertools",
+  "json",
+  "math",
+  "random",
+  "repair",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/g23.py": [
+  "contextlib",
+  "io",
+  "json",
+  "repair",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/gjack.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "gstop"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/gstop.py": [
+  "bisect",
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/gwhy.py": [
+  "carry2",
+  "carry_fit",
+  "gstop",
+  "math",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/ladder.py": [
+  "carry2",
+  "concurrent.futures",
+  "math",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/ladder2.py": [
+  "concurrent.futures",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/obs_e2.py": [
+  "collections",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/orc.py": [
+  "collections",
+  "contextlib",
+  "filt",
+  "io",
+  "random",
+  "sys",
+  "why"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/ref_codex.py": [
+  "fractions"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/repair.py": [
+  "bisect",
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/test_bel.py": [
+  "bel",
+  "fractions",
+  "math",
+  "random",
+  "ref_codex",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/test_carry2.py": [
+  "carry2",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/test_small.py": [
+  "itertools"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/v1/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/v1/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/v1/obs_e2.py": [
+  "collections",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/v1/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/v2/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/why.py": [
+  "carry2",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v4/belief/why_lib.py": [
+  "re"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/an_st.py": [
+  "collections",
+  "est",
+  "json",
+  "os",
+  "random",
+  "replay",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/anat.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/build.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "replay",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/cover.py": [
+  "est",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/e2_prompt_check.py": [
+  "os",
+  "re"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/est.py": [
+  "bisect",
+  "collections",
+  "itertools",
+  "json",
+  "math",
+  "multiprocessing",
+  "random",
+  "re"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/exh.py": [
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/hazard.py": [
+  "est",
+  "json",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/late.py": [
+  "est",
+  "math"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/levels.py": [
+  "collections",
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/levels_lib.py": [
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/lossy.py": [
+  "collections",
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/mech.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/p7_room.py": [
+  "collections",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/replay.py": [
+  "e2_prompt_check",
+  "hashlib",
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/stop_global.py": [
+  "json",
+  "levels_lib",
+  "random",
+  "re"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/strict_check.py": [
+  "est",
+  "math",
+  "multiprocessing",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/strict_h.py": [
+  "est",
+  "math",
+  "multiprocessing",
+  "random",
+  "strict_check"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/strict_metric.py": [
+  "bisect",
+  "est",
+  "json",
+  "math",
+  "random"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/test_st.py": [
+  "an_st",
+  "contextlib",
+  "e2_prompt_check",
+  "io",
+  "json",
+  "os",
+  "random",
+  "replay",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/audit/snapshot_20261226_v5/stopping/theory.py": [
+  "functools"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/agree.py": [
+  "collections"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/an_ax.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/ax1.py": [
+  "json",
+  "loop",
+  "os",
+  "sys",
+  "time"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/full.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/gate_fit.py": [
+  "est",
+  "json",
+  "math",
+  "os",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/loop.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/packet.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/parity.py": [
+  "hashlib",
+  "json",
+  "loop",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/reopen.py": [
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/savings.py": [
+  "json",
+  "random",
+  "statistics"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/summary.py": [
+  "collections",
+  "json"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/test_ax.py": [
+  "an_ax",
+  "ax1",
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "random",
+  "tempfile"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/test_loop.py": [
+  "json",
+  "loop",
+  "re"
+ ],
+ "supporting/audit/snapshot_20261226_v6/actions/trigger.py": [
+  "ax1",
+  "json",
+  "loop"
+ ],
+ "supporting/audit/test_correctness.py": [
+  "ast",
+  "collections",
+  "json",
+  "logging",
+  "math",
+  "os",
+  "p7_supp",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "string",
+  "sys",
+  "tempfile",
+  "types",
+  "typing",
+  "unittest"
+ ],
+ "supporting/audit/test_p8_an.py": [
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "p8_closed",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/audit/trace_check.py": [
+  "contextlib",
+  "io",
+  "random",
+  "sys"
+ ],
+ "supporting/audit/truncation_e2.py": [
+  "e2",
+  "hashlib",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/audit/upstream_parser/eval.py": [
+  "argparse",
+  "asyncio",
+  "dataclasses",
+  "json",
+  "logging",
+  "pathlib",
+  "pickle",
+  "prompt",
+  "re",
+  "reward",
+  "sglang",
+  "subagent_sp",
+  "time",
+  "tqdm",
+  "transformers",
+  "typing"
+ ],
+ "supporting/audit/upstream_parser/preprocess_eval_data.py": [
+  "argparse",
+  "concurrent.futures",
+  "json",
+  "os",
+  "pathlib",
+  "pickle",
+  "re",
+  "tqdm",
+  "transformers",
+  "typing"
+ ],
+ "supporting/audit/upstream_parser/prompt.py": [],
+ "supporting/audit/upstream_parser/reward.py": [
+  "logging",
+  "re",
+  "string"
+ ],
+ "supporting/audit/upstream_parser/subagent_sp.py": [
+  "aiohttp",
+  "asyncio",
+  "json",
+  "json_repair",
+  "logging",
+  "prompt",
+  "random",
+  "re"
+ ],
+ "supporting/belief/accum.py": [
+  "carry_fit",
+  "collections",
+  "contextlib",
+  "filt",
+  "io",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/bel.py": [
+  "math"
+ ],
+ "supporting/belief/c58.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/belief/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/carry_fit.py": [
+  "math"
+ ],
+ "supporting/belief/filt.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "contextlib",
+  "io",
+  "itertools",
+  "json",
+  "math",
+  "random",
+  "repair",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/belief/g23.py": [
+  "contextlib",
+  "io",
+  "json",
+  "repair",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/belief/gjack.py": [
+  "carry2",
+  "carry_fit",
+  "collections",
+  "gstop"
+ ],
+ "supporting/belief/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/gstop.py": [
+  "bisect",
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/belief/gwhy.py": [
+  "carry2",
+  "carry_fit",
+  "gstop",
+  "math",
+  "sys"
+ ],
+ "supporting/belief/ladder.py": [
+  "carry2",
+  "concurrent.futures",
+  "math",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/ladder2.py": [
+  "concurrent.futures",
+  "math",
+  "random"
+ ],
+ "supporting/belief/obs_e2.py": [
+  "collections",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/belief/orc.py": [
+  "collections",
+  "contextlib",
+  "filt",
+  "io",
+  "random",
+  "sys",
+  "why"
+ ],
+ "supporting/belief/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/belief/ref_codex.py": [
+  "fractions"
+ ],
+ "supporting/belief/repair.py": [
+  "bisect",
+  "carry2",
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys",
+  "why_lib"
+ ],
+ "supporting/belief/test_bel.py": [
+  "bel",
+  "fractions",
+  "math",
+  "random",
+  "ref_codex",
+  "sys"
+ ],
+ "supporting/belief/test_carry2.py": [
+  "carry2",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/test_small.py": [
+  "itertools"
+ ],
+ "supporting/belief/v1/carry.py": [
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/v1/greedy.py": [
+  "functools",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/v1/obs_e2.py": [
+  "collections",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/belief/v1/prior.py": [
+  "json",
+  "math",
+  "os",
+  "p9",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/belief/v2/carry2.py": [
+  "carry_fit",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "sys"
+ ],
+ "supporting/belief/why.py": [
+  "carry2",
+  "collections",
+  "json",
+  "math",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/belief/why_lib.py": [
+  "re"
+ ],
+ "supporting/cfgx/cfgx.py": [
+  "hashlib",
+  "json",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "sens",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/cfgx/test_cfgx.py": [
+  "cfgx",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/claude_agent/gemma_agent.py": [
+  "ext",
+  "ext2",
+  "json",
+  "sys",
+  "urllib.request"
+ ],
+ "supporting/claude_agent/score.py": [
+  "ext",
+  "ext2",
+  "json",
+  "main",
+  "sys"
+ ],
+ "supporting/claude_agent/show.py": [
+  "ext",
+  "json",
+  "sys"
+ ],
+ "supporting/claude_sessions/agent.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading",
+  "time"
+ ],
+ "supporting/close/an_dev1.py": [
+  "collections",
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/close/common_log.py": [
+  "ax1",
+  "json",
+  "loop",
+  "os",
+  "sys"
+ ],
+ "supporting/close/dissect.py": [
+  "common_log"
+ ],
+ "supporting/close/fair_cap.py": [
+  "guard_log"
+ ],
+ "supporting/close/frontier.py": [
+  "common_log",
+  "re",
+  "run"
+ ],
+ "supporting/close/guard_log.py": [
+  "common_log",
+  "frontier",
+  "random"
+ ],
+ "supporting/close/look.py": [
+  "guard_log",
+  "re",
+  "run"
+ ],
+ "supporting/close/look2.py": [
+  "common_log",
+  "frontier",
+  "math",
+  "random",
+  "re"
+ ],
+ "supporting/close/loop_v2_backup.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/close/loop_v3_truoc_sua_nguon.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/close/loop_v4_truoc_L53.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "links",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/close/loop_v5_truoc_ent.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "links",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/close/loop_v6_truoc_L55.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "links",
+  "math",
+  "os",
+  "re",
+  "replay",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/close/mq_struct.py": [
+  "common_log",
+  "frontier",
+  "json",
+  "re",
+  "run"
+ ],
+ "supporting/close/progress.py": [
+  "collections",
+  "common_log",
+  "dissect",
+  "run"
+ ],
+ "supporting/close/strong_bm25.py": [
+  "common_log",
+  "re"
+ ],
+ "supporting/exec1/dem_lenh.py": [
+  "collections",
+  "glob",
+  "json",
+  "re"
+ ],
+ "supporting/exec1/exec1.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/exec1/exec2.py": [
+  "concurrent.futures",
+  "copy",
+  "exec1",
+  "json",
+  "os",
+  "random",
+  "re",
+  "sys",
+  "threading"
+ ],
+ "supporting/exec1/exec3.py": [
+  "collections",
+  "concurrent.futures",
+  "copy",
+  "exec1",
+  "exec2",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/exec1/exec4.py": [
+  "concurrent.futures",
+  "copy",
+  "exec1",
+  "exec2",
+  "exec3",
+  "json",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/exec1/exec5.py": [
+  "concurrent.futures",
+  "exec4",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "sys",
+  "threading"
+ ],
+ "supporting/exec1/exec6.py": [
+  "concurrent.futures",
+  "exec4",
+  "exec5",
+  "json",
+  "os",
+  "sys",
+  "threading"
+ ],
+ "supporting/exec1/kiem_L81.py": [
+  "collections",
+  "exec2",
+  "exec3",
+  "exec5",
+  "json",
+  "random",
+  "re"
+ ],
+ "supporting/late_bind/lb.py": [
+  "collections",
+  "concurrent.futures",
+  "ext",
+  "ext2",
+  "json",
+  "math",
+  "random",
+  "re",
+  "sys",
+  "time"
+ ],
+ "supporting/musique/an.py": [
+  "arms",
+  "json",
+  "main",
+  "random",
+  "sys"
+ ],
+ "supporting/musique/arms.py": [
+  "ext2",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/musique/bm25.py": [
+  "collections",
+  "ext",
+  "ext2",
+  "json",
+  "math",
+  "re"
+ ],
+ "supporting/musique/bound.py": [
+  "concurrent.futures",
+  "ext",
+  "ext2",
+  "json",
+  "re",
+  "sys",
+  "time"
+ ],
+ "supporting/musique/build.py": [
+  "glob",
+  "json",
+  "random",
+  "re"
+ ],
+ "supporting/musique/ext.py": [
+  "cbe",
+  "concurrent.futures",
+  "json",
+  "re",
+  "sys",
+  "time"
+ ],
+ "supporting/musique/ext2.py": [
+  "concurrent.futures",
+  "ext",
+  "json",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/musique/ext_all.py": [
+  "concurrent.futures",
+  "ext2",
+  "json",
+  "sys",
+  "time"
+ ],
+ "supporting/musique/interim.py": [
+  "arms",
+  "collections",
+  "ext2",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/musique/main.py": [
+  "arms",
+  "concurrent.futures",
+  "ext",
+  "ext2",
+  "json",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/musique/run.py": [
+  "concurrent.futures",
+  "json",
+  "main",
+  "sys",
+  "time"
+ ],
+ "supporting/musique/solver.py": [
+  "arms",
+  "json",
+  "sys"
+ ],
+ "supporting/p9/p9.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "run",
+  "string",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/p9/test_p9.py": [
+  "contextlib",
+  "io",
+  "os",
+  "p9",
+  "sys"
+ ],
+ "supporting/parser_pilot/build_data.py": [
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/parser_pilot/diagnose.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/parser_pilot/e2.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/parser_pilot/e2_an.py": [
+  "collections",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/parser_pilot/get_hqa.py": [
+  "concurrent.futures",
+  "json",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/parser_pilot/mid.py": [
+  "json",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/parser_pilot/oracle.py": [
+  "hashlib",
+  "json",
+  "os",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/parser_pilot/run.py": [
+  "argparse",
+  "concurrent.futures",
+  "json",
+  "os",
+  "re",
+  "string",
+  "threading",
+  "time",
+  "transformers",
+  "urllib.request"
+ ],
+ "supporting/parser_pilot/sa.py": [
+  "json",
+  "math"
+ ],
+ "supporting/pilot_contract/an.py": [
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/pilot_contract/cbe.py": [
+  "concurrent.futures",
+  "json",
+  "random",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/pilot_contract/cbe2.py": [
+  "cbe"
+ ],
+ "supporting/pilot_contract/extdev.py": [
+  "cbe",
+  "concurrent.futures",
+  "oracle"
+ ],
+ "supporting/pilot_contract/oracle.py": [
+  "cbe",
+  "re",
+  "sys"
+ ],
+ "supporting/pilot_contract/reader_diag.py": [
+  "cbe",
+  "concurrent.futures",
+  "json"
+ ],
+ "supporting/pilot_contract/sim2.py": [
+  "cbe",
+  "random",
+  "sys"
+ ],
+ "supporting/pilot_contract/sim3.py": [
+  "cbe2",
+  "sim2",
+  "sys"
+ ],
+ "supporting/pilot_plan/an2.py": [
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/pilot_plan/cbe.py": [
+  "concurrent.futures",
+  "json",
+  "random",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/pilot_plan/cbe2.py": [
+  "cbe"
+ ],
+ "supporting/pilot_plan/p2.py": [
+  "cbe",
+  "cbe2",
+  "concurrent.futures",
+  "json",
+  "random",
+  "re",
+  "sys",
+  "time"
+ ],
+ "supporting/pilot_plan/sim2.py": [
+  "cbe",
+  "random",
+  "sys"
+ ],
+ "supporting/pilot_plan/sim3.py": [
+  "cbe2",
+  "sim2",
+  "sys"
+ ],
+ "supporting/pilot_plan/sim4.py": [
+  "cbe",
+  "cbe2",
+  "sim2"
+ ],
+ "supporting/pilot_plan/verify_L3.py": [
+  "cbe",
+  "cbe2",
+  "json",
+  "sim2"
+ ],
+ "supporting/recov/recov.py": [
+  "hashlib",
+  "itertools",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "p9",
+  "random",
+  "re",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/recov/test_recov.py": [
+  "contextlib",
+  "io",
+  "os",
+  "random",
+  "recov"
+ ],
+ "supporting/runtime_manifests/make_manifest.py": [
+  "hashlib",
+  "json",
+  "os",
+  "platform",
+  "re",
+  "subprocess",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/sensitivity/sens.py": [
+  "collections",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/sensitivity/test_an.py": [
+  "contextlib",
+  "io",
+  "os",
+  "sens",
+  "sys"
+ ],
+ "supporting/stopping/an_st.py": [
+  "collections",
+  "est",
+  "json",
+  "os",
+  "random",
+  "replay",
+  "run",
+  "sys"
+ ],
+ "supporting/stopping/anat.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/stopping/build.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "replay",
+  "run",
+  "sys"
+ ],
+ "supporting/stopping/cover.py": [
+  "est",
+  "json",
+  "math",
+  "os",
+  "p8_closed",
+  "random",
+  "sys"
+ ],
+ "supporting/stopping/e2_prompt_check.py": [
+  "os",
+  "re"
+ ],
+ "supporting/stopping/est.py": [
+  "bisect",
+  "collections",
+  "itertools",
+  "json",
+  "math",
+  "multiprocessing",
+  "random",
+  "re"
+ ],
+ "supporting/stopping/exh.py": [
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/stopping/hazard.py": [
+  "est",
+  "json",
+  "random"
+ ],
+ "supporting/stopping/late.py": [
+  "est",
+  "math"
+ ],
+ "supporting/stopping/levels.py": [
+  "collections",
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/stopping/levels_lib.py": [
+  "run",
+  "sys"
+ ],
+ "supporting/stopping/lossy.py": [
+  "collections",
+  "json",
+  "levels_lib",
+  "os",
+  "p8_closed",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/stopping/mech.py": [
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "sys"
+ ],
+ "supporting/stopping/p7_room.py": [
+  "collections",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/stopping/replay.py": [
+  "e2_prompt_check",
+  "hashlib",
+  "json",
+  "os",
+  "p8_closed",
+  "re",
+  "run",
+  "sys",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/stopping/stop_global.py": [
+  "json",
+  "levels_lib",
+  "random",
+  "re"
+ ],
+ "supporting/stopping/strict_check.py": [
+  "est",
+  "math",
+  "multiprocessing",
+  "random"
+ ],
+ "supporting/stopping/strict_h.py": [
+  "est",
+  "math",
+  "multiprocessing",
+  "random",
+  "strict_check"
+ ],
+ "supporting/stopping/strict_metric.py": [
+  "bisect",
+  "est",
+  "json",
+  "math",
+  "random"
+ ],
+ "supporting/stopping/test_st.py": [
+  "an_st",
+  "contextlib",
+  "e2_prompt_check",
+  "io",
+  "json",
+  "os",
+  "random",
+  "replay",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/stopping/theory.py": [
+  "functools"
+ ],
+ "supporting/stratus/an13.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an13b.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/an14.py": [
+  "collections",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/an15.py": [
+  "collections",
+  "exec15",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/an16.py": [
+  "collections",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/an17.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an17b.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an18.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an18b.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an19.py": [
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/an19b.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/an20.py": [
+  "collections",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an23.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/an23c.py": [
+  "collections",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/an24.py": [
+  "collections",
+  "pickle",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an24b.py": [
+  "collections",
+  "pickle",
+  "sys"
+ ],
+ "supporting/stratus/an25.py": [
+  "collections",
+  "pickle",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an25b.py": [
+  "an25",
+  "collections",
+  "exec21",
+  "sys"
+ ],
+ "supporting/stratus/an25c.py": [
+  "an25",
+  "collections",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/an26.py": [
+  "an25",
+  "an25b",
+  "collections",
+  "exec15",
+  "exec21",
+  "exec24",
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an26p.py": [
+  "an25",
+  "an26",
+  "concurrent.futures",
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an27.py": [
+  "an25",
+  "collections",
+  "concurrent.futures",
+  "glob",
+  "random",
+  "sys",
+  "types"
+ ],
+ "supporting/stratus/an28.py": [
+  "an25",
+  "an27",
+  "collections",
+  "glob",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/an29.py": [
+  "an25",
+  "concurrent.futures",
+  "glob",
+  "json",
+  "random",
+  "sys",
+  "types"
+ ],
+ "supporting/stratus/an30.py": [
+  "an25",
+  "collections",
+  "concurrent.futures",
+  "copy",
+  "glob",
+  "random",
+  "sys",
+  "types"
+ ],
+ "supporting/stratus/arch/abc.py": [
+  "collections",
+  "concurrent.futures",
+  "functools",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/abc_tungphan.py": [
+  "collections",
+  "concurrent.futures",
+  "functools",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/chinhxac.py": [
+  "collections",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "tran",
+  "tran_rong"
+ ],
+ "supporting/stratus/arch/dabo.py": [
+  "an25",
+  "collections",
+  "concurrent.futures",
+  "glob",
+  "os",
+  "random",
+  "sys",
+  "types"
+ ],
+ "supporting/stratus/arch/khacbiet.py": [
+  "collections",
+  "concurrent.futures",
+  "dabo",
+  "glob",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/tran.py": [
+  "collections",
+  "concurrent.futures",
+  "exec13",
+  "exec15",
+  "exec8",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/tran_e15.py": [
+  "collections",
+  "concurrent.futures",
+  "exec13",
+  "exec15",
+  "exec8",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/tran_e23.py": [
+  "collections",
+  "concurrent.futures",
+  "exec13",
+  "exec15",
+  "exec8",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/arch/tran_rong.py": [
+  "collections",
+  "itertools",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "tran"
+ ],
+ "supporting/stratus/c12_f2.py": [
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/cautruc13.py": [
+  "collections",
+  "exec10",
+  "exec11",
+  "exec13",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/cautruc14.py": [
+  "collections",
+  "exec10",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/chiphi.py": [
+  "exec11",
+  "exec13",
+  "exec8",
+  "exec9",
+  "json",
+  "time"
+ ],
+ "supporting/stratus/chung13.py": [
+  "exec11",
+  "exec13",
+  "exec8",
+  "exec9",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/doc15.py": [
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json"
+ ],
+ "supporting/stratus/exec10.py": [
+  "concurrent.futures",
+  "copy",
+  "exec8",
+  "inspect",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec11.py": [
+  "ast",
+  "collections",
+  "exec10",
+  "exec8",
+  "exec9",
+  "inspect",
+  "itertools",
+  "json",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/stratus/exec12.py": [
+  "concurrent.futures",
+  "copy",
+  "exec11",
+  "exec8",
+  "inspect",
+  "json",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading",
+  "time"
+ ],
+ "supporting/stratus/exec13.py": [
+  "collections",
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec8",
+  "exec9",
+  "hashlib",
+  "json",
+  "subprocess",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/stratus/exec13b.py": [
+  "ast",
+  "collections",
+  "exec10",
+  "exec11",
+  "exec13",
+  "exec8",
+  "exec9",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/exec14.py": [
+  "collections",
+  "exec10",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec15.py": [
+  "concurrent.futures",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec8",
+  "exec9",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec16.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec17.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec17b.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec17s.py": [
+  "concurrent.futures",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec8",
+  "exec9",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec18.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec18b.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec18c.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec19.py": [
+  "exec10",
+  "exec11",
+  "exec12",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec15",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec20.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec21.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec21c.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec21s.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/exec23s.py": [
+  "concurrent.futures",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec8",
+  "exec9",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec24.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "os",
+  "pickle",
+  "sys"
+ ],
+ "supporting/stratus/exec25.py": [
+  "collections",
+  "copy",
+  "exec13",
+  "exec14",
+  "exec15",
+  "exec17",
+  "exec17b",
+  "exec8",
+  "json",
+  "os",
+  "pickle",
+  "sys"
+ ],
+ "supporting/stratus/exec26p.py": [
+  "concurrent.futures",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec14",
+  "exec8",
+  "exec9",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec7.py": [
+  "concurrent.futures",
+  "exec4",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/exec8.py": [
+  "ast",
+  "concurrent.futures",
+  "copy",
+  "exec4",
+  "json",
+  "os",
+  "random",
+  "re",
+  "sqlite3",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/stratus/exec9.py": [
+  "concurrent.futures",
+  "exec8",
+  "inspect",
+  "json",
+  "os",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/stratus/f2exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f3exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f4b.py": [
+  "time"
+ ],
+ "supporting/stratus/f4exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f4r.py": [
+  "random",
+  "time"
+ ],
+ "supporting/stratus/f5b.py": [
+  "time"
+ ],
+ "supporting/stratus/f5c.py": [
+  "time"
+ ],
+ "supporting/stratus/f5d.py": [
+  "time"
+ ],
+ "supporting/stratus/f5exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f6exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f7exec.py": [
+  "time"
+ ],
+ "supporting/stratus/f7s.py": [
+  "time"
+ ],
+ "supporting/stratus/f8.py": [
+  "time"
+ ],
+ "supporting/stratus/f9.py": [
+  "random",
+  "time"
+ ],
+ "supporting/stratus/ghep/cham.py": [
+  "collections",
+  "concurrent.futures",
+  "exec21",
+  "goi",
+  "json",
+  "os",
+  "random",
+  "subprocess",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/stratus/ghep/chamdoi.py": [
+  "cham",
+  "collections",
+  "doi",
+  "it_ct",
+  "json",
+  "os",
+  "quyetdinh",
+  "sys"
+ ],
+ "supporting/stratus/ghep/chamdoi_v3.py": [
+  "cham",
+  "collections",
+  "doi",
+  "it_ct",
+  "json",
+  "os",
+  "quyetdinh",
+  "sys"
+ ],
+ "supporting/stratus/ghep/chamnoi.py": [
+  "cham",
+  "collections",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/stratus/ghep/doi.py": [
+  "ast",
+  "cham",
+  "concurrent.futures",
+  "goi",
+  "inspect",
+  "it_ct",
+  "json",
+  "may",
+  "os",
+  "phanra",
+  "quyetdinh",
+  "re",
+  "sys",
+  "that",
+  "threading"
+ ],
+ "supporting/stratus/ghep/doi_v1.py": [
+  "ast",
+  "cham",
+  "concurrent.futures",
+  "goi",
+  "inspect",
+  "it_ct",
+  "json",
+  "may",
+  "os",
+  "phanra",
+  "re",
+  "sys",
+  "that",
+  "threading"
+ ],
+ "supporting/stratus/ghep/doichung.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "concurrent.futures",
+  "doi",
+  "hoi",
+  "hoi_v1",
+  "it_ct",
+  "json",
+  "os",
+  "quyetdinh",
+  "random",
+  "sys",
+  "that"
+ ],
+ "supporting/stratus/ghep/doithu.py": [
+  "cham",
+  "collections",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/stratus/ghep/goi.py": [
+  "ast",
+  "concurrent.futures",
+  "exec13",
+  "exec15",
+  "exec8",
+  "exec9",
+  "json",
+  "os",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/stratus/ghep/hoi.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "concurrent.futures",
+  "doi",
+  "hoi_v1",
+  "it_ct",
+  "json",
+  "os",
+  "quyetdinh",
+  "random",
+  "sys",
+  "that"
+ ],
+ "supporting/stratus/ghep/hoi_v1.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "concurrent.futures",
+  "doi",
+  "it_ct",
+  "json",
+  "may",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/ghep/hoi_v2.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "concurrent.futures",
+  "doi",
+  "hoi_v1",
+  "it_ct",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "that"
+ ],
+ "supporting/stratus/ghep/hoi_v3.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "concurrent.futures",
+  "doi",
+  "hoi_v1",
+  "it_ct",
+  "json",
+  "os",
+  "quyetdinh",
+  "random",
+  "sys",
+  "that"
+ ],
+ "supporting/stratus/ghep/hotro.py": [
+  "cham",
+  "collections",
+  "it_ct",
+  "json",
+  "may",
+  "os",
+  "phanra",
+  "sys",
+  "that"
+ ],
+ "supporting/stratus/ghep/it_ct.py": [
+  "cham",
+  "collections",
+  "concurrent.futures",
+  "goi",
+  "json",
+  "may",
+  "os",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/ghep/it_ct_v1.py": [
+  "cham",
+  "collections",
+  "concurrent.futures",
+  "goi",
+  "json",
+  "may",
+  "os",
+  "sys",
+  "threading"
+ ],
+ "supporting/stratus/ghep/itbangchung.py": [
+  "cham",
+  "collections",
+  "concurrent.futures",
+  "json",
+  "os",
+  "random",
+  "sys",
+  "thu_may"
+ ],
+ "supporting/stratus/ghep/may.py": [
+  "copy",
+  "json",
+  "operator",
+  "sys",
+  "time"
+ ],
+ "supporting/stratus/ghep/may_v1.py": [
+  "copy",
+  "json",
+  "operator",
+  "sys",
+  "time"
+ ],
+ "supporting/stratus/ghep/noi.py": [
+  "cham",
+  "concurrent.futures",
+  "goi",
+  "json",
+  "os",
+  "re",
+  "sys",
+  "threading",
+  "time"
+ ],
+ "supporting/stratus/ghep/noi_v1.py": [
+  "cham",
+  "concurrent.futures",
+  "goi",
+  "json",
+  "os",
+  "re",
+  "sys",
+  "threading",
+  "time"
+ ],
+ "supporting/stratus/ghep/phanra.py": [
+  "ast",
+  "cham",
+  "collections",
+  "it_ct",
+  "json",
+  "math",
+  "os",
+  "re",
+  "sys",
+  "that",
+  "zlib"
+ ],
+ "supporting/stratus/ghep/phantach.py": [
+  "cham",
+  "collections",
+  "concurrent.futures",
+  "it_ct",
+  "json",
+  "os",
+  "sys",
+  "thu_may"
+ ],
+ "supporting/stratus/ghep/quyetdinh.py": [
+  "ast",
+  "doi",
+  "it_ct",
+  "json",
+  "os",
+  "phanra",
+  "re",
+  "subprocess",
+  "sys"
+ ],
+ "supporting/stratus/ghep/that.py": [
+  "exec15",
+  "os",
+  "sys"
+ ],
+ "supporting/stratus/ghep/thu_may.py": [
+  "concurrent.futures",
+  "exec13",
+  "exec15",
+  "json",
+  "may",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/ghep/vetcan.py": [
+  "copy",
+  "itertools",
+  "json",
+  "may",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/stratus/ghep/vitri.py": [
+  "cham",
+  "chamdoi",
+  "collections",
+  "doi",
+  "it_ct",
+  "json",
+  "os",
+  "sys"
+ ],
+ "supporting/stratus/loi102.py": [
+  "collections",
+  "exec11",
+  "exec13",
+  "exec8",
+  "exec9",
+  "json"
+ ],
+ "supporting/stratus/mot_phan.py": [
+  "collections",
+  "exec10",
+  "exec13",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/nhanchung2.py": [
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec8",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/phanvidu.py": [
+  "copy"
+ ],
+ "supporting/stratus/phanvidu2.py": [
+  "itertools",
+  "random"
+ ],
+ "supporting/stratus/rong.py": [
+  "exec13"
+ ],
+ "supporting/stratus/setexec.py": [
+  "copy",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/setexec2.py": [
+  "copy",
+  "fractions",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/tham_do_B2.py": [
+  "collections",
+  "exec11",
+  "exec8",
+  "exec9",
+  "json",
+  "sys"
+ ],
+ "supporting/stratus/unit13.py": [
+  "exec11",
+  "exec13"
+ ],
+ "supporting/stratus/unit18.py": [
+  "collections",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec18",
+  "inspect",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/unit18b.py": [
+  "collections",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec18b",
+  "inspect",
+  "json",
+  "random"
+ ],
+ "supporting/stratus/unit18c.py": [
+  "collections",
+  "exec11",
+  "exec13",
+  "exec13b",
+  "exec18c",
+  "inspect",
+  "json",
+  "random",
+  "sys"
+ ],
+ "supporting/strong/an_sup1.py": [
+  "json",
+  "os",
+  "random",
+  "re",
+  "run_strong",
+  "sys"
+ ],
+ "supporting/strong/buildA.py": [
+  "common_log",
+  "json",
+  "links",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/buildC.py": [
+  "json",
+  "random",
+  "statistics"
+ ],
+ "supporting/strong/build_musique_BO.py": [
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "statistics",
+  "sys"
+ ],
+ "supporting/strong/cb.py": [
+  "concurrent.futures",
+  "jr1",
+  "json",
+  "os",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/cp1.py": [
+  "cutan",
+  "hashlib",
+  "json",
+  "loop",
+  "os",
+  "re",
+  "run",
+  "run_strong",
+  "sys",
+  "ur1"
+ ],
+ "supporting/strong/credit.py": [
+  "joinlib",
+  "json",
+  "re",
+  "sys",
+  "ur1"
+ ],
+ "supporting/strong/cutan.py": [
+  "hashlib",
+  "joinlib",
+  "json",
+  "loop",
+  "re",
+  "run",
+  "sys",
+  "ur1"
+ ],
+ "supporting/strong/early.py": [
+  "collections",
+  "json",
+  "loop",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/strong/extr.py": [
+  "concurrent.futures",
+  "hashlib",
+  "json",
+  "loop",
+  "os",
+  "random",
+  "re",
+  "run",
+  "run_strong",
+  "sys"
+ ],
+ "supporting/strong/future/fut1.py": [
+  "collections",
+  "concurrent.futures",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/strong/future/fut1_v1_chua_chay.py": [
+  "collections",
+  "concurrent.futures",
+  "hashlib",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/strong/future/simr.py": [
+  "itertools",
+  "random",
+  "sys"
+ ],
+ "supporting/strong/future/simr2.py": [
+  "itertools",
+  "random",
+  "simr",
+  "sys"
+ ],
+ "supporting/strong/future/simr3.py": [
+  "itertools",
+  "random",
+  "simr",
+  "sys"
+ ],
+ "supporting/strong/future/simv.py": [
+  "itertools",
+  "random"
+ ],
+ "supporting/strong/gap/bindctl.py": [
+  "concurrent.futures",
+  "gap_oracle",
+  "jr1",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/gap/cooc.py": [
+  "concurrent.futures",
+  "gap_oracle",
+  "jr1",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/gap/credit_sim.py": [
+  "itertools",
+  "math",
+  "random"
+ ],
+ "supporting/strong/gap/dump.py": [
+  "jr1",
+  "json",
+  "os",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/gap/gap_oracle.py": [
+  "join2",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/gap/join2.py": [
+  "re",
+  "unicodedata"
+ ],
+ "supporting/strong/gap/ref_codex.py": [
+  "itertools",
+  "re",
+  "unicodedata"
+ ],
+ "supporting/strong/gap/rescore.py": [
+  "gap_oracle",
+  "join2",
+  "json",
+  "re",
+  "ref_codex",
+  "sys"
+ ],
+ "supporting/strong/gap/runs.py": [
+  "concurrent.futures",
+  "gap_oracle",
+  "join2",
+  "jr1",
+  "json",
+  "os",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/gap/test_regress.py": [
+  "gap_oracle",
+  "join2",
+  "random",
+  "re",
+  "ref_codex",
+  "sys"
+ ],
+ "supporting/strong/gap/unbound1.py": [
+  "concurrent.futures",
+  "gap_oracle",
+  "jr1",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/ground/gen.py": [
+  "json",
+  "random"
+ ],
+ "supporting/strong/ground/run.py": [
+  "collections",
+  "concurrent.futures",
+  "hashlib",
+  "join2",
+  "json",
+  "math",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading"
+ ],
+ "supporting/strong/hopmap.py": [
+  "collections",
+  "json",
+  "loop",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/strong/joinlib.py": [
+  "re"
+ ],
+ "supporting/strong/jr1.py": [
+  "concurrent.futures",
+  "hashlib",
+  "joinlib",
+  "json",
+  "loop",
+  "os",
+  "re",
+  "run",
+  "run_strong",
+  "sys",
+  "threading",
+  "ur1"
+ ],
+ "supporting/strong/jr1_ban_claude.py": [
+  "concurrent.futures",
+  "hashlib",
+  "joinlib",
+  "json",
+  "loop",
+  "os",
+  "re",
+  "run",
+  "run_strong",
+  "sys",
+  "threading",
+  "ur1"
+ ],
+ "supporting/strong/jr1b.py": [
+  "concurrent.futures",
+  "itertools",
+  "joinlib",
+  "jr1",
+  "json",
+  "re",
+  "sys",
+  "ur1"
+ ],
+ "supporting/strong/lastrow.py": [
+  "joinlib",
+  "jr1",
+  "jr1b",
+  "json",
+  "re",
+  "sys",
+  "ur1"
+ ],
+ "supporting/strong/mask1.py": [
+  "concurrent.futures",
+  "joinlib",
+  "jr1",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/mask1b.py": [
+  "concurrent.futures",
+  "joinlib",
+  "jr1",
+  "jr1b",
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/metric_room.py": [
+  "collections",
+  "common_log",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/strong/nj.py": [
+  "json",
+  "loop",
+  "re",
+  "run",
+  "statistics",
+  "sys"
+ ],
+ "supporting/strong/ord1.py": [
+  "concurrent.futures",
+  "hashlib",
+  "joinlib",
+  "json",
+  "os",
+  "random",
+  "re",
+  "run_strong",
+  "sys",
+  "threading"
+ ],
+ "supporting/strong/premise/an.py": [
+  "json",
+  "os",
+  "prem",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/strong/premise/doctay.py": [
+  "an",
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/strong/premise/prem.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/strong/premise/recov.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "prem",
+  "random",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile"
+ ],
+ "supporting/strong/premise/sau_lo.py": [
+  "an",
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/strong/premise/sau_lo2.py": [
+  "an",
+  "contextlib",
+  "io",
+  "json",
+  "os",
+  "random",
+  "sys"
+ ],
+ "supporting/strong/premise.py": [
+  "collections",
+  "common_log",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/strong/run_strong.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/strong/scale.py": [
+  "collections",
+  "json",
+  "loop",
+  "math",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/strong/test_join.py": [
+  "itertools",
+  "joinlib",
+  "random"
+ ],
+ "supporting/strong/truoc_L62/an_sup1.py": [
+  "json",
+  "os",
+  "random",
+  "re",
+  "run_strong",
+  "sys"
+ ],
+ "supporting/strong/truoc_L62/gate_real.py": [
+  "common_log",
+  "json",
+  "plan2",
+  "sys"
+ ],
+ "supporting/strong/truoc_L62/ord1.py": [
+  "concurrent.futures",
+  "hashlib",
+  "json",
+  "os",
+  "random",
+  "re",
+  "run_strong",
+  "sys"
+ ],
+ "supporting/strong/truoc_L62/run_strong.py": [
+  "concurrent.futures",
+  "json",
+  "os",
+  "re",
+  "subprocess",
+  "sys",
+  "tempfile",
+  "threading",
+  "time",
+  "urllib.request"
+ ],
+ "supporting/strong/ur1.py": [
+  "hashlib",
+  "json",
+  "loop",
+  "os",
+  "random",
+  "re",
+  "run",
+  "run_strong",
+  "sys"
+ ],
+ "supporting/verify/accept_dump.py": [
+  "json",
+  "re",
+  "sys"
+ ],
+ "supporting/verify/an_dev2.py": [
+  "an_dev1",
+  "collections",
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/an_plan2.py": [
+  "ent",
+  "hashlib",
+  "math",
+  "plan2"
+ ],
+ "supporting/verify/ansq.py": [
+  "common_log",
+  "ent",
+  "loop"
+ ],
+ "supporting/verify/cmp_cause.py": [
+  "collections",
+  "json",
+  "re"
+ ],
+ "supporting/verify/cues.py": [
+  "common_log",
+  "json",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/dense.py": [
+  "ent",
+  "json",
+  "math",
+  "name_gap",
+  "re",
+  "sys",
+  "urllib.request"
+ ],
+ "supporting/verify/dry.py": [
+  "contextlib",
+  "hashlib",
+  "io",
+  "json",
+  "loop",
+  "re",
+  "sys"
+ ],
+ "supporting/verify/dry5.py": [
+  "contextlib",
+  "hashlib",
+  "io",
+  "json",
+  "loop",
+  "re",
+  "sys"
+ ],
+ "supporting/verify/ent.py": [
+  "common_log",
+  "name_gap",
+  "run"
+ ],
+ "supporting/verify/ent_real.py": [
+  "ent",
+  "name_gap"
+ ],
+ "supporting/verify/gap_mq.py": [
+  "json",
+  "loop",
+  "random",
+  "re",
+  "sys"
+ ],
+ "supporting/verify/gate_real.py": [
+  "common_log",
+  "json",
+  "plan2",
+  "sys"
+ ],
+ "supporting/verify/links.py": [
+  "json",
+  "re",
+  "run"
+ ],
+ "supporting/verify/name_gap.py": [
+  "json",
+  "links",
+  "loop",
+  "random",
+  "re",
+  "replay",
+  "sys"
+ ],
+ "supporting/verify/plan2.py": [
+  "plan_gap"
+ ],
+ "supporting/verify/plan_gap.py": [
+  "name_gap"
+ ],
+ "supporting/verify/prov.py": [
+  "common_log",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/resid.py": [
+  "name_gap",
+  "run"
+ ],
+ "supporting/verify/simple.py": [
+  "common_log",
+  "ent"
+ ],
+ "supporting/verify/size_test.py": [
+  "common_log",
+  "gate_real",
+  "json",
+  "plan2",
+  "re",
+  "sys",
+  "urllib.request"
+ ],
+ "supporting/verify/smoke.py": [
+  "common_log",
+  "json",
+  "links",
+  "replay",
+  "sys"
+ ],
+ "supporting/verify/smoke2.py": [
+  "common_log",
+  "json",
+  "links",
+  "replay",
+  "sys"
+ ],
+ "supporting/verify/srcbug.py": [
+  "common_log",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/target.py": [
+  "srcbug"
+ ],
+ "supporting/verify/test_links.py": [
+  "contextlib",
+  "io",
+  "json",
+  "sys",
+  "test_loop"
+ ],
+ "supporting/verify/trivial.py": [
+  "an_plan2",
+  "contextlib",
+  "io"
+ ],
+ "supporting/verify/truoc_L58/an_dev2.py": [
+  "an_dev1",
+  "collections",
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/truoc_L58/ansq.py": [
+  "common_log",
+  "ent",
+  "loop"
+ ],
+ "supporting/verify/truoc_L58/gate_real.py": [
+  "common_log",
+  "json",
+  "plan2",
+  "sys"
+ ],
+ "supporting/verify/truoc_L58/links.py": [
+  "json",
+  "re",
+  "run"
+ ],
+ "supporting/verify/truoc_L58/size_test.py": [
+  "common_log",
+  "gate_real",
+  "json",
+  "plan2",
+  "re",
+  "sys",
+  "urllib.request"
+ ],
+ "supporting/verify/v1/an_dev2.py": [
+  "an_dev1",
+  "collections",
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ],
+ "supporting/verify/v2/an_dev2.py": [
+  "an_dev1",
+  "collections",
+  "json",
+  "loop",
+  "random",
+  "re",
+  "run",
+  "sys"
+ ]
+}

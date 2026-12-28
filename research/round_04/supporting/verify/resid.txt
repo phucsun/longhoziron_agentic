@@ -1,0 +1,7 @@
+chung (q+đáp án con)               78% | sau chặng 1: 72% 2: 86% 3: 68%
+phần dư theo đoạn + đáp án         84% | sau chặng 1: 79% 2: 91% 3: 77%
+phần dư theo câu trích + đáp án    84% | sau chặng 1: 78% 2: 91% 3: 77%
+phần dư theo đoạn + đáp án cuối    83% | sau chặng 1: 79% 2: 89% 3: 77%
+chỉ phần dư                        33% | sau chặng 1: 25% 2: 42% 3: 32%
+chỉ đáp án cuối                    95% | sau chặng 1: 94% 2: 94% 3: 100%
+3 chung + 2 phần dư                84% | sau chặng 1: 79% 2: 91% 3: 77%

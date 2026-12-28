@@ -1,0 +1,31 @@
+robust stable success 472 480 96.74 99.28
+robust stable coverage 438 480 88.36 93.62
+robust stable false 0 438 0.0 0.84
+robust late success 462 480 94.14 97.76
+robust late coverage 438 480 88.36 93.62
+robust late false 0 438 0.0 0.84
+modelGuard stable success 465 480 94.9 98.24
+modelGuard stable coverage 411 480 82.16 88.64
+modelGuard stable false 0 411 0.0 0.89
+modelGuard late success 449 480 90.96 95.57
+modelGuard late coverage 411 480 82.16 88.64
+modelGuard late false 0 411 0.0 0.89
+decision2 stable success 474 480 97.3 99.54
+decision2 stable coverage 441 480 89.06 94.16
+decision2 stable false 0 441 0.0 0.83
+decision2 late success 370 480 73.06 80.77
+decision2 late coverage 441 480 89.06 94.16
+decision2 late false 91 441 16.95 24.72
+ec22fixed stable success 470 480 96.2 99.0
+ec22fixed stable coverage 427 480 85.81 91.62
+ec22fixed stable false 0 427 0.0 0.86
+ec22fixed late success 460 480 93.64 97.44
+ec22fixed late coverage 427 480 85.81 91.62
+ec22fixed late false 0 427 0.0 0.86
+primary exact p 8.077935669463161e-28
+cert discordant Counter({(True, True): 411, (False, False): 42, (True, False): 27})
+strict delays coverage matched damage
+robust stable 76
+robust late 76
+modelGuard stable 121
+modelGuard late 121

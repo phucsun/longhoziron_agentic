@@ -1,0 +1,9 @@
+nhánh đã biết, chưa thử (đúng)       khớp lịch sử True | phản thực đúng True  | chứng chỉ cũ CỜ | chạy theo tập: 2 kết quả ['160'] -> từ chối
+ngưỡng sai (true >70, suy ra >90)    khớp lịch sử True | phản thực đúng False | chứng chỉ cũ CỜ | chạy theo tập: 2 kết quả ['90'] -> từ chối
+loại điều kiện sai (!= so với <)     khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+tham số lá sai                       khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+thiếu nhánh (ví dụ người dùng)       khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+thiếu biến                           khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+phụ thuộc sai (z=x trong lịch sử)    khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+cơ chế ngoài không ghi               khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 1 kết quả  -> nhận
+Codex 84: nhánh trùng ghi            khớp lịch sử True | phản thực đúng False | chứng chỉ cũ nhận | chạy theo tập: 2 kết quả ['0'] -> từ chối

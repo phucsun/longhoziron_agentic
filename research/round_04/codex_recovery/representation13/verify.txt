@@ -1,0 +1,4 @@
+Counter({(True, False, False, False): 506, (False, False, False, False): 256, (True, True, True, True): 105, (True, True, False, True): 37, (True, True, False, False): 20})
+normal union cert by empty support Counter({(False, False): 178, (False, True): 122})
+drift union cert by empty support Counter({(False, False): 112, (False, True): 103, (True, True): 59, (True, False): 26})
+hidden union cert by empty support Counter({(False, False): 178, (False, True): 122})

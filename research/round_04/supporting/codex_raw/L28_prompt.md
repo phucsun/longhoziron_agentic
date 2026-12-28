@@ -1,0 +1,3 @@
+Kiểm toán lần cuối phần vừa vá sau codex_raw/L27_answer.md. Không sửa file, không gọi mô hình/GPU/mạng/tác nhân khác. Chạy Python CPU chỉ đọc.
+Trong research/round_04/supporting/: arch_pilot/p8_closed.py (hàm tag, an), audit/test_correctness.py (test_nguong_RA, test_so_da_gui, CheDoP7), audit/test_p8_an.py, audit/trace_check.py.
+Trả lời dưới 250 từ, tiếng Việt: (1) an() còn cách nào ra phán quyết sai (thiếu mẫu, ghép cặp, chiều chênh, cận CI, dấu) không; (2) ba đột biến ở L27 giờ bị bắt chưa, chạy thật; (3) trace_check có phép kiểm nào rỗng nghĩa không; (4) còn lỗi CRITICAL/MAJOR nào chặn việc để P4→P8 tự chạy không. Chỉ nêu lỗi có bằng chứng.

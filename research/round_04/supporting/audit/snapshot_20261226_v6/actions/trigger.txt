@@ -1,0 +1,9 @@
+bản 0 K=2 trần=99: đóng sớm 53 câu, bớt 373/998 vòng (37%), mở 0 đoạn (~0 token/câu), mất đoạn vàng tới sau 22 câu (12 đang đúng); đã thấy nhờ mở 0
+bản 0 K=3 trần=99: đóng sớm 39 câu, bớt 284/998 vòng (28%), mở 0 đoạn (~0 token/câu), mất đoạn vàng tới sau 10 câu (5 đang đúng); đã thấy nhờ mở 0
+bản 0 K=99 trần=6: đóng sớm 35 câu, bớt 272/998 vòng (27%), mở 0 đoạn (~0 token/câu), mất đoạn vàng tới sau 5 câu (2 đang đúng); đã thấy nhờ mở 0
+bản 1 K=2 trần=99: đóng sớm 41 câu, bớt 310/998 vòng (31%), mở 153 đoạn (~89 token/câu), mất đoạn vàng tới sau 18 câu (9 đang đúng); đã thấy nhờ mở 0
+bản 2 K=2 trần=99: đóng sớm 33 câu, bớt 247/998 vòng (25%), mở 336 đoạn (~180 token/câu), mất đoạn vàng tới sau 2 câu (0 đang đúng); đã thấy nhờ mở 4
+bản 2 K=1 trần=99: đóng sớm 47 câu, bớt 350/998 vòng (35%), mở 294 đoạn (~160 token/câu), mất đoạn vàng tới sau 8 câu (4 đang đúng); đã thấy nhờ mở 10
+[('hqa-15', 4, 16, 0), ('2wiki-12374', 2, 16, 0), ('2wiki-7251', 3, 5, 1), ('2wiki-8976', 2, 5, 1), ('hqa-86', 2, 4, 1), ('2wiki-5421', 7, 9, 1), ('2wiki-7814', 5, 16, 0), ('hqa-163', 4, 6, 0)]
+bản 2 K=2 trần=6: đóng sớm 35 câu, bớt 287/998 vòng (29%), mở 322 đoạn (~175 token/câu), mất đoạn vàng tới sau 3 câu (1 đang đúng); đã thấy nhờ mở 4
+bản 2 K=1 trần=6: đóng sớm 47 câu, bớt 353/998 vòng (35%), mở 294 đoạn (~160 token/câu), mất đoạn vàng tới sau 8 câu (4 đang đúng); đã thấy nhờ mở 10

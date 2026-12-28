@@ -1,0 +1,16 @@
+ca 700 điểm đúng 598
+always      nhận  700/700 = 100.0% [100;100] | sai trong số nhận 102 = 14.6% [4.4;27.8] | nhận đúng/tổng 85.4% | nguồn có nhận 18/18
+own_replay  nhận  518/700 =  74.0% [56;89] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 74.0% | nguồn có nhận 17/18
+gap         nhận  276/700 =  39.4% [21;61] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 39.4% | nguồn có nhận 10/18
+gap_own     nhận  497/700 =  71.0% [54;87] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 71.0% | nguồn có nhận 17/18
+range       nhận  115/700 =  16.4% [6;30] | sai trong số nhận 5 = 4.3% [0.0;19.0] | nhận đúng/tổng 15.7% | nguồn có nhận 12/18
+range_own   nhận  495/700 =  70.7% [53;87] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 70.7% | nguồn có nhận 17/18
+branch_cov  nhận  560/700 =  80.0% [61;100] | sai trong số nhận 43 = 7.7% [0.0;22.3] | nhận đúng/tổng 73.9% | nguồn có nhận 14/18
+global_id   nhận   40/700 =   5.7% [0;22] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 5.7% | nguồn có nhận 1/18
+set         nhận  276/700 =  39.4% [21;61] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 39.4% | nguồn có nhận 10/18
+set_own     nhận  505/700 =  72.1% [55;89] | sai trong số nhận 0 = 0.0% [0.0;0.0] | nhận đúng/tổng 72.1% | nguồn có nhận 17/18
+set quá cap 9 | cấu trúc bị bác 0 | ô chứng nhận 126847 / 132455 sai 145 | ô mơ hồ 5608 trong đó nhu cầu sửa đã xác định 939 | tập chứa sự thật 665 / 691 | số trạng thái TB 12.09985528219971
+set_own quá cap 0 | cấu trúc bị bác 173 | ô chứng nhận 132581 / 133154 sai 286 | ô mơ hồ 573 trong đó nhu cầu sửa đã xác định 224 | tập chứa sự thật 640 / 700 | số trạng thái TB 1.4557142857142857
+60 {'always': '300/300 sai 97', 'own_replay': '149/300 sai 0', 'gap': '0/300 sai 0', 'gap_own': '128/300 sai 0', 'range': '5/300 sai 4', 'range_own': '131/300 sai 0', 'branch_cov': '160/300 sai 38', 'global_id': '0/300 sai 0', 'set': '0/300 sai 0', 'set_own': '132/300 sai 0'}
+240 {'always': '200/200 sai 5', 'own_replay': '169/200 sai 0', 'gap': '112/200 sai 0', 'gap_own': '169/200 sai 0', 'range': '36/200 sai 1', 'range_own': '166/200 sai 0', 'branch_cov': '200/200 sai 5', 'global_id': '0/200 sai 0', 'set': '112/200 sai 0', 'set_own': '173/200 sai 0'}
+480 {'always': '200/200 sai 0', 'own_replay': '200/200 sai 0', 'gap': '164/200 sai 0', 'gap_own': '200/200 sai 0', 'range': '74/200 sai 0', 'range_own': '198/200 sai 0', 'branch_cov': '200/200 sai 0', 'global_id': '40/200 sai 0', 'set': '164/200 sai 0', 'set_own': '200/200 sai 0'}

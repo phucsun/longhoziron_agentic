@@ -1,0 +1,17 @@
+('robust', False) 939 1058 1277 23
+('robust', True) 912 1239 1239 61
+('greedy', False) 934 1051 1270 30
+('greedy', True) 903 1221 1221 79
+('ec', False) 932 1049 1268 32
+('ec', True) 899 1221 1221 79
+('entropy', False) 927 1042 1261 39
+('entropy', True) 888 1208 1208 92
+('ecNatural', False) 932 1049 1268 32
+('ecNatural', True) 899 1223 1223 77
+region 669 1132 872 1404
+robust 0.0717
+greedy 0.0507
+ec 0.055
+entropy 0.0477
+ecNatural 0.0525
+region 0.0868

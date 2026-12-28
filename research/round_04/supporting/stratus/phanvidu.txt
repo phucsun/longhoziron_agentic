@@ -1,0 +1,13 @@
+1. Từng ô đúng, ghép lại sai (chuyển kho: a+b=10)
+  hiện tại {'a': 3, 'b': 7, 'x': 7} | phản thực {'a': 8, 'b': 2, 'x': 2} | chỉ sửa ô a (đúng giá trị) {'a': 8, 'b': 7, 'x': 7} → a+b = 15
+  bù lúc cuối: {'a': 3, 'b': 7, 'x': 2} → a+b = 10 (luôn làm được, còn sai a,b)
+2. Che khuất: hai luật cùng nhật ký thật, phản thực mâu thuẫn
+  nhật ký trùng: True | R(bỏ hẳn).p = 6 99 | R(bù cuối).p = 13 13 → bù cuối vẫn xác định được
+3. PHẢN VÍ DỤ CHO CHÍNH CƠ CHẾ THEO THÀNH PHẦN: bất biến bắc qua hai thành phần chỉ nối bằng ĐỌC (b<=a)
+   {0: {'x': 5, 'a': 50, 'b': 50}, 1: {'x': 5, 'a': 50, 'b': 50}, 2: {'x': 5, 'a': 90, 'b': 90}, 3: {'x': 5, 'a': 90, 'b': 90}} hiện tại {'x': 9, 'a': 90, 'b': 90}
+  a lấy ở t=0, b lấy ở t=3: {'x': 5, 'a': 50, 'b': 90} → b<=a? False | cùng một t: [True, True, True, True]
+4. Cập nhật hợp lệ phụ thuộc lỗi của agent: đơn chỉ được nhận vì agent tăng kho
+  hiện tại {'kho': 0, 'don': 1} | phản thực {'kho': 0, 'don': 0} → bỏ hẳn lỗi thì HUỶ đơn đã cam kết: cần chính sách hoặc hành động bù, dữ liệu không quyết được
+5. Biến ẩn: bên ghi đọc h không có trong nhật ký; chép quan sát vẫn đúng, đơn vị phân kỳ thì không
+  h = 0 nhật ký y = 9 phản thực y = 1
+  h = 1 nhật ký y = 9 phản thực y = 5

@@ -1,0 +1,2 @@
+cả vết hiện tại | chương trình 36 khớp nhật ký 36 | khớp mà sai (im lặng) 15 | gỡ TB 90.7% | theo ca: {'cùng đáp án, đều đúng': 7, 'bất đồng, có bản sai': 2, 'cùng đáp án, có bản sai': 3} | chỉ sửa ô cả 3 đồng ý: gỡ 92.1% phá 0
+chỉ sau khi agent ghi | chương trình 36 khớp nhật ký 35 | khớp mà sai (im lặng) 24 | gỡ TB 75.3% | theo ca: {'bất đồng, có bản sai': 5, 'cùng đáp án, đều đúng': 3, 'cùng đáp án, có bản sai': 4} | chỉ sửa ô cả 3 đồng ý: gỡ 78.1% phá 4

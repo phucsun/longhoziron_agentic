@@ -1,0 +1,7 @@
+120 ca
+phần lợi (điểm %) {'nhất trí trong mẫu': 5.9, 'mẫu bất đồng, vẫn trội': 8.0} {'bất đồng, không hành động nào trội f5c': 45, 'nhất trí': 49, 'bất đồng': 43}
+f5c      gỡ 33.0% | ca vi phạm bất biến 0 | sửa sai 19/551 | phá ô đúng 4
+troi     gỡ 46.9% | ca vi phạm bất biến 0 | sửa sai 23/779 | phá ô đúng 5
+troi_1h  gỡ 46.9% | ca vi phạm bất biến 0 | sửa sai 23/779 | phá ô đúng 5
+mot      gỡ 46.7% | ca vi phạm bất biến 3 | sửa sai 46/818 | phá ô đúng 25
+da so    gỡ 48.4% | ca vi phạm bất biến 0 | sửa sai 23/803 | phá ô đúng 5

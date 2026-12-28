@@ -1,0 +1,77 @@
+[
+ {
+  "id": "3hop1__604991_339990_15538",
+  "k": 2,
+  "t": 0,
+  "strict": true,
+  "gap": "Frozen Run >> located in the administrative territorial entity",
+  "top": [
+   14,
+   15,
+   16,
+   109,
+   59,
+   68
+  ],
+  "A": 1,
+  "An": 2,
+  "B": 1,
+  "Bn": 1,
+  "C": 1,
+  "Cn": 2,
+  "dist": "when did 2 reinstate death penalty",
+  "hopn": 3,
+  "late": "When did Oregon reinstate the death penalty?",
+  "ans": "1984"
+ },
+ {
+  "id": "3hop1__21282_692112_236857",
+  "k": 2,
+  "t": 0,
+  "strict": true,
+  "gap": "Which German chancellor was criticized by The Sun?",
+  "top": [
+   21,
+   20,
+   78,
+   68,
+   112,
+   76
+  ],
+  "A": 0,
+  "An": 1,
+  "B": 1,
+  "Bn": 2,
+  "C": 0,
+  "Cn": 3,
+  "dist": "womens football in 2 country",
+  "hopn": 3,
+  "late": "Women's football in East Germany >> country",
+  "ans": "GDR"
+ },
+ {
+  "id": "3hop1__106688_160713_77246",
+  "k": 1,
+  "t": 0,
+  "strict": true,
+  "gap": "What country released Mushkil?",
+  "top": [
+   28,
+   57,
+   63,
+   78,
+   50,
+   118
+  ],
+  "A": 1,
+  "An": 3,
+  "B": 1,
+  "Bn": 2,
+  "C": 0,
+  "Cn": 2,
+  "dist": "what was majority religion in area of british india that become india when 1 was created",
+  "hopn": 3,
+  "late": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+  "ans": "Hindu"
+ }
+]

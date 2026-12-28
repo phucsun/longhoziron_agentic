@@ -1,0 +1,12 @@
+dev 700 | lệch so với cài cũ (n, badq): 0
+  chạy theo tập: nhận 505 sai 0 | không bị bác 527 tập chứa đúng trạng thái thật 527
+  một nghiệm gan : nhận 527 sai 0 đúng 527 | sai trong ca tập từ chối 0 | sai theo hạt {}
+     tỉ lệ sai 0.0% [0.0;0.0]
+  một nghiệm giua : nhận 527 sai 7 đúng 520 | sai trong ca tập từ chối 7 | sai theo hạt {700: 1, 705: 1, 703: 4, 707: 1}
+     tỉ lệ sai 1.3% [0.0;5.8]
+conf 800 | lệch so với cài cũ (n, badq): 0
+  chạy theo tập: nhận 160 sai 0 | không bị bác 261 tập chứa đúng trạng thái thật 261
+  một nghiệm gan : nhận 261 sai 18 đúng 243 | sai trong ca tập từ chối 18 | sai theo hạt {908: 16, 900: 2}
+     tỉ lệ sai 6.9% [0.0;22.8]
+  một nghiệm giua : nhận 259 sai 32 đúng 227 | sai trong ca tập từ chối 32 | sai theo hạt {901: 4, 904: 4, 908: 16, 900: 3, 906: 1, 903: 4}
+     tỉ lệ sai 12.4% [0.0;31.9]

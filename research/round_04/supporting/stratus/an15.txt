@@ -1,0 +1,20 @@
+chương trình sinh 12 khớp lịch sử 12 | đúng trên chính vết nguồn 9
+F1_tap: nhận 21/240 sai 2 = 9.5% [0.0;60.0] | đúng/tổng 7.9% | sai theo hạt {1106: 1, 1111: 1}
+F1_mot: nhận 32/240 sai 5 = 15.6% [0.0;46.2] | đúng/tổng 11.2% | sai theo hạt {1106: 1, 1111: 2, 1102: 2}
+F2_tap: nhận 40/240 sai 3 = 7.5% [0.0;28.6] | đúng/tổng 15.4% | sai theo hạt {1106: 1, 1111: 1, 1100: 1}
+F2_mot: nhận 110/240 sai 24 = 21.8% [8.7;35.4] | đúng/tổng 35.8% | sai theo hạt {1100: 2, 1102: 4, 1107: 5, 1111: 6, 1101: 4, 1106: 1, 1108: 2}
+L2 F2−F1 nhận đúng: 7.5 điểm [2.1;15.0]
+L3 một nghiệm sai 24 → tập loại 21
+L4 F1 nhận mà F2 mất 0 | F2: bác 120 trần 24 mơ hồ 56 | ngoài miền: còn nhận 14 sai 0
+1100 ['het', 'phi', 'san', 'dat'] F1 1 F2 đúng 2 sai 1 bác 15 mơ hồ 2 trần 0
+1101 ['het', 'phi', 'san', 'dat'] F1 0 F2 đúng 3 sai 0 bác 9 mơ hồ 6 trần 2
+1102 ['het', 'inactive', 'xa', 'san', 'lo'] F1 8 F2 đúng 8 sai 0 bác 0 mơ hồ 11 trần 1
+1103 ['phi', 'limit', 'xa', 'san', 'dat'] F1 0 F2 đúng 0 sai 0 bác 20 mơ hồ 0 trần 0
+1104 ['inactive', 'het', 'san', 'xa', 'lo'] F1 0 F2 đúng 0 sai 0 bác 20 mơ hồ 0 trần 0
+1105 ['het', 'limit', 'san', 'lo'] F1 0 F2 đúng 1 sai 0 bác 19 mơ hồ 0 trần 0
+1106 ['limit', 'inactive', 'xa', 'san', 'dat'] F1 1 F2 đúng 0 sai 1 bác 9 mơ hồ 7 trần 3
+1107 ['inactive', 'het', 'san', 'dat'] F1 2 F2 đúng 2 sai 0 bác 0 mơ hồ 10 trần 8
+1108 ['limit', 'het', 'san', 'xa', 'dat'] F1 1 F2 đúng 8 sai 0 bác 8 mơ hồ 3 trần 1
+1109 ['limit', 'inactive', 'san', 'xa', 'dat'] F1 6 F2 đúng 8 sai 0 bác 8 mơ hồ 4 trần 0
+1110 ['phi', 'het', 'xa', 'tran'] F1 1 F2 đúng 3 sai 0 bác 11 mơ hồ 3 trần 3
+1111 ['inactive', 'phi', 'xa', 'san', 'dat'] F1 1 F2 đúng 2 sai 1 bác 1 mơ hồ 10 trần 6

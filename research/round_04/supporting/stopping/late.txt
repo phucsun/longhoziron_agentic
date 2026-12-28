@@ -1,0 +1,2 @@
+0_140 chunk trúng ở vòng đầu 159/255 | ba tín hiệu so M0: mọi chi phí +17.8%, chỉ chi phí vòng ≥2 -4.8%
+140_256 chunk trúng ở vòng đầu 129/222 | ba tín hiệu so M0: mọi chi phí -5.6%, chỉ chi phí vòng ≥2 -23.2%

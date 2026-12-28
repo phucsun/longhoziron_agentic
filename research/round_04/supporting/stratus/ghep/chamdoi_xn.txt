@@ -1,0 +1,11 @@
+h0 không khớp nhật ký (loại khi xác nhận): [] | nhánh không điểm TGT0 KHÔNG CHẠY, bỏ qua các dòng của nó
+token vào, gồm h0: {('sau', 'IND3'): 0, ('sau', 'DIV'): 0, ('sau', 'TGTA'): 0}
+cơ chế đủ nhánh 0 / 32 | bản có đích: TGTA
+
+## CHỈ SAU KHI AGENT GHI | 0 ca, ô hư hại 0
+                  | token ra | bản hợp lệ TB | đa số: gỡ, phá, ô sửa sai | chỉ sửa ô nhất trí: gỡ, phá, ô sửa sai | ca im lặng sai (mọi bản hợp lệ cùng một đáp án sai) | ca kho có bản đúng
+Traceback (most recent call last):
+  File "/Users/phuc/Phúc/QACI/LongHorizonAI/research/round_04/supporting/stratus/ghep/chamdoi.py", line 31, in <module>
+    for n in next(iter(A.values()))[2]:
+             ~~~~^^^^^^^^^^^^^^^^^^
+StopIteration

@@ -1,0 +1,37 @@
+câu sai strict 73
+Claude {'EVA': 37, 'COR': 11, 'EXT': 2, 'ACQ': 12, 'TER': 6, 'INT': 2, 'REA': 3}
+Codex {'EVA': 42, 'COR': 11, 'EXT': 5, 'ACQ': 8, 'REA': 2, 'INT': 2, 'TER': 3}
+cả hai {'EVA': 36, 'COR': 11, 'EXT': 2, 'ACQ': 8, 'TER': 3, 'REA': 1}
+kappa S,L trên 73: [(0.88, 0.77), (0.84, 0.75)]
+đã trả lời, cả hai nói EVA 31 | strict 183 /256 -> tính lại 214 = 83.6%
+dừng sớm: đã trả lời, ACQ 9 ['hqa-63', 'hqa-70', '2wiki-1269', 'hqa-92', 'hqa-103', '2wiki-11395', '2wiki-320', 'hqa-125', 'hqa-192'] G đúng 4
+đã trả lời, ACQ cả hai 6 ['hqa-63', '2wiki-1269', 'hqa-92', '2wiki-320', 'hqa-125', 'hqa-192'] G đúng 3
+F sửa 14 Counter({'EVA': 5, 'TER': 5, 'COR': 3, 'INT': 1}) F hỏng 22
+
+| Câu | Vòng | Vòng cuối có đoạn mới | Đủ nghĩa từ vòng | Truy vấn lặp y hệt | Nút thắt (Claude / Codex) | Ép trả lời | Cho đoạn vàng |
+|---|---:|---:|---:|---:|---|---|---|
+| 2wiki-6965 | 16 | 2 | – | 0 | COR / COR | sai | sai |
+| hqa-15 | 16 | 9 | ? | 1 | EVA / EVA | đúng | sai |
+| 2wiki-2184 | 14 | 1 | – | 0 | ACQ / ACQ | sai | đúng |
+| hqa-29 | 15 | 4 | 4 | 2 | TER / TER | sai | đúng |
+| 2wiki-7612 | 15 | 3 | 3 | 12 | TER / REA | đúng | đúng |
+| 2wiki-10937 | 16 | 5 | – | 0 | ACQ / ACQ | sai | đúng |
+| 2wiki-8702 | 16 | 5 | ? | 4 | EVA / EVA | sai | đúng |
+| 2wiki-12374 | 16 | 6 | – | 0 | COR / COR | đúng | đúng |
+| 2wiki-10447 | 15 | 3 | ? | 1 | EVA / EVA | sai | sai |
+| 2wiki-4543 | 16 | 2 | – | 0 | COR / COR | sai | đúng |
+| 2wiki-7206 | 16 | 3 | – | 0 | COR / COR | đúng | đúng |
+| 2wiki-4681 | 16 | 16 | – | 0 | COR / COR | sai | sai |
+| hqa-88 | 16 | 7 | ? | 3 | EVA / EVA | đúng | sai |
+| 2wiki-3788 | 16 | 9 | 2 | 0 | TER / TER | đúng | đúng |
+| 2wiki-7814 | 16 | 8 | – | 1 | COR / COR | sai | sai |
+| hqa-129 | 16 | 6 | ? | 5 | EVA / EVA | sai | sai |
+| 2wiki-6865 | 16 | 2 | 2 | 3 | TER / TER | đúng | sai |
+| 2wiki-12036 | 15 | 5 | – | 0 | COR / COR | sai | sai |
+| hqa-146 | 3 | 1 | 2 | 0 | TER / TER | đúng | đúng |
+| 2wiki-7999 | 16 | 3 | – | 2 | COR / COR | sai | sai |
+| 2wiki-6371 | 16 | 1 | 1 | 5 | REA / EXT | sai | đúng |
+| hqa-172 | 16 | 3 | 3 | 0 | TER / EVA | sai | sai |
+| hqa-178 | 14 | 1 | – | 10 | ACQ / EVA | sai | đúng |
+| 2wiki-1375 | 16 | 1 | ? | 0 | TER / EXT | đúng | đúng |
+{'vòng': 363, 'sau đoạn mới cuối': 257, 'lặp': 49, 'sau đủ': 80}

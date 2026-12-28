@@ -1,0 +1,2677 @@
+[
+ {
+  "n": 1,
+  "id": "3hop1__593288_720914_41132",
+  "question": "How many times did plague occur in the place of death of the creator of Violante?",
+  "answers": [
+   "22"
+  ],
+  "plan": [
+   "creator of Violante",
+   "place of death of #1",
+   "How many times did plague occur in #2 ?"
+  ],
+  "gold": [
+   "Titian",
+   "Venice",
+   "22"
+  ],
+  "gold_passage": [
+   "Violante is an oil painting attributed to Titian, dated to around 1515 and now held at the Kunsthistorisches Museum in Vienna.",
+   "The Martyrdom of Saint Lawrence is a 1558 painting by Titian, now in the church of I Gesuiti in Venice. It so impressed Philip II of Spain that he commissioned a second version in 1567 for the basilica at El Escorial.",
+   "In 1466, perhaps 40,000 people died of the plague in Paris. During the 16th and 17th centuries, the plague was present in Paris around 30 per cent of the time. The Black Death ravaged Europe for three years before it continued on into Russia, where the disease was present somewhere in the country 25 times between 1350 to 1490. Plague epidemics ravaged London in 1563, 1593, 1603, 1625, 1636, and 1665, reducing its population by 10 to 30% during those years. Over 10% of Amsterdam's population died in 1623–25, and again in 1635–36, 1655, and 1664. Plague occurred in Venice 22 times between 1361 and 1528. The plague of 1576–77 killed 50,000 in Venice, almost a third of the population. Late outbreaks in central Europe included the Italian Plague of 1629–1631, which is associated with troop movements during the Thirty Years' War, and the Great Plague of Vienna in 1679. Over 60% of Norway's population died in 1348–50. The last plague outbreak ravaged Oslo in 1654."
+  ],
+  "table": [
+   [
+    1,
+    "Violante",
+    "Titian (the painting is \"attributed to\" Titian)",
+    1
+   ],
+   [
+    2,
+    "Étienne Ficquet",
+    "Paris",
+    1
+   ],
+   [
+    2,
+    "Jake Porter",
+    "Los Angeles",
+    1
+   ],
+   [
+    2,
+    "Christian Ackermann",
+    "Tallinn (implied: he was \"active in Tallinn… until his death in 1710\")",
+    1
+   ],
+   [
+    3,
+    "Constantinople",
+    "37 larger and smaller epidemics between 1701 and 1750",
+    1
+   ],
+   [
+    3,
+    "Constantinople",
+    "31 more epidemics between 1751 and 1800",
+    1
+   ],
+   [
+    3,
+    "Algiers",
+    "5 outbreaks (1620–21, 1654–57, 1665, 1691, 1740–42)",
+    1
+   ],
+   [
+    3,
+    "Islamic world",
+    "plague present in at least one location virtually every year between 1500 and 1850",
+    1
+   ],
+   [
+    2,
+    "Ulfat Idilbi",
+    "Paris",
+    3
+   ],
+   [
+    2,
+    "Ignacio López Rayón",
+    "Mexico City",
+    3
+   ],
+   [
+    3,
+    "Venice",
+    "22 times (between 1361 and 1528)",
+    3
+   ],
+   [
+    3,
+    "Russia",
+    "25 times (between 1350 and 1490)",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**22**",
+   "SEQ": "22 times (between 1361 and 1528)",
+   "OPEN": "NONE",
+   "OPENL": "**22 times** (between 1361 and 1528)",
+   "FWD": "22 times"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "place of death of Titian",
+    "v": "Venice",
+    "hint": 0,
+    "has": false,
+    "gold": "Venice"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "id": "4hop1__94201_642284_131926_13165",
+  "question": "What treaty ceded territory to the US extending west to the body of water by the city where the designer of Southeast Library died?",
+  "answers": [
+   "Treaty of Paris"
+  ],
+  "plan": [
+   "The designer for Southeast Library was?",
+   "place of death of #1",
+   "Which is the body of water by #2 ?",
+   "What treaty ceded territory to the US extending west to #3 ?"
+  ],
+  "gold": [
+   "Ralph Rapson",
+   "Minneapolis",
+   "Mississippi River",
+   "Treaty of Paris"
+  ],
+  "gold_passage": [
+   "Southeast Library's building was designed by master architect Ralph Rapson and originally functioned as a credit union for university and state employees. It opened as a library in 1967. The State Capitol Credit Union building at 1222 Fourth Street Southeast was purchased to be converted into a library on December 29, 1966. It opened as the new Southeast Library on December 26, 1967.",
+   "Riverside Plaza is a modernist and brutalist apartment complex designed by Ralph Rapson that opened in Minneapolis, Minnesota in 1973. Situated on the edge of downtown Minneapolis in the Cedar-Riverside neighborhood, and next to both the University of Minnesota's West Bank and Augsburg University, the site contains the 39-story McKnight Building, the tallest structure outside of the city's central business district. Initially known as Cedar Square West, exterior shots of the complex were featured on television as the residence of Mary Richards in sixth and seventh seasons of \"The Mary Tyler Moore Show\".",
+   "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+   "In the Treaty of Paris after the Revolution, the British had ceded the lands between the Appalachian Mountains and the Mississippi River to the United States, without consulting the Shawnee, Cherokee, Choctaw and other smaller tribes who lived there. Because many of the tribes had fought as allies of the British, the United States compelled tribal leaders to sign away lands in postwar treaties, and began dividing these lands for settlement. This provoked a war in the Northwest Territory in which the U.S. forces performed poorly; the Battle of the Wabash in 1791 was the most severe defeat ever suffered by the United States at the hands of American Indians. President Washington dispatched a newly trained army to the region, which decisively defeated the Indian confederacy at the Battle of Fallen Timbers in 1794."
+  ],
+  "table": [
+   [
+    1,
+    "Southeast Library",
+    "Ralph Rapson",
+    0
+   ],
+   [
+    2,
+    "Eyup",
+    "Constantinople",
+    0
+   ],
+   [
+    3,
+    "Minneapolis",
+    "Mississippi River",
+    0
+   ],
+   [
+    3,
+    "Pimpirev Glacier",
+    "South Bay",
+    0
+   ],
+   [
+    3,
+    "Cyzicus",
+    "Sea of Marmara",
+    0
+   ],
+   [
+    3,
+    "Falling Waters, West Virginia",
+    "Potomac River",
+    1
+   ],
+   [
+    3,
+    "Wilkes Land",
+    "Indian Ocean",
+    1
+   ],
+   [
+    3,
+    "Portage Diversion",
+    "Assiniboine River",
+    1
+   ],
+   [
+    3,
+    "Delta Beach",
+    "Lake Manitoba",
+    1
+   ],
+   [
+    2,
+    "David Daube",
+    "Berkeley, California",
+    2
+   ],
+   [
+    2,
+    "Ian Brownlie",
+    "Cairo",
+    2
+   ],
+   [
+    2,
+    "Phạm Văn Phú",
+    "Saigon, South Vietnam",
+    2
+   ],
+   [
+    3,
+    "Atlantic City, New Jersey",
+    "Atlantic Ocean",
+    2
+   ],
+   [
+    2,
+    "Adolf Overweg",
+    "Maduari, Chad",
+    3
+   ],
+   [
+    3,
+    "San Diego",
+    "San Diego Bay",
+    3
+   ],
+   [
+    4,
+    "Mississippi River",
+    "Treaty of Paris",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Treaty of Paris**",
+   "SEQ": "Treaty of Paris",
+   "OPEN": "NONE",
+   "OPENL": "Treaty of Paris",
+   "FWD": "Treaty of Paris"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "place of death of Ralph Rapson",
+    "v": "Minneapolis",
+    "hint": 0,
+    "has": false,
+    "gold": "Minneapolis"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "id": "3hop1__136016_87694_124169",
+  "question": "On what date did Governor of the location where the basilica named after the same saint as Leeds Minster and the head of the catholic religion end?",
+  "answers": [
+   "1952"
+  ],
+  "plan": [
+   "What is Leeds Minster named after?",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "On what date did Governor of #2 end?"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "1952"
+  ],
+  "gold_passage": [
+   "Leeds Minster, or the Minster and Parish Church of Saint Peter-at-Leeds, (formerly Leeds Parish Church), in Leeds, West Yorkshire is a large Church of England foundation of major architectural and liturgical significance. A church is recorded on the site as early as the 7th century, although the present structure is a Gothic Revival one, dating from the mid-19th century. It is dedicated to Saint Peter and was the Parish Church of Leeds before becoming a Minster in 2012. It has been designated a grade I listed building by English Heritage.",
+   "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.",
+   "The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope John Paul II on 26 November 2000, which entered into force on 22 February 2001."
+  ],
+  "table": [
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    0
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appointed. It was then left out of the Fundamental Law, which took effect on 22 February 2001.)",
+    0
+   ],
+   [
+    1,
+    "Sant'Eustachio",
+    "Saint Eustace",
+    1
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    2
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "Leeds Minster: St Peter. St. Peter's Basilica is in Vatican City. Governor post held until Serafini's death in 1952; post not mentioned in the Fundamental Law effective 22 February 2001. \"End\" likely 1952.",
+   "SEQ": "22 February 2001",
+   "OPEN": "NONE",
+   "OPENL": "**1952**",
+   "FWD": "1952"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "v": "Vatican City",
+    "hint": 0,
+    "has": false,
+    "gold": "Vatican City"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "id": "3hop1__254856_400692_51423",
+  "question": "What is the name of the castle found in the birthplace of the performer of Falling Out?",
+  "answers": [
+   "Casa Loma"
+  ],
+  "plan": [
+   "performer of Falling Out",
+   "place of birth of #1",
+   "what is the name of the castle in #2"
+  ],
+  "gold": [
+   "Serena Ryder",
+   "Toronto",
+   "Casa Loma"
+  ],
+  "gold_passage": [
+   "Falling Out is the debut studio album by Millbrook, Ontario singer Serena Ryder, released in Peterborough, Ontario, Canada in December 1999 by the independent record label Mime Radio.",
+   "Sekou Lumumba is a Canadian musician, based in Toronto, who has been drummer for such artists and groups as The Illegal Jazz Poets, Thornley, Edwin & the Pressure, Goodbye Glory, Ivana Santilli, Kardinal Offishall, Serena Ryder, 24-7 Spyz and Bedouin Soundclash.",
+   "Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in midtown Toronto, Ontario, Canada, that is now a historic house museum and landmark. It was constructed from 1911 to 1914 as a residence for financier Sir Henry Pellatt. The architect was E. J. Lennox, who designed several other city landmarks. Casa Loma sits at an elevation of 140 metres (460 ft) above sea level."
+  ],
+  "table": [
+   [
+    2,
+    "Claus von Stauffenberg",
+    "Stauffenberg castle of Jettingen (between Ulm and Augsburg, Swabia, Kingdom of Bavaria)",
+    1
+   ],
+   [
+    3,
+    "Jettingen",
+    "Stauffenberg castle",
+    1
+   ],
+   [
+    3,
+    "Pidhirtsi",
+    "Pidhirtsi Castle",
+    1
+   ],
+   [
+    2,
+    "Fletcher Steele",
+    "Rochester, New York, United States",
+    2
+   ],
+   [
+    2,
+    "Giuseppe Demachi",
+    "Alessandria, Italy",
+    2
+   ],
+   [
+    3,
+    "Parish of Cumnock (Dumfries House policies), East Ayrshire, Scotland",
+    "Terringzean Castle (also called Taringzean or Craufordstone/Craufurdstoun)",
+    2
+   ],
+   [
+    3,
+    "Dumfries House (near the stables)",
+    "Lefnoreis Castle / Lochnorris Castle (it once stood there)",
+    2
+   ],
+   [
+    3,
+    "Dischingen municipality, Heidenheim district, Baden-Württemberg, Germany",
+    "Katzenstein Castle",
+    2
+   ],
+   [
+    3,
+    "Milwaukee, Wisconsin, United States",
+    "Pythian Castle Lodge (a lodge building, not a true castle)",
+    2
+   ],
+   [
+    1,
+    "Falling Out",
+    "Serena Ryder",
+    3
+   ],
+   [
+    2,
+    "Jenna Boyd",
+    "Bedford, Texas",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Casa Loma**",
+   "SEQ": "NONE",
+   "OPEN": "NONE",
+   "OPENL": "**Casa Loma**",
+   "FWD": "NONE"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "place of birth of Serena Ryder",
+    "v": "Millbrook, Ontario",
+    "hint": 0,
+    "has": false,
+    "gold": "Toronto"
+   },
+   {
+    "i": 3,
+    "s": "what is the name of the castle in Millbrook, Ontario",
+    "v": "NONE",
+    "hint": 0,
+    "has": false,
+    "gold": "Casa Loma"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "id": "4hop1__668178_765799_282674_759393",
+  "question": "What is the seat of the county sharing a border with the county where Don Werner was born?",
+  "answers": [
+   "Green Bay"
+  ],
+  "plan": [
+   "place of birth of Don Werner",
+   "capital of of #1",
+   "shares border with of #2",
+   "capital of #3"
+  ],
+  "gold": [
+   "Appleton",
+   "Outagamie County",
+   "Brown County",
+   "Green Bay"
+  ],
+  "gold_passage": [
+   "Donald Paul Werner (born March 8, 1953 in Appleton, Wisconsin) is a retired Major League Baseball catcher. He played during seven seasons at the major league level, playing for the Cincinnati Reds and Texas Rangers (baseball). In 1978, the Reds starting catcher, Johnny Bench, sat out 20 plus games with an injury which gave Don a starting role. On June 16 of the same year he caught the only no-hitter of Hall of Famer Tom Seaver's career. He was drafted by the Reds in the 5th round of the amateur draft. Werner played his first professional season with their Rookie League Gulf Coast Reds in 1971, and his last with Texas' Triple-A club, the Oklahoma RedHawks in .",
+   "John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a \"Greenback Democrat\" (even though he was opposed by a Democrat).",
+   "Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.",
+   "Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican."
+  ],
+  "table": [
+   [
+    1,
+    "Don Werner",
+    "NONE (Don Werner is not mentioned in the text)",
+    0
+   ],
+   [
+    2,
+    "Province of Toledo",
+    "Toledo",
+    0
+   ],
+   [
+    2,
+    "Warmian-Masurian Voivodeship",
+    "Olsztyn",
+    0
+   ],
+   [
+    2,
+    "Protectorate of Nigeria",
+    "Lagos",
+    0
+   ],
+   [
+    2,
+    "East Timor",
+    "Dili",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Madrid",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Cuenca",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Ciudad Real",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Badajoz",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Cáceres",
+    0
+   ],
+   [
+    3,
+    "Province of Toledo",
+    "Ávila",
+    0
+   ],
+   [
+    3,
+    "Poland",
+    "Kaliningrad Oblast",
+    0
+   ],
+   [
+    4,
+    "Province of Toledo",
+    "Toledo",
+    0
+   ],
+   [
+    4,
+    "Warmian-Masurian Voivodeship",
+    "Olsztyn",
+    0
+   ],
+   [
+    4,
+    "Protectorate of Nigeria",
+    "Lagos",
+    0
+   ],
+   [
+    4,
+    "East Timor",
+    "Dili",
+    0
+   ],
+   [
+    1,
+    "Don Werner",
+    "Appleton, Wisconsin",
+    1
+   ],
+   [
+    2,
+    "Windhoek",
+    "Namibia",
+    1
+   ],
+   [
+    2,
+    "Fredericton",
+    "New Brunswick",
+    1
+   ],
+   [
+    2,
+    "Ou Reang Ov",
+    "Ou Reang Ov District",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Zambia",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Angola",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Botswana",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "South Africa",
+    1
+   ],
+   [
+    3,
+    "Zambia",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Angola",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Botswana",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "South Africa",
+    "Namibia",
+    1
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Kampong Cham Province",
+    1
+   ],
+   [
+    3,
+    "Tboung Khmum Province",
+    "Prey Veng Province",
+    1
+   ],
+   [
+    3,
+    "Kampong Cham Province",
+    "Prey Veng Province",
+    1
+   ],
+   [
+    4,
+    "Namibia",
+    "Windhoek",
+    1
+   ],
+   [
+    4,
+    "New Brunswick",
+    "Fredericton",
+    1
+   ],
+   [
+    4,
+    "Ou Reang Ov District",
+    "Ou Reang Ov",
+    1
+   ],
+   [
+    2,
+    "Subcarpathian Voivodeship",
+    "Rzeszów",
+    2
+   ],
+   [
+    2,
+    "Sarawak",
+    "Kuching",
+    2
+   ],
+   [
+    2,
+    "Central African Republic",
+    "Bangui",
+    2
+   ],
+   [
+    2,
+    "Koh Sotin District",
+    "Chi Haer",
+    2
+   ],
+   [
+    2,
+    "Kampong Cham Province",
+    "Kampong Cham",
+    2
+   ],
+   [
+    2,
+    "Danzhou",
+    "Nada",
+    2
+   ],
+   [
+    2,
+    "Carreño",
+    "Candás",
+    2
+   ],
+   [
+    2,
+    "Apulia",
+    "Bari",
+    2
+   ],
+   [
+    2,
+    "Oklahoma",
+    "Oklahoma City",
+    2
+   ],
+   [
+    2,
+    "Ottoman Empire",
+    "Istanbul",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Corvera de Asturias",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Gozón",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Cantabrian Sea",
+    2
+   ],
+   [
+    3,
+    "Carreño",
+    "Gijón",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Molise",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Campania",
+    2
+   ],
+   [
+    3,
+    "Apulia",
+    "Basilicata",
+    2
+   ],
+   [
+    3,
+    "Koh Sotin District",
+    "Mekong River",
+    2
+   ],
+   [
+    3,
+    "Poland",
+    "Ukraine",
+    2
+   ],
+   [
+    3,
+    "Central African Republic",
+    "Democratic Republic of the Congo",
+    2
+   ],
+   [
+    4,
+    "Subcarpathian Voivodeship",
+    "Rzeszów",
+    2
+   ],
+   [
+    4,
+    "Sarawak",
+    "Kuching",
+    2
+   ],
+   [
+    4,
+    "Central African Republic",
+    "Bangui",
+    2
+   ],
+   [
+    4,
+    "Koh Sotin District",
+    "Chi Haer",
+    2
+   ],
+   [
+    4,
+    "Kampong Cham Province",
+    "Kampong Cham",
+    2
+   ],
+   [
+    4,
+    "Danzhou",
+    "Nada",
+    2
+   ],
+   [
+    4,
+    "Carreño",
+    "Candás",
+    2
+   ],
+   [
+    4,
+    "Apulia",
+    "Bari",
+    2
+   ],
+   [
+    4,
+    "Oklahoma",
+    "Oklahoma City",
+    2
+   ],
+   [
+    4,
+    "Ottoman Empire",
+    "Istanbul",
+    2
+   ],
+   [
+    2,
+    "Washington, D.C.",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Chol Kiri",
+    "Chol Kiri District",
+    3
+   ],
+   [
+    2,
+    "Kampong Chhnang",
+    "Kampong Chhnang Province",
+    3
+   ],
+   [
+    2,
+    "Sleen",
+    "one of the six dingspels (administrative areas) of Drenthe",
+    3
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Thom Province",
+    3
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Cham Province",
+    3
+   ],
+   [
+    3,
+    "Union Street–Academy Hill Historic District",
+    "Bridge Street Historic District",
+    3
+   ],
+   [
+    4,
+    "United States",
+    "Washington, D.C.",
+    3
+   ],
+   [
+    4,
+    "Chol Kiri District",
+    "Chol Kiri",
+    3
+   ],
+   [
+    4,
+    "Kampong Chhnang Province",
+    "Kampong Chhnang",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Green Bay**",
+   "SEQ": "Green Bay",
+   "OPEN": "NONE",
+   "OPENL": "**Green Bay**",
+   "FWD": "Green Bay"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "capital of of Appleton, Wisconsin",
+    "v": "Outagamie County",
+    "hint": 0,
+    "has": false,
+    "gold": "Outagamie County"
+   },
+   {
+    "i": 3,
+    "s": "shares border with of Outagamie County",
+    "v": "Brown County",
+    "hint": 0,
+    "has": false,
+    "gold": "Brown County"
+   },
+   {
+    "i": 4,
+    "s": "capital of Brown County",
+    "v": "Green Bay",
+    "hint": 0,
+    "has": false,
+    "gold": "Green Bay"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "id": "3hop1__136016_87694_64412",
+  "question": "When did the place where the Basilica that is named after the same person as Leeds Minister located in become its own country?",
+  "answers": [
+   "11 February 1929"
+  ],
+  "plan": [
+   "What is Leeds Minster named after?",
+   "st. #1 ’s basilica the head of the catholic religion is located in",
+   "when did #2 become its own country"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "11 February 1929"
+  ],
+  "gold_passage": [
+   "Leeds Minster, or the Minster and Parish Church of Saint Peter-at-Leeds, (formerly Leeds Parish Church), in Leeds, West Yorkshire is a large Church of England foundation of major architectural and liturgical significance. A church is recorded on the site as early as the 7th century, although the present structure is a Gothic Revival one, dating from the mid-19th century. It is dedicated to Saint Peter and was the Parish Church of Leeds before becoming a Minster in 2012. It has been designated a grade I listed building by English Heritage.",
+   "The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.",
+   "The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general area the Romans called vaticanus ager,`` Vatican territory''."
+  ],
+  "table": [
+   [
+    1,
+    "Sant'Eustachio",
+    "Saint Eustace",
+    0
+   ],
+   [
+    1,
+    "Irene Marie Models",
+    "Irene Marie",
+    0
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    0
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    1
+   ],
+   [
+    3,
+    "Vatican City",
+    "11 February 1929 (Lateran Treaty established the modern city-state)",
+    1
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    3
+   ],
+   [
+    1,
+    "Bacarra Church",
+    "St. Andrew",
+    3
+   ],
+   [
+    1,
+    "Cathedral Basilica of Lima",
+    "St John, Apostle and Evangelist",
+    3
+   ],
+   [
+    1,
+    "Esztergom Basilica",
+    "Saint Mary of the Assumption and Saint Adalbert",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "Leeds Minster → Saint Peter → St. Peter's Basilica → Vatican City → Lateran Treaty.",
+   "SEQ": "11 February 1929",
+   "OPEN": "NONE",
+   "OPENL": "11 February 1929",
+   "FWD": "11 February 1929"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+    "v": "Vatican City",
+    "hint": 0,
+    "has": false,
+    "gold": "Vatican City"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "id": "4hop1__40316_497223_15840_36002",
+  "question": "What were the Genesis's advantages over the game system with a 3 letter abbreviation, featuring a game named after the football league that the Los Angeles Rams are representative of?",
+  "answers": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "plan": [
+   "The Los Angeles Rams are an example of what kind of sports team?",
+   "platform of #1",
+   "What is the abbreviation of #2 ?",
+   "What were the Genesis's advantages over the #3 ?"
+  ],
+  "gold": [
+   "NFL",
+   "Nintendo Entertainment System",
+   "NES",
+   "built on 16-bit architectures and offered improved graphics and sound"
+  ],
+  "gold_passage": [
+   "Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim, San Diego Padres); NHL (Los Angeles Kings, Anaheim Ducks); and MLS (LA Galaxy).",
+   "NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.",
+   "The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and abbreviated as FC) on July 15, 1983, and was later released in North America during 1985, in Europe during 1986, and Australia in 1987. In South Korea, it was known as the Hyundai Comboy (현대 컴보이 Hyeondae Keomboi) and was distributed by SK Hynix which then was known as Hyundai Electronics. It was succeeded by the Super Nintendo Entertainment System.",
+   "To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectures and offered improved graphics and sound over the 8-bit NES. However, it took several years for Sega's system to become successful. Nintendo executives were in no rush to design a new system, but they reconsidered when they began to see their dominance in the market slipping."
+  ],
+  "table": [
+   [
+    1,
+    "Los Angeles Rams",
+    "NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+    0
+   ],
+   [
+    3,
+    "Qui studio a voi stadio",
+    "QSVS",
+    0
+   ],
+   [
+    3,
+    "Drug Enforcement Administration",
+    "DEA",
+    0
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    0
+   ],
+   [
+    3,
+    "Women's National Basketball Association",
+    "WNBA",
+    0
+   ],
+   [
+    3,
+    "National Hockey League",
+    "NHL",
+    0
+   ],
+   [
+    4,
+    "NES (8-bit)",
+    "16-bit architecture with improved graphics and sound",
+    0
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "professional American football team (NFL)",
+    1
+   ],
+   [
+    2,
+    "Nokia Lumia 530",
+    "Windows Phone 8.1",
+    1
+   ],
+   [
+    3,
+    "Nintendo Entertainment System",
+    "NES",
+    1
+   ],
+   [
+    3,
+    "Family Computer",
+    "Famicom",
+    1
+   ],
+   [
+    3,
+    "Family Computer",
+    "FC",
+    1
+   ],
+   [
+    3,
+    "University of Southern California",
+    "USC",
+    1
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    1
+   ],
+   [
+    3,
+    "Alvarado Transportation Center",
+    "ATC",
+    1
+   ],
+   [
+    3,
+    "Kansas City Symphony",
+    "KCS",
+    1
+   ],
+   [
+    3,
+    "National Autonomous University of Mexico",
+    "UNAM",
+    1
+   ],
+   [
+    3,
+    "National Basketball Association",
+    "NBA",
+    1
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "American football team (National Football League team)",
+    2
+   ],
+   [
+    3,
+    "European Recovery Program",
+    "ERP",
+    2
+   ],
+   [
+    3,
+    "Federal Emergency Management Agency",
+    "FEMA",
+    2
+   ],
+   [
+    3,
+    "People for the Ethical Treatment of Animals",
+    "PETA",
+    2
+   ],
+   [
+    3,
+    "National Football Conference",
+    "NFC",
+    2
+   ],
+   [
+    3,
+    "American Football Conference",
+    "AFC",
+    2
+   ],
+   [
+    3,
+    "National Football League",
+    "NFL",
+    2
+   ],
+   [
+    3,
+    "census-designated place",
+    "CDP",
+    2
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "NFL (professional football) team",
+    3
+   ],
+   [
+    2,
+    "NFL (video game)",
+    "Nintendo Entertainment System",
+    3
+   ],
+   [
+    3,
+    "Supervisory Control Of Program Execution",
+    "SCOPE",
+    3
+   ],
+   [
+    3,
+    "National Hockey League",
+    "NHL",
+    3
+   ],
+   [
+    3,
+    "census-designated place",
+    "CDP",
+    3
+   ],
+   [
+    3,
+    "Kepler Object of Interest",
+    "KOI",
+    3
+   ],
+   [
+    3,
+    "Democratic People's Republic of Korea",
+    "North Korea",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "Improved graphics and sound",
+   "SEQ": "Improved graphics and sound.** The text says this about the Genesis compared with the 8-bit NES, the console NFL was made for, not the game itself",
+   "OPEN": "16-bit architecture with improved graphics and sound",
+   "OPENL": "16-bit architecture with improved graphics and sound",
+   "FWD": "16-bit architecture with improved graphics and sound"
+  },
+  "fwd_cuts": []
+ },
+ {
+  "n": 8,
+  "id": "3hop1__159728_91191_156667",
+  "question": "What was the name of the spouse of the first convert to the most prevalent religion in Jordan?",
+  "answers": [
+   "Khawlah bint Ja'far",
+   "Fatimah",
+   "Fatima"
+  ],
+  "plan": [
+   "What religion is discussed in this sentence?",
+   "who was the first convert to the faith called #1",
+   "What is #2 's spouse's name?"
+  ],
+  "gold": [
+   "Islam",
+   "Ali",
+   "Khawlah bint Ja'far"
+  ],
+  "gold_passage": [
+   "Some issues, however, such as religious conversion, are controversial. Although conversion to Islam is relatively free of legal complications, those wishing to leave Islam risk the loss of civil rights and face immense societal pressure. Among the restrictions against religious minorities are:",
+   "One account in Tabari says that the first male convert is Zayd ibn Harithah, a freed slave who had become Muhammad's adopted son. It is known that Ali is the first person to convert to Islam, however some dispute this arguing he was only 12 years old at the time he embraced Islam.",
+   "Ali had four children with Fatimah: Hasan ibn Ali, Husayn ibn Ali, Zaynab bint Ali and Umm Kulthum bint Ali. His other well-known sons were al-Abbas ibn Ali, born to Fatima binte Hizam (Um al-Banin), and Muhammad ibn al-Hanafiyyah. Muhammad ibn al-Hanafiyyah was Ali's son from another wife from the Bani Hanifa tribe of central Arabia named Khawlah bint Ja'far, whom Ali had married after Fatimah's death."
+  ],
+  "table": [
+   [
+    1,
+    "Eswatini (Swaziland)",
+    "Christianity",
+    0
+   ],
+   [
+    1,
+    "States of Grace",
+    "Mormonism",
+    0
+   ],
+   [
+    3,
+    "Mr. Darcy (Fitzwilliam Darcy)",
+    "Elizabeth Bennet",
+    0
+   ],
+   [
+    3,
+    "Mr. Darcy (the elder, Fitzwilliam Darcy's father)",
+    "Lady Anne Darcy (née Fitzwilliam)",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Fatimah",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Khawlah bint Ja'far",
+    0
+   ],
+   [
+    3,
+    "Ali",
+    "Fatima binte Hizam (Um al-Banin)",
+    0
+   ],
+   [
+    3,
+    "Syed Modi",
+    "Ameeta Modi",
+    0
+   ],
+   [
+    3,
+    "Ameeta Modi",
+    "Raja Sanjay Singh",
+    0
+   ],
+   [
+    3,
+    "Daniel Webster",
+    "Grace Fletcher Webster",
+    0
+   ],
+   [
+    1,
+    "Religion in Jordan",
+    "Islam",
+    1
+   ],
+   [
+    1,
+    "Huguenots",
+    "Protestantism",
+    1
+   ],
+   [
+    1,
+    "Huguenots",
+    "Catholicism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Hinduism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Islam",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Christianity",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sikhism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Buddhism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Jainism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Zoroastrianism (Parsis)",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sarnaism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Gond",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sari",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Donyi-Polo",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Sanamahism",
+    1
+   ],
+   [
+    1,
+    "2011 Census of India",
+    "Khasi",
+    1
+   ],
+   [
+    3,
+    "Frederick Eckstein",
+    "Bertha Diener",
+    1
+   ],
+   [
+    3,
+    "Bertha Diener",
+    "Frederick Eckstein",
+    1
+   ],
+   [
+    3,
+    "Margaret of the Palatinate",
+    "Charles II, Duke of Lorraine",
+    1
+   ],
+   [
+    3,
+    "Charles II, Duke of Lorraine",
+    "Margaret of the Palatinate",
+    1
+   ],
+   [
+    3,
+    "Rupert of Germany",
+    "Elisabeth of Nuremberg",
+    1
+   ],
+   [
+    3,
+    "Elisabeth of Nuremberg",
+    "Rupert of Germany",
+    1
+   ],
+   [
+    3,
+    "Frederick V, Burgrave of Nuremberg",
+    "Elisabeth of Meissen",
+    1
+   ],
+   [
+    3,
+    "Elisabeth of Meissen",
+    "Frederick V, Burgrave of Nuremberg",
+    1
+   ],
+   [
+    1,
+    "Identity of the first male Muslim",
+    "Islam",
+    2
+   ],
+   [
+    2,
+    "Islam",
+    "Zayd ibn Harithah (first male convert, according to one account in Tabari)",
+    2
+   ],
+   [
+    2,
+    "Islam",
+    "Ali (described as the first person to convert to Islam, though some dispute this)",
+    2
+   ],
+   [
+    3,
+    "George Wickham",
+    "Lydia Bennet",
+    2
+   ],
+   [
+    1,
+    "Rachel Berry",
+    "Jewish",
+    3
+   ],
+   [
+    3,
+    "Rachel Berry",
+    "Jesse St. James",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Fatimah**",
+   "SEQ": "Elizabeth Bennet",
+   "OPEN": "NONE",
+   "OPENL": "Fatimah",
+   "FWD": "Elizabeth Bennet"
+  },
+  "fwd_cuts": [
+   {
+    "i": 1,
+    "s": "What religion is discussed in this sentence?",
+    "v": "Christianity",
+    "hint": 0,
+    "has": false,
+    "gold": "Islam"
+   },
+   {
+    "i": 2,
+    "s": "who was the first convert to the faith called Christianity",
+    "v": "NONE",
+    "hint": 0,
+    "has": false,
+    "gold": "Ali"
+   },
+   {
+    "i": 3,
+    "s": "What is NONE 's spouse's name?",
+    "v": "Elizabeth Bennet",
+    "hint": 0,
+    "has": false,
+    "gold": "Khawlah bint Ja'far"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "id": "3hop1__106688_160713_77246",
+  "question": "What is the Arabic dictionary meaning, of the word for the majority religion in the part of British India, that became India when the country that released Mushkil was created?",
+  "answers": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "plan": [
+   "What country released Mushkil?",
+   "What was the majority religion in the area of British India that become India when #1 was created?",
+   "what is the meaning of #2 in arabic dictionary"
+  ],
+  "gold": [
+   "Pakistan",
+   "Hindu",
+   "the country of India"
+  ],
+  "gold_passage": [
+   "Mushkil (Urdu: , \"lit.\" difficult) is an Urdu film which was released on 1995 across theaters in Pakistan. The film dealt with the issue of child-camel-jockeys illegally trafficked from the third world into the numerous Arab countries. The super-hit film music was composed by Amjad Bobby. Hit tracks included \"Dil Ho Gaya Hai Tera Deewana\" and \"Mushkil Hai Bara Mushkil Hai\".",
+   "Abul Kalam Azad expressed concern over the likelihood of violent riots, to which Mountbatten replied:At least on this question I shall give you complete assurance. I shall see to it that there is no bloodshed and riot. I am a soldier and not a civilian. Once the partition is accepted in principle, I shall issue orders to see that there are no communal disturbances anywhere in the country. If there should be the slightest agitation, I shall adopt the sternest measures to nip the trouble in the bud. Jagmohan has stated that this and what followed shows the \"glaring\" \"failure of the government machinery\".On 3 June 1947, the partition plan was accepted by the Congress Working Committee. Boloji states that in Punjab there were no riots but there was communal tension, while Gandhi was reportedly isolated by Nehru and Patel and observed maun vrat (day of silence). Mountbatten visited Gandhi and said he hoped that he would not oppose the partition, to which Gandhi wrote the reply: \"Have I ever opposed you?\"Within British India, the border between India and Pakistan (the Radcliffe Line) was determined by a British Government-commissioned report prepared under the chairmanship of a London barrister, Sir Cyril Radcliffe. Pakistan came into being with two non-contiguous enclaves, East Pakistan (today Bangladesh) and West Pakistan, separated geographically by India. India was formed out of the majority Hindu regions of British India, and Pakistan from the majority Muslim areas.",
+   "The word Hindu is derived from the Indo - Aryan and Sanskrit word Sindhu, which means ``a large body of water '', covering`` river, ocean''. It was used as the name of the Indus river and also referred to its tributaries. The actual term 'hindu' first occurs, states Gavin Flood, as ``a Persian geographical term for the people who lived beyond the river Indus (Sanskrit: Sindhu) '', more specifically in the 6th - century BCE inscription of Darius I. The Punjab region, called Sapta Sindhava in the Vedas, is called Hapta Hindu in Zend Avesta. The 6th - century BCE inscription of Darius I mentions the province of Hi (n) dush, referring to northwestern India. The people of India were referred to as Hinduvān (Hindus) and hindavī was used as the adjective for Indian in the 8th century text Chachnama. The term 'Hindu' in these ancient records is an ethno - geographical term and did not refer to a religion. The Arabic equivalent Al - Hind likewise referred to the country of India."
+  ],
+  "table": [
+   [
+    1,
+    "Mushkil",
+    "Pakistan",
+    2
+   ],
+   [
+    2,
+    "Partition of India",
+    "Hindu",
+    2
+   ],
+   [
+    3,
+    "Hind",
+    "India (country)",
+    2
+   ],
+   [
+    2,
+    "Dominion of India",
+    "Hindu",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**The country of India.**",
+   "SEQ": "The country of India (Al-Hind)",
+   "OPEN": "NONE",
+   "OPENL": "India",
+   "FWD": "The country of India"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "What was the majority religion in the area of British India that become India when Pakistan was created?",
+    "v": "Hindu",
+    "hint": 0,
+    "has": false,
+    "gold": "Hindu"
+   },
+   {
+    "i": 3,
+    "s": "what is the meaning of Hindu in arabic dictionary",
+    "v": "The country of India",
+    "hint": 0,
+    "has": false,
+    "gold": "the country of India"
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "id": "3hop1__222979_40769_64047",
+  "question": "When did the RX 350 from the Scion owner's luxury division change body style?",
+  "answers": [
+   "Sales began worldwide in April 2012"
+  ],
+  "plan": [
+   "owned by of Scion",
+   "Name a luxury division of #1 .",
+   "when did #2 rx 350 change body style"
+  ],
+  "gold": [
+   "Toyota",
+   "Lexus",
+   "Sales began worldwide in April 2012"
+  ],
+  "gold_passage": [
+   "Scion is a discontinued marque of Toyota that started in 2003. It was designed as an extension of its efforts to appeal towards younger customers. The Scion brand primarily featured sports compact vehicles (primarily badge engineered from Toyota's international models), a simplified \"pure price\" model, and eschewed trim levels in favor of offering a single trim for each vehicle with a range of factory and aftermarket options for buyers to choose from to personalize their vehicle. The \"Scion\" name, meaning the descendant of a family or heir, refers both to the brand's cars and their owners. The brand first soft launched in the United States at selected Toyota dealers in the state of California in June 2003, before expanding nationwide by February 2004. In 2010, Scion expanded into Canada. In an effort to target the generation Y demographic, Scion primarily relied on guerrilla and viral marketing techniques.",
+   "Some buyers lamented the small size of the first Japanese compacts, and both Toyota and Nissan (then known as Datsun) introduced larger cars such as the Toyota Corona Mark II, the Toyota Cressida, the Mazda 616 and Datsun 810, which added passenger space and amenities such as air conditioning, power steering, AM-FM radios, and even power windows and central locking without increasing the price of the vehicle. A decade after the 1973 oil crisis, Honda, Toyota and Nissan, affected by the 1981 voluntary export restraints, opened US assembly plants and established their luxury divisions (Acura, Lexus and Infiniti, respectively) to distinguish themselves from their mass-market brands.",
+   "A facelift was designed through late 2010 and patented on 7 January 2011 under design registration number 001845801 - 0004. The facelift was unveiled at the March 2012 Geneva Motor Show with new wheels, interior colors, new head and tail lamps and new grilles. New LED running lights were introduced as well. The F Sport was introduced, with a honeycomb grille, 8 - speed automatic transmission, and a unique sporty interior. In the US, the new model uses the Lexus Enform telematics system, which includes the Safety Connect SOS system and Shazam tagging. Sales began worldwide in April 2012 for the RX 350 and RX 450h, with sales for the F - Sport variants starting in July of the same year."
+  ],
+  "table": [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    0
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    0
+   ],
+   [
+    2,
+    "Toyota",
+    "Lexus",
+    0
+   ],
+   [
+    2,
+    "Nissan",
+    "Infiniti",
+    0
+   ],
+   [
+    1,
+    "Scion (Scion Fuse)",
+    "Toyota",
+    1
+   ],
+   [
+    2,
+    "Honda",
+    "Acura",
+    1
+   ],
+   [
+    1,
+    "Scion",
+    "Toyota",
+    2
+   ],
+   [
+    3,
+    "Lexus RX 350",
+    "2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in April 2012)",
+    2
+   ],
+   [
+    2,
+    "Hyundai Motor Group",
+    "Genesis Motors",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**April 2012**",
+   "SEQ": "April 2012 (facelift unveiled March 2012)",
+   "OPEN": "2012",
+   "OPENL": "2012",
+   "FWD": "2012"
+  },
+  "fwd_cuts": []
+ },
+ {
+  "n": 11,
+  "id": "3hop1__672543_503371_21711",
+  "question": "When was the Palau de la Generalitat built in the place of death of Martin, of the region containing Piedratajada?",
+  "answers": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "plan": [
+   "located in the administrative territorial entity of Piedratajada",
+   "place of death of Martin of #1",
+   "When was the Palau de la Generalitat in #2 constructed?"
+  ],
+  "gold": [
+   "Aragon",
+   "Barcelona",
+   "built in the 15th century"
+  ],
+  "gold_passage": [
+   "Piedratajada (Piedratallada or Pietallada), is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2004 census (INE), the municipality has a population of 168 inhabitants.",
+   "Martin the Humane (29 July 1356 – 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rule of the House of Barcelona came to an end.",
+   "The Palais des Papes in Avignon is the best complete large royal palace, alongside the Royal palace of Olite, built during the 13th and 14th centuries for the kings of Navarre. The Malbork Castle built for the master of the Teutonic order is an example of Brick Gothic architecture. Partial survivals of former royal residences include the Doge's Palace of Venice, the Palau de la Generalitat in Barcelona, built in the 15th century for the kings of Aragon, or the famous Conciergerie, former palace of the kings of France, in Paris."
+  ],
+  "table": [
+   [
+    1,
+    "Piedratajada",
+    "province of Zaragoza",
+    0
+   ],
+   [
+    3,
+    "Palau de la Generalitat in Barcelona",
+    "15th century",
+    2
+   ]
+  ],
+  "out": {
+   "FULL": "**15th century**",
+   "SEQ": "15th century",
+   "OPEN": "NONE",
+   "OPENL": "15th century",
+   "FWD": "15th century"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "place of death of Martin of province of Zaragoza",
+    "v": "Barcelona",
+    "hint": 0,
+    "has": false,
+    "gold": "Barcelona"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "id": "3hop1__843207_755530_88011",
+  "question": "Where is the Bridge of Sighs located in the place of death of Sonata pian'e forte's composer?",
+  "answers": [
+   "passes over the Rio di Palazzo"
+  ],
+  "plan": [
+   "composer of Sonata pian' e forte",
+   "place of death of #1",
+   "where is the bridge of sighs located in #2"
+  ],
+  "gold": [
+   "Giovanni Gabrieli",
+   "Venice",
+   "passes over the Rio di Palazzo"
+  ],
+  "gold_passage": [
+   "Sonata pian' e forte was written by Giovanni Gabrieli, an Italian composer and organist in 1597. This is the earliest known piece of music to call for specific brass instruments.",
+   "A child prodigy, he became a member of the Bückeburg Court choir at 11, learned the organ from Cornelius Conradus, succeeded him as organist, and was then, like Heinrich Schütz, awarded a scholarship to study with Giovanni Gabrieli in Venice. While there, Grabbe published his \"Primo libro\" of madrigals as his graduation thesis.",
+   "The Bridge of Sighs (Italian: Ponte dei Sospiri) is a bridge located in Venice, northern Italy. The enclosed bridge is made of white limestone, has windows with stone bars, passes over the Rio di Palazzo, and connects the New Prison (Prigioni Nuove) to the interrogation rooms in the Doge's Palace. It was designed by Antonio Contino (whose uncle Antonio da Ponte had designed the Rialto Bridge) and was built in 1600."
+  ],
+  "table": [
+   [
+    2,
+    "Albert Eichhorn",
+    "Braunschweig",
+    0
+   ],
+   [
+    2,
+    "Vladimir Rapoport",
+    "Moscow",
+    1
+   ],
+   [
+    1,
+    "Sonata pian' e forte",
+    "Giovanni Gabrieli",
+    2
+   ],
+   [
+    2,
+    "Simon Sabiani",
+    "Barcelona, Spain",
+    2
+   ],
+   [
+    2,
+    "Roald Bakke",
+    "Texas Tower 4",
+    3
+   ],
+   [
+    3,
+    "Bridge of Sighs",
+    "Venice, northern Italy (over the Rio di Palazzo)",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Over the Rio di Palazzo**, connecting the New Prison to the Doge's Palace in Venice.",
+   "SEQ": "Over the Rio di Palazzo, connecting the New Prison to the Doge's Palace",
+   "OPEN": "NONE",
+   "OPENL": "Over the Rio di Palazzo in Venice",
+   "FWD": "Over the Rio di Palazzo"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "place of death of Giovanni Gabrieli",
+    "v": "Venice",
+    "hint": 0,
+    "has": false,
+    "gold": "Venice"
+   },
+   {
+    "i": 3,
+    "s": "where is the bridge of sighs located in Venice",
+    "v": "Over the Rio di Palazzo",
+    "hint": 0,
+    "has": false,
+    "gold": "passes over the Rio di Palazzo"
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "id": "4hop1__61681_53706_795904_580996",
+  "question": "What city shares a border with the city where a person went to work during the gold rush in the biggest state in the USA by population?",
+  "answers": [
+   "Rio Linda"
+  ],
+  "plan": [
+   "which is the biggest state in usa by population",
+   "someone who went to #1 during the gold rush",
+   "work location of #2",
+   "shares border with of #3"
+  ],
+  "gold": [
+   "California",
+   "Samuel Brannan",
+   "Sacramento",
+   "Rio Linda"
+  ],
+  "gold_passage": [
+   "As of April 1, 2010, the date of the 2010 United States Census, the nine most populous U.S. states contain slightly more than half of the total population. The 25 least populous states contain less than one - sixth of the total population. California, the most populous state, contains more people than the 21 least populous states combined.",
+   "Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''",
+   "The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.",
+   "Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District."
+  ],
+  "table": [
+   [
+    1,
+    "United States",
+    "California",
+    0
+   ],
+   [
+    2,
+    "American River",
+    "Samuel Brannan",
+    0
+   ],
+   [
+    3,
+    "Kęstutis Stoškus",
+    "National Museum of Lithuania",
+    0
+   ],
+   [
+    3,
+    "Charles Augustus Rosenheimer Campbell",
+    "San Antonio, Texas",
+    0
+   ],
+   [
+    4,
+    "Paramun",
+    "Serbia",
+    0
+   ],
+   [
+    4,
+    "Murtino",
+    "Strumica Municipality",
+    0
+   ],
+   [
+    4,
+    "Murtino",
+    "Bosilovo Municipality",
+    0
+   ],
+   [
+    2,
+    "Salt Lake City",
+    "Gold Rush gold seekers",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Komi Republic",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Sverdlovsk Oblast",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Cherdynsky District",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Solikamsky District",
+    1
+   ],
+   [
+    4,
+    "Krasnovishersky District",
+    "Alexandrovsk",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Zarqa Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Balqa Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Madaba Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Karak Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Ma'an Governorate",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Saudi Arabia",
+    1
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "Barcelona (La Vanguardia)",
+    2
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "University Pompeu Fabra",
+    2
+   ],
+   [
+    3,
+    "Pedro Madueño",
+    "Autonomous University of Barcelona",
+    2
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "University of Maine",
+    2
+   ],
+   [
+    3,
+    "Brenda Hall",
+    "Wright Valley, Victoria Land, Antarctica",
+    2
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Laos",
+    2
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Cambodia",
+    2
+   ],
+   [
+    3,
+    "Barack Obama",
+    "Chicago",
+    3
+   ],
+   [
+    3,
+    "Michelle Robinson",
+    "Chicago",
+    3
+   ],
+   [
+    3,
+    "Terry McMillan",
+    "Nashville",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Kentucky",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Virginia",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "North Carolina",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Georgia",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Alabama",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Mississippi",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Arkansas",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Missouri",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Massinga District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Homoine District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Funhalouro District",
+    3
+   ],
+   [
+    4,
+    "Morrumbene District",
+    "Indian Ocean",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**Rio Linda**",
+   "SEQ": "NONE",
+   "OPEN": "NONE",
+   "OPENL": "**Kentucky**, though this is a weak guess. The chain breaks at step 3: the facts give no work location for Samuel Brannan, the gold-rush figure from step 2. The only U.S. thread they continue is Nashville, Tennessee, and Tennessee borders Kentucky (and several other states). That makes the answer a state, not a city.",
+   "FWD": "NONE"
+  },
+  "fwd_cuts": [
+   {
+    "i": 1,
+    "s": "which is the biggest state in usa by population",
+    "v": "NONE",
+    "hint": 0,
+    "has": false,
+    "gold": "California"
+   },
+   {
+    "i": 2,
+    "s": "someone who went to NONE during the gold rush",
+    "v": "Samuel Brannan",
+    "hint": 0,
+    "has": false,
+    "gold": "Samuel Brannan"
+   },
+   {
+    "i": 3,
+    "s": "work location of Samuel Brannan",
+    "v": "San Francisco",
+    "hint": 0,
+    "has": false,
+    "gold": "Sacramento"
+   },
+   {
+    "i": 4,
+    "s": "shares border with of San Francisco",
+    "v": "NONE",
+    "hint": 0,
+    "has": false,
+    "gold": "Rio Linda"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "id": "3hop1__337705_132457_47686",
+  "question": "Where do Greyhound buses leave from in the city where the band that recorded the album Never Too Loud formed?",
+  "answers": [
+   "Toronto Coach Terminal"
+  ],
+  "plan": [
+   "performer of Never Too Loud",
+   "What city was #1 formed in?",
+   "where do greyhound buses leave from in #2"
+  ],
+  "gold": [
+   "Danko Jones",
+   "Toronto",
+   "Toronto Coach Terminal"
+  ],
+  "gold_passage": [
+   "Never Too Loud is the fourth studio album by Canadian hard rock band Danko Jones. It was recorded at Studio 606 in Los Angeles, with the Grammy Award winning record producer Nick Raskulinecz.",
+   "Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko Jones (vocals/guitar), John 'JC' Calabrese (bass guitar) and Rich Knox (drums). The band's rock music includes elements of punk and they are known for their humorous lyrics and energetic live shows.",
+   "The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until July 8, 2012, when it was leased out in its entirety to bus lines Coach Canada and Greyhound Canada for $1.2 million annually. Opened in 1931 as the Gray Coach Terminal, the Art Deco style terminal was home base for Gray Coach, an interurban bus service then owned by the TTC. It replaced an earlier open air terminal, Gray Line Terminal."
+  ],
+  "table": [
+   [
+    3,
+    "Toronto",
+    "Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Canada since July 8, 2012",
+    1
+   ],
+   [
+    1,
+    "Never Too Loud",
+    "Danko Jones",
+    2
+   ],
+   [
+    2,
+    "Danko Jones",
+    "Toronto",
+    2
+   ],
+   [
+    2,
+    "Central Park Brass",
+    "New York City",
+    2
+   ],
+   [
+    2,
+    "Fischerspooner",
+    "New York City",
+    3
+   ],
+   [
+    3,
+    "Philadelphia",
+    "Philadelphia Greyhound Terminal, 1001 Filbert Street, Center City Philadelphia",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "Toronto Coach Terminal",
+   "SEQ": "Toronto Coach Terminal",
+   "OPEN": "Toronto Coach Terminal",
+   "OPENL": "Toronto Coach Terminal (610 Bay Street)",
+   "FWD": "Toronto Coach Terminal"
+  },
+  "fwd_cuts": []
+ },
+ {
+  "n": 15,
+  "id": "3hop1__79039_131926_87157",
+  "question": "What is the direction of flow of the body of water by the home of the juicy lucy?",
+  "answers": [
+   "rises in northern Minnesota and meanders slowly southwards",
+   "Minnesota"
+  ],
+  "plan": [
+   "where is the home of the juicy lucy",
+   "Which is the body of water by #1 ?",
+   "what is the direction of flow of #2"
+  ],
+  "gold": [
+   "Minneapolis",
+   "Mississippi River",
+   "rises in northern Minnesota and meanders slowly southwards"
+  ],
+  "gold_passage": [
+   "A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside the meat patty instead of on top, resulting in a melted core of cheese within the patty. Two bars in Minneapolis claim to be the inventor of the burger, though other bars and restaurants have created their own interpretations on the style.",
+   "Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the Grand Rounds National Scenic Byway. It was once the world's flour milling capital and a hub for timber. The city and surrounding region is the primary business center between Chicago and Seattle. As of 2018, Minneapolis was home to 6 Fortune 500 companies, and the Twin Cities were the fifth-largest hub of major corporate headquarters in the United States. As an integral link to the global economy, Minneapolis is categorized as a global city.",
+   "The Mississippi River is the chief river of the second - largest drainage system on the North American continent, second only to the Hudson Bay drainage system. Flowing entirely in the United States (although its drainage basin reaches into Canada), it rises in northern Minnesota and meanders slowly southwards for 2,320 miles (3,730 km) to the Mississippi River Delta at the Gulf of Mexico. With its many tributaries, the Mississippi's watershed drains all or parts of 31 U.S. states and 2 Canadian provinces between the Rocky and Appalachian Mountains. The Mississippi ranks as the fourth - longest and fifteenth - largest river in the world by discharge. The river either borders or passes through the states of Minnesota, Wisconsin, Iowa, Illinois, Missouri, Kentucky, Tennessee, Arkansas, Mississippi, and Louisiana."
+  ],
+  "table": [
+   [
+    2,
+    "Minneapolis",
+    "Mississippi River",
+    0
+   ],
+   [
+    2,
+    "Duncan Islands",
+    "Torres Strait",
+    0
+   ],
+   [
+    2,
+    "Mamaroneck (Town and Village)",
+    "Mamaroneck River",
+    0
+   ],
+   [
+    3,
+    "Šešuvis",
+    "southwest",
+    0
+   ],
+   [
+    3,
+    "Mamaroneck River",
+    "south",
+    0
+   ],
+   [
+    3,
+    "Mississippi River",
+    "southwards",
+    0
+   ],
+   [
+    3,
+    "Straits of Mackinac (Lake Michigan–Huron)",
+    "generally eastward",
+    0
+   ],
+   [
+    1,
+    "Jucy Lucy",
+    "Minneapolis",
+    1
+   ],
+   [
+    2,
+    "Savannah, Georgia",
+    "Savannah River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia",
+    "James River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia region",
+    "Appomattox River",
+    1
+   ],
+   [
+    2,
+    "Richmond, Virginia region",
+    "Chickahominy River",
+    1
+   ],
+   [
+    2,
+    "Israel",
+    "Mediterranean Sea",
+    1
+   ],
+   [
+    2,
+    "Israel",
+    "Red Sea",
+    1
+   ],
+   [
+    2,
+    "Balearic Islands",
+    "Sea of Sardinia",
+    1
+   ],
+   [
+    2,
+    "Sardinia",
+    "Sea of Sardinia",
+    1
+   ],
+   [
+    2,
+    "Jaffrey and Rindge, New Hampshire",
+    "Contoocook Lake",
+    1
+   ],
+   [
+    2,
+    "Lindau",
+    "Upper Lake (Lake Constance)",
+    1
+   ],
+   [
+    2,
+    "Mainau",
+    "Lake Überlingen",
+    1
+   ],
+   [
+    3,
+    "Contoocook River",
+    "north",
+    1
+   ],
+   [
+    3,
+    "Catherine Creek",
+    "northwest",
+    1
+   ],
+   [
+    2,
+    "Sturbridge, Massachusetts",
+    "Walker Pond",
+    2
+   ],
+   [
+    2,
+    "Madison, New Hampshire",
+    "Silver Lake",
+    2
+   ],
+   [
+    2,
+    "Zhejiang",
+    "Hangzhou Bay",
+    2
+   ],
+   [
+    3,
+    "Silver Lake",
+    "via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Saco River in Maine",
+    2
+   ]
+  ],
+  "out": {
+   "FULL": "Southwards",
+   "SEQ": "Southwards",
+   "OPEN": "NONE",
+   "OPENL": "southwards",
+   "FWD": "southwards"
+  },
+  "fwd_cuts": [
+   {
+    "i": 1,
+    "s": "where is the home of the juicy lucy",
+    "v": "Minneapolis",
+    "hint": 0,
+    "has": false,
+    "gold": "Minneapolis"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "id": "3hop1__21282_692112_236857",
+  "question": "In what country is women's football played in the country where the German chancellor criticized by The Sun held citizenship?",
+  "answers": [
+   "GDR",
+   "East Germany"
+  ],
+  "plan": [
+   "Which German chancellor was criticized by The Sun?",
+   "country of citizenship of #1",
+   "country of Women's football in #2"
+  ],
+  "gold": [
+   "Angela Merkel",
+   "East Germany",
+   "GDR"
+  ],
+  "gold_passage": [
+   "The Sun has been openly antagonistic towards other European nations, particularly the French and Germans. During the 1980s and 1990s, the nationalities were routinely described in copy and headlines as \"frogs\", \"krauts\" or \"hun\". As the paper is opposed to the EU it has referred to foreign leaders who it deemed hostile to the UK in unflattering terms. Former President Jacques Chirac of France, for instance, was branded \"le Worm\". An unflattering picture of German chancellor Angela Merkel, taken from the rear, bore the headline \"I'm Big in the Bumdestag\" (17 April 2006).",
+   "Merkel was born in Hamburg in then-West Germany and moved to East Germany as an infant when her father, a Lutheran clergyman, received a pastorate in Perleberg. She obtained a doctorate in quantum chemistry in 1986 and worked as a research scientist until 1989. Merkel entered politics in the wake of the Revolutions of 1989, and briefly served as a deputy spokesperson for the first democratically elected East German Government headed by Lothar de Maizière in 1990. Following German reunification in 1990, Merkel was elected to the Bundestag for the state of Mecklenburg-Vorpommern, and has been reelected ever since. As the protégée of Chancellor Helmut Kohl, Merkel was appointed as the Federal Minister for Women and Youth in Kohl's government in 1991, and became the Federal Minister for the Environment, Nature Conservation and Nuclear Safety in 1994. After her party lost the federal election in 1998, Merkel was elected Secretary-General of the CDU before becoming the party's first female leader two years later in the aftermath of a donations scandal that toppled Wolfgang Schäuble.",
+   "In the GDR women's football clubs existed since the late 1960s. While local leagues existed since 1970 a national championship was first held in 1979 and a cup was incepted only in 1987."
+  ],
+  "table": [
+   [
+    2,
+    "Sophia (robot)",
+    "Saudi Arabia",
+    0
+   ],
+   [
+    2,
+    "Leni Larsen Kaurin",
+    "Norway",
+    0
+   ],
+   [
+    2,
+    "John Oponjo Benjamin",
+    "Sierra Leone",
+    0
+   ],
+   [
+    2,
+    "Albert Bedouce",
+    "France",
+    0
+   ],
+   [
+    2,
+    "Ida Corr",
+    "Denmark",
+    0
+   ],
+   [
+    2,
+    "Enric Miralles",
+    "Spain",
+    0
+   ],
+   [
+    2,
+    "Richard Purdum",
+    "United Kingdom",
+    0
+   ],
+   [
+    2,
+    "Marie Anne de Bourbon",
+    "France",
+    0
+   ],
+   [
+    3,
+    "Norway women's national football team",
+    "Norway",
+    0
+   ],
+   [
+    1,
+    "The Sun (United Kingdom)",
+    "Angela Merkel",
+    1
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "France",
+    1
+   ],
+   [
+    2,
+    "Marc Aryan",
+    "Belgium",
+    1
+   ],
+   [
+    2,
+    "Bárbara Micheline do Monte Barbosa",
+    "Brazil",
+    1
+   ],
+   [
+    3,
+    "Brazil women's national football team",
+    "Brazil",
+    1
+   ],
+   [
+    2,
+    "Konrad Adenauer",
+    "Germany",
+    2
+   ],
+   [
+    2,
+    "Hans Leussink",
+    "Germany",
+    2
+   ],
+   [
+    2,
+    "Rory Gallagher",
+    "Ireland",
+    2
+   ],
+   [
+    2,
+    "Francesco Fontebasso",
+    "Italy",
+    2
+   ],
+   [
+    3,
+    "Women's football in East Germany",
+    "East Germany (GDR)",
+    2
+   ],
+   [
+    2,
+    "Joey Kirk",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Jeremy Staat",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Kevin S. Huffman",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "James J. Egan",
+    "United States",
+    3
+   ],
+   [
+    2,
+    "Ole Rasmussen",
+    "Denmark",
+    3
+   ],
+   [
+    2,
+    "Sandra Betschart",
+    "Switzerland",
+    3
+   ],
+   [
+    2,
+    "Rudolf Doležal",
+    "Czech Republic",
+    3
+   ],
+   [
+    2,
+    "Erik Refilsson",
+    "Sweden",
+    3
+   ],
+   [
+    3,
+    "Switzerland women's national football team",
+    "Switzerland",
+    3
+   ]
+  ],
+  "out": {
+   "FULL": "**East Germany**",
+   "SEQ": "East Germany (GDR)",
+   "OPEN": "NONE",
+   "OPENL": "Merkel is a German citizen. The facts list \"Women's football in East Germany\", and Merkel grew up in East Germany, so the best-supported answer is:",
+   "FWD": "East Germany"
+  },
+  "fwd_cuts": [
+   {
+    "i": 2,
+    "s": "country of citizenship of Angela Merkel",
+    "v": "Germany",
+    "hint": 0,
+    "has": false,
+    "gold": "East Germany"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+dev
+22 có hai nghiệm bất đồng 22 | chưa tìm thấy 0 | không có nghiệm khớp nào 0
+conf
+101 có hai nghiệm bất đồng 82 | chưa tìm thấy 19 | không có nghiệm khớp nào 0

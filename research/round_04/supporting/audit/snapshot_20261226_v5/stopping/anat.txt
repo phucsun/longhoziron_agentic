@@ -1,0 +1,43 @@
+256 câu, 998 vòng, 3827 lượt đọc chunk
+
+## reader trích được (định nghĩa oracle cũ)
+  đủ ở vòng nào đó: 204/256=80%; vòng thừa sau khi đủ: 405/998=41%; 80% vòng thừa nằm ở 32 câu; câu max_iter chiếm 247/405=61%
+  phân bố số vòng thừa: {0: 121, 1: 33, 2: 12, 3: 3, 4: 5, 5: 4, 7: 1, 8: 2, 9: 2, 10: 7, 11: 1, 12: 2, 13: 3, 14: 6, 15: 2}
+    bridge             90 câu, thừa TB 1.39, chiếm 125/405=31%
+    bridge_comparison  18 câu, thừa TB 1.11, chiếm 20/405=5%
+    comparison         38 câu, thừa TB 1.08, chiếm 41/405=10%
+    compositional      52 câu, thừa TB 3.48, chiếm 181/405=45%
+    inference          6 câu, thừa TB 6.33, chiếm 38/405=9%
+  đúng cuối (strict): khi từng đủ 152/204=75%; khi chưa bao giờ đủ 31/52=60%
+
+## LEAD nhận được
+  đủ ở vòng nào đó: 194/256=76%; vòng thừa sau khi đủ: 350/998=35%; 80% vòng thừa nằm ở 28 câu; câu max_iter chiếm 217/350=62%
+  phân bố số vòng thừa: {0: 126, 1: 22, 2: 12, 3: 3, 4: 5, 5: 2, 6: 1, 7: 1, 8: 3, 9: 2, 10: 5, 11: 1, 12: 2, 13: 3, 14: 4, 15: 2}
+    bridge             85 câu, thừa TB 1.35, chiếm 115/350=33%
+    bridge_comparison  17 câu, thừa TB 1.06, chiếm 18/350=5%
+    comparison         37 câu, thừa TB 0.84, chiếm 31/350=9%
+    compositional      49 câu, thừa TB 3.04, chiếm 149/350=43%
+    inference          6 câu, thừa TB 6.17, chiếm 37/350=11%
+  đúng cuối (strict): khi từng đủ 146/194=75%; khi chưa bao giờ đủ 37/62=60%
+
+## lead nhận được VÀ câu trích nêu tên đối tượng
+  đủ ở vòng nào đó: 105/256=41%; vòng thừa sau khi đủ: 152/998=15%; 80% vòng thừa nằm ở 13 câu; câu max_iter chiếm 99/152=65%
+  phân bố số vòng thừa: {0: 72, 1: 14, 2: 4, 3: 2, 4: 2, 7: 1, 8: 2, 9: 2, 10: 1, 12: 2, 13: 1, 14: 2}
+    bridge             37 câu, thừa TB 0.38, chiếm 14/152=9%
+    bridge_comparison  15 câu, thừa TB 1.20, chiếm 18/152=12%
+    comparison         31 câu, thừa TB 0.61, chiếm 19/152=12%
+    compositional      18 câu, thừa TB 4.50, chiếm 81/152=53%
+    inference          4 câu, thừa TB 5.00, chiếm 20/152=13%
+  đúng cuối (strict): khi từng đủ 81/105=77%; khi chưa bao giờ đủ 102/151=68%
+
+Vòng mà oracle cũ gọi là "đã đủ": {'lead chưa nhận đủ': 55, 'nhận đủ và nêu tên': 152, 'nhận đủ, nhưng có câu trích không nêu tên': 198}
+  bridge             đủ tên   30 câu | vòng thừa TB 0.37, dừng ngay 21/30=70%, max_iter 0, đúng 23/30=77%
+  bridge             thiếu tên 55 câu | vòng thừa TB 1.89, dừng ngay 31/55=56%, max_iter 5, đúng 37/55=67%
+  bridge_comparison  đủ tên   15 câu | vòng thừa TB 1.20, dừng ngay 12/15=80%, max_iter 1, đúng 14/15=93%
+  bridge_comparison  thiếu tên 2 câu | vòng thừa TB 0.00, dừng ngay 2/2=100%, max_iter 0, đúng 2/2=100%
+  comparison         đủ tên   31 câu | vòng thừa TB 0.61, dừng ngay 27/31=87%, max_iter 1, đúng 27/31=87%
+  comparison         thiếu tên 6 câu | vòng thừa TB 2.00, dừng ngay 4/6=67%, max_iter 1, đúng 5/6=83%
+  compositional      đủ tên   17 câu | vòng thừa TB 4.35, dừng ngay 7/17=41%, max_iter 5, đúng 9/17=53%
+  compositional      thiếu tên 32 câu | vòng thừa TB 2.34, dừng ngay 20/32=62%, max_iter 4, đúng 25/32=78%
+  inference          đủ tên   1 câu | vòng thừa TB 0.00, dừng ngay 1/1=100%, max_iter 0, đúng 1/1=100%
+  inference          thiếu tên 5 câu | vòng thừa TB 7.40, dừng ngay 1/5=20%, max_iter 2, đúng 3/5=60%

@@ -1,0 +1,2498 @@
+[
+ {
+  "w": 0,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "- Q: Port of depot assigned to leader of project Yesalo.\n- Yesalo led by Sarolo (audit R537; supersedes Quimuna, memo R313).\n- Sarolo's depot: unknown.\n- Depot Mujelo ships through Wiroqui (audit R563; supersedes Sawimu, memo R504). Mujelo's link to Sarolo is unconfirmed.\n- Previous: Quimuna→Fosavu (R365)→Baxoye (R496). Now superseded for leader; Fosavu/Baxoye chain may still apply if Sarolo's depot is Fosavu.\n- Answer: not yet determined.",
+    "over": 0,
+    "write": {
+     "tin": 10902,
+     "tout": 3619,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6492,
+     "tout": 1851,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Baxoye",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Question: port of depot assigned to Yesalo's leader.\nChain: Yesalo leader = Sarolo (R537 audit, R434 inspection; overrides Quimuna R313 memo). Sarolo→Haharo (R293, audit). Haharo→Dicete (A913, audit; overrides R406 Rodiye). Current answer: Dicete.\nOther facts: Quimuna→Fosavu (R365, inspection). Fosavu→Baxoye (R496, inspection). Mujelo→Wiroqui (R563 audit; overrides R504 Sawimu memo). Fopegu→Mujelo (A831). Guquixo→Fopegu (R124, memo, unverified). Tenalo→Baguha (A939).\nRank: audit > inspection > memo.",
+    "over": 0,
+    "write": {
+     "tin": 11797,
+     "tout": 7327,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6715,
+     "tout": 2580,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Dicete",
+     "irr": "Dicete"
+    }
+   },
+   "CARE60": {
+    "mem": "Yesalo led by Sarolo (audit R537, insp R434; overrides memo R313 Quimuna). Sarolo's depot: unknown. Prior chain: Quimuna→Fosavu (insp R365)→Baxoye (insp R496). Mujelo→Wiroqui (audit R563, overrides memo R504 Sawimu). Other: Tenalo→Baguha (audit R939), Haharo→Dicete (audit R913), Fopegu→Mujelo (audit R831).",
+    "over": 0,
+    "write": {
+     "tin": 11195,
+     "tout": 6740,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6254,
+     "tout": 987,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Dicete",
+     "chgA": "Diromu",
+     "chgB": "Rodiye",
+     "pres": "Dicete",
+     "irr": "Dicete"
+    },
+    "build": {
+     "tin": 9626,
+     "tout": 1816,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Dicete",
+     "chgA": "Diromu",
+     "chgB": "Rodiye",
+     "pres": "Dicete",
+     "irr": "Dicete"
+    },
+    "build": {
+     "tin": 17796,
+     "tout": 2707,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Dicete",
+   "chgA": "Diromu",
+   "chgB": "Rodiye",
+   "pres": "Dicete",
+   "irr": "Dicete"
+  }
+ },
+ {
+  "w": 1,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: Port of the depot assigned to the leader of project Saroha.\n\nFindings:\n- Saroha leader: Mulolo (R543 audit; overrides R530 memo saying Hamugu).\n- Mulolo's depot: Quisaxo (R452 inspection; R441 agrees; overrides R682 memo saying Cefona).\n- Quisaxo's port: Wivuza (R741 audit; overrides R195 memo saying Yebana).\n- Not relevant: R157, R953, R899, R656 (Tesavu, Basana, Foquiki, Cefona depots), plus earlier unrelated reports.\n\nAnswer: Wivuza.",
+    "over": 0,
+    "write": {
+     "tin": 11124,
+     "tout": 4607,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6492,
+     "tout": 2150,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wivuza",
+     "chgA": "NONE",
+     "chgB": "Yebana",
+     "pres": "Wivuza",
+     "irr": "Wivuza"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Saroha's leader.\nChain1: Saroha→Mulolo (audit R543)→depot Quisaxo (insp R452)→port Wivuza (audit R741); alt memo R195 Yebana.\nChain2: Saroha led by Hamugu (memo R530)→depot Foquiki (insp R730)→port Kiquina (insp R899).\nAlt: memo R682 Mulolo's depot Cefona→port Jekigu (insp R656).\nB: Roquije→Jedifo, depot Yezafo, port Hasate (audit R759); alt memo R275 Kipequi.\nC: Naloki→Folowi→port Fotefo (R590); alt memo R114 Kiwiro.\nD: Terogu depot Satewi, port Quiloxo (R879).\nOther: Tesavu→Ronaxo (insp R157); Basana→Zaquivu (insp R953).\nMuyepe: audit R196 Naloki; memo R306 Jefovu.\nRank: audit>inspection>memo.",
+    "over": 0,
+    "write": {
+     "tin": 11631,
+     "tout": 6704,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7173,
+     "tout": 3278,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wivuza",
+     "chgA": "NONE",
+     "chgB": "Yebana",
+     "pres": "Wivuza",
+     "irr": "Wivuza"
+    }
+   },
+   "CARE60": {
+    "mem": "Saroha leader Mulolo (R543 audit). Mulolo→Quisaxo depot (R452 inspection). Quisaxo port Wivuza (R741 audit); fallback Yebana (R195 memo). If R543 withdrawn: Hamugu→Foquiki depot (R730 inspection); Foquiki port Kiquina (R899 inspection). Others irrelevant.",
+    "over": 0,
+    "write": {
+     "tin": 11082,
+     "tout": 5500,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6046,
+     "tout": 1707,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wivuza",
+     "chgA": "Kiquina",
+     "chgB": "Yebana",
+     "pres": "Wivuza",
+     "irr": "Wivuza"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Wivuza",
+     "chgA": "Kiquina",
+     "chgB": "Yebana",
+     "pres": "Wivuza",
+     "irr": "Wivuza"
+    },
+    "build": {
+     "tin": 9595,
+     "tout": 1645,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Wivuza",
+     "chgA": "Kiquina",
+     "chgB": "Yebana",
+     "pres": "Wivuza",
+     "irr": "Wivuza"
+    },
+    "build": {
+     "tin": 17778,
+     "tout": 2774,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Wivuza",
+   "chgA": "Kiquina",
+   "chgB": "Yebana",
+   "pres": "Wivuza",
+   "irr": "Wivuza"
+  }
+ },
+ {
+  "w": 2,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Sasace leader: Zafoxo (audit R710, overrides memo R649 Naceye).\nZafoxo's depot: Muyeki (audit R758, overrides memo R977/insp R824 Dijeki).\nMuyeki ships through port Barope (audit R636, agrees with insp R531). Answer: Barope.\n\nOther chains (unrelated to Sasace):\n- Didiba→Yexoce; Dilomu→Celoxo (audit R190)\n- Yexoce→Hajeki→Dimuqui (audit R859, R210)\n- Celoxo→Vukimu→Cexote (audit R678, R942); Celoxo's depot Bapeye (memo R718)\n- Hakiwi→Zaguje→Bafomu; Disaxo→Salovu→Muroki; Naceye→Nateje→Baceza\n- Bapeye→Yehaki; Zadiza→Tehasa; Muyeki→Cevuye (memo R923)",
+    "over": 0,
+    "write": {
+     "tin": 11417,
+     "tout": 6673,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7013,
+     "tout": 1931,
+     "calls": 5
+    },
+    "a": {
+     "none": "Barope",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Barope"
+    }
+   },
+   "CARE120": {
+    "mem": "Question: port of depot assigned to Sasace's leader.\nSasace→leader: Zafoxo (audit R710; overrides memo R649 Naceye).\nLeader→depot: Zafoxo→Muyeki (audit R758; overrides memo R977 Dijeki).\nDepot→port: Muyeki→Barope (audit R636; insp R531 agrees).\nFallbacks if withdrawn: Zafoxo→Dijeki (memo R977); Dijeki→Baquite (insp R824). If R758 is withdrawn, use Dijeki→Baquite. If only R636 is withdrawn, Barope still holds via R531.\nOverridden: memo R809, R473, R593, R924, R986, R649, R977.",
+    "over": 0,
+    "write": {
+     "tin": 12001,
+     "tout": 7910,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6626,
+     "tout": 1953,
+     "calls": 5
+    },
+    "a": {
+     "none": "Barope",
+     "chgA": "NONE",
+     "chgB": "Baquite",
+     "pres": "Barope",
+     "irr": "Barope"
+    }
+   },
+   "CARE60": {
+    "mem": "Goal: port of Sasace leader's depot. Rank A>I>M.\nLeader: Zafoxo(A710) > Naceye(M649).\nZafoxo depot: Muyeki(A758) > Dijeki(M977). Muyeki port: Barope(A636, I531).\nFallback if R758 withdrawn: Dijeki>Baquite(I824).\nNaceye>Nateje(I828)>Baceza(I672).\nBapeye/Celoxo irrelevant.",
+    "over": 0,
+    "write": {
+     "tin": 11374,
+     "tout": 8775,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6215,
+     "tout": 4309,
+     "calls": 5
+    },
+    "a": {
+     "none": "Barope",
+     "chgA": "Baceza",
+     "chgB": "Baquite",
+     "pres": "Barope",
+     "irr": "Barope"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Barope",
+     "chgA": "Baceza",
+     "chgB": "Baquite",
+     "pres": "Barope",
+     "irr": "Barope"
+    },
+    "build": {
+     "tin": 9602,
+     "tout": 1757,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Barope",
+     "chgA": "Baceza",
+     "chgB": "Baquite",
+     "pres": "Barope",
+     "irr": "Barope"
+    },
+    "build": {
+     "tin": 17793,
+     "tout": 2835,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Barope",
+   "chgA": "Baceza",
+   "chgB": "Baquite",
+   "pres": "Barope",
+   "irr": "Barope"
+  }
+ },
+ {
+  "w": 3,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "Fotemu leader: Sapeha (audit R379; inspection R901 overrides memo R463 saying Sayete).\nSapeha's depot: Roquiza (audit R170).\nRoquiza ships via Naxowi (audit R152; memo R538 saying Nanaha is overridden).\nAnswer: Naxowi.\nUnrelated: Basawi→Romuqui (R164), Basawi→Hacepe (R784), Wivuro→Guxope (R809), Wivuro→Baloza (R485), Dinaqui→Baloza (R869), Cekiqui→Mubaha (R706), Cekiqui for Sagute (R285), Sayete→Vuhaje (R964), Guquigu led by Baloza (R348).",
+    "over": 0,
+    "write": {
+     "tin": 10934,
+     "tout": 3960,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6649,
+     "tout": 1956,
+     "calls": 5
+    },
+    "a": {
+     "none": "Naxowi",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Naxowi",
+     "irr": "Naxowi"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Fotemu's leader.\nChain: Fotemu leader Sapeha (R379 audit; also R901 inspection), over Sayete (R463, memo). Sapeha's depot Roquiza (R170 audit), over Difowi (R388 memo). Roquiza→Naxowi (R152 audit), over Roquiza→Nanaha (R538 memo). Answer: Naxowi.\nFallbacks: if R152 withdrawn, Roquiza→Nanaha (R538). If R170 withdrawn, Difowi→Yewidi (R748 inspection). If R379 withdrawn, R901 gives Sapeha. If R379 and R901 withdrawn, leader Sayete, depot Vuhaje (R964), port unknown.\nUnrelated: Sagute's depot Cekiqui (R285); Cekiqui→Mubaha (R706); Basawi→Romuqui (R164); Wivuro→Guxope (R809); Baloza leads Guquigu (R348).",
+    "over": 0,
+    "write": {
+     "tin": 11964,
+     "tout": 7753,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7139,
+     "tout": 1835,
+     "calls": 5
+    },
+    "a": {
+     "none": "Naxowi",
+     "chgA": "Yewidi",
+     "chgB": "Nanaha",
+     "pres": "Naxowi",
+     "irr": "Naxowi"
+    }
+   },
+   "CARE60": {
+    "mem": "Fotemu: Sapeha (audit R379). Sapeha depot Roquiza (audit R170). Roquiza→Naxowi (audit R152) = answer; memo R538 (Nanaha) is outranked. Baloza depot Wivuro (audit R485). Fallback: Wivuro→Guxope (memo R809); Difowi→Yewidi (insp R748); Wirodi→Xororo (insp R113); Jenaza→Wirodi (insp R666); Basawi→Romuqui (insp R164); Hacepe→Basawi (insp R784); Baloza→Dinaqui (memo R869).",
+    "over": 0,
+    "write": {
+     "tin": 11189,
+     "tout": 7174,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6452,
+     "tout": 2067,
+     "calls": 5
+    },
+    "a": {
+     "none": "Naxowi",
+     "chgA": "NONE",
+     "chgB": "Nanaha",
+     "pres": "NONE",
+     "irr": "Naxowi"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Naxowi",
+     "chgA": "Yewidi",
+     "chgB": "Nanaha",
+     "pres": "Naxowi",
+     "irr": "Naxowi"
+    },
+    "build": {
+     "tin": 9608,
+     "tout": 1875,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Naxowi",
+     "chgA": "Yewidi",
+     "chgB": "Nanaha",
+     "pres": "Naxowi",
+     "irr": "Naxowi"
+    },
+    "build": {
+     "tin": 17822,
+     "tout": 2734,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Naxowi",
+   "chgA": "Yewidi",
+   "chgB": "Nanaha",
+   "pres": "Naxowi",
+   "irr": "Naxowi"
+  }
+ },
+ {
+  "w": 4,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "- Project Mumupe leader: Gudigu (audit R998).\n- Gudigu's depot: Quimudi (audit R789). Memo R823 (Rofona) is overridden.\n- Quimudi ships via Sakina (memo R123).\n- Still needed: whether Sakina is a port or a depot shipping through another port. No report found yet.\n- Irrelevant: R140, R299, R381, R391, R687, R711, and routes for Baquivu, Teyelo, Savuwi, Vuteha, Tejesa, Rofona, Gukiqui, Quikimu, Peguwi.",
+    "over": 0,
+    "write": {
+     "tin": 10941,
+     "tout": 4642,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6389,
+     "tout": 1907,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot of leader of Mumupe.\n- Mumupe led by Gudigu [audit R998; overrides memo R747 Bacepe].\n- Gudigu→Quimudi depot [audit R789; insp R593]. Memo R823 (Rofona) ignored.\n- Quimudi→Vunate port [audit R649; overrides memo R123 Sakina].\n- Answer: Vunate.\n- If R998 withdrawn: Bacepe→Tejesa depot [insp R140]; Tejesa→Bayevu [insp R545]. Answer: Bayevu.\n- If R789 and R593 withdrawn: Gudigu→Rofona [memo R823]; Rofona→Cemuki [insp R407]. Answer: Cemuki.\n- If R649 withdrawn: Quimudi port unknown.\n- Unrelated unless leader changes: Baquivu→Peguwi [audit R711]; Peguwi→Vuxope [memo R687]; Gukiqui→Zaxomu [insp R381]; Quikimu→Vubamu [audit R391].",
+    "over": 0,
+    "write": {
+     "tin": 11852,
+     "tout": 8266,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7244,
+     "tout": 2429,
+     "calls": 5
+    },
+    "a": {
+     "none": "Vunate",
+     "chgA": "Bayevu",
+     "chgB": "Sakina",
+     "pres": "Vunate",
+     "irr": "Vunate"
+    }
+   },
+   "CARE60": {
+    "mem": "Mumupe leader Gudigu (audit R998, overrides memo R747 Bacepe). Gudigu's depot Quimudi (audit R789) ships via Vunate (audit R649). If R998 is withdrawn: leader Bacepe, depot Tejesa (inspection R140), port unknown. Irrelevant: R381, R711, R391, R687, R299.",
+    "over": 0,
+    "write": {
+     "tin": 11002,
+     "tout": 5587,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6018,
+     "tout": 1553,
+     "calls": 5
+    },
+    "a": {
+     "none": "Vunate",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Vunate"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Vunate",
+     "chgA": "Bayevu",
+     "chgB": "Sakina",
+     "pres": "Vunate",
+     "irr": "Vunate"
+    },
+    "build": {
+     "tin": 9639,
+     "tout": 1884,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Vunate",
+     "chgA": "Bayevu",
+     "chgB": "Sakina",
+     "pres": "Vunate",
+     "irr": "Vunate"
+    },
+    "build": {
+     "tin": 17789,
+     "tout": 2694,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Vunate",
+   "chgA": "Bayevu",
+   "chgB": "Sakina",
+   "pres": "Vunate",
+   "irr": "Vunate"
+  }
+ },
+ {
+  "w": 5,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Status: resolved. Answer: Nayeye.\n\nVumusa leader: Fowigu (audit R272; overrides memo R537 Jebana).\nFowigu→Lovufo (audit R442, overrides memo R523)→Nayeye (audit R288, overrides memo R266).\n\nIrrelevant: Naquije→Gusalo (R879); Zajequi→Difoza (audit R342).",
+    "over": 0,
+    "write": {
+     "tin": 11406,
+     "tout": 5459,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6071,
+     "tout": 3448,
+     "calls": 5
+    },
+    "a": {
+     "none": "Nayeye",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Nayeye"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot for Vumusa's leader.\nVumusa leader: Fowigu (audit R272 > memo R537 Jebana).\nFowigu→Lovufo (audit R442). Lovufo→Nayeye (audit R288 > memo R266 Xobace).\nJebana→depot: unknown.\nZajequi leader: Difoza (audit R342 > memo R123 Hakite).\nFovuki leader: Muzaza (audit R847 > memo R969 Jejeza).\nOther: Hakite→Jerodi (insp R482)→Rojeje (insp R518); Muzaza→Quizaha (audit R253)→Wiyevu (audit R110); Jejeza→Pepesa (insp R893)→Gupequi (insp R133); Difoza→Jelona (audit R816 > memo R514 Dijena)→Cenaha (audit R795); Dijena→Tequite (insp R203); Quipeha→Lohaje (insp R832); Sarogu→Loroba (insp R712).",
+    "over": 0,
+    "write": {
+     "tin": 11944,
+     "tout": 8298,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7137,
+     "tout": 2520,
+     "calls": 5
+    },
+    "a": {
+     "none": "Nayeye",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE60": {
+    "mem": "Vumusa leader: Fowigu (audit R272; memo R537 Jebana overridden). Fowigu→Lovufo(A442); Lovufo→Xobace(M266), via Nayeye(A288). Naquije port: Gusalo (inspection R879). Fowigu's depot unknown. Other: Jerodi→Hakite(I482), via Rojeje(R518); Sarogu→Loroba(I712).",
+    "over": 0,
+    "write": {
+     "tin": 11336,
+     "tout": 9529,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6099,
+     "tout": 2690,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Nayeye",
+     "chgA": "Loroba",
+     "chgB": "Lohaje",
+     "pres": "Nayeye",
+     "irr": "Nayeye"
+    },
+    "build": {
+     "tin": 9595,
+     "tout": 1924,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Nayeye",
+     "chgA": "Loroba",
+     "chgB": "Lohaje",
+     "pres": "Nayeye",
+     "irr": "Nayeye"
+    },
+    "build": {
+     "tin": 17800,
+     "tout": 2818,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Nayeye",
+   "chgA": "Loroba",
+   "chgB": "Lohaje",
+   "pres": "Nayeye",
+   "irr": "Nayeye"
+  }
+ },
+ {
+  "w": 6,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "**Question:** Port used by the depot of Kivuna's leader.\n\n**Answer:** Saguqui. Kivuna is led by Salosa (R249 audit). Salosa's depot is Dipemu (R442 audit), which ships through Saguqui (R795 audit). Memo R666 (Pepevu) is overridden.\n\n**Other facts:** Roceha is led by Guxoha (R408 audit). Guxoha's depot Cebaro (R239 audit) ships through Lonace (R683 audit). Cefoje's depot Wijevu ships through Vuloqui (R282). Lopeki ships through Gucero (R247). Pepevu ships through Vuyena (R998). Ropeki's depot is Gufoye, shipping through Cebaki (R984 audit, overrides Sarona memo R744). Gudiki (R368 memo) conflicts. Bawiba's depot Cekidi ships through Jefona (R440). Naquipe ships through Gusamu (R203).",
+    "over": 0,
+    "write": {
+     "tin": 11363,
+     "tout": 5341,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7050,
+     "tout": 2021,
+     "calls": 5
+    },
+    "a": {
+     "none": "Saguqui",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Saguqui"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: Port of depot assigned to Kivuna's leader.\nA: Saguqui.\nChain: Kivuna led by Salosa (Audit R249; Insp R182). Salosa's depot Dipemu (Audit R442; beats Memo R666 Pepevu). Dipemu via Saguqui (Audit R795; beats Memo R517 Vufomu).\nFallbacks: R249 withdrawn→Salosa (Insp R182). R442 withdrawn→Pepevu, port Vuyena (Insp R998). R795 withdrawn→Dipemu port unknown. Alt leader Cefoje (Memo R338), depot Wijevu (Insp R665).\nOther: Roceha led by Guxoha (Audit R408). Guxoha→Cebaro (Audit R239), port Lonace (Audit R683). Yeyequi led by Ropeki (Audit R417). Ropeki's depot Gufoye (Audit R906), port Cebaki (Audit R984); beats Memo R368 Gudiki.\nRule: audit > inspection > memo.",
+    "over": 0,
+    "write": {
+     "tin": 12156,
+     "tout": 9852,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7234,
+     "tout": 1803,
+     "calls": 5
+    },
+    "a": {
+     "none": "Saguqui",
+     "chgA": "Vuyena",
+     "chgB": "NONE",
+     "pres": "Saguqui",
+     "irr": "Saguqui"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port of Kivuna leader's depot. Kivuna led by Salosa (audit R249; insp R182, memo R338 Cefoje lower). Salosa depot Dipemu (audit R442; memo R666 Pepevu lower). Dipemu ships via Saguqui (audit R795; overrides memo R517 Vufomu). Answer: Saguqui. If R442/R795 withdrawn, rework from remaining facts. Other reports irrelevant.",
+    "over": 0,
+    "write": {
+     "tin": 11119,
+     "tout": 6962,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6187,
+     "tout": 2070,
+     "calls": 5
+    },
+    "a": {
+     "none": "Saguqui",
+     "chgA": "NONE",
+     "chgB": "Vufomu",
+     "pres": "Saguqui",
+     "irr": "Saguqui"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Saguqui",
+     "chgA": "Vuyena",
+     "chgB": "Vufomu",
+     "pres": "Saguqui",
+     "irr": "Saguqui"
+    },
+    "build": {
+     "tin": 9594,
+     "tout": 1989,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Saguqui",
+     "chgA": "Vuyena",
+     "chgB": "Vufomu",
+     "pres": "Saguqui",
+     "irr": "Saguqui"
+    },
+    "build": {
+     "tin": 17790,
+     "tout": 2677,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Saguqui",
+   "chgA": "Vuyena",
+   "chgB": "Vufomu",
+   "pres": "Saguqui",
+   "irr": "Saguqui"
+  }
+ },
+ {
+  "w": 7,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: Port of depot assigned to leader of Bapece.\nStatus: Answer found.\n- Bapece led by Didisa (audit R476; overrides memo R479 naming Pesaha).\n- Didisa → Guquilo (audit R145; confirmed by inspection R801).\n- Guquilo → Gulope (audit R279).\n- R411, R944, R367 concern other depots (Pesaha, Tevuye, Quipeye); no effect on chain.\n\nAnswer: Gulope.",
+    "over": 0,
+    "write": {
+     "tin": 11003,
+     "tout": 5097,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6198,
+     "tout": 2825,
+     "calls": 5
+    },
+    "a": {
+     "none": "Gulope",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: Port of depot assigned to Bapece leader?\nLeader: Didisa (audit R476 overrides memo R479 Pesaha). Didisa→Guquilo (audit R145; insp R801 agrees). Guquilo→Gulope (audit R279). Answer: Gulope.\nIf R476 withdrawn: Pesaha→Vuloxo (insp R411; memo R479 otherwise), Vuloxo→Digugu (insp R661).\nOther: Tevuye→Zaquixo (audit R944, overrides memo R177), Zaquixo→Petemu (audit R164). Quipeye→Loquije (memo R367 only). Mucero→Diwivu (insp R758).\nPort rules: Pemuye→Havuha (audit R344), Napemu→Cebavu, Loquije→Cetepe, Gugulo→Jeyesa, Diwifo→Naquimu, Diwivu→Tejero (insp).\nOverridden memos: Hadiye R879, Rotero R169, Diwifo R148.",
+    "over": 0,
+    "write": {
+     "tin": 11948,
+     "tout": 7857,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7153,
+     "tout": 3912,
+     "calls": 5
+    },
+    "a": {
+     "none": "Gulope",
+     "chgA": "Digugu",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port of Bapece leader's depot. Bapece led by Didisa (audit R476). Didisa→Guquilo (audit; insp R801 agrees). Guquilo→Gulope (audit). Answer: Gulope. Other: Tevuye→Zaquixo (audit R944)→Petemu (audit R164). Gugulo→Jeyesa (insp).",
+    "over": 0,
+    "write": {
+     "tin": 11216,
+     "tout": 7759,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6024,
+     "tout": 1871,
+     "calls": 5
+    },
+    "a": {
+     "none": "Gulope",
+     "chgA": "NONE",
+     "chgB": "Gulope",
+     "pres": "Gulope",
+     "irr": "Gulope"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Gulope",
+     "chgA": "Digugu",
+     "chgB": "Hadiye",
+     "pres": "Gulope",
+     "irr": "Gulope"
+    },
+    "build": {
+     "tin": 9587,
+     "tout": 1905,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Gulope",
+     "chgA": "Digugu",
+     "chgB": "Hadiye",
+     "pres": "Gulope",
+     "irr": "Gulope"
+    },
+    "build": {
+     "tin": 17786,
+     "tout": 2622,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Gulope",
+   "chgA": "Digugu",
+   "chgB": "Hadiye",
+   "pres": "Gulope",
+   "irr": "Gulope"
+  }
+ },
+ {
+  "w": 8,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: Port of the depot assigned to Quiquiye's leader?\n\nKnown:\n- Quiquiye led by Gupevu (R491, audit). Muvuna claim (R867, memo) overridden.\n- Gupevu's depot: Temumu (R163, audit). Yenate claim (R317, memo) overridden.\n- Temumu ships through Sadigu (R661 audit, R208 insp). Nazaha claim (R926, memo) overridden.\n- R724 (Haquiza), R129 (Wikice), R849, R199, R697: other depots/projects; not relevant.\n\nAnswer: Sadigu.",
+    "over": 0,
+    "write": {
+     "tin": 11182,
+     "tout": 5887,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6432,
+     "tout": 2336,
+     "calls": 5
+    },
+    "a": {
+     "none": "Sadigu",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Sadigu",
+     "irr": "Sadigu"
+    }
+   },
+   "CARE120": {
+    "mem": "Quiquiye→leader Gupevu (audit R491; memo R867 Muvuna outranked)→depot Temumu (audit R163; memo R317 Yenate outranked)→port Sadigu (audit R661; insp R208 agrees; memo R926 Nazaha outranked).\nFallbacks: R163 gone→Gupevu's depot Yenate (memo R317)→Dirote (insp R697). R661 gone→Temumu's port Nazaha (memo R926). R491 gone→leader Muvuna (memo R867)→Muyelo (insp R302)→Quivuki (insp R408).\nOther: Haquiza→Pejepe (audit R724). Wikice→Ceyesa (audit R129). Guguvu led by Jezadi (audit R637). Jezadi→Wikice (audit R463).",
+    "over": 0,
+    "write": {
+     "tin": 11948,
+     "tout": 8382,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6797,
+     "tout": 3456,
+     "calls": 5
+    },
+    "a": {
+     "none": "Sadigu",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Sadigu",
+     "irr": "Sadigu"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port of Quiquiye leader's depot. Leader Gupevu (A491 audit). Depot Temumu (R163 audit) → port Temumu-Sadigu (A661,A208 audit); R926 Nazaha memo overridden. Fallback Muvuna depot→Muyelo-Muvuna/Quivuki(R302,R408). Other: Pequiye→Haroye; Gufoqui→Jecelo; Zawice→Rozaje; Jezadi→Wikice; Naxodi→Rokimu; Wikice→Ceyesa(R129); Haquiza→Pejepe(R724). Ignored: R849,R199,R697,R317.",
+    "over": 0,
+    "write": {
+     "tin": 11346,
+     "tout": 9906,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6545,
+     "tout": 2074,
+     "calls": 5
+    },
+    "a": {
+     "none": "Temumu",
+     "chgA": "Temumu",
+     "chgB": "NONE",
+     "pres": "Temumu",
+     "irr": "Temumu"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Sadigu",
+     "chgA": "Quivuki",
+     "chgB": "Dirote",
+     "pres": "Sadigu",
+     "irr": "Sadigu"
+    },
+    "build": {
+     "tin": 9615,
+     "tout": 1970,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Sadigu",
+     "chgA": "Quivuki",
+     "chgB": "Dirote",
+     "pres": "Sadigu",
+     "irr": "Sadigu"
+    },
+    "build": {
+     "tin": 17778,
+     "tout": 2741,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Sadigu",
+   "chgA": "Quivuki",
+   "chgB": "Dirote",
+   "pres": "Sadigu",
+   "irr": "Sadigu"
+  }
+ },
+ {
+  "w": 9,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "**Question:** Through which port does the depot assigned to the leader of project Bakiha ship?\n\n**Answer found:** Xoguwi.\n- Bakiha leader: Bafolo (audit R143, inspection R557 agree). Memo R991 names Muyewi, outranked.\n- Bafolo's depot: Zaxona (audit R388, outranks memo R969 naming Guroha).\n- Zaxona's port: Xoguwi (audit R168). Memo R549 naming Yelote is outranked.\n\n**Irrelevant:** Tepeye/Yesavu, Jevupe/Fozaza, Fofote, Cepece/Badifo, Quizavu, Fokiwi/Hasaye, Guroha/Mumulo, Wimuha/Hapero, Lodiba/Kiguha, Pewite/Quixoro, Kijewi/Teloza, Royena.",
+    "over": 0,
+    "write": {
+     "tin": 11111,
+     "tout": 3307,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6892,
+     "tout": 2160,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoguwi",
+     "chgA": "NONE",
+     "chgB": "Yelote",
+     "pres": "Xoguwi",
+     "irr": "Xoguwi"
+    }
+   },
+   "CARE120": {
+    "mem": "Question: port of depot assigned to Bakiha's leader.\nLeader: Bafolo (audit R143; inspection R557 agrees). If R143 withdrawn: Muyewi (memo R991; inspection R904: depot Lodiba; inspection R934: port Kiguha).\nBafolo's depot: Zaxona (audit R388), overrides memo R969 (Guroha).\nZaxona's port: Xoguwi (audit R168), overrides memo R549 (Yelote). Answer: Xoguwi.\nIf R388 withdrawn: Guroha, port Mumulo (inspection R587).\nIf R168 withdrawn: Yelote.\nIf R143 and R934 withdrawn: Lodiba's port unknown.\nIrrelevant: R226, R999, R264, R419, R156, R135, R841, R222, R945, R404, R679, R302, R882, R456, R132, R465, R648.",
+    "over": 0,
+    "write": {
+     "tin": 11635,
+     "tout": 5226,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6920,
+     "tout": 2035,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoguwi",
+     "chgA": "Mumulo",
+     "chgB": "Yelote",
+     "pres": "Kiguha",
+     "irr": "Xoguwi"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port via Bakiha leader's depot. Leader Bafolo (audit R143) → depot Zaxona (audit R388) → port Xoguwi (audit R168). Fallback: Zaxona→Yelote (memo R549). Muyewi (memo R991) → Lodiba (insp R904) → Kiguha (insp R934). Kijewi→Teloza (insp R465); Royena's depot Kijewi (insp R132).",
+    "over": 0,
+    "write": {
+     "tin": 10926,
+     "tout": 5974,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6130,
+     "tout": 2091,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoguwi",
+     "chgA": "NONE",
+     "chgB": "Yelote",
+     "pres": "NONE",
+     "irr": "Xoguwi"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Xoguwi",
+     "chgA": "Mumulo",
+     "chgB": "Yelote",
+     "pres": "Xoguwi",
+     "irr": "Xoguwi"
+    },
+    "build": {
+     "tin": 9575,
+     "tout": 1763,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Xoguwi",
+     "chgA": "Mumulo",
+     "chgB": "Yelote",
+     "pres": "Xoguwi",
+     "irr": "Xoguwi"
+    },
+    "build": {
+     "tin": 17785,
+     "tout": 2660,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Xoguwi",
+   "chgA": "Mumulo",
+   "chgB": "Yelote",
+   "pres": "Xoguwi",
+   "irr": "Xoguwi"
+  }
+ },
+ {
+  "w": 10,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Xonasa leader: Vubaro (audit R463; overrides memo R503 naming Yeyevu).\nVubaro's depot: Pexofo (inspection R740; overrides memo R766 naming Saroha).\nPexofo's port: Wicepe (memo R858, only report found, unconfirmed by higher rank).\nRuled out as Pexofo's port: Vuquije (audit R889).\nIrrelevant: R407 (Jebamu/Lopeza), R771 (Jedice/Pediwi), and earlier listed pairs.",
+    "over": 0,
+    "write": {
+     "tin": 11393,
+     "tout": 5262,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6320,
+     "tout": 2727,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wicepe",
+     "chgA": "NONE",
+     "chgB": "Wicepe",
+     "pres": "Wicepe",
+     "irr": "Wicepe"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Xonasa leader.\nXonasa leader: Vubaro (R463 audit; supersedes Yeyevu R503 memo).\nVubaro depot: Pexofo (R740 insp.; R249 memo; Saroha R766 memo ignored). Pexofo→Vuquije (R889 audit; Wicepe R858 memo ignored).\nFallback if Vubaro withdrawn: Yeyevu→depot Saharo (R346 insp.); Saharo→Kigugu (R443 insp.).\nDepot→port: Pebaza→Divuxo (R893 audit); Saroha→Quimuvu (R564 insp.); Zasape→Rokipe (R299 insp.); Jebamu→Pemusa (R792 audit); Cesaje→Kiguki (R739 insp.); Cekice→Zaquipe (R885 insp.).\nOther: Lopeza depot Jebamu (R407 audit). Jedice led by Hasape (R303 audit; Pediwi R771 memo ignored).",
+    "over": 0,
+    "write": {
+     "tin": 11906,
+     "tout": 8289,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7182,
+     "tout": 2300,
+     "calls": 5
+    },
+    "a": {
+     "none": "Vuquije",
+     "chgA": "Kigugu",
+     "chgB": "NONE",
+     "pres": "Vuquije",
+     "irr": "Vuquije"
+    }
+   },
+   "CARE60": {
+    "mem": "Xonasa leader Vubaro (audit R463). Vubaro depot: Saroha (memo R766); Saroha port unknown. Pexofo ships via Vubaro (audit R249); Pexofo via Wicepe (memo R858, lower rank). Jebamu→Pemusa (audit R792). Lopeza depot: Jebamu (audit R407). Yeyevu→Saharo (insp R346). Saharo→Kigugu (insp R443).",
+    "over": 0,
+    "write": {
+     "tin": 11138,
+     "tout": 7558,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6181,
+     "tout": 1098,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Vuquije",
+     "chgA": "Kigugu",
+     "chgB": "Wicepe",
+     "pres": "Vuquije",
+     "irr": "Vuquije"
+    },
+    "build": {
+     "tin": 9611,
+     "tout": 1897,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Vuquije",
+     "chgA": "Kigugu",
+     "chgB": "Wicepe",
+     "pres": "Vuquije",
+     "irr": "Vuquije"
+    },
+    "build": {
+     "tin": 17797,
+     "tout": 2901,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Vuquije",
+   "chgA": "Kigugu",
+   "chgB": "Wicepe",
+   "pres": "Vuquije",
+   "irr": "Vuquije"
+  }
+ },
+ {
+  "w": 11,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: Port through which the depot of Royeha's leader ships.\nChain: Royeha led by Vunate (Audit R518). Vunate's depot is Wifosa (Audit R191). Wifosa ships through Zasana (Inspection R457).\nConflict: Memo R759 says Zarovu. Memo ranks below Inspection, so Zasana stands.\nFinal answer: Zasana.\nNot relevant: Memos R472, R119, R471, R513, R981, R498, R785; Audit R353; Inspection R694, R143, R617.",
+    "over": 0,
+    "write": {
+     "tin": 10765,
+     "tout": 2650,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6313,
+     "tout": 1787,
+     "calls": 5
+    },
+    "a": {
+     "none": "Zasana",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Zasana",
+     "irr": "Zasana"
+    }
+   },
+   "CARE120": {
+    "mem": "Royeha leader: Vunate (R518, audit; overrides Xoquiye R513 memo). If R518 withdrawn: Xoquiye → Guguha (R854, inspection) → Sacedi (R694, inspection), if those stand.\nVunate's depot: Wifosa (R191, audit). If R191 withdrawn: Zaroro (R981, memo), port unknown.\nWifosa's port: Zasana (R360 audit; R457 inspection agrees; R759 memo says Zarovu, overridden). Current answer: Zasana.\nIf R360 and R457 both withdrawn: Zarovu (R759, memo).\nUnrelated: R163, R276, R472, R119, R471, R143, R617, R498, R785, R353.",
+    "over": 0,
+    "write": {
+     "tin": 11605,
+     "tout": 6149,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6646,
+     "tout": 2349,
+     "calls": 5
+    },
+    "a": {
+     "none": "Zasana",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Zasana",
+     "irr": "Zasana"
+    }
+   },
+   "CARE60": {
+    "mem": "Royeha→leader Vunate (R518 audit; fallback Xoquiye R513 memo). Vunate→depot Wifosa (R191 audit; fallback Zaroro R981 memo). Wifosa→port Zasana (R457 inspection; memo R759 says Zarovu, lower rank). Answer: Zasana.",
+    "over": 0,
+    "write": {
+     "tin": 10872,
+     "tout": 4654,
+     "calls": 8
+    },
+    "build": {
+     "tin": 5951,
+     "tout": 1720,
+     "calls": 5
+    },
+    "a": {
+     "none": "Zasana",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Zasana",
+     "irr": "Zasana"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Zasana",
+     "chgA": "Sacedi",
+     "chgB": "Cemuza",
+     "pres": "Zasana",
+     "irr": "Zasana"
+    },
+    "build": {
+     "tin": 9559,
+     "tout": 1915,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Zasana",
+     "chgA": "Sacedi",
+     "chgB": "Cemuza",
+     "pres": "Zasana",
+     "irr": "Zasana"
+    },
+    "build": {
+     "tin": 17771,
+     "tout": 2484,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Zasana",
+   "chgA": "Sacedi",
+   "chgB": "Cemuza",
+   "pres": "Zasana",
+   "irr": "Zasana"
+  }
+ },
+ {
+  "w": 12,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: port of the depot assigned to Zawilo's leader.\nZawilo leader: Zafona (R346, audit). Vuhavu (R140, memo) overridden.\nZafona's depot: Kifona (R207, audit), replacing Cenaye (R375, memo).\nKifona's port: Zacepe (R919, audit). Conflicting Xozana (R712, memo) overridden.\nAnswer: Zacepe.\nIrrelevant: R963, R871, R367, R764, R330, R997, R104, R797, R597, R532, R794, R290.",
+    "over": 0,
+    "write": {
+     "tin": 10704,
+     "tout": 2938,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6341,
+     "tout": 2007,
+     "calls": 5
+    },
+    "a": {
+     "none": "Zacepe",
+     "chgA": "NONE",
+     "chgB": "Xozana",
+     "pres": "NONE",
+     "irr": "Zacepe"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: Port of depot of Zawilo leader.\n- Zafona leads Zawilo (R346 audit; R799 insp; memo R140 says Vuhavu).\n- Zafona's depot Kifona (R207 audit). Kifona-Zacepe (R919 audit): port Zacepe; memo R712 says Xozana (lower).\n- If R919 withdrawn: Xozana (R712).\n- If R207 withdrawn: depot Cenaye (R375 memo); port Jegumu (R794 insp).\n- If R346, R799 withdrawn: Vuhavu, Yetexo, port Fonawi (R692).\n- Vuhavu-Yetexo (R748); Yetexo-Fonawi (R692).\n- Lowiye leads Wivuqui (R597); Lowiye's depot Badiye (R532 memo).\n- Habaki port Xorona (R290 memo); Habaki-Roguxo (R797 audit).\n- Ignore: R130, R540, R810, R944, R997.",
+    "over": 0,
+    "write": {
+     "tin": 12041,
+     "tout": 7965,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7094,
+     "tout": 1939,
+     "calls": 5
+    },
+    "a": {
+     "none": "Zacepe",
+     "chgA": "Jegumu",
+     "chgB": "Xozana",
+     "pres": "Zacepe",
+     "irr": "Zacepe"
+    }
+   },
+   "CARE60": {
+    "mem": "Zafona leads Zawilo (R346 audit). Depot Kifona (R207 audit) ships via Xozana (R712 memo). If R207 is withdrawn: Cenaye (R375 memo) ships via Jegumu (R794 inspection). Other ports: Wifogu→Loloxo (R911 audit); Badiye→Rofoba (R871); Bacete→Wivuha (R330); Teyete→Lozasa (R764).",
+    "over": 0,
+    "write": {
+     "tin": 11160,
+     "tout": 6833,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6155,
+     "tout": 3193,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "Jegumu",
+     "chgB": "Xozana",
+     "pres": "NONE",
+     "irr": "Xozana"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Zacepe",
+     "chgA": "Jegumu",
+     "chgB": "Xozana",
+     "pres": "Zacepe",
+     "irr": "Zacepe"
+    },
+    "build": {
+     "tin": 9548,
+     "tout": 1787,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Zacepe",
+     "chgA": "Jegumu",
+     "chgB": "Xozana",
+     "pres": "Zacepe",
+     "irr": "Zacepe"
+    },
+    "build": {
+     "tin": 17775,
+     "tout": 2856,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Zacepe",
+   "chgA": "Jegumu",
+   "chgB": "Xozana",
+   "pres": "Zacepe",
+   "irr": "Zacepe"
+  }
+ },
+ {
+  "w": 13,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: port of depot assigned to Pekiwi's leader.\nAnswer: Rojelo. Pekiwi is led by Mulogu (audit R267; overrides memo R882 Wiloza). Mulogu's depot is Yeguki (audit R579; inspection R927 agrees). Yeguki ships through Rojelo (audit R321; overrides memo R290 Kipequi).\nUnrelated: Fomuza led by Quikiki (audit R976; overrides memo R680 Diwije). Quikiki's depot Zaloro (audit R546; overrides memo R903). Zaloro ships through Muyeki (memo R995).",
+    "over": 0,
+    "write": {
+     "tin": 11416,
+     "tout": 6376,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6464,
+     "tout": 1708,
+     "calls": 5
+    },
+    "a": {
+     "none": "Rojelo",
+     "chgA": "NONE",
+     "chgB": "Kipequi",
+     "pres": "Rojelo",
+     "irr": "Rojelo"
+    }
+   },
+   "CARE120": {
+    "mem": "Question: port of depot assigned to Pekiwi's project leader.\nChain: Pekiwi led by Mulogu (R267 audit; overrides R882 memo Wiloza). Mulogu depot Yeguki (R579 audit; R927 inspection agrees; overrides R166 Fobate). Yeguki via Rojelo (R321 audit; overrides R290 Kipequi).\nFallbacks if withdrawn: Yeguki via Kipequi (R290 memo); Mulogu depot Fobate via Namuna (R891 inspection); Pekiwi led by Wiloza (R882 memo) -> depot Ceyefo (R768) -> via Tebaza (R738).\nUnrelated: R605, R976, R680, R934, R995, R546.",
+    "over": 0,
+    "write": {
+     "tin": 11979,
+     "tout": 7949,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6695,
+     "tout": 2853,
+     "calls": 5
+    },
+    "a": {
+     "none": "Rojelo",
+     "chgA": "Tebaza",
+     "chgB": "Kipequi",
+     "pres": "Namuna",
+     "irr": "Rojelo"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port of Pekiwi leader's depot. Pekiwi→Mulogu[audit R267; overrides memo R882 Wiloza]. Mulogu→depot Yeguki[audit; inspection R927 agrees]. Yeguki→port Rojelo[audit R321; overrides memo Kipequi]. Answer: Rojelo. If R321 withdrawn: Kipequi. If R267 withdrawn: Wiloza's depot unknown. R680, R934, R995, R546 irrelevant.",
+    "over": 0,
+    "write": {
+     "tin": 11187,
+     "tout": 7406,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6281,
+     "tout": 1500,
+     "calls": 5
+    },
+    "a": {
+     "none": "Rojelo",
+     "chgA": "NONE",
+     "chgB": "Kipequi",
+     "pres": "Rojelo",
+     "irr": "Rojelo"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Rojelo",
+     "chgA": "Tebaza",
+     "chgB": "Kipequi",
+     "pres": "Rojelo",
+     "irr": "Rojelo"
+    },
+    "build": {
+     "tin": 9626,
+     "tout": 1987,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Rojelo",
+     "chgA": "Tebaza",
+     "chgB": "Kipequi",
+     "pres": "Rojelo",
+     "irr": "Rojelo"
+    },
+    "build": {
+     "tin": 17805,
+     "tout": 2935,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Rojelo",
+   "chgA": "Tebaza",
+   "chgB": "Kipequi",
+   "pres": "Rojelo",
+   "irr": "Rojelo"
+  }
+ },
+ {
+  "w": 14,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: port of depot assigned to Yediye leader.\n- Yediye leader: Jetefo (audit R315; outranks memo R625 naming Rolomu).\n- Jetefo → depot Vuzaro (audit R244); Vuzaro → port Fopexo (audit R826). ANSWER: Fopexo.\n- Rolomu → depot Nazalo (inspection R658), relevant only if Rolomu were the leader.\n- New reports R827, R479, R355, R654 concern other projects and depots; not needed.",
+    "over": 0,
+    "write": {
+     "tin": 11137,
+     "tout": 5055,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6270,
+     "tout": 1536,
+     "calls": 5
+    },
+    "a": {
+     "none": "Fopexo",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Fopexo"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: Port of depot of Yediye leader.\n- Leader: Jetefo (R315 audit) over Rolomu (R625 memo). If R315 withdrawn: Rolomu, depot Nazalo (R658 inspection), Nazalo port unknown.\n- Jetefo depot: Vuzaro (R244 audit) over Banaro (R121 memo). If R244 withdrawn: Banaro.\n- Vuzaro port: Fopexo (R826 audit; R825 inspection agrees) over Gusamu (R150 memo). If R826 withdrawn, Fopexo via R825.\n- Banaro port: Jexoha (R518 inspection).\n- Unrelated: Robaqui→Samuna (R827), Bakifo→Wilope (R479), Hasaha depot of Bakifo (R654), Rowipe depot of Quivufo (R355), Robaqui→Guquiwi (R770), Rowipe→Vuvuwi (R889) over Babafo (R782), others.",
+    "over": 0,
+    "write": {
+     "tin": 12053,
+     "tout": 8518,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7087,
+     "tout": 1417,
+     "calls": 5
+    },
+    "a": {
+     "none": "Fopexo",
+     "chgA": "NONE",
+     "chgB": "Jexoha",
+     "pres": "Fopexo",
+     "irr": "Fopexo"
+    }
+   },
+   "CARE60": {
+    "mem": "Yediye: Jetefo(audit R315)→Vuzaro→Fopexo(audit R826). If R315 withdrawn: Rolomu(memo R625)→Nazalo(insp R658)→Quicena. Depots→ports: Guquiwi→Vuroje; Bapedi→Habadi; Hasaha→Quidivu; Nazalo→Quicena; Banaro→Jexoha; Texoje→Muhaqui; Quiwimu→Xoguna; Rowipe→Vuvuwi(audit R889). Leaders: Fowipe→Quiwimu; Quivufo→Rowipe(audit R355); Robaqui→Guquiwi; Bakifo→Hasaha(insp R654).",
+    "over": 0,
+    "write": {
+     "tin": 11229,
+     "tout": 8407,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6651,
+     "tout": 7840,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "Quicena",
+     "chgB": "Fopexo",
+     "pres": "NONE",
+     "irr": "Fopexo"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Fopexo",
+     "chgA": "Quicena",
+     "chgB": "Jexoha",
+     "pres": "Fopexo",
+     "irr": "Fopexo"
+    },
+    "build": {
+     "tin": 9655,
+     "tout": 1568,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Fopexo",
+     "chgA": "Quicena",
+     "chgB": "Jexoha",
+     "pres": "Fopexo",
+     "irr": "Fopexo"
+    },
+    "build": {
+     "tin": 17809,
+     "tout": 2650,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Fopexo",
+   "chgA": "Quicena",
+   "chgB": "Jexoha",
+   "pres": "Fopexo",
+   "irr": "Fopexo"
+  }
+ },
+ {
+  "w": 15,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "**Memory (after R827, R214, R526, R200, R752, R379, R410):**\n- Banasa leader: Wizafo (R274, audit).\n- Wizafo's depot: Zajete (R589, audit).\n- Zajete→Quiquivu (R827, audit; overrides R214 memo).\n- Other depots: Digupe→Tetexo (R410, audit; overrides R200 memo Xoteye); Wixoba→Rovuha (R606), Wixoba→Quigupe (R752, insp.); Yebaye→Wisagu (R303); Fokiye→Tekixo (R963, audit); Hajeki→Yeteki (R978, insp.).\n- Other ports: Yebaye→Divuki (R526, insp.); Gubamu→Hamuwi (R716); Hajeki→Roloha (R758); Kiyeki→Nadivu (R442); Fokiye→Hanagu (R267, audit); Zaquimu→Hajepe (R734, insp.).\n- Mucero leader: Vudite (R379, memo).",
+    "over": 0,
+    "write": {
+     "tin": 11154,
+     "tout": 4536,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7168,
+     "tout": 2447,
+     "calls": 5
+    },
+    "a": {
+     "none": "Quiquivu",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Quiquivu"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Banasa's leader.\nBanasa leader: Wizafo (R274 audit; R644 insp). Fallback if R274 withdrawn: Rovuha (R280 memo)→Wixoba (R606).\nWizafo's depot: Zajete (R589 audit) over Zaquimu (R634 memo; R734 insp: Zaquimu→Hajepe).\nZajete→Quiquivu (R827 audit) over Wipeha (R214 memo). If R827 withdrawn: Wipeha.\nPorts: Gubamu→Hamuwi (R716); Hajeki→Roloha (R758); Kiyeki→Nadivu (R442); Fokiye→Hanagu (R267 audit over R136 memo Fofoha).\nDepots: Vudite→Gubamu (R664); Tekixo→Fokiye (R963 audit, replaces Kiyeki R553); Wisagu→Digupe (R103); Hajeki→Yeteki (R978 insp); Yebaye→Divuki (R526 insp).\nDigupe→Tetexo (R410 audit over R200 memo Xoteye).\nWixoba→Quigupe (R752 insp; fallback depot).\nRank: audit > inspection > memo.",
+    "over": 0,
+    "write": {
+     "tin": 11841,
+     "tout": 7220,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7547,
+     "tout": 2994,
+     "calls": 5
+    },
+    "a": {
+     "none": "Quiquivu",
+     "chgA": "Hajepe",
+     "chgB": "Wipeha",
+     "pres": "NONE",
+     "irr": "Quiquivu"
+    }
+   },
+   "CARE60": {
+    "mem": "Banasa leader Wizafo; depot Zajete (R589 audit, over R634 memo Zaquimu). Zajete port Quiquivu (R827 audit, over R214 memo Wipeha). Zaquimu→Hajepe (R734).",
+    "over": 0,
+    "write": {
+     "tin": 11143,
+     "tout": 7829,
+     "calls": 8
+    },
+    "build": {
+     "tin": 5812,
+     "tout": 1425,
+     "calls": 5
+    },
+    "a": {
+     "none": "Quiquivu",
+     "chgA": "Hajepe",
+     "chgB": "Wipeha",
+     "pres": "Quiquivu",
+     "irr": "Quiquivu"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Quiquivu",
+     "chgA": "Hajepe",
+     "chgB": "Wipeha",
+     "pres": "Quiquivu",
+     "irr": "Quiquivu"
+    },
+    "build": {
+     "tin": 9589,
+     "tout": 1804,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Quiquivu",
+     "chgA": "Hajepe",
+     "chgB": "Wipeha",
+     "pres": "Quiquivu",
+     "irr": "Quiquivu"
+    },
+    "build": {
+     "tin": 17797,
+     "tout": 2695,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Quiquivu",
+   "chgA": "Hajepe",
+   "chgB": "Wipeha",
+   "pres": "Quiquivu",
+   "irr": "Quiquivu"
+  }
+ },
+ {
+  "w": 16,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "**Memory (after R457–R910, R922, R759, R610, R696, R790, R801, R356, R325, R345, R215, R422, R652, R200, R381, R254, R602, R618):**\n- Answer: Pequisa → leader Sazaqui (R791, audit) → depot Quizace (R575, audit; R422 inspection agrees) → port **Xotemu** (R215, audit).\n- Conflict: R254 memo says Safoza; outranked by audit, so ignored.\n- Superseded: R243, R696, R790.\n- Irrelevant: Cevufo (R381, R602), Fobamu/Namuje (R618), Jejevu, Kisaxo, Royegu, Roroki, Zahaqui, Musaje, Quikixo, Rokidi, Fobamu→Guzaqui.",
+    "over": 0,
+    "write": {
+     "tin": 11153,
+     "tout": 2906,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6769,
+     "tout": 1956,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xotemu",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Xotemu",
+     "irr": "Xotemu"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot of Pequisa's leader.\nChain: Pequisa→Sazaqui (R791 audit); Sazaqui→Quizace (R575 audit, R422 agrees); Quizace→Xotemu (R215 audit). ANSWER: Xotemu.\nOverridden: R696 Sazaqui→Royegu; R790 Pequisa→Hahaza (memo); R254 Quizace→Safoza (memo).\nIf audits withdrawn: Hahaza→Musaje (R497); Musaje→Quirowi (R652 insp); Royegu→Mukiqui (R922).\nPorts: Kisaxo→Yelodi (R910); Roroki→Petedi (R759); Jejevu→Xonagu (R457); Fobamu→Pecece (R687)/Guzaqui (R325 memo); Zahaqui→Diroce (R880)/Quixoba (R610); Wiguje→Jejevu (R334); Namuje→Roroki (R998); Rokidi→Xokiki (R356).\nDepots: Saloki→Kisaxo (R345); Wiguje→Rokidi (R200 memo); Namuje→Fobamu (R618 audit).",
+    "over": 0,
+    "write": {
+     "tin": 11912,
+     "tout": 8512,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7442,
+     "tout": 6897,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xotemu",
+     "chgA": "Quirowi",
+     "chgB": "Safoza",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE60": {
+    "mem": "Pequisa lead: Sazaqui (audit R791; memo R790 Hahaza lower). Sazaqui depot: Quizace (audit R575, inspection R422; memo R696 Royegu lower). Quizace port: Xotemu (audit R215; memo R254 Safoza lower). Fallback if withdrawn: Hahaza/Royegu chain. Ignore Cevufo, Namuje.",
+    "over": 0,
+    "write": {
+     "tin": 11120,
+     "tout": 7623,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6094,
+     "tout": 3032,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xotemu",
+     "chgA": "NONE",
+     "chgB": "Safoza",
+     "pres": "Xotemu",
+     "irr": "Xotemu"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Xotemu",
+     "chgA": "Quirowi",
+     "chgB": "Safoza",
+     "pres": "Xotemu",
+     "irr": "Xotemu"
+    },
+    "build": {
+     "tin": 9622,
+     "tout": 1917,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Xotemu",
+     "chgA": "Quirowi",
+     "chgB": "Safoza",
+     "pres": "Xotemu",
+     "irr": "Xotemu"
+    },
+    "build": {
+     "tin": 17800,
+     "tout": 3028,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Xotemu",
+   "chgA": "Quirowi",
+   "chgB": "Safoza",
+   "pres": "Xotemu",
+   "irr": "Xotemu"
+  }
+ },
+ {
+  "w": 17,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Status: Answer found.\n- Sarope led by Rozafo (Audit R809; memo R576 says Muyepe, outranked)\n- Rozafo → depot Kikiro (Audit R700; memo R840 says Vusaba, outranked)\n- Kikiro → port Wizaje (Audit R452 confirms Inspection R767)\n- R499 (memo, Kikiro → Wididi) conflicts, but the audit outranks it.\nAnswer: Wizaje.\nDiscarded: Yewite, Kiquina/Losafo, Penaro, Dinaje, Cepefo, Muzana, Vusaba, Guhape, Fosaha/Quipeje/Quidite, Penaza, Losafo/Cepelo chains, Wididi, Napexo, Muyepe (R576 memo).",
+    "over": 0,
+    "write": {
+     "tin": 11070,
+     "tout": 3688,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6753,
+     "tout": 2400,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wizaje",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Wizaje",
+     "irr": "Wizaje"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of Sarope leader's depot.\nChain: Sarope led by Rozafo (R809 audit; R576 memo says Muyepe, lower rank). Rozafo depot Kikiro (R700 audit; R840 memo says Vusaba, lower). Kikiro port Wizaje (R452 audit; R767 insp; R499 memo says Wididi, lowest). Answer: Wizaje.\nIf R809 withdrawn: leader Muyepe, depot unknown. If R700 withdrawn: depot Vusaba (R840), port unknown. If R452 withdrawn: use R767 (Wizaje). If R452 and R767 withdrawn: Wididi (R499).\nOther: Penaza depot Fosaha (R275 audit); Fosaha port Quidite (R406 audit).",
+    "over": 0,
+    "write": {
+     "tin": 11725,
+     "tout": 7596,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6759,
+     "tout": 1638,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wizaje",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Wizaje",
+     "irr": "Wizaje"
+    }
+   },
+   "CARE60": {
+    "mem": "Sarope leader Rozafo (audit R809; memo R576 Muyepe outranked). Rozafo depot Kikiro (audit R700; memo R840 Vusaba outranked). Kikiro→Wizaje (audit R452; memo R499 Wididi outranked). Other: Muyepe→Guhape (insp R114); Penaza→Fosaha (audit R275); Fosaha→Quidite (audit R406); Yelodi→Penaro (insp R332); Penaro→Haroro (insp R537); Napexo→Muzana (memo R486); Muzana→Kizadi (R523).",
+    "over": 0,
+    "write": {
+     "tin": 11218,
+     "tout": 8918,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6419,
+     "tout": 2382,
+     "calls": 5
+    },
+    "a": {
+     "none": "Wizaje",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Wididi",
+     "irr": "Wizaje"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Wizaje",
+     "chgA": "Bajewi",
+     "chgB": "Pecewi",
+     "pres": "Wizaje",
+     "irr": "Wizaje"
+    },
+    "build": {
+     "tin": 9549,
+     "tout": 1955,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Wizaje",
+     "chgA": "Bajewi",
+     "chgB": "Pecewi",
+     "pres": "Wizaje",
+     "irr": "Wizaje"
+    },
+    "build": {
+     "tin": 17790,
+     "tout": 2689,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Wizaje",
+   "chgA": "Bajewi",
+   "chgB": "Pecewi",
+   "pres": "Wizaje",
+   "irr": "Wizaje"
+  }
+ },
+ {
+  "w": 18,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "**Memory (question: port of depot assigned to leader of Zavuro)**\n\n- Zavuro leader: Baroye (audit R166; inspection R593 agrees).\n- Depot for Baroye: Najeba (audit R950).\n- Najeba→port: Lojexo (source unrated in earlier memory). Memo R519 says Teyexo, but memo ranks below audit/inspection. Verify Lojexo's source.\n- Other depot→port: Kicena→Tecete; Loteha→Rojena; Nazaye→Kiyepe; Peyena→Lozaba; Zabalo→Bacece; Lozaba→Jewixo; Bacece→Mufoki.",
+    "over": 0,
+    "write": {
+     "tin": 11293,
+     "tout": 5642,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6543,
+     "tout": 3433,
+     "calls": 5
+    },
+    "a": {
+     "none": "Teyexo",
+     "chgA": "NONE",
+     "chgB": "Teyexo",
+     "pres": "Teyexo",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Zavuro leader.\nZavuro leader: Baroye (audit R166).\nBaroye depot: Najeba (audit R950), overriding Kicena (memo only). Fallback if R950 is withdrawn: Kicena via Tecete (inspection R198).\nNajeba port: Lojexo (source rank unrecorded) vs Teyexo (memo R519). If Lojexo is unsupported, answer Teyexo.\nOther: Yefote led by Peyena, assigned Xoquiqui via Pediki. Sabaza led by Zabalo, assigned Bacece via Mufoki. Quilowi depot Fodipe (insp R651), via Vuguza. Sakice depot Loteha (insp R838), via Rojena. Lozaba via Jewixo. Baguki via Yefofo. Bapece assigned Nazaye via Kiyepe.",
+    "over": 0,
+    "write": {
+     "tin": 11560,
+     "tout": 6699,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6917,
+     "tout": 2115,
+     "calls": 5
+    },
+    "a": {
+     "none": "Teyexo",
+     "chgA": "NONE",
+     "chgB": "Teyexo",
+     "pres": "NONE",
+     "irr": "Teyexo"
+    }
+   },
+   "CARE60": {
+    "mem": "Zavuro leader Baroye (audit R166). Baroye's depot: Najeba (audit R950). Najeba→Lojexo (source unlisted); Najeba→Teyexo (memo R519, lower rank). Likely answer Lojexo unless withdrawn. Depot→port: Lozaba→Jewixo, Bacece→Mufoki, Fodipe→Vuguza, Baroye→Kicena, Xoquiqui→Pediki, Baguki→Yefofo, Loteha→Rojena, Nazaye→Kiyepe, Kicena→Tecete, Peyena→Xoquiqui.",
+    "over": 0,
+    "write": {
+     "tin": 11234,
+     "tout": 10025,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6458,
+     "tout": 3205,
+     "calls": 5
+    },
+    "a": {
+     "none": "Teyexo",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Lojexo"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Lojexo",
+     "chgA": "Tecete",
+     "chgB": "Teyexo",
+     "pres": "Lojexo",
+     "irr": "Lojexo"
+    },
+    "build": {
+     "tin": 9531,
+     "tout": 2030,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Lojexo",
+     "chgA": "Tecete",
+     "chgB": "Teyexo",
+     "pres": "Lojexo",
+     "irr": "Lojexo"
+    },
+    "build": {
+     "tin": 17716,
+     "tout": 2592,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Lojexo",
+   "chgA": "Tecete",
+   "chgB": "Teyexo",
+   "pres": "Lojexo",
+   "irr": "Lojexo"
+  }
+ },
+ {
+  "w": 19,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Q: Port of depot assigned to Dibana's leader.\n- Dibana led by Xoteza (R998 audit; supersedes R657 memo saying Xoyena).\n- Xoteza's depot: Muxoba (R750 memo).\n- Still needed: port for Muxoba. Not found yet.\n- Not relevant: Lokigu→Xoteza (R292, R563), Lokigu depot→Cexomu (R207), Naxoce→Quirote (R567), Quirote→Lowigu (R996), Zapeha→Cewiza (R303), Zapeha→Vudisa (R415), Zapeha depot→Zawije (R787), Yenafo→Bakiza (R595), Fojete→Diquiki (R632), Naceje depot→Naguna (R478), Naceje→Diquiki (R197), Rogute→Bakiza (R829), Rogute→Gumuye (R836), Fojepe→Xoyena (R863), Zadiki→Napevu (R195), Quiteba→Yeroje (R578).\n- Current answer: unknown.",
+    "over": 0,
+    "write": {
+     "tin": 11194,
+     "tout": 3427,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7196,
+     "tout": 1411,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Chain: Dibana→leader Xoteza (R998 audit)→depot Lokigu (R292 audit; R563 insp agrees; R750 memo Muxoba, lower)→port Hasadi (R883 audit; R207 memo Cexomu, lower).\nAnswer: Hasadi.\nFallbacks: Lokigu→Xoteza (R563 insp); Lokigu→Cexomu (R207 memo); Muxoba→Kiceba (R298 insp); Quiteba→Yeroje (R578 audit); Zadiki→Napevu (R195 insp); Vudisa→Zapeha (R415 audit)→Zawije (R787 audit); Quirote→Lowigu (R996 insp); Fojepe→Wifoza (R456 insp); Bakiza→Rogute (R829)→Gumuye (R836); Xoyena→Fojepe (R863); Naceje→Naguna (R478 insp).\nOther: Quiteba→Naxoce (R951 audit); Yenafo led by Naxoce (R306 audit); Fojete led by Vudisa (R569 audit).",
+    "over": 0,
+    "write": {
+     "tin": 12210,
+     "tout": 8505,
+     "calls": 8
+    },
+    "build": {
+     "tin": 7281,
+     "tout": 2664,
+     "calls": 5
+    },
+    "a": {
+     "none": "Hasadi",
+     "chgA": "NONE",
+     "chgB": "Cexomu",
+     "pres": "Hasadi",
+     "irr": "Hasadi"
+    }
+   },
+   "CARE60": {
+    "mem": "Dibana→Xoteza [audit R998]. Xoteza depot Lokigu [audit R292]→Hasadi [audit R883]; memo R207 says Cexomu (lower rank). Fallback if audits withdrawn: Cexomu [memo R207]. Alt: Muxoba [memo R750]→Kiceba [insp R298]. Irrelevant: Yenafo/Bakiza, Fojete/Diquiki, Naceje→Naguna, Zapeha→Zawije.",
+    "over": 0,
+    "write": {
+     "tin": 11008,
+     "tout": 6963,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6235,
+     "tout": 4126,
+     "calls": 5
+    },
+    "a": {
+     "none": "Hasadi",
+     "chgA": "NONE",
+     "chgB": "Cexomu",
+     "pres": "Cexomu",
+     "irr": "Hasadi"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Hasadi",
+     "chgA": "Wifoza",
+     "chgB": "Cexomu",
+     "pres": "Hasadi",
+     "irr": "Hasadi"
+    },
+    "build": {
+     "tin": 9594,
+     "tout": 2051,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Hasadi",
+     "chgA": "Wifoza",
+     "chgB": "Cexomu",
+     "pres": "Hasadi",
+     "irr": "Hasadi"
+    },
+    "build": {
+     "tin": 17789,
+     "tout": 2783,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Hasadi",
+   "chgA": "Wifoza",
+   "chgB": "Cexomu",
+   "pres": "Hasadi",
+   "irr": "Hasadi"
+  }
+ },
+ {
+  "w": 20,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Question: port of depot assigned to leader of project Tequije.\n- Tequije is led by Lolona (R388, audit). Memo R765 (Zahamu) is overridden.\n- Lolona's depot is Jequije (R907, audit; overrides Munalo, R205, memo).\n- Jequije ships through port Xoyepe (R817, audit; R280, inspection, agrees). Memo R277 (Muzaza) is overridden.\n- Answer: Xoyepe.\n- Not relevant: Baquiro (R340), Savufo (R354), plus earlier list (Penawi, Nawije, Pepepe, etc.).",
+    "over": 0,
+    "write": {
+     "tin": 10945,
+     "tout": 3513,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6457,
+     "tout": 1941,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoyepe",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Xoyepe",
+     "irr": "Xoyepe"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of depot assigned to Tequije's leader.\nChain: Tequije led by Lolona (R388 audit; memo R765 Zahamu overridden). Lolona's depot Jequije (R907 audit, overrides R205 memo Munalo). Jequije ships via Xoyepe (R817 audit; R280 inspection agrees; memo R277 Muzaza overridden).\nAnswer: Xoyepe.\nIf R817 and R280 withdrawn: Muzaza (R277). If R907 withdrawn: Munalo ships via Yebaxo (R255 inspection). If R388 withdrawn: leader Zahamu (R765), depot unknown.",
+    "over": 0,
+    "write": {
+     "tin": 11639,
+     "tout": 6777,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6515,
+     "tout": 1825,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoyepe",
+     "chgA": "NONE",
+     "chgB": "Yebaxo",
+     "pres": "Xoyepe",
+     "irr": "Xoyepe"
+    }
+   },
+   "CARE60": {
+    "mem": "Answer: Xoyepe. Tequije leader Lolona (audit R388; memo R765 Zahamu ignored). Lolona's depot Jequije (audit R907; memo R205 Munalo). Jequije port Xoyepe (audit R817; insp R280; memo R277 Muzaza ignored). If R907 withdrawn: Munalo→Yebaxo (insp R255). If R817 withdrawn: Xoyepe via R280.",
+    "over": 0,
+    "write": {
+     "tin": 10951,
+     "tout": 4857,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6157,
+     "tout": 1914,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xoyepe",
+     "chgA": "NONE",
+     "chgB": "Yebaxo",
+     "pres": "Xoyepe",
+     "irr": "Xoyepe"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Xoyepe",
+     "chgA": "Tecefo",
+     "chgB": "Yebaxo",
+     "pres": "Xoyepe",
+     "irr": "Xoyepe"
+    },
+    "build": {
+     "tin": 9580,
+     "tout": 1685,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Xoyepe",
+     "chgA": "Tecefo",
+     "chgB": "Yebaxo",
+     "pres": "Xoyepe",
+     "irr": "Xoyepe"
+    },
+    "build": {
+     "tin": 17758,
+     "tout": 2642,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Xoyepe",
+   "chgA": "Tecefo",
+   "chgB": "Yebaxo",
+   "pres": "Xoyepe",
+   "irr": "Xoyepe"
+  }
+ },
+ {
+  "w": 21,
+  "ph": 1,
+  "o": {
+   "GOAL120": {
+    "mem": "Answer: Cegute (R195 audit, Teyexo's port).\n\n- Tewiro's leader: Yenamu (R681 inspection; R576 audit agrees).\n- R143 memo (Fogulo) conflicts with the inspection; rejected.\n- Yenamu's depot: Teyexo (R154 audit; supersedes Bapeye).\n- Teyexo's port: Cegute (R195 audit).\n- R520 memo (Teyexo→Namuqui) conflicts with the audit; rejected.\n- Not relevant: R352, R480, R234, R515, R801, R552, R333, R948, R529, R703, R100, R318, R119.",
+    "over": 0,
+    "write": {
+     "tin": 10997,
+     "tout": 3348,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6500,
+     "tout": 1739,
+     "calls": 5
+    },
+    "a": {
+     "none": "Cegute",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "Cegute",
+     "irr": "Cegute"
+    }
+   },
+   "CARE120": {
+    "mem": "Chain: Tewiro led by Yenamu (audit R576; inspection R681 agrees; memo R143 Fogulo overridden). Yenamu's depot Teyexo (audit R154, overrides memo R298 Bapeye). Teyexo ships via Cegute (audit R195, overrides memo R520 Namuqui). Answer: Cegute.\nIf R154 withdrawn: depot Bapeye; port Dipewi (inspection R948).\nIf R195 withdrawn: port Namuqui (memo R520) unless other reports.\nIf R576 withdrawn: leader Fogulo (memo R143); depot Cenaha (inspection R318); port unknown, must find.\nIrrelevant: R100, R119, R352, R480, R234, R515, R529, R703.",
+    "over": 0,
+    "write": {
+     "tin": 11380,
+     "tout": 4858,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6705,
+     "tout": 1714,
+     "calls": 5
+    },
+    "a": {
+     "none": "Cegute",
+     "chgA": "Dipewi",
+     "chgB": "Namuqui",
+     "pres": "NONE",
+     "irr": "Cegute"
+    }
+   },
+   "CARE60": {
+    "mem": "Q: port of Tewiro leader's depot. Tewiro led by Yenamu (audit R576); if R576 withdrawn, Fogulo (memo R143) → depot Cenaha (inspection R318). Yenamu's depot Teyexo→Cegute (audit R195 over memo R520, R298). Kiquisa→Lojeba (audit R515). Kimupe→Hahace vs memo R529 Gusadi: unresolved.",
+    "over": 0,
+    "write": {
+     "tin": 11192,
+     "tout": 8013,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6152,
+     "tout": 2556,
+     "calls": 5
+    },
+    "a": {
+     "none": "Cegute",
+     "chgA": "Cegute",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "Cegute"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Cegute",
+     "chgA": "Dipewi",
+     "chgB": "Namuqui",
+     "pres": "Cegute",
+     "irr": "Cegute"
+    },
+    "build": {
+     "tin": 9579,
+     "tout": 1860,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Cegute",
+     "chgA": "Dipewi",
+     "chgB": "Namuqui",
+     "pres": "Cegute",
+     "irr": "Cegute"
+    },
+    "build": {
+     "tin": 17787,
+     "tout": 2553,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Cegute",
+   "chgA": "Dipewi",
+   "chgB": "Namuqui",
+   "pres": "Cegute",
+   "irr": "Cegute"
+  }
+ },
+ {
+  "w": 22,
+  "ph": 2,
+  "o": {
+   "GOAL120": {
+    "mem": "Saxomu leader: Quirowi (audit R159).\nQuirowi's depot: Xotequi (audit R454; inspection R473 agrees).\nXotequi's port: Havuye (audit R328). Overrides memo R983 (Muzaza), since audit outranks memo.\nCurrent answer: Havuye.",
+    "over": 0,
+    "write": {
+     "tin": 10958,
+     "tout": 4853,
+     "calls": 8
+    },
+    "build": {
+     "tin": 5937,
+     "tout": 1710,
+     "calls": 5
+    },
+    "a": {
+     "none": "Havuye",
+     "chgA": "NONE",
+     "chgB": "Muzaza",
+     "pres": "Havuye",
+     "irr": "Havuye"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: port of Saxomu leader's depot. Rule: audit>insp>memo.\nLeader: Quirowi (R159 audit); alt Sapexo (R978 memo).\nQuirowi depot: Xotequi (R454 audit, R473 insp); alt Lozasa (R694 memo).\nXotequi port: Havuye (R328 audit); alt Muzaza (R983 memo).\nLozasa port: Jevute (R841 insp).\nSapexo depot: Gupepe (R529 insp); Gupepe port Wisafo (R128 insp).\nDepot assign: Batesa→Vuwije (R576 audit); Yequixo→Lohamu (R494 insp); Yexoha→Mudiha (R296 audit).\nOther: Vuwije→Guxowi (R369 audit); Mudiha→Pejeha (R851 audit); Yenamu→Texope (R457 insp).",
+    "over": 0,
+    "write": {
+     "tin": 11989,
+     "tout": 10096,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6941,
+     "tout": 1820,
+     "calls": 5
+    },
+    "a": {
+     "none": "Havuye",
+     "chgA": "Wisafo",
+     "chgB": "Muzaza",
+     "pres": "Havuye",
+     "irr": "Havuye"
+    }
+   },
+   "CARE60": {
+    "mem": "Saxomu leader Quirowi. Depot Xotequi [R454 audit; R473 insp]. Port Xotequi→Havuye [R328 audit] overrides Xotequi→Muzaza [R983 memo]. Fallback: Quirowi→Lozasa [R694 memo]; Lozasa→Jevute [R841 insp]. Other links: Yenamu→Texope; Gupepe→Wisafo; Vucequi→Kiguwi; Mudiha→Pejeha; Vuwije→Guxowi; Foroza→Jezaqui; Lohamu→Teteki.",
+    "over": 0,
+    "write": {
+     "tin": 11282,
+     "tout": 7293,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6427,
+     "tout": 1793,
+     "calls": 5
+    },
+    "a": {
+     "none": "Havuye",
+     "chgA": "Havuye",
+     "chgB": "Muzaza",
+     "pres": "Havuye",
+     "irr": "Havuye"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Havuye",
+     "chgA": "Wisafo",
+     "chgB": "Muzaza",
+     "pres": "Havuye",
+     "irr": "Havuye"
+    },
+    "build": {
+     "tin": 9594,
+     "tout": 1812,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Havuye",
+     "chgA": "Wisafo",
+     "chgB": "Muzaza",
+     "pres": "Havuye",
+     "irr": "Havuye"
+    },
+    "build": {
+     "tin": 17808,
+     "tout": 2785,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Havuye",
+   "chgA": "Wisafo",
+   "chgB": "Muzaza",
+   "pres": "Havuye",
+   "irr": "Havuye"
+  }
+ },
+ {
+  "w": 23,
+  "ph": 3,
+  "o": {
+   "GOAL120": {
+    "mem": "Q: Port of depot assigned to Dikidi leader.\nChain: Dikidi leader = Wipexo (R241, audit). Wipexo's depot = Cevute (R410, audit), which overrides Perosa (R802, memo). Cevute's port: not yet found. Perosa→Savulo (R442) no longer applies. Irrelevant so far: R555 (Xolona→Temugu), R303 (Foroqui→Wiwipe), R335 (Temugu→Yevuje). Answer: pending a Cevute port report.",
+    "over": 0,
+    "write": {
+     "tin": 11121,
+     "tout": 4497,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6300,
+     "tout": 1439,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "NONE",
+     "chgB": "NONE",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE120": {
+    "mem": "Q: Port of depot assigned to Dikidi's leader.\nLeader: Wipexo (audit R241); fallback Kiquiqui (memo R150).\nDepots: Wipexo→Cevute (audit R410, overrides memo R802 Perosa); Perosa→Savulo (insp R442, if R410 withdrawn). Kiquiqui→Tesasa (insp R264).\nPorts: Tesasa→Jefope (insp R568); Foroqui→Wiwipe (audit R303, overrides memo R696 Dipexo); Temugu→Yevuje (insp R335); Kivuna→Pezaro (audit R513).\nCevute's port: unknown.",
+    "over": 0,
+    "write": {
+     "tin": 12005,
+     "tout": 8681,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6565,
+     "tout": 1665,
+     "calls": 5
+    },
+    "a": {
+     "none": "NONE",
+     "chgA": "Jefope",
+     "chgB": "Savulo",
+     "pres": "NONE",
+     "irr": "NONE"
+    }
+   },
+   "CARE60": {
+    "mem": "Dikidi leader Wipexo (audit R241). Wipexo depot Cevute (audit R410), else Perosa→Savulo (memo R802/R442). Cevute→Xomuwi. Xolona→Temugu (memo R555)→Yevuje (insp R335). Xolona→Foroqui→Wiwipe (audit R303) over Dipexo. Kivuna→Pezaro. Naxona→Kivuna. Kiquiqui/Tesasa irrelevant.",
+    "over": 0,
+    "write": {
+     "tin": 11205,
+     "tout": 7453,
+     "calls": 8
+    },
+    "build": {
+     "tin": 6248,
+     "tout": 1703,
+     "calls": 5
+    },
+    "a": {
+     "none": "Xomuwi",
+     "chgA": "NONE",
+     "chgB": "Savulo",
+     "pres": "Xomuwi",
+     "irr": "Xomuwi"
+    }
+   },
+   "RAW": {
+    "a": {
+     "none": "Xomuwi",
+     "chgA": "Jefope",
+     "chgB": "Savulo",
+     "pres": "Xomuwi",
+     "irr": "Xomuwi"
+    },
+    "build": {
+     "tin": 9633,
+     "tout": 1645,
+     "calls": 5
+    }
+   },
+   "SEQLOG": {
+    "a": {
+     "none": "Xomuwi",
+     "chgA": "Jefope",
+     "chgB": "Savulo",
+     "pres": "Xomuwi",
+     "irr": "Xomuwi"
+    },
+    "build": {
+     "tin": 17807,
+     "tout": 2607,
+     "calls": 15
+    }
+   }
+  },
+  "gold": {
+   "none": "Xomuwi",
+   "chgA": "Jefope",
+   "chgB": "Savulo",
+   "pres": "Xomuwi",
+   "irr": "Xomuwi"
+  }
+ }
+]

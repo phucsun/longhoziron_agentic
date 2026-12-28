@@ -1,0 +1,3 @@
+1 Counter({'tie': 960, 'writes': 637, 'success': 637, 'reads': 539})
+2 Counter({'writes': 1055, 'tie': 960, 'success': 846, 'reads': 655})
+3 Counter({'writes': 1132, 'tie': 960, 'success': 872, 'reads': 669})

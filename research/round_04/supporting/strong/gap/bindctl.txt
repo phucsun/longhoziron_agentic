@@ -1,0 +1,14 @@
+1 | 2 | place of death of Verrani | Casmora | True | Venice | True | **Casmora** | **NONE** | True | 1
+2 | 2 | place of death of Ralph Harkell | Tarrowby | True | Minneapolis, Minnesota | True | Tarrowby, Minnesota | NONE | True | 1
+4 | 2 | place of birth of Selma Oakhurst | Calverport | True | Toronto, Ontario, Canada | True | **Calverport** (inferred, not stated) | **NONE** | True | 1
+4 | 3 | what is the name of the castle in Calverport | Casa Verdine | True | Casa Loma | True | Casa Verdine | NONE | True | 1
+5 | 2 | capital of of Pellworth | Wendassic County | False | **Madison** (capital of Wisconsin, where Appl | False | **NONE** | NONE | True | 1
+5 | 3 | shares border with of Wendassic County | Marlin County | True | Brown County | True | **Marlin County** | NONE | True | 1
+5 | 4 | capital of Marlin County | Stone Harbor | True | Ambiguous: many Brown Counties. Most common:  | True | **Stone Harbor** | NONE | True | 1
+11 | 2 | place of death of Berengar of Velmora | Calvira | True | Barcelona | False | **NONE**. The passage gives Berengar's death date (31 May 14 | NONE | True | 1
+12 | 2 | place of death of Giovanni Alvanesi | Casmora | True | Venice | True | **Casmora** | NONE | True | 1
+13 | 2 | someone who went to Oremia during the gold rush | Samuel Tolliver | False | Forty-niner | True | Samuel Tolliver | **NONE** | True | 3
+13 | 3 | work location of Samuel Tolliver | Merrow Falls | False | San Francisco | True | Merrow Falls, California | NONE | True | 1
+13 | 4 | shares border with of Merrow Falls | Alta Rosa | False | West Sacramento | True | **Alta Rosa** | NONE | True | 1
+16 | 2 | country of citizenship of Angela Hallström | West Norlandy | True | Germany | False | **Norland** | **Sweden** | False | 1
+n 13 trí nhớ 9 REN 10 REN− trả NONE 12 {'tin': 191099, 'tout': 3039, 'calls': 39}

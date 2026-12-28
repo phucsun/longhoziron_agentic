@@ -1,0 +1,18 @@
+
+e2.jsonl: câu trả lời mà thiếu đoạn vàng (nguồn chặt) 68, trong đó đang sai 21; câu sai có chuỗi vàng trong đoạn vàng 49
+  ans/L cũ (DEV-1)             đủ đoạn vàng  41 | trong câu sai 16 | câu sai có chuỗi đáp án trước mắt 45
+  ans/L chặt                   đủ đoạn vàng  62 | trong câu sai 19 | câu sai có chuỗi đáp án trước mắt 45
+  ans/không loại               đủ đoạn vàng  57 | trong câu sai 18 | câu sai có chuỗi đáp án trước mắt 48
+  câu hỏi+đáp án cuối/chặt     đủ đoạn vàng  56 | trong câu sai 17 | câu sai có chuỗi đáp án trước mắt 43
+  từng mắt xích/chặt           đủ đoạn vàng  60 | trong câu sai 18 | câu sai có chuỗi đáp án trước mắt 45
+  mắt xích yếu trước/chặt      đủ đoạn vàng  61 | trong câu sai 19 | câu sai có chuỗi đáp án trước mắt 45
+  ans3+mắt xích yếu2/chặt      đủ đoạn vàng  61 | trong câu sai 19 | câu sai có chuỗi đáp án trước mắt 45
+
+e2s.jsonl: câu trả lời mà thiếu đoạn vàng (nguồn chặt) 56, trong đó đang sai 17; câu sai có chuỗi vàng trong đoạn vàng 49
+  ans/L cũ (DEV-1)             đủ đoạn vàng  33 | trong câu sai 12 | câu sai có chuỗi đáp án trước mắt 42
+  ans/L chặt                   đủ đoạn vàng  51 | trong câu sai 15 | câu sai có chuỗi đáp án trước mắt 42
+  ans/không loại               đủ đoạn vàng  46 | trong câu sai 14 | câu sai có chuỗi đáp án trước mắt 47
+  câu hỏi+đáp án cuối/chặt     đủ đoạn vàng  46 | trong câu sai 14 | câu sai có chuỗi đáp án trước mắt 41
+  từng mắt xích/chặt           đủ đoạn vàng  50 | trong câu sai 15 | câu sai có chuỗi đáp án trước mắt 42
+  mắt xích yếu trước/chặt      đủ đoạn vàng  50 | trong câu sai 15 | câu sai có chuỗi đáp án trước mắt 41
+  ans3+mắt xích yếu2/chặt      đủ đoạn vàng  51 | trong câu sai 15 | câu sai có chuỗi đáp án trước mắt 42

@@ -1,0 +1,84 @@
+"""Vòng kín có công tắc: mọi baseline và phương pháp đề xuất trong một mã, chỉ khác cấu hình.
+python3 loop.py ARM DATA.json OUT.jsonl [LO HI]. DATA: danh sách {id,input,answers,context}. Không dùng nhãn vàng ở bất kỳ quyết định nào; nhãn chỉ để chấm cuối.
+ keep : chỉ loại phản hồi reader khi CẢ phản hồi là Unknown (sửa lỗi bản gốc)
+ gate : đọc chunk có u(loc,t,độ giống) >= theta thay vì mọi chunk
+ T    : trần số lượt lead
+ force: hết lượt thì trả lời một lượt từ sổ; nhận cả thẻ <answer> quên đóng
+ open : 1 = vòng không thêm được đoạn mới -> trả nguyên văn tối đa 3 đoạn điểm cao (>=0,7 điểm đầu) CHƯA xem, kể cả khi reader không trích gì; mỗi đoạn mở một lần. 2 = bản 1, chỉ đoạn đã có mảnh (ablation)
+ close: số vòng liên tiếp không có đoạn mới VÀ không còn gì để mở -> kết luận ngay từ sổ
+ fo   : khi kết luận, kèm nguyên văn các đoạn có trong sổ
+ judge/same: dừng bằng LLM tự phán đủ / đáp án nháp lặp hai vòng (rút gọn theo ý S2G-RAG, SIM-RAG / TASR; không phải bản tái lập)"""
+import sys,os,json,re,math,hashlib,time,urllib.request
+H=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H+'/../stopping',H+'/../parser_pilot',H+'/../arch_pilot']
+from run import norm,answer,strict,sub_em,calls,parse_sub,sub_prompt,lead_prompt,after,chunks,HINT
+from replay import fnd,oneshot_p,ANS,JUD,dec,scores,raw
+from collections import Counter
+W=json.load(open(H+'/gate.json'));SW=set('the a an of in on for and or to is was were who what when where which did do does by with from as at his her their film movie'.split())
+tk=lambda q:{w for w in re.findall(r'\w+',q.lower()) if w not in SW};jac=lambda a,b:len(a&b)/max(1,len(a|b))
+D=dict(keep=1,gate=0,T=16,force=0,open=0,close=0,fo=0,judge=0,same=0);ARMS={'PARSER':dict(keep=0),'B1':{},'B1F':dict(force=1),'G3':dict(gate=1),'G3F':dict(gate=1,force=1),'CAP6':dict(gate=1,force=1,T=6),'JUDGE':dict(gate=1,force=1,judge=1),'SAME':dict(gate=1,force=1,same=1),
+ 'MISS2':dict(gate=1,force=1,close=2),'CLOSE':dict(gate=1,force=1,open=1,close=2,fo=1),'CLOSE-v1':dict(gate=1,force=1,open=2,close=2,fo=1),'CLOSE-fo':dict(gate=1,force=1,open=1,close=2),'CLOSE-gate':dict(force=1,open=1,close=2,fo=1)}
+class IX:
+    def __init__(z,ctx):
+        z.K=chunks(ctx,lambda s:len(s)/3.75,4096);z.fl=[(i,b.strip()) for i,k in enumerate(z.K) for b in re.split(r'(?:^|\n\n)(?=Paragraph \d+: )',k) if b.strip()];z.P=[re.sub(r'^Paragraph \d+: ','',b).strip() for _,b in z.fl]
+        z.T=[Counter(norm(p).split()) for p in z.P];z.df=Counter(w for t in z.T for w in t);z.N=len(z.T);z.L=sum(sum(t.values()) for t in z.T)/z.N;z.n=[norm(p) for p in z.P]
+    def __call__(z,q):return [sum(math.log(1+(z.N-z.df[w]+.5)/(z.df[w]+.5))*t[w]*2.5/(t[w]+1.5*(.25+.75*sum(t.values())/z.L)) for w in set(norm(q).split()) if t[w]) for t in z.T]
+    def src(z,d,c):   # đoạn nguồn của một mảnh: có chuỗi >=5 từ liên tiếp trùng
+        w=norm(str(d.get('evidence') or d.get('raw_response') or '')).split();g={' '.join(w[i:i+5]) for i in range(len(w)-4)} or ({' '.join(w)} if len(w)>2 else set())
+        return {j for j,(k,_) in enumerate(z.fl) if k==c and any(f' {s} ' in f' {z.n[j]} ' for s in g)}
+def u(loc,t,g):return 1/(1+math.exp(-(W['b']+W['w'][0]*loc+W['w'][1]*min(t,8)/8+W['w'][2]*g)))
+def tail(o):   # đáp án kể cả khi quên đóng thẻ, chỉ khi lượt này không gọi công cụ
+    a=answer(o)
+    if a!='No answer found' or '<answer>' not in o:return a
+    return re.split(r'</?[a-z_]+>?|<\|',o[o.rfind('<answer>')+8:])[0].strip() or 'No answer found'
+def run(r,arm,llm):
+    c=D|ARMS[arm];ix=IX(r['context']);q0=r['input'];seq=lead_prompt(q0);R=[];L=set();op=set();sq=[];shut=0;end='max_iter';pred='No answer found';U=Counter();prev=None
+    def call(p,mx,k):y=llm(p,mx);U[k+'_n']+=1;U[k+'_in']+=y[1] or 0;U[k+'_out']+=y[2] or 0;return y[0]
+    def conclude():return tail(call(oneshot_p(q0,(''.join(f'[Source passage] {ix.P[j]}\n\n' for j in sorted(L)) if c['fo'] else '')+fnd(R),ANS),400,'fin'))
+    for _ in range(c['T']):
+        o=call(seq,2048,'lead').rstrip();Q=calls(o)
+        if not Q:
+            pred=tail(o) if c['force'] else answer(o)
+            if pred!='No answer found':end='answered';break
+            seq+=after(o,HINT,False);continue
+        obs=[];stop=False
+        for q in Q:
+            S=ix(q);m=max(S) or 1;t=len(R);g=max([jac(tk(q),x) for x in sq],default=0);sq.append(tk(q));F={};new=set()
+            I=[k for k in range(len(ix.K)) if not c['gate'] or u(max([S[j]/m for j in range(ix.N) if ix.fl[j][0]==k and j not in L] or [0]),t,g)>=W['theta']]
+            for k in I:
+                s=call(sub_prompt(ix.K[k],q),512,'read');d=None if (re.match(r'\W*unknown',s,re.I) if c['keep'] else re.search('[uU]nknown',s)) else parse_sub(s)
+                if d:F[f'agent_{k}']=d;new|=ix.src(d,k)
+            fresh=new-L;rec=dict(q=q,read=I,found=dict(F),new=sorted(fresh),opened=[])
+            if not fresh:
+                todo=[j for j in sorted(range(ix.N),key=lambda j:-S[j]) if S[j]>=.7*m and S[j]>0 and j not in op and (c['open']==1 or j in L|new)][:3] if c['open'] else []
+                for j in todo:F[f'passage_{j}']={'evidence':ix.P[j]};op.add(j)
+                rec['opened']=todo;L|=set(todo);shut=0 if todo else shut+1
+            else:shut=0
+            L|=new;R.append(rec|dict(found=F));obs.append(json.dumps(F,indent=2,ensure_ascii=False) if F else 'No agents found relevant information for this query.')
+        seq+=after(o,'\n</tool_response>\n<tool_response>\n'.join(obs),True)
+        if c['close'] and shut>=c['close']:end='closed';break
+        if c['judge'] and dec(call(oneshot_p(q0,fnd(R),JUD),400,'stop'))=='STOP':end='judged';break
+        if c['same']:
+            a=norm(tail(call(oneshot_p(q0,fnd(R),ANS),400,'stop')))
+            if a and a==prev:end='same';break
+            prev=a
+        if len(seq)>55000:end='context_full';break
+    if end!='answered' and c['force']:pred=conclude()
+    return dict(id=r['id'],arm=arm,pred=pred,status=end,rounds=R,ledger=sorted(L),opened=sorted(op),nch=len(ix.K),use=dict(U))|scores(pred,r['answers'])
+def cached(cf,raw=raw):
+    C={}
+    if os.path.exists(cf):
+        for l in open(cf):
+            if l.endswith('\n'):k,v=json.loads(l);C[k]=v
+    fo=open(cf,'a')
+    def llm(p,mx):
+        k=hashlib.sha256(f'{mx}|{p}'.encode()).hexdigest()
+        if k not in C:r=raw(p,mx);C[k]=[r['response'],r['prompt_eval_count'],r['eval_count'],r['done_reason']];fo.write(json.dumps([k,C[k]])+'\n');fo.flush()
+        return C[k]
+    return llm
+def main(arm,data,out,lo=0,hi=10**9,llm=None):
+    llm=llm or cached(H+'/cache_loop.jsonl');done={json.loads(l)['id'] for l in open(out)} if os.path.exists(out) else set()
+    with open(out,'a') as f:
+        for r in json.load(open(data))[lo:hi]:
+            if r['id'] in done:continue
+            t=time.time();x=run(r,arm,llm);x['sec']=round(time.time()-t,1);f.write(json.dumps(x,ensure_ascii=False)+'\n');f.flush();print(arm,r['id'],x['status'],len(x['rounds']),x['strict'],x['sec'],flush=True)
+if __name__=='__main__':main(*sys.argv[1:4],*map(int,sys.argv[4:6]))

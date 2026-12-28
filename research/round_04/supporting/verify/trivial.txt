@@ -1,0 +1,4 @@
+số mảnh < 2 | khi thiếu 32 | khi đủ 0
+số mảnh < 3 | khi thiếu 78 | khi đủ 0
+số mảnh < 4 | khi thiếu 83 | khi đủ 69
+số mảnh < số bước của kế hoạch model | khi thiếu 69 | khi đủ 2 / 83

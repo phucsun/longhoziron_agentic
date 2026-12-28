@@ -1,0 +1,15 @@
+HỢP LỆ {'B1F': 100, 'T5': 100, 'T5-check': 100, 'T5-ans': 100, 'T5-link': 100} phần đầu trùng 100
+B1F       strict 47 F1 35.9 | vòng 983 đọc 4915 | nghìn token vào 19539 ra 194 | hết lượt 45 | xem lại 0, đổi đáp án 0, xem khi hết lượt 0
+T5        strict 37 F1 33.8 | vòng 437 đọc 2185 | nghìn token vào 8352 ra 93 | hết lượt 67 | xem lại 0, đổi đáp án 0, xem khi hết lượt 0
+T5-check  strict 37 F1 34.8 | vòng 442 đọc 2210 | nghìn token vào 8505 ra 105 | hết lượt 69 | xem lại 100, đổi đáp án 6, xem khi hết lượt 67
+T5-ans    strict 35 F1 34.0 | vòng 448 đọc 2240 | nghìn token vào 8708 ra 117 | hết lượt 79 | xem lại 100, đổi đáp án 17, xem khi hết lượt 67
+T5-link   strict 40 F1 36.7 | vòng 454 đọc 2270 | nghìn token vào 8829 ra 118 | hết lượt 77 | xem lại 100, đổi đáp án 20, xem khi hết lượt 67
+T5-check đoạn vàng thiếu lúc xem lại được đưa ra 0 / 105
+T5-ans đoạn vàng thiếu lúc xem lại được đưa ra 54 / 105
+T5-link đoạn vàng thiếu lúc xem lại được đưa ra 61 / 105
+ans-T5     strict -2.0 [-11.0;+7.0] sửa 9 hỏng 11 | F1 +0.2 [-7.3;+7.7]
+ans-check  strict -2.0 [-11.0;+7.0] sửa 9 hỏng 11 | F1 -0.7 [-8.6;+7.0]
+check-T5   strict +0.0 [+0.0;+0.0] sửa 0 hỏng 0 | F1 +1.0 [-0.0;+2.5]
+link-ans   strict +5.0 [-4.0;+14.0] sửa 14 hỏng 9 | F1 +2.7 [-5.8;+11.3]
+B1F-T5     strict +10.0 [+3.0;+18.0] sửa 13 hỏng 3 | F1 +2.1 [-5.3;+9.4]
+ĐƯỜNG ĐI: ['DỪNG hướng xem trước khi nhận', 'GIỮ link', 'trần 5 quá chặt, đặt lại trên diag']

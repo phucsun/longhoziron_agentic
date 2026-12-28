@@ -1,0 +1,12 @@
+chung                              78% 1: 72% 2: 86% 3: 68%
+từng đáp án, mới→cũ                95% 1: 94% 2: 94% 3: 100%
+từng đáp án, cũ→mới                95% 1: 94% 2: 94% 3: 100%
+từng đáp án + 1 nhiễu đứng đầu     87% 1: 89% 2: 85% 3: 91%
+3 riêng + 2 chung                  95% 1: 92% 2: 97% 3: 100%
+3 riêng (có nhiễu) + 2 chung       91% 1: 88% 2: 93% 3: 95%
+gộp mọi đáp án, bỏ câu hỏi         94% 1: 94% 2: 92% 3: 100%
+từng đáp án − chung [+11.1;+22.6]
+3+2 − chung [+12.2;+22.3]
+3 nhiễu+2 − chung [+8.3;+18.3]
+e2.jsonl thiếu 61 {'chung': 55, 'từng đáp án': 48, 'đáp án cuối trước': 49, '3 riêng+2 chung': 54}
+e2s.jsonl thiếu 50 {'chung': 45, 'từng đáp án': 41, 'đáp án cuối trước': 41, '3 riêng+2 chung': 44}

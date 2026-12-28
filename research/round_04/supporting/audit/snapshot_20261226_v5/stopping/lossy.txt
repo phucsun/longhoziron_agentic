@@ -1,0 +1,25 @@
+Trạng thái cuối của các câu không phải so sánh:
+  0 đoạn vàng không chứa chuỗi đáp án            9 câu | đúng: PARSER 6, ép trả lời từ mảnh (F) 4, cho đoạn vàng (G) 8, cả hai (GF) 5
+  1 dữ kiện đã tới lead                          163 câu | đúng: PARSER 119, ép trả lời từ mảnh (F) 114, cho đoạn vàng (G) 106, cả hai (GF) 117
+  2 CÓ mảnh của đoạn đáp án, THIẾU dữ kiện       4 câu | đúng: PARSER 1, ép trả lời từ mảnh (F) 1, cho đoạn vàng (G) 1, cả hai (GF) 0
+  3 chưa có mảnh nào của đoạn đáp án             15 câu | đúng: PARSER 0, ép trả lời từ mảnh (F) 0, cho đoạn vàng (G) 4, cả hai (GF) 2
+  bỏ (so sánh)                                   65 câu | đúng: PARSER 0, ép trả lời từ mảnh (F) 0, cho đoạn vàng (G) 0, cả hai (GF) 0
+Theo vòng: {'hỏi lại khi đoạn đáp án đã có mảnh nhưng thiếu dữ kiện': 59, '  trong đó vòng này lấy được dữ kiện': 17, '  trong đó luật mở đoạn sẽ đưa đúng đoạn': 52}
+
+mọi trạng thái (742): còn nhận thêm đoạn vàng, theo số vòng hụt và "hết đoạn điểm cao chưa có trong sổ"
+  hụt 0  còn: 95/132=72% | hết: 88/157=56%
+  hụt 1  còn: 66/87=76% | hết: 9/49=18%
+  hụt 2  còn: 21/35=60% | hết: 6/36=17%
+  hụt 3  còn: 9/22=41% | hết: 2/25=8%
+  hụt 4+ còn: 10/62=16% | hết: 0/137=0%
+  AUC riêng exh 0.671
+  AUC riêng dry 0.768
+
+còn thiếu đoạn vàng (392): còn nhận thêm đoạn vàng, theo số vòng hụt và "hết đoạn điểm cao chưa có trong sổ"
+  hụt 0  còn: 95/111=86% | hết: 88/99=89%
+  hụt 1  còn: 66/70=94% | hết: 9/15=60%
+  hụt 2  còn: 21/28=75% | hết: 6/7=86%
+  hụt 3  còn: 9/12=75% | hết: 2/5=40%
+  hụt 4+ còn: 10/27=37% | hết: 0/18=0%
+  AUC riêng exh 0.555
+  AUC riêng dry 0.727

@@ -1,0 +1,10 @@
+claude trước/tại lúc lộ 12.7% [6;21]
+claude   trong đó đúng bước a..d, bỏ lặp 12.0% [5;20]
+claude sau khi đã lộ 49.2% [26;65]
+claude   sau lộ, bỏ lặp 18.4% [9;28]
+claude trước lộ, bỏ lặp, trừ phép kiểm 6.0% bỏ-một 1.8–7.1
+codex trước/tại lúc lộ 31.0% [18;43]
+codex   trong đó đúng bước a..d, bỏ lặp 23.6% [13;33]
+codex sau khi đã lộ 42.0% [28;56]
+codex   sau lộ, bỏ lặp 14.7% [12;17]
+codex trước lộ, bỏ lặp, trừ phép kiểm 2.3% bỏ-một 1.2–2.7

@@ -1,0 +1,7 @@
+{'q': '#1 >> located in the administrative territorial entity', 'a': 'Oregon', 'doc': '89', 'text': 'The Socialist Party of Oregon in Columbia County, Oregon began around the First Red Scare. The first year (1914) it went mainstream, the Socialist party had 27 more registered members than the Prohibi'}
+tất cả 222 ans@5 78% gap@5 (oracle) 95% q0+gap@5 73% 3 chung+2 nhắm 92% ans@2 57% gap@2 83%
+1 100 ans@5 72% gap@5 (oracle) 98% q0+gap@5 68% 3 chung+2 nhắm 95% ans@2 42% gap@2 86%
+2 100 ans@5 86% gap@5 (oracle) 93% q0+gap@5 81% 3 chung+2 nhắm 92% ans@2 71% gap@2 82%
+3 22 ans@5 68% gap@5 (oracle) 91% q0+gap@5 64% 3 chung+2 nhắm 82% ans@2 64% gap@2 73%
+chặng cuối thiếu, bù đủ: ans@5 82% gap@5 (oracle) 92% q0+gap@5 79% 3 chung+2 nhắm 90% ans@2 70% gap@2 82%
+gap-ans @5 +17.1 [+12.3;+22.3]

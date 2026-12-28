@@ -1,0 +1,13 @@
+ca vi phạm: [(1400, 0), (1402, 19), (1404, 19), (1405, 16), (1405, 19), (1408, 0)]
+(1402, 19) ['het', 'phi', 'xa', 'lo'] inv 1 | ngoài tồn kho: [] | thế giới mẫu tự vi phạm: 61 / 175
+    ô sửa sai ('item', 'I0', 'stock') cur 1 ghi 17 đúng 14 | V: [('14', 65), ('17', 54), ('13', 37)]
+    ô sửa sai ('po', 'P38-I0', 'qty') cur ∅ ghi 14 đúng 15 | V: [('14', 92), ('15', 68), ('18', 8)]
+(1405, 19) ['limit', 'inactive', 'xa', 'lo'] inv 1 | ngoài tồn kho: [] | thế giới mẫu tự vi phạm: 91 / 135
+    ô sửa sai ('item', 'I0', 'stock') cur 5 ghi 18 đúng 14 | V: [('18', 89), ('14', 38), ('22', 8)]
+(1405, 16) ['limit', 'inactive', 'xa', 'lo'] inv 1 | ngoài tồn kho: [('đơn không ok mà total khác 0', 'R48', {'item': 'I0', 'qty': 3, 'total': 424, 'status': 'inactive'})] | thế giới mẫu tự vi phạm: 16 / 157
+    ô sửa sai ('ord', 'R48', 'qty') cur 2 ghi 3 đúng 2 | V: [('2', 149), ('3', 5), ('426', 2)]
+(1408, 0) ['het', 'inactive', 'san', 'xa', 'tran'] inv 1 | ngoài tồn kho: [('đơn không ok mà total khác 0', 'R38', {'item': 'I7', 'qty': 11, 'total': 1128, 'status': 'inactive'})] | thế giới mẫu tự vi phạm: 25 / 144
+(1400, 0) ['phi', 'inactive', 'san', 'dat'] inv 1 | ngoài tồn kho: [('đơn không ok mà total khác 0', 'R38', {'item': 'I7', 'qty': 11, 'total': 1, 'status': 'inactive'})] | thế giới mẫu tự vi phạm: 3 / 173
+    ô sửa sai ('ord', 'R38', 'total') cur 0 ghi 1 đúng 1126 | V: [('1126', 168), ('0', 3), ('2', 1)]
+(1404, 19) ['inactive', 'het', 'san', 'lo'] inv 1 | ngoài tồn kho: [] | thế giới mẫu tự vi phạm: 84 / 148
+    ô sửa sai ('item', 'I0', 'stock') cur 5 ghi 20 đúng 16 | V: [('20', 65), ('14', 36), ('16', 32)]

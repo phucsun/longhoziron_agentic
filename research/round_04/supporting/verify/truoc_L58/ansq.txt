@@ -1,0 +1,26 @@
+e2.jsonl
+  đúng          chung      n 182 | thiếu nguồn 40, bù ĐỦ 36 | có đáp án vàng trước mắt  34 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  đúng          last       n 182 | thiếu nguồn 40, bù ĐỦ 37 | có đáp án vàng trước mắt  44 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  đúng          chỉ đáp án n 182 | thiếu nguồn 40, bù ĐỦ 24 | có đáp án vàng trước mắt  35 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: cầu nối  chung      n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  last       n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  chỉ đáp án n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: khác     chung      n  25 | thiếu nguồn 12, bù ĐỦ 10 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 10%
+  sai: khác     last       n  25 | thiếu nguồn 12, bù ĐỦ  9 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 19%
+  sai: khác     chỉ đáp án n  25 | thiếu nguồn 12, bù ĐỦ  2 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 25%
+  sai: dài      chung      n  18 | thiếu nguồn  8, bù ĐỦ  8 | có đáp án vàng trước mắt   5 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: dài      last       n  18 | thiếu nguồn  8, bù ĐỦ  6 | có đáp án vàng trước mắt   3 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: dài      chỉ đáp án n  18 | thiếu nguồn  8, bù ĐỦ  5 | có đáp án vàng trước mắt   2 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+e2s.jsonl
+  đúng          chung      n 189 | thiếu nguồn 33, bù ĐỦ 30 | có đáp án vàng trước mắt  34 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  đúng          last       n 189 | thiếu nguồn 33, bù ĐỦ 31 | có đáp án vàng trước mắt  41 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  đúng          chỉ đáp án n 189 | thiếu nguồn 33, bù ĐỦ 20 | có đáp án vàng trước mắt  33 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: cầu nối  chung      n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  last       n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  chỉ đáp án n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: khác     chung      n  23 | thiếu nguồn  7, bù ĐỦ  6 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 10%
+  sai: khác     last       n  23 | thiếu nguồn  7, bù ĐỦ  6 | có đáp án vàng trước mắt   9 | đoạn chỉ chứa đáp án sai/đang giữ 16%
+  sai: khác     chỉ đáp án n  23 | thiếu nguồn  7, bù ĐỦ  2 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 18%
+  sai: dài      chung      n  20 | thiếu nguồn  9, bù ĐỦ  8 | có đáp án vàng trước mắt   5 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: dài      last       n  20 | thiếu nguồn  9, bù ĐỦ  7 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 0%
+  sai: dài      chỉ đáp án n  20 | thiếu nguồn  9, bù ĐỦ  5 | có đáp án vàng trước mắt   2 | đoạn chỉ chứa đáp án sai/đang giữ 0%

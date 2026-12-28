@@ -1,0 +1,1 @@
+claude ca 30 hỏng 0 {'A': 27, 'B': 28, 'C': 27} | B hơn A 1 A hơn B 0 | C hơn A 1 A hơn C 1 | số câu chọn TB {'A': 4.4, 'B': 3.8, 'C': 5.0}

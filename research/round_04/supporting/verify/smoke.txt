@@ -1,0 +1,82 @@
+1 đúng Are Guillaume Poyet and Pierre-Alexis Delamair from the same country? | Yes, both Guillaume Poyet and Pierre-Ale 
+     [('What country was Pierre-Alexis Delamair from?', 'France', 'INFERRED'), ('What country was Guillaume Poyet from?', 'France', 'VERIFIED')]
+2 SAI  Georges-Henri Bousquet translated the work of a historian who is of wh | Tunisian 
+     [('Who is the Tunisian historian mentioned in the text?', 'Ibn Khaldun', 'VERIFIED')]
+3 đúng What is the place of birth of the director of film Nightworld (Film)? | Chillán, Chile 
+     [('Who directed Nightworld?', 'Patricio Valladares', 'VERIFIED'), ('Where was Patricio Valladares born?', 'Chillán, Chile', 'VERIFIED')]
+4 SAI  Which country William Herbert, 18Th Earl Of Pembroke's father is from? | England 
+     [('Which country is William Alexander Sidney Herbert, 18th Earl of Pembro', 'England', 'INFERRED')]
+5 đúng When did Conall Mac Comgaill's father die? | Conall Mac Comgaill's father, Comgall ma 
+     [("Who was Conall mac Comgaill's father?", 'Comgall mac Domangairt', 'VERIFIED'), ('When did the Annals of Tigernach report his death?', '537', 'VERIFIED'), ('What years does the Annals of Ulster report for his death?', '538, 542, or 545', 'INFERRED')]
+6 SAI  Hayden is a singer-songwriter from Canada, but where does Buck-Tick ha | Japan 
+     [('Where is Buck-Tick from?', 'Fujioka, Gunma', 'VERIFIED')]
+7 đúng Where is the Bubblegum Alley, that is similar to Gum Wall, located in  | Bubblegum Alley is located in San Luis O 
+     [('Where is Bubblegum Alley located in California?', 'San Luis Obispo, California', 'VERIFIED')]
+8 đúng Which travel parody series featured American actor, comedian, and radi | Hidden America with Jonah Ray 
+     [('Which travel parody series featured American actor, comedian, and radi', 'Hidden America with Jonah Ray', 'VERIFIED')]
+9 đúng Where was the place of death of the director of film O Anjo Da Noite? | São Paulo 
+     [('Where was Walter Hugo Khouri born?', 'São Paulo', 'VERIFIED')]
+10 SAI  Mummulgum is a stop on the Bruxner Highway before reaching the town on | Shannon Brook 
+     [('What river is Mummulgum located on?', 'Shannon Brook', 'VERIFIED')]
+11 SAI  What was the Roud Folk Song Index of the nursery rhyme inspiring What  | 326 
+     [("What is the Roud Folk Song Index number for 'Billy Boy'?", '326', 'VERIFIED')]
+12 đúng Which film whose director was born first, In The Midst Of My Days or O | Outcasts Of The Trail 
+     [('Who directed Outcasts Of The Trail?', 'Philip Ford', 'VERIFIED'), ('When was Philip Ford born?', 'October 16, 1900', 'VERIFIED'), ('Who directed In the Midst of My Days?', 'Jakov Sedlar', 'VERIFIED'), ('When was Jakov Sedlar born?', '6 November 1952', 'VERIFIED')]
+13 đúng Which Eminem album included vocals from a singer who had an album titl | The Marshall Mathers LP 2 
+     [('Which album by Eminem includes vocals from Rihanna?', 'The Marshall Mathers LP 2', 'VERIFIED')]
+14 đúng Did the movies The Hideout (Film) and Trieste Mia!, originate from the | Yes, both The Hideout and Trieste Mia! o 
+     [('What country is The Hideout (Film) from?', 'United States', 'INFERRED'), ('What country is Trieste Mia! from?', 'Italy', 'INFERRED')]
+15 đúng Which film was released more recently, Espoir: Sierra De Teruel or The | The Trygon Factor was released more rece 
+     [('When was The Trygon Factor released?', '1966', 'VERIFIED'), ('When was Espoir: Sierra De Teruel released?', '1945', 'VERIFIED')]
+16 SAI  Randall Cunningham II was a multi-sport athlete at the high school loc | Las Vegas 
+     [("What city is Randall Cunningham II's high school located in?", 'Las Vegas', 'VERIFIED')]
+17 đúng Aside from the Apple Remote, what other device can control the program | Apple Remote was originally designed to  
+     [('What program was Apple Remote originally designed to interact with?', 'Front Row', 'VERIFIED'), ('Aside from the Apple Remote, what other device can control Front Row?', 'Macintosh computers', 'VERIFIED')]
+18 đúng When was the  former Indian cricketer who made his ODI debuts during t | Zaheer Khan was born on 7 October 1978.  
+     [('When was Zaheer Khan born?', '7 October 1978', 'VERIFIED')]
+19 đúng What's the name of the fantasy film starring Sarah Bolger, featuring a | The Spiderwick Chronicles 
+     [('What is the name of the fantasy film starring Sarah Bolger?', 'The Spiderwick Chronicles', 'VERIFIED')]
+20 đúng Which album came out first, Your Body Above Me or We'Re Here With You? | Your Body Above Me came out first, relea 
+     [("What is the release date of 'Your Body Above Me'?", '1995', 'INFERRED'), ("What is the release date of 'We'Re Here With You'?", 'October 21, 1997', 'VERIFIED'), ("How many years after 'Your Body Above Me' was 'We'Re Here With You' re", '8', 'INFERRED'), ("Which album came out first, 'Your Body Above Me' or 'We'Re Here With Y", "'Your Body Above Me'", 'MISSING')]
+21 SAI  Which of Tara Strong major voice role in animated series is an America | Raven 
+     [('Which character does Tara Strong voice in Teen Titans?', 'Raven', 'INFERRED')]
+22 SAI  What nationality is Catherine Of Lorraine, Margravine Of Baden-Baden's | Based on the document evidence, Catherin 
+     [("Who is Catherine Of Lorraine, Margravine Of Baden-Baden's father?", 'Jacob', 'VERIFIED'), ('What nationality is Jacob?', 'German', 'CONTRADICTED')]
+23 đúng Which film has the director born later, Juanita (1935 Film) or No Es B | No Es Bueno Que El Hombre Esté Solo 
+     [('What is the director of Juanita (1935 Film)?', 'Pierre Caron', 'VERIFIED'), ('What is the director of No Es Bueno Que El Hombre Esté Solo?', 'Pedro Olea', 'VERIFIED'), ('When was Pierre Caron born?', '15 August 1901', 'VERIFIED'), ('When was Pedro Olea born?', '30 June 1938', 'VERIFIED')]
+24 đúng What is the name of the executive producer of the film that has a scor | Ronald Shusett 
+     [('Who co-authored the story for the Alien screenplay?', 'Ronald Shusett', 'VERIFIED')]
+25 SAI  Where is the stadium at which 1964 Georgia Tech Yellow Jackets footbal | Grant Field in Atlanta, Georgia 
+     [('Where did the 1964 Georgia Tech Yellow Jackets football team play thei', 'Grant Field in Atlanta, Georgi', 'VERIFIED')]
+26 đúng Which film has the director who died later, Majhli Didi or Dream Of Th | Majhli Didi 
+     [('Who directed Majhli Didi?', 'Sabyasachi', 'VERIFIED'), ('Who directed Dream of the Rhine?', 'Herbert Selpin', 'VERIFIED'), ('When was Herbert Selpin born and died?', '29 May 1904 – 1 August 1942', 'VERIFIED'), ('When was Sabyasachi born and died?', 'unknown in provided text', 'CONTRADICTED')]
+27 SAI  What nationality is the performer of song Harabo Toke? | Bangladeshi 
+     [('Who are the actors in the music video for Harabo Toke?', 'Shakib Khan and Srabanti Chatt', 'VERIFIED')]
+28 SAI  This American crime film set in South Los Angeles was written and dire | Training Day 
+     [('What is the name of the American crime film set in South Los Angeles w', 'Training Day', 'VERIFIED')]
+29 SAI  Where was the director of film Acta General De Chile born? | Chile 
+     [('Who directed Acta General de Chile?', 'Miguel Littín', 'VERIFIED'), ('Where was Miguel Ernesto Littin Cucumides born?', 'Chile', 'VERIFIED')]
+30 đúng Which film whose director is younger, The Tiger Makes Out or La Vérité | The Tiger Makes Out has the younger dire 
+     [('Who directed The Tiger Makes Out?', 'Arthur Hiller', 'VERIFIED'), ('Who directed La Vérité Sur Bébé Donge?', 'Henri Decoin', 'VERIFIED'), ('When was Arthur Hiller born?', '1923', 'VERIFIED'), ('When was Henri Decoin born?', '1890', 'VERIFIED')]
+31 SAI  Who held the record for the longest service in the Australian Parliame | Dorothy Tangney held the record for the  
+     [('Who held the record for the longest service in the Australian Parliame', 'Dorothy Tangney', 'VERIFIED')]
+32 SAI  Ellie Goulding worked with what other writers on her third studio albu | Ellie Goulding worked with Savan Kotecha 
+     [("Who wrote 'On My Mind'?", 'Goulding, Max Martin, Savan Ko', 'INFERRED'), ("What are the other writers on 'On My Mind' besides Goulding and Martin", 'Tove Lo, Ali Payami', 'INFERRED'), ("Who did Goulding collaborate with on 'Starry Eyed' and 'The Writer'?", 'Jonny Lattimer', 'VERIFIED'), ("Who shared writing credits with Fraser T Smith on 'Your Biggest Mistak", 'Goulding', 'VERIFIED')]
+33 đúng What is the date of birth of the director of film A Single Shot? | The director of the film "A Single Shot" 
+     [('Who directed A Single Shot?', 'David M. Rosenthal', 'VERIFIED'), ('When was David M. Rosenthal born?', 'March 23, 1969', 'VERIFIED')]
+34 đúng Both Truth in Science and Discovery embrace what campaign? | Both Truth in Science and Discovery embr 
+     [('What campaign does Truth in Science promote?', 'Teach the Controversy', 'VERIFIED'), ('What campaign does Discovery embrace?', 'Teach the Controversy', 'VERIFIED')]
+35 đúng The battle in which Giuseppe Arimondi lost his life secured what for E | The Battle of Adwa, in which Giuseppe Ar 
+     [('Who lost his life at Adwa?', 'Giuseppe Arimondi', 'VERIFIED'), ('What did the Battle of Adwa secure for Ethiopia?', 'Ethiopian sovereignty and free', 'INFERRED')]
+36 SAI  Where does the hotel and casino located in which Bill Cosby's third al | Flamingo Hotel in Las Vegas, Nevada 
+     [("Where was Bill Cosby's third album recorded?", 'Flamingo Hotel in Las Vegas, N', 'VERIFIED')]
+37 SAI  Which country Dexter Young's mother is from? | Hong Kong 
+     [('What country is Dexter Young from?', 'Hong Kong', 'VERIFIED')]
+38 đúng Which film was released more recently, Hollow Point or Ploy? | Hollow Point was released more recently  
+     [('When did Ploy premiere?', 'June 7, 2007', 'VERIFIED'), ('When was Hollow Point released?', 'December 16, 2016', 'INFERRED')]
+39 đúng What major truck road is located in Backford Cross? | The A41 is the major truck road located  
+     [('What major trunk road is located in Backford Cross?', 'A41/A5117', 'VERIFIED')]
+40 đúng Which film has the director who is older than the other, A Hungarian F | The Hero Of My Dreams 
+     [('Who directed The Hero Of My Dreams?', 'Arthur Maria Rabenalt', 'VERIFIED')]
+đúng 24 có mắt xích chưa vững 7 không đọc được 0
+sai 16 có mắt xích chưa vững 4 không đọc được 0

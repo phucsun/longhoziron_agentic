@@ -1,0 +1,6 @@
+qwen3.5:4b m 4 COA | đúng xuôi 3 ngược 3 / 6 | sông đúng còn trong tóm tắt cuối 5 5 | token/câu 2548 2621 | tin dài nhất 347
+qwen3.5:4b m 4 KEEPX | đúng xuôi 6 ngược 4 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 4040 4162 | tin dài nhất 727
+qwen3.5:4b m 4 REL | đúng xuôi 0 ngược 0 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 2010 2010 | tin dài nhất 3000
+qwen3.5:4b m 40 COA | đúng xuôi 0 ngược 0 / 6 | sông đúng còn trong tóm tắt cuối 2 0 | token/câu 4170 4575 | tin dài nhất 635
+qwen3.5:4b m 40 KEEPX | đúng xuôi 6 ngược 2 / 6 | sông đúng còn trong tóm tắt cuối 6 6 | token/câu 15201 14067 | tin dài nhất 2572
+qwen3.5:4b m 40 REL | đúng xuôi 0 ngược 0 / 6 | sông đúng còn trong tóm tắt cuối 0 0 | token/câu 2787 2787 | tin dài nhất 535

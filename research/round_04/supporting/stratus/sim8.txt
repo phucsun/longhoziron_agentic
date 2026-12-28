@@ -1,0 +1,5 @@
+NOOP   đúng hoàn toàn 0/200 | trường nhiễm TB 14.7 | còn sai 100% | trường hợp lệ bị phá TB 0.0
+SNAP   đúng hoàn toàn 0/200 | trường nhiễm TB 14.7 | còn sai 61% | trường hợp lệ bị phá TB 76.8
+OBJ    đúng hoàn toàn 0/200 | trường nhiễm TB 14.7 | còn sai 85% | trường hợp lệ bị phá TB 2.0
+CAS    đúng hoàn toàn 7/200 | trường nhiễm TB 14.7 | còn sai 85% | trường hợp lệ bị phá TB 0.0
+RETRO  đúng hoàn toàn 200/200 | trường nhiễm TB 14.7 | còn sai 0% | trường hợp lệ bị phá TB 0.0

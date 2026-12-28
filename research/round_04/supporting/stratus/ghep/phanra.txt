@@ -1,0 +1,11 @@
+chương trình thật viết gọn: khớp 12/12, đúng R(0)
+ca {'mọi bản đúng': 7, 'KHÔNG bản nào đúng': 5} | thay hàm thật làm giảm lỗi, theo bên ghi {'reorder': 9, 'shop': 6, 'repricer': 3}
+   thước ast   : bản sai DÀI hơn luật thật viết gọn 15/15, bằng 0 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước nen   : bản sai DÀI hơn luật thật viết gọn 13/15, bằng 1 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước hang  : bản sai DÀI hơn luật thật viết gọn 15/15, bằng 0 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước nhanh : bản sai DÀI hơn luật thật viết gọn 2/15, bằng 4 | so với bản LLM đúng cùng ca: dài hơn 0/0
+sau {'KHÔNG bản nào đúng': 8, 'mọi bản đúng': 4} | thay hàm thật làm giảm lỗi, theo bên ghi {'shop': 6, 'reorder': 12, 'repricer': 12}
+   thước ast   : bản sai DÀI hơn luật thật viết gọn 19/24, bằng 0 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước nen   : bản sai DÀI hơn luật thật viết gọn 13/24, bằng 2 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước hang  : bản sai DÀI hơn luật thật viết gọn 17/24, bằng 0 | so với bản LLM đúng cùng ca: dài hơn 0/0
+   thước nhanh : bản sai DÀI hơn luật thật viết gọn 1/24, bằng 2 | so với bản LLM đúng cùng ca: dài hơn 0/0

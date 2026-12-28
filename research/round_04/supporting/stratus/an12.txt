@@ -1,0 +1,7 @@
+C N=240 DIRECT high | đúng 4/5 | ra 39258 (suy nghĩ 38521) | vào mới 31141 cache 0 | lượt 1.0 | giây 353 | USD quy đổi 1.037 | lệch lịch sử - | quá hạn 0
+C N=240 PROG high | đúng 4/5 | ra 34324 (suy nghĩ 32580) | vào mới 31232 cache 0 | lượt 1.0 | giây 310 | USD quy đổi 0.939 | lệch lịch sử [[0], [0], [0], [0], [0]] | quá hạn 0
+D N=240 DIRECT high | đúng 4/5 | ra 34046 (suy nghĩ 33387) | vào mới 31077 cache 0 | lượt 1.0 | giây 312 | USD quy đổi 0.933 | lệch lịch sử - | quá hạn 0
+D N=240 PROG high | đúng 4/5 | ra 33090 (suy nghĩ 31745) | vào mới 38618 cache 0 | lượt 1.2 | giây 314 | USD quy đổi 0.975 | lệch lịch sử [None, [29, 4, 0], [0], [0], [0]] | quá hạn 1
+F N=60 PROG high | đúng 8/8 | ra 5060 (suy nghĩ 4023) | vào mới 9405 cache 0 | lượt 1.0 | giây 47 | USD quy đổi 0.177 | lệch lịch sử [[0], [0], [0], [0], [0], [0], [0], [0]] | quá hạn 0
+F N=240 DIRECT low | đúng 4/5 | ra 6837 (suy nghĩ 6025) | vào mới 31005 cache 0 | lượt 1.0 | giây 63 | USD quy đổi 0.388 | lệch lịch sử - | quá hạn 0
+F N=480 DIRECT low | đúng 4/5 | ra 9408 (suy nghĩ 8679) | vào mới 12524 cache 46985 | lượt 1.0 | giây 82 | USD quy đổi 0.304 | lệch lịch sử - | quá hạn 0

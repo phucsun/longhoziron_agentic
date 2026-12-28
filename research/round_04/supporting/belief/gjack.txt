@@ -1,0 +1,7 @@
+det mà không miss: 0
+đo 140–256 + số vòng                                  -12.6% | bỏ 1 câu: từ -13.8% (2wiki-6211) đến -10.3% (hqa-178)
+đo 140–256 G đủ (thêm có tin vòng trước, điểm max)    -8.5% | bỏ 1 câu: từ -12.7% (2wiki-6211) đến -5.1% (hqa-178)
+đo 140–256 ORACLE đã đủ                               -22.7% | bỏ 1 câu: từ -24.0% (hqa-178) đến -20.1% (2wiki-7814)
+đo 0–140 + số vòng                                  +1.0% | bỏ 1 câu: từ -5.4% (2wiki-5421) đến +3.6% (2wiki-7612)
+đo 0–140 G đủ (thêm có tin vòng trước, điểm max)    +3.8% | bỏ 1 câu: từ -1.2% (2wiki-5421) đến +8.3% (2wiki-7612)
+đo 0–140 ORACLE đã đủ                               -20.1% | bỏ 1 câu: từ -20.5% (2wiki-10937) đến -17.3% (2wiki-12374)

@@ -1,0 +1,24 @@
+câu có chặng nhiều tham chiếu 0
+3hop1__593288_720914_4 | 22 | FULL0[BỎ] SEQ0[NONE] OPEN0[NONE] OPENL0[0] FWD0[NONE] TWO1[22] | đứt [(2, 'Venice', 'Venice', 1)] D [0, 0, 0, 0] hoán vị 1
+4hop1__94201_642284_13 | Treaty of Paris | FULL0[BỎ] SEQ0[Treaty of Guadalupe Hi] OPEN0[NONE] OPENL0[Louisiana Purchase] FWD0[Treaty of Guadalupe Hi] TWO0[Treaty of Cahuenga] | đứt [(2, 'NONE', 'Minneapolis', 0), (3, 'Lake Manitoba', 'Mississippi River', 0), (4, 'Treaty of Cahuenga', 'Treaty of Paris', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__136016_87694_12 | 1952 | FULL0[BỎ] SEQ1[1952] OPEN0[NONE] OPENL1[1952] FWD1[1952] TWO1[1952] | đứt [(2, 'NONE', 'Vatican City', 1), (3, '1952', '1952', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__254856_400692_5 | Casa Loma | FULL0[BỎ] SEQ0[NONE] OPEN0[NONE] OPENL1[Casa Loma] FWD0[NONE] TWO0[NONE] | đứt [(2, 'NONE', 'Toronto', 0), (3, 'NONE', 'Casa Loma', 0)] D [0, 0, 0, 0] hoán vị 1
+4hop1__668178_765799_2 | Green Bay | FULL0[BỎ] SEQ0[Windhoek] OPEN0[NONE] OPENL0[Kampong Chhnang] FWD0[Windhoek] TWO0[Lobaye region] | đứt [(2, 'NONE', 'Outagamie County', 0), (3, 'Sinzongo', 'Brown County', 0), (4, 'Lobaye region', 'Green Bay', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__136016_87694_64 | 11 February 1929 | FULL0[BỎ] SEQ1[1929] OPEN0[own country] OPENL0[1960] FWD0[own country] TWO0[own country] | đứt [] D [0, 0, 0, 0] hoán vị 1
+4hop1__40316_497223_15 | built on 16-bit architecture | FULL0[BỎ] SEQ0[NONE] OPEN0[NONE] OPENL0[improved graphics and ] FWD0[NONE] TWO0[NONE] | đứt [(2, 'National Football ', 'Nintendo Entertain', 0), (3, 'NFL', 'NES', 0), (4, 'NONE', 'built on 16-bit ar', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__159728_91191_15 | Khawlah bint Ja'far | FULL0[BỎ] SEQ0[Elizabeth Bennet] OPEN0[NONE] OPENL0[Lydia Bennet] FWD0[Elizabeth Bennet] TWO1[Fatimah] | đứt [(1, 'Christianity', 'Islam', 0), (2, 'Ali', 'Ali', 0), (3, 'Fatimah', "Khawlah bint Ja'fa", 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__106688_160713_7 | the country of India | FULL0[BỎ] SEQ0[Al - Hind] OPEN0[NONE] OPENL0[Nothing found] FWD0[Al - Hind] TWO0[Al - Hind] | đứt [(2, 'Hindu', 'Hindu', 0), (3, 'Al - Hind', 'the country of Ind', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__222979_40769_64 | Sales began worldwide in Apr | FULL0[BỎ] SEQ0[NONE] OPEN0[NONE] OPENL1[2012] FWD1[2012] TWO1[2012] | đứt [(2, 'Lexus', 'Lexus', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__672543_503371_2 | built in the 15th century | FULL0[BỎ] SEQ1[15th century] OPEN0[NONE] OPENL0[1349] FWD1[15th century] TWO0[Valencia] | đứt [(2, 'Palau de la Música', 'Barcelona', 1)] D [0, 0, 0, 0] hoán vị 1
+3hop1__843207_755530_8 | passes over the Rio di Palaz | FULL0[BỎ] SEQ0[Venice] OPEN0[NONE] OPENL0[Moscow] FWD0[Venice] TWO0[Venice] | đứt [(2, 'NONE', 'Venice', 0), (3, 'Venice', 'passes over the Ri', 0)] D [0, 0, 0, 0] hoán vị 1
+4hop1__61681_53706_795 | Rio Linda | FULL0[BỎ] SEQ0[Murtino] OPEN0[NONE] OPENL0[Tennessee] FWD0[Murtino] TWO0[Atlantic Ocean] | đứt [(1, 'Tennessee', 'California', 0), (2, 'NONE', 'Samuel Brannan', 0), (3, 'Atlantic City, New', 'Sacramento', 0), (4, 'Atlantic Ocean', 'Rio Linda', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__337705_132457_4 | Toronto Coach Terminal | FULL0[BỎ] SEQ0[610 Bay Street] OPEN0[NONE] OPENL0[Chicago] FWD0[NONE] TWO0[NONE] | đứt [(3, 'NONE', 'Toronto Coach Term', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__79039_131926_87 | rises in northern Minnesota  | FULL0[BỎ] SEQ1[southwards] OPEN0[NONE] OPENL0[south] FWD1[southwards] TWO0[north to the Merrimack] | đứt [(1, 'Minneapolis', 'Minneapolis', 0), (2, 'Contoocook Lake', 'Mississippi River', 0)] D [0, 0, 0, 0] hoán vị 1
+3hop1__21282_692112_23 | GDR | FULL0[BỎ] SEQ0[West Germany] OPEN0[NONE] OPENL1[Germany] FWD0[West Germany] TWO0[West Germany] | đứt [(3, 'West Germany', 'GDR', 0)] D [0, 0, 0, 0] hoán vị 1
+FULL khoá 0 nới 0 độ sâu 1.0 token vào 0
+SEQ khoá 4 nới 4 độ sâu 3.25 token vào 2295
+OPEN khoá 0 nới 0 độ sâu 1.0 token vào 16222
+OPENL khoá 4 nới 4 độ sâu 2.0 token vào 16478
+FWD khoá 4 nới 4 độ sâu 3.12 token vào 17813
+TWO khoá 4 nới 4 độ sâu 2.94 token vào 17694
+chỗ đứt 31 gợi ý chứa vàng 4 | đọc lại trúng FWD 7 / 34 TWO 6 / 31 | câu có R=1 0 câu có D_i khác 0 0

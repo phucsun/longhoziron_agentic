@@ -1,0 +1,6 @@
+N=240 DIRECT_H  ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/250 phá 0 | token vào 31003 ra 12107 | lệch lịch sử -
+N=240 PROG      ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/250 phá 0 | token vào 37184 ra 3228 | lệch lịch sử [[0], [0], [0], [1, 0], [0]]
+N=240 PROG_H    ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/250 phá 0 | token vào 31093 ra 5805 | lệch lịch sử [[0], [0], [0], [0], [0]]
+N=480 DIRECT_H  ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/308 phá 0 | token vào 83583 ra 19922 | lệch lịch sử -
+N=480 PROG      ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/308 phá 0 | token vào 95694 ra 2786 | lệch lịch sử [[0], [0], [0], [0], [0]]
+N=480 PROG_H    ca 5 đúng 5 [1, 1, 1, 1, 1] | quá hạn 0 | còn sai 0/308 phá 0 | token vào 95695 ra 7165 | lệch lịch sử [[0], [0], [0], [0], [0]]

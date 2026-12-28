@@ -1,0 +1,17 @@
+3hop1__593288_720914_4 VÀNG 22 | PLAN 1 22 | CODE 0 2 → NONE
+4hop1__94201_642284_13 VÀNG Treaty of Paris | PLAN 1 Treaty of Paris | CODE 0 Treaty of Pa → NONE
+3hop1__136016_87694_12 VÀNG 1952 | PLAN 1 1952 | CODE 0 1 September  → NONE
+3hop1__254856_400692_5 VÀNG Casa Loma | PLAN 1 Casa Loma | CODE 0 E4 → Stauffenberg castle
+4hop1__668178_765799_2 VÀNG Green Bay | PLAN 0 **Windhoek** | CODE 0 **E41** → Kampong Cham
+3hop1__136016_87694_64 VÀNG 11 February 1929 | PLAN 1 11 February 1929 | CODE 0 1929 → NONE
+4hop1__40316_497223_15 VÀNG built on 16-bit architectures  | PLAN 0 16-bit architecture with improved graphics and sound | CODE 0 E14 → 16-bit architecture with improved graphics and sou
+3hop1__159728_91191_15 VÀNG Khawlah bint Ja'far | PLAN 1 Fatimah | CODE 1 E10 → Fatimah
+3hop1__106688_160713_7 VÀNG the country of India | PLAN 1 India | CODE 0 Indian → NONE
+3hop1__222979_40769_64 VÀNG Sales began worldwide in April | PLAN 1 2012 | CODE 1 E10 → 2012 (facelift unveiled at the March 2012 Geneva M
+3hop1__672543_503371_2 VÀNG built in the 15th century | PLAN 1 15th century | CODE 0 15th century → NONE
+3hop1__843207_755530_8 VÀNG passes over the Rio di Palazzo | PLAN 1 Over the Rio di Palazzo | CODE 0 Rio di Palaz → NONE
+4hop1__61681_53706_795 VÀNG Rio Linda | PLAN 0 Kentucky | CODE 0 **E10** → Serbia
+3hop1__337705_132457_4 VÀNG Toronto Coach Terminal | PLAN 1 Toronto Coach Terminal (610 Bay Street) | CODE 0 E2 → Toronto Coach Terminal (610 Bay Street), which has
+3hop1__79039_131926_87 VÀNG rises in northern Minnesota an | PLAN 1 southwards | CODE 0 Step1: E1. S → Minneapolis
+3hop1__21282_692112_23 VÀNG GDR | PLAN 1 Germany | CODE 1 E32 → East Germany (GDR)
+OPEN, PLAN, CODE: [3, 13, 3]

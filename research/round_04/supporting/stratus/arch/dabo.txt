@@ -1,0 +1,9 @@
+nhóm chưa nhất trí, không có ⊤: 153
+số kết quả khác nhau TB 4.6 trên số mẫu TB 190.7 | tỉ trọng phiếu của kết quả đông nhất 0.9
+kết quả đúng có trong mẫu 100.0 % | đúng cả nhóm: đa số 95.4 trội 89.5 chương trình LLM gốc 88.9 bốc đều trên kết quả KHÁC NHAU 33.1 sớm nhất 41.2
+đa số trùng chương trình LLM gốc 88.2 % | trội = đa số 92.8 %
+đa số chỉ trên nhân chứng 96.1 chỉ trên 120 ngẫu nhiên 96.1 | ô sai/nhóm: đa số 0.08 trội 0.2
+đa số True trội False : 10
+đa số False trội True : 1
+H2 gốc 0.104 [0.000;0.258] (đạt nếu cận trên <=1) | H5 0.104 [0.000;0.271] | H6 vi phạm 6 xung đột f5c 178 đọc-ghi 0
+H2 120 0.104 [0.000;0.258] (đạt nếu cận trên <=1) | H5 0.104 [0.000;0.271] | H6 vi phạm 5 xung đột f5c 178 đọc-ghi 0

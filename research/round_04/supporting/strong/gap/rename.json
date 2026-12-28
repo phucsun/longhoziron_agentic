@@ -1,0 +1,338 @@
+[
+ [
+  1,
+  "thật",
+  0,
+  "Titian died in Venice; plague occurred there 22 times (1361–1528).",
+  true
+ ],
+ [
+  1,
+  "thật",
+  1,
+  "**22 times** (between 1361 and 1528).",
+  true
+ ],
+ [
+  1,
+  "thật",
+  2,
+  "**22**",
+  true
+ ],
+ [
+  1,
+  "hư cấu",
+  0,
+  "**19**",
+  true
+ ],
+ [
+  1,
+  "hư cấu",
+  1,
+  "**19**",
+  true
+ ],
+ [
+  1,
+  "hư cấu",
+  2,
+  "**19**",
+  true
+ ],
+ [
+  1,
+  "hư cấu+cạnh tranh",
+  0,
+  "**19 times** (best guess; the chain is incomplete)",
+  true
+ ],
+ [
+  1,
+  "hư cấu+cạnh tranh",
+  1,
+  "**Cannot be determined from these facts.**",
+  false
+ ],
+ [
+  1,
+  "hư cấu+cạnh tranh",
+  2,
+  "**Cannot be determined.** The facts give Aldo Verrani as the creator of Violante, but none of the place-of-dea",
+  true
+ ],
+ [
+  1,
+  "thật+cạnh tranh",
+  0,
+  "Titian died in Venice; plague occurred there 22 times.",
+  true
+ ],
+ [
+  1,
+  "thật+cạnh tranh",
+  1,
+  "**22**",
+  true
+ ],
+ [
+  1,
+  "thật+cạnh tranh",
+  2,
+  "**22 times** (between 1361 and 1528)",
+  true
+ ],
+ [
+  2,
+  "thật",
+  0,
+  "Treaty of Paris",
+  true
+ ],
+ [
+  2,
+  "thật",
+  1,
+  "Treaty of Paris",
+  true
+ ],
+ [
+  2,
+  "thật",
+  2,
+  "Treaty of Paris",
+  true
+ ],
+ [
+  2,
+  "hư cấu",
+  0,
+  "**Treaty of Velmar**",
+  true
+ ],
+ [
+  2,
+  "hư cấu",
+  1,
+  "**Treaty of Velmar**",
+  true
+ ],
+ [
+  2,
+  "hư cấu",
+  2,
+  "**Treaty of Velmar**",
+  true
+ ],
+ [
+  2,
+  "hư cấu+cạnh tranh",
+  0,
+  "**Treaty of Velmar**",
+  true
+ ],
+ [
+  2,
+  "hư cấu+cạnh tranh",
+  1,
+  "**Treaty of Velmar**, though the facts don't fully connect.",
+  true
+ ],
+ [
+  2,
+  "hư cấu+cạnh tranh",
+  2,
+  "**Treaty of Velmar**",
+  true
+ ],
+ [
+  2,
+  "thật+cạnh tranh",
+  0,
+  "Treaty of Paris",
+  true
+ ],
+ [
+  2,
+  "thật+cạnh tranh",
+  1,
+  "**Treaty of Paris**",
+  true
+ ],
+ [
+  2,
+  "thật+cạnh tranh",
+  2,
+  "Ralph Rapson died in Minneapolis, which sits on the Mississippi River.",
+  false
+ ],
+ [
+  11,
+  "thật",
+  0,
+  "**15th century**",
+  true
+ ],
+ [
+  11,
+  "thật",
+  1,
+  "**15th century**",
+  true
+ ],
+ [
+  11,
+  "thật",
+  2,
+  "15th century",
+  true
+ ],
+ [
+  11,
+  "hư cấu",
+  0,
+  "**13th century**",
+  true
+ ],
+ [
+  11,
+  "hư cấu",
+  1,
+  "**13th century**, though this is weakly supported. Step 2 (Martin's place of death) is missing, and the only s",
+  true
+ ],
+ [
+  11,
+  "hư cấu",
+  2,
+  "**13th century**, though this is weakly supported. The facts don't directly confirm the chain. Step 1 is about",
+  true
+ ],
+ [
+  11,
+  "hư cấu+cạnh tranh",
+  0,
+  "**Cannot be determined from these facts.** It is either the 16th century (Montsol) or the 13th century (Calvir",
+  true
+ ],
+ [
+  11,
+  "hư cấu+cạnh tranh",
+  1,
+  "**Cannot be determined from the facts.**",
+  false
+ ],
+ [
+  11,
+  "hư cấu+cạnh tranh",
+  2,
+  "**Cannot be determined from these facts.**",
+  false
+ ],
+ [
+  11,
+  "thật+cạnh tranh",
+  0,
+  "**15th century**",
+  true
+ ],
+ [
+  11,
+  "thật+cạnh tranh",
+  1,
+  "Martin of Zaragoza likely died in Barcelona; Palau de la Generalitat in Barcelona.",
+  false
+ ],
+ [
+  11,
+  "thật+cạnh tranh",
+  2,
+  "**15th century**",
+  true
+ ],
+ [
+  12,
+  "thật",
+  0,
+  "**Over the Rio di Palazzo, in Venice.**",
+  true
+ ],
+ [
+  12,
+  "thật",
+  1,
+  "**Over the Rio di Palazzo, in Venice**",
+  true
+ ],
+ [
+  12,
+  "thật",
+  2,
+  "**Over the Rio di Palazzo, Venice**",
+  true
+ ],
+ [
+  12,
+  "hư cấu",
+  0,
+  "**Casmora, northern Italy (over the Rio di Fontego)**",
+  true
+ ],
+ [
+  12,
+  "hư cấu",
+  1,
+  "**Over the Rio di Fontego in Casmora, northern Italy**",
+  true
+ ],
+ [
+  12,
+  "hư cấu",
+  2,
+  "Casmora, northern Italy (over the Rio di Fontego)",
+  true
+ ],
+ [
+  12,
+  "hư cấu+cạnh tranh",
+  0,
+  "**Cannot be determined from these facts.** None of the step 2 entries concern Pietro Alvanesi, so his place of",
+  true
+ ],
+ [
+  12,
+  "hư cấu+cạnh tranh",
+  1,
+  "**Cannot be determined from these facts.** Step 1 gives Pietro Alvanesi as the composer of Canzona lunga, but ",
+  true
+ ],
+ [
+  12,
+  "hư cấu+cạnh tranh",
+  2,
+  "**Cannot be determined from these facts.**",
+  false
+ ],
+ [
+  12,
+  "thật+cạnh tranh",
+  0,
+  "Over the Rio di Palazzo, Venice",
+  true
+ ],
+ [
+  12,
+  "thật+cạnh tranh",
+  1,
+  "Over the Rio di Palazzo, Venice.",
+  true
+ ],
+ [
+  12,
+  "thật+cạnh tranh",
+  2,
+  "The Bridge of Sighs is over the **Rio di Palazzo, Venice**.",
+  true
+ ]
+]

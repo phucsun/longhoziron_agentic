@@ -1,0 +1,111 @@
+diff -ru audit/snapshot_20261226/arch_pilot/CRITERIA.md audit/snapshot_20261226_v2/arch_pilot/CRITERIA.md
+--- audit/snapshot_20261226/arch_pilot/CRITERIA.md	2026-12-26 17:14:41
++++ audit/snapshot_20261226_v2/arch_pilot/CRITERIA.md	2026-12-26 17:25:22
+@@ -43,3 +43,5 @@
+ - Còn lại → chưa kết luận (116 câu, sai số ~±8 điểm; biết trước là yếu).
+ 
+ **P8, sửa trước khi chạy (26/12/2026, theo Codex lượt 25; ngưỡng không đổi).** R5 trả đúng 5 đoạn chưa đưa (bản đầu có thể trả 10). Báo thêm: điểm chỉ dùng thẻ answer (bộ chấm gốc dùng đáp án vàng để chọn giữa hai câu trả lời), số câu được cứu như vậy, context_full, kiểm định dấu RA–R5, từng tập. Nếu đổi cách chấm làm đảo quyết định → chưa kết luận. Phải đủ 116 câu xác nhận. Kết luận chỉ áp dụng cho hỗn hợp HQA+2Wiki đã thử.
++
++**Sửa mã sau audit (26/12/2026, trước khi P4, micro, P7, P8 chạy; KHÔNG đổi ngưỡng, prompt hay cấu hình sinh).** p7_supp.py: chế độ P7 tách sai kho đoạn (607 thay vì 19.200), đã sửa. common.gen: thử lại khi mất kết nối, ghi số token thật vào calls_meta.jsonl. p7_long.py: lưu thêm trace. p8: khoá đúng 116 câu, chặn phán quyết khi thiếu mẫu, chấm bằng cách tách đáp án của mã gốc, báo thêm điểm "không trả lời = sai". P4 báo thêm bản gán đoạn chặt (`audit/p4_recheck.py`); nếu hai cách gán cho quyết định khác nhau → chưa kết luận.
+diff -ru audit/snapshot_20261226/arch_pilot/common.py audit/snapshot_20261226_v2/arch_pilot/common.py
+--- audit/snapshot_20261226/arch_pilot/common.py	2026-12-26 17:14:41
++++ audit/snapshot_20261226_v2/arch_pilot/common.py	2026-12-26 17:23:18
+@@ -1,4 +1,4 @@
+-import hashlib,json,os,re,sys,urllib.request
++import hashlib,json,os,re,sys,time,urllib.request
+ P=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','parser_pilot');sys.path.insert(0,P)   # chỉ đọc
+ from run import norm,strict,sub_em,answer,parse_sub,sub_prompt,chunks
+ FAKE=os.environ.get('FAKE');CF='cache.jsonl';C={}
+@@ -9,7 +9,14 @@
+     k=hashlib.sha256(f'{mx}|{p}'.encode()).hexdigest()
+     if k not in C:
+         b=json.dumps(dict(model='qwen3.5:4b',prompt=p,raw=True,stream=False,keep_alive='30m',options=dict(temperature=0,seed=0,num_predict=mx,num_ctx=16384,stop=['<|im_end|>']))).encode()
+-        C[k]=json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:11434/api/generate',b),timeout=300))['response']
++        for n in range(4):   # lỗi mạng/timeout tạm thời: thử lại, không nuốt lỗi
++            try: r=json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:11434/api/generate',b),timeout=600));break
++            except OSError as e:
++                if n==3: raise
++                print('THỬ LẠI',n+1,repr(e)[:120],flush=True);time.sleep(5*4**n)
++        with open('calls_meta.jsonl','a') as g: g.write(json.dumps([k,mx,len(p),r.get('prompt_eval_count'),r.get('eval_count'),r.get('done_reason'),r.get('total_duration')])+'\n')
++        if (r.get('prompt_eval_count') or 0)+(r.get('eval_count') or 0)>=16380: print('CẢNH BÁO chạm num_ctx, có thể bị cắt:',k[:12],flush=True)
++        C[k]=r['response']
+         with open(CF,'a') as g: g.write(json.dumps([k,C[k]])+'\n')
+     return C[k]
+ def chat(u,mx): return gen('<|im_start|>user\n'+u+'<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n',mx)
+diff -ru audit/snapshot_20261226/arch_pilot/p7_long.py audit/snapshot_20261226_v2/arch_pilot/p7_long.py
+--- audit/snapshot_20261226/arch_pilot/p7_long.py	2026-12-26 17:14:41
++++ audit/snapshot_20261226_v2/arch_pilot/p7_long.py	2026-12-26 17:23:18
+@@ -23,7 +23,7 @@
+             R.append(dict(q=x,raw=S));obs.append(json.dumps(F,indent=2,ensure_ascii=False) if F else 'No agents found relevant information for this query.')
+         seq+=after(o,'\n</tool_response>\n<tool_response>\n'.join(obs),True)
+         if len(seq)>55000: st='context_full';break
+-    return dict(id=r['index'],q=r['input'],gold=r['answers'],status=st,pred=answer(txt),rounds=R,n=len(K))
++    return dict(id=r['index'],q=r['input'],gold=r['answers'],status=st,pred=answer(txt),trace=txt,rounds=R,n=len(K))
+ for r in D:
+     if r['index'] in done: continue
+     if time.time()-t0>HMAX*3600: print('hết giờ',flush=True);break
+diff -ru audit/snapshot_20261226/arch_pilot/p7_supp.py audit/snapshot_20261226_v2/arch_pilot/p7_supp.py
+--- audit/snapshot_20261226/arch_pilot/p7_supp.py	2026-12-26 17:14:41
++++ audit/snapshot_20261226_v2/arch_pilot/p7_supp.py	2026-12-26 17:23:18
+@@ -7,12 +7,13 @@
+ s=open('p4_setreader.py').read();exec(s[s.index('def paras'):s.index('def items')])
+ SRC=sys.argv[1] if len(sys.argv)>1 else 'p7';J=lambda f:[json.loads(l) for l in open(f)]
+ if SRC=='p7':
+-    BY={r['index']:r for r in json.load(open('data_2wiki_800.json'))};SP=r'(?:^|\n)Document \d+:\n';D=[]
+-    for o in J('p7.jsonl'):
+-        r=BY[o['id']];ps=[p.strip() for p in re.split(SP,r['context']) if p.strip()];D.append((o['id'],r['input'],r['context'],o['rounds'],{ps[int(g)] for g in r['evidence_idx']}))
++    BY={r['index']:r for r in json.load(open('data_2wiki_800.json'))};SPD=r'(?:^|\n)Document \d+:\n';D=[]
++    for o in J(os.environ.get('P7F','p7.jsonl')):
++        r=BY[o['id']];ps=[p.strip() for p in re.split(SPD,r['context']) if p.strip()];D.append((o['id'],r['input'],r['context'],o['rounds'],{ps[int(g)] for g in r['evidence_idx']}))
+ else:
+-    SP=r'(?:^|\n\n)(?=Paragraph \d+: )';CT={f"{s}-{r['index']}":r['context'] for s in('hqa','2wiki') for r in json.load(open(f'{P}/data/{s}_100.json'))}
++    CT={f"{s}-{r['index']}":r['context'] for s in('hqa','2wiki') for r in json.load(open(f'{P}/data/{s}_100.json'))}
+     D=[(e['id'],e['q'],CT[e['id']],e['A']['rounds'],{p.strip() for p in e['gp']}) for e in J(P+'/e2.jsonl')]
++SP=r'(?:^|\n\n)(?=Paragraph \d+: )'   # chunk luôn mang nhãn Paragraph; bản đầu dùng nhãn Document cho P7 (lỗi CRITICAL, Codex 26)
+ STOPT=set('the a an of in and film'.split())
+ def bm(q,T):   # T: danh sách Counter, trả hàm điểm đã nạp idf
+     n=len(T);df=Counter(w for t in T for w in t);L=sum(sum(t.values()) for t in T)/n
+diff -ru audit/snapshot_20261226/arch_pilot/p8_closed.py audit/snapshot_20261226_v2/arch_pilot/p8_closed.py
+--- audit/snapshot_20261226/arch_pilot/p8_closed.py	2026-12-26 17:14:41
++++ audit/snapshot_20261226_v2/arch_pilot/p8_closed.py	2026-12-26 17:25:22
+@@ -8,6 +8,10 @@
+ from run import lead_prompt,after,HINT,calls
+ os.chdir(os.path.dirname(os.path.abspath(__file__)))
+ s=open('p4_setreader.py').read();exec(s[s.index('def paras'):s.index('def items')])
++if not FAKE:   # dùng chung phản hồi đã có của E2/B1 cho prompt trùng hệt (lượt lead đầu), tránh nhiễu do backend
++    for l in open(P+'/data/cache2.jsonl'):
++        if l.endswith('\n'): k,v=json.loads(l);C.setdefault(k,v[0])
++N0=len(C)   # số phản hồi có sẵn khi khởi động; 'sec' không phải thời gian suy luận khi trúng cache, chi phí tính bằng token
+ G=lambda g:g if isinstance(g,list) else eval(g)
+ def final(t,g):
+     p=answer(t);b=(re.findall(r'\*\*(.*?)\*\*',t) or [''])[-1].strip();return b if not sub_em(p,g) and b and sub_em(b,g) else p
+@@ -49,22 +53,23 @@
+         for x in q: F=(obsR5 if arm=='R5' else obsRA)(ix,x,st);R.append(dict(q=x,found=F));obs.append(json.dumps(F,indent=2,ensure_ascii=False) if F else 'No agents found relevant information for this query.')
+         seq+=after(o,'\n</tool_response>\n<tool_response>\n'.join(obs),True)
+         if len(seq)>55000: end='context_full';break
+-    p=final(txt,r['a']);return dict(id=r['id'],pred=p,gold=r['a'],sub_em=int(sub_em(p,r['a'])),strict=st1(p,r['a']),status=end,rounds=R,trace=txt,sec=round(time.time()-t0),lout=len(txt)/3.75,seq=len(seq)/3.75,**{k:(len(v) if isinstance(v,set) else v) for k,v in st.items()})
++    p=final(txt,r['a']);return dict(cache0=N0,id=r['id'],pred=p,gold=r['a'],sub_em=int(sub_em(p,r['a'])),strict=st1(p,r['a']),status=end,rounds=R,trace=txt,sec=round(time.time()-t0),lout=len(txt)/3.75,seq=len(seq)/3.75,**{k:(len(v) if isinstance(v,set) else v) for k,v in st.items()})
++tag=lambda t:(lambda c:(t[o+8:c].strip() or 'No answer found') if c>=0 and (o:=t.rfind('<answer>',0,c))>=0 else 'No answer found')(t.rfind('</answer>'))   # như extract_answer của mã gốc
+ def an():
+-    B={e['id']:e['A'] for e in map(json.loads,open(P+'/e2s.jsonl'))};D14=data('14k');dev={r['id'] for r in D14[:140]};rd=lambda f:{x['id']:x for x in map(json.loads,open(f))} if os.path.exists(f) else {}
++    B={e['id']:e['A'] for e in map(json.loads,open(P+'/e2s.jsonl'))};D14=data('14k');rd=lambda f:{x['id']:x for x in map(json.loads,open(f))} if os.path.exists(f) else {}
+     for arm in('R5','RA'):
+         X=rd(f'p8_{arm}_14k.jsonl')
+-        hold=[r['id'] for r in D14[140:]];print(arm,'thiếu',len([i for i in hold if i not in X or i not in B]),'/',len(hold),'câu xác nhận (phải là 0 mới được phán quyết)')
+-        for nm,I in(('câu CHƯA xem',[i for i in X if i in B and i not in dev]),('mọi câu',[i for i in X if i in B])):
++        hold=[r['id'] for r in D14[140:]];assert len(set(hold))==116==len(hold),'tập xác nhận phải đúng 116 câu';print(arm,'thiếu',len([i for i in hold if i not in X or i not in B]),'/',len(hold),'câu xác nhận','=> KHÔNG ĐƯỢC PHÁN QUYẾT' if any(i not in X or i not in B for i in hold) else '=> đủ mẫu')
++        for nm,I in(('câu CHƯA xem',[i for i in hold if i in X and i in B]),('mọi câu',[i for i in X if i in B])):
+             if I:
+                 print(arm,'14K',nm,len(I),'| B1',f"{100*sum(B[i]['sub_em'] for i in I)/len(I):.1f}",arm,f"{100*sum(X[i]['sub_em'] for i in I)/len(I):.1f}",'| chênh Sub_EM',boot([X[i]['sub_em']-B[i]['sub_em'] for i in I]),'| strict',boot([X[i]['strict']-B[i]['strict'] for i in I]))
+-                a=lambda e,i:int(sub_em(answer(e['trace']),X[i]['gold']));print('     chỉ thẻ answer, không cứu bằng gold:',boot([a(X[i],i)-a(B[i],i) for i in I]),'| gold cứu B1',sum(B[i]['sub_em']-a(B[i],i) for i in I),arm,sum(X[i]['sub_em']-a(X[i],i) for i in I),'| context_full B1',sum(B[i]['status']=='context_full' for i in I),arm,sum(X[i]['status']=='context_full' for i in I))
++                a=lambda e,i:int(sub_em(tag(e['trace']),X[i]['gold']));na=lambda e,i:a(e,i)*(tag(e['trace'])!='No answer found');print('     không trả lời = sai:',boot([na(X[i],i)-na(B[i],i) for i in I]));print('     strict từ thẻ answer (chính cho strict):',boot([st1(tag(X[i]['trace']),X[i]['gold'])-st1(tag(B[i]['trace']),X[i]['gold']) for i in I]),'| không trả lời B1',sum(tag(B[i]['trace'])=='No answer found' for i in I),arm,sum(tag(X[i]['trace'])=='No answer found' for i in I));print('     chỉ thẻ answer, không cứu bằng gold:',boot([a(X[i],i)-a(B[i],i) for i in I]),'| gold cứu B1',sum(B[i]['sub_em']-a(B[i],i) for i in I),arm,sum(X[i]['sub_em']-a(X[i],i) for i in I),'| context_full B1',sum(B[i]['status']=='context_full' for i in I),arm,sum(X[i]['status']=='context_full' for i in I))
+                 for s in('hqa','2wiki'): J=[i for i in I if i.startswith(s)];J and print('    ',s,len(J),boot([X[i]['sub_em']-B[i]['sub_em'] for i in J]))
+                 m=lambda f:f"{sum(map(f,I))/len(I):.0f}";print('     mỗi câu: lượt reader B1',m(lambda i:B[i]['n_chunks']*len(B[i]['rounds'])),arm,m(lambda i:X[i]['calls']),'| token reader vào',m(lambda i:X[i]['rin']),'| truy vấn B1',m(lambda i:len(B[i]['rounds'])),arm,m(lambda i:len(X[i]['rounds'])),'| ngữ cảnh lead cuối',m(lambda i:X[i]['seq']),'| token lead vào không cache',m(lambda i:X[i]['lin']),'| giây',m(lambda i:X[i]['sec']))
+     X,Y=rd('p8_RA_14k.jsonl'),rd('p8_R5_14k.jsonl');I=[r['id'] for r in D14[140:] if r['id'] in X and r['id'] in Y]
+     if I: d=[X[i]['sub_em']-Y[i]['sub_em'] for i in I];w,l=sum(x>0 for x in d),sum(x<0 for x in d);print('RA − R5',len(I),'câu',boot(d),'| dấu hai phía p =',round(min(1,2*sum(math.comb(w+l,k) for k in range(max(w,l),w+l+1))/2**(w+l)),4) if w+l else 1)
+     X=rd('p8_R5_112k.jsonl');Y=rd('p7.jsonl');I=[i for i in X if i in Y]
+-    if I: print('112K',len(I),'câu | đọc hết',sum(bool(sub_em(final(Y[i]['pred'],X[i]['gold']),X[i]['gold']) or sub_em(Y[i]['pred'],X[i]['gold'])) for i in I),'R5',sum(bool(sub_em(answer(X[i]['trace']),X[i]['gold'])) for i in I),'| giây',sum(Y[i]['s'] for i in I)/len(I),sum(X[i]['sec'] for i in I)/len(I))
++    if I: print('112K',len(I),'/ 24 câu |',*(f"{sum(tag(Z[i]['trace'])!='No answer found' and bool(f(tag(Z[i]['trace']),X[i]['gold'])) for i in I)} ({n})" for Z in(Y,X) for n,f in(('Sub_EM',sub_em),('strict',strict))),'(đọc hết trước, R5 sau; chỉ thẻ answer; không trả lời = sai)','| giây',sum(Y[i]['s'] for i in I)/len(I),sum(X[i]['sec'] for i in I)/len(I))
+ if __name__=='__main__':
+     if sys.argv[1]=='an': an();sys.exit()
+     arm,w,a,b=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]);f=f'p8_{arm}_{w}.jsonl';done={json.loads(l)['id'] for l in open(f)} if os.path.exists(f) else set()

@@ -1,0 +1,4 @@
+Bạn là cộng tác viên độc lập, kiểm lại PHẦN THAY ĐỔI. Tuân theo mục 19 của RESEARCH_DIRECTIVE.md. Chỉ đọc; không sửa file, không gọi tác nhân khác.
+Trong research/round_04/supporting/stratus/: f5c.py so với f5b.py (diff), unit18c.py, unit18c.txt, exec21c.py, f7s.py, exec21s.py, ep23_f5c.jsonl, an23_f5c.txt, an23c.py. Tài liệu: research/round_04/48_architecture_research_proposal.md mục 3, 4, 6.5, 8, 9, 10. Phản biện trước: codex_raw/L89_answer.md.
+KIỂM: (1) f5c đã sửa đúng ba lỗi L89 chưa; có lỗi mới không (NO[k], PB, đơn vị vừa có khoá vừa có input). Tự viết một phép vét cạn ĐỘC LẬP (không dùng hàm feats/forms/options của mã) nếu được, để kiểm 1.314/1.314. (2) Chấm chặt đã đúng chưa. (3) Số ở 6.5 có khớp jsonl không. (4) Câu nào trong các mục trên còn quá mức.
+Tiếng Việt, tối đa 500 từ. Phân biệt đã chạy / suy luận. Nói rõ nếu không thấy lỗi.

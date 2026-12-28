@@ -1,0 +1,3 @@
+Bạn là người phản biện độc lập. Chỉ đọc file được giao, không sửa file, không gọi tác nhân khác.
+Lượt trước: research/round_04/supporting/codex_raw/L69_answer.md. Bản đã sửa: research/round_04/46_why_join_failed.md. Mã và số mới trong research/round_04/supporting/strong/gap/: rescore.py, rescore.txt, test_regress.py, rename.json, cooc.txt, CRITERIA_GAP.md; chú giải độc lập của Codex: research/round_04/supporting/codex_raw/L67_answer.md.
+Với từng điểm L69, nói: ĐÃ SỬA / CHƯA ĐỦ / KHÔNG ĐỒNG Ý. Rồi nêu lỗi mới có thể đổi kết luận, số không khớp, hoặc câu còn nói quá. Đặc biệt kiểm luật chấm trong rescore.py (danh sách duyệt tay) và phép cộng 12 = 5 + 7. Dưới 350 từ, tiếng Việt.

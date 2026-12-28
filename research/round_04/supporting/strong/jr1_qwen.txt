@@ -1,0 +1,24 @@
+3hop1__593288_720914_411 22 | FULL0[BỎ (num_ctx 8192 không] SEQ0[NONE] OPEN0[NONE] OPENL0[0] FWD0[NONE] TWO0[NONE]
+4hop1__94201_642284_1319 Treaty of Paris | FULL0[BỎ (num_ctx 8192 không] SEQ0[Treaty of Guadalupe Hi] OPEN0[NONE] OPENL0[Louisiana Purchase] FWD0[Treaty of Guadalupe Hi] TWO0[Treaty of Cahuenga]
+3hop1__136016_87694_1241 1952 | FULL0[BỎ (num_ctx 8192 không] SEQ1[1952] OPEN0[NONE] OPENL1[1952] FWD1[1952] TWO1[1952]
+3hop1__254856_400692_514 Casa Loma | FULL0[BỎ (num_ctx 8192 không] SEQ0[NONE] OPEN0[NONE] OPENL1[Casa Loma] FWD0[NONE] TWO0[NONE]
+4hop1__668178_765799_282 Green Bay | FULL0[BỎ (num_ctx 8192 không] SEQ0[Windhoek] OPEN0[NONE] OPENL0[Kampong Chhnang] FWD0[Windhoek] TWO0[Lobaye region]
+3hop1__136016_87694_6441 11 February 1929 | FULL0[BỎ (num_ctx 8192 không] SEQ1[1929] OPEN0[own country] OPENL0[1960] FWD0[own country] TWO0[own country]
+4hop1__40316_497223_1584 built on 16-bit architectures  | FULL0[BỎ (num_ctx 8192 không] SEQ0[NONE] OPEN0[NONE] OPENL0[improved graphics and ] FWD0[NONE] TWO0[NONE]
+3hop1__159728_91191_1566 Khawlah bint Ja'far | FULL0[BỎ (num_ctx 8192 không] SEQ0[Elizabeth Bennet] OPEN0[NONE] OPENL0[Lydia Bennet] FWD0[Elizabeth Bennet] TWO1[Fatimah]
+3hop1__106688_160713_772 the country of India | FULL0[BỎ (num_ctx 8192 không] SEQ0[Al - Hind] OPEN0[NONE] OPENL0[Nothing found] FWD0[NONE] TWO0[NONE]
+3hop1__222979_40769_6404 Sales began worldwide in April | FULL0[BỎ (num_ctx 8192 không] SEQ0[NONE] OPEN0[NONE] OPENL1[2012] FWD1[2012] TWO1[2012]
+3hop1__672543_503371_217 built in the 15th century | FULL0[BỎ (num_ctx 8192 không] SEQ1[15th century] OPEN0[NONE] OPENL0[1349] FWD1[15th century] TWO0[Valencia]
+3hop1__843207_755530_880 passes over the Rio di Palazzo | FULL0[BỎ (num_ctx 8192 không] SEQ0[Venice, northern Italy] OPEN0[NONE] OPENL0[Moscow] FWD0[NONE] TWO0[NONE]
+4hop1__61681_53706_79590 Rio Linda | FULL0[BỎ (num_ctx 8192 không] SEQ0[Murtino] OPEN0[NONE] OPENL0[Tennessee] FWD0[NONE] TWO0[NONE]
+3hop1__337705_132457_476 Toronto Coach Terminal | FULL0[BỎ (num_ctx 8192 không] SEQ0[610 Bay Street] OPEN0[NONE] OPENL0[Chicago] FWD0[NONE] TWO0[NONE]
+3hop1__79039_131926_8715 rises in northern Minnesota an | FULL0[BỎ (num_ctx 8192 không] SEQ1[southwards] OPEN0[NONE] OPENL0[south] FWD0[NONE] TWO0[north to the Merrimack]
+3hop1__21282_692112_2368 GDR | FULL0[BỎ (num_ctx 8192 không] SEQ0[West Germany] OPEN0[NONE] OPENL1[Germany] FWD0[West Germany] TWO0[West Germany]
+qwen3.5:4b 16 FULL đúng 0 độ sâu TB 1.0 token vào/ra mỗi câu 0 0 lượt 0.0
+qwen3.5:4b 16 SEQ đúng 4 độ sâu TB 3.25 token vào/ra mỗi câu 2295 8 lượt 3.2
+qwen3.5:4b 16 OPEN đúng 0 độ sâu TB 1.0 token vào/ra mỗi câu 16222 293 lượt 4.0
+qwen3.5:4b 16 OPENL đúng 4 độ sâu TB 2.0 token vào/ra mỗi câu 16478 296 lượt 5.0
+qwen3.5:4b 16 FWD đúng 3 độ sâu TB 2.88 token vào/ra mỗi câu 17629 297 lượt 5.9
+qwen3.5:4b 16 TWO đúng 3 độ sâu TB 2.75 token vào/ra mỗi câu 17569 297 lượt 5.8
+chỗ đứt 28 có gợi ý phải 11 gợi ý chứa vàng 4
+đọc lại trúng: FWD 3 / 30 TWO 3 / 28

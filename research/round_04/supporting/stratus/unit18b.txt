@@ -1,0 +1,5 @@
+Codex L87: F2 {0} F5 \u22a4 vét cạn ({0, 1, -1}, {0, 1, -1}, False)
+3 {'n': 375, 'vét cạn chứng nhận (có nhân chứng)': 12, '  sai': 0, 'vét cạn chứng nhận (cả chưa thấy)': 12, '  sai (cả chưa thấy)': 0, 'F2 nhận': 199, 'F2 sai': 9, 'F2 loại mất luật thật': 11, 'F5 rong nhận': 8, 'F5 rong sai': 0, 'F5 rong nhận mà vét cạn bất đồng': 0}
+6 {'n': 375, 'vét cạn chứng nhận (có nhân chứng)': 52, '  sai': 0, 'vét cạn chứng nhận (cả chưa thấy)': 52, '  sai (cả chưa thấy)': 0, 'F2 nhận': 272, 'F2 sai': 4, 'F2 loại mất luật thật': 4, 'F5 rong nhận': 40, 'F5 rong sai': 0, 'F5 rong nhận mà vét cạn bất đồng': 0}
+12 {'n': 375, 'vét cạn chứng nhận (có nhân chứng)': 114, '  sai': 0, 'vét cạn chứng nhận (cả chưa thấy)': 114, '  sai (cả chưa thấy)': 0, 'F2 nhận': 299, 'F2 sai': 1, 'F2 loại mất luật thật': 2, 'F5 rong nhận': 78, 'F5 rong sai': 0, 'F5 rong nhận mà vét cạn bất đồng': 0}
+24 {'n': 187, 'vét cạn chứng nhận (có nhân chứng)': 96, '  sai': 0, 'vét cạn chứng nhận (cả chưa thấy)': 96, '  sai (cả chưa thấy)': 0, 'F2 nhận': 153, 'F2 sai': 0, 'F2 loại mất luật thật': 0, 'F5 rong nhận': 64, 'F5 rong sai': 0, 'F5 rong nhận mà vét cạn bất đồng': 0}

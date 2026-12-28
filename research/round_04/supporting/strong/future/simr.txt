@@ -1,0 +1,8 @@
+chia sẻ=1 lệch=1 ngân sách=25% | OPT 15.8, không giữ gì 32.7 | TOP2 +62% [51;74] | COST +46% [38;55] | GREEDY +1% [0;2] | RAND +65% [54;78] 
+chia sẻ=1 lệch=1 ngân sách=50% | OPT 14.1, không giữ gì 33.5 | TOP2 +41% [32;52] | COST +21% [15;28] | GREEDY +0% [0;0] | RAND +55% [46;68] 
+chia sẻ=1 lệch=0 ngân sách=25% | OPT 4.9, không giữ gì 8.5 | TOP2 +38% [33;44] | COST +34% [30;38] | GREEDY +1% [0;1] | RAND +40% [35;45] 
+chia sẻ=1 lệch=0 ngân sách=50% | OPT 3.6, không giữ gì 8.5 | TOP2 +37% [33;42] | COST +26% [23;29] | GREEDY +0% [0;1] | RAND +50% [44;55] 
+chia sẻ=0 lệch=1 ngân sách=25% | OPT 16.9, không giữ gì 34.3 | TOP2 +62% [54;72] | COST +56% [47;67] | GREEDY +0% [0;1] | RAND +73% [64;85] 
+chia sẻ=0 lệch=1 ngân sách=50% | OPT 14.2, không giữ gì 33.4 | TOP2 +50% [42;60] | COST +21% [16;28] | GREEDY +0% [0;0] | RAND +67% [56;82] 
+chia sẻ=0 lệch=0 ngân sách=25% | OPT 5.4, không giữ gì 8.5 | TOP2 +28% [25;30] | COST +42% [40;45] | GREEDY +1% [0;1] | RAND +36% [33;40] 
+chia sẻ=0 lệch=0 ngân sách=50% | OPT 3.6, không giữ gì 8.2 | TOP2 +37% [33;41] | COST +50% [46;55] | GREEDY +1% [0;1] | RAND +58% [52;64] 

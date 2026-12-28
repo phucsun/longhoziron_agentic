@@ -1,0 +1,868 @@
+[
+ {
+  "n": 1,
+  "id": "2wiki-5238",
+  "ok": true,
+  "q": "Are Guillaume Poyet and Pierre-Alexis Delamair from the same country?",
+  "pred": "Yes, both Guillaume Poyet and Pierre-Alexis Delamair are from the same country -",
+  "S": [
+   {
+    "need": "What country was Pierre-Alexis Delamair from?",
+    "value": "France",
+    "frag": 1,
+    "state": "INFERRED"
+   },
+   {
+    "need": "What country was Guillaume Poyet from?",
+    "value": "France",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 64
+ },
+ {
+  "n": 2,
+  "id": "hqa-192",
+  "ok": false,
+  "q": "Georges-Henri Bousquet translated the work of a historian who is of what heritage?",
+  "pred": "Tunisian",
+  "S": [
+   {
+    "need": "Who is the Tunisian historian mentioned in the text?",
+    "value": "Ibn Khaldun",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 37
+ },
+ {
+  "n": 3,
+  "id": "2wiki-7373",
+  "ok": true,
+  "q": "What is the place of birth of the director of film Nightworld (Film)?",
+  "pred": "Chillán, Chile",
+  "S": [
+   {
+    "need": "Who directed Nightworld?",
+    "value": "Patricio Valladares",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Where was Patricio Valladares born?",
+    "value": "Chillán, Chile",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 67
+ },
+ {
+  "n": 4,
+  "id": "2wiki-6455",
+  "ok": false,
+  "q": "Which country William Herbert, 18Th Earl Of Pembroke's father is from?",
+  "pred": "England",
+  "S": [
+   {
+    "need": "Which country is William Alexander Sidney Herbert, 18th Earl of Pembroke from?",
+    "value": "England",
+    "frag": 1,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 40
+ },
+ {
+  "n": 5,
+  "id": "2wiki-8849",
+  "ok": true,
+  "q": "When did Conall Mac Comgaill's father die?",
+  "pred": "Conall Mac Comgaill's father, Comgall mac Domangairt, died between 537 and 545 a",
+  "S": [
+   {
+    "need": "Who was Conall mac Comgaill's father?",
+    "value": "Comgall mac Domangairt",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When did the Annals of Tigernach report his death?",
+    "value": "537",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "What years does the Annals of Ulster report for his death?",
+    "value": "538, 542, or 545",
+    "frag": 2,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 124
+ },
+ {
+  "n": 6,
+  "id": "hqa-31",
+  "ok": false,
+  "q": "Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?",
+  "pred": "Japan",
+  "S": [
+   {
+    "need": "Where is Buck-Tick from?",
+    "value": "Fujioka, Gunma",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 34
+ },
+ {
+  "n": 7,
+  "id": "hqa-128",
+  "ok": true,
+  "q": "Where is the Bubblegum Alley, that is similar to Gum Wall, located in California?",
+  "pred": "Bubblegum Alley is located in San Luis Obispo, California. Specifically, it's a ",
+  "S": [
+   {
+    "need": "Where is Bubblegum Alley located in California?",
+    "value": "San Luis Obispo, California",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 37
+ },
+ {
+  "n": 8,
+  "id": "hqa-187",
+  "ok": true,
+  "q": "Which travel parody series featured American actor, comedian, and radio host best known as the host of \"The Joe Schmo Show\"?",
+  "pred": "Hidden America with Jonah Ray",
+  "S": [
+   {
+    "need": "Which travel parody series featured American actor, comedian, and radio host best known as the host of \"The Joe Schmo Show\"?",
+    "value": "Hidden America with Jonah Ray",
+    "frag": 6,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 53
+ },
+ {
+  "n": 9,
+  "id": "2wiki-12543",
+  "ok": true,
+  "q": "Where was the place of death of the director of film O Anjo Da Noite?",
+  "pred": "São Paulo",
+  "S": [
+   {
+    "need": "Where was Walter Hugo Khouri born?",
+    "value": "São Paulo",
+    "frag": 3,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 31
+ },
+ {
+  "n": 10,
+  "id": "hqa-125",
+  "ok": false,
+  "q": "Mummulgum is a stop on the Bruxner Highway before reaching the town on the banks of which river?",
+  "pred": "Shannon Brook",
+  "S": [
+   {
+    "need": "What river is Mummulgum located on?",
+    "value": "Shannon Brook",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 34
+ },
+ {
+  "n": 11,
+  "id": "hqa-63",
+  "ok": false,
+  "q": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+  "pred": "326",
+  "S": [
+   {
+    "need": "What is the Roud Folk Song Index number for 'Billy Boy'?",
+    "value": "326",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 39
+ },
+ {
+  "n": 12,
+  "id": "2wiki-7140",
+  "ok": true,
+  "q": "Which film whose director was born first, In The Midst Of My Days or Outcasts Of The Trail?",
+  "pred": "Outcasts Of The Trail",
+  "S": [
+   {
+    "need": "Who directed Outcasts Of The Trail?",
+    "value": "Philip Ford",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Philip Ford born?",
+    "value": "October 16, 1900",
+    "frag": 3,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Who directed In the Midst of My Days?",
+    "value": "Jakov Sedlar",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Jakov Sedlar born?",
+    "value": "6 November 1952",
+    "frag": 4,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 136
+ },
+ {
+  "n": 13,
+  "id": "hqa-133",
+  "ok": true,
+  "q": "Which Eminem album included vocals from a singer who had an album titled \"Unapologetic\"?",
+  "pred": "The Marshall Mathers LP 2",
+  "S": [
+   {
+    "need": "Which album by Eminem includes vocals from Rihanna?",
+    "value": "The Marshall Mathers LP 2",
+    "frag": 4,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 38
+ },
+ {
+  "n": 14,
+  "id": "2wiki-3595",
+  "ok": true,
+  "q": "Did the movies The Hideout (Film) and Trieste Mia!, originate from the same country?",
+  "pred": "Yes, both The Hideout and Trieste Mia! originated from the same country - Italy.",
+  "S": [
+   {
+    "need": "What country is The Hideout (Film) from?",
+    "value": "United States",
+    "frag": 1,
+    "state": "INFERRED"
+   },
+   {
+    "need": "What country is Trieste Mia! from?",
+    "value": "Italy",
+    "frag": 3,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 63
+ },
+ {
+  "n": 15,
+  "id": "2wiki-2503",
+  "ok": true,
+  "q": "Which film was released more recently, Espoir: Sierra De Teruel or The Trygon Factor?",
+  "pred": "The Trygon Factor was released more recently than Espoir: Sierra De Teruel (1966",
+  "S": [
+   {
+    "need": "When was The Trygon Factor released?",
+    "value": "1966",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Espoir: Sierra De Teruel released?",
+    "value": "1945",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 68
+ },
+ {
+  "n": 16,
+  "id": "hqa-181",
+  "ok": false,
+  "q": "Randall Cunningham II was a multi-sport athlete at the high school located in what Nevada city?",
+  "pred": "Las Vegas",
+  "S": [
+   {
+    "need": "What city is Randall Cunningham II's high school located in?",
+    "value": "Las Vegas",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 35
+ },
+ {
+  "n": 17,
+  "id": "hqa-22",
+  "ok": true,
+  "q": "Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",
+  "pred": "Apple Remote was originally designed to interact with **Front Row**, a media cen",
+  "S": [
+   {
+    "need": "What program was Apple Remote originally designed to interact with?",
+    "value": "Front Row",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Aside from the Apple Remote, what other device can control Front Row?",
+    "value": "Macintosh computers",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 71
+ },
+ {
+  "n": 18,
+  "id": "hqa-108",
+  "ok": true,
+  "q": "When was the  former Indian cricketer who made his ODI debuts during the 2000 ICC KnockOut Trophy born? ",
+  "pred": "Zaheer Khan was born on 7 October 1978. He is a former Indian cricketer who made",
+  "S": [
+   {
+    "need": "When was Zaheer Khan born?",
+    "value": "7 October 1978",
+    "frag": 4,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 36
+ },
+ {
+  "n": 19,
+  "id": "hqa-122",
+  "ok": true,
+  "q": "What's the name of the fantasy film starring Sarah Bolger, featuring a New England family who discover magical creatures around their estate?",
+  "pred": "The Spiderwick Chronicles",
+  "S": [
+   {
+    "need": "What is the name of the fantasy film starring Sarah Bolger?",
+    "value": "The Spiderwick Chronicles",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 38
+ },
+ {
+  "n": 20,
+  "id": "2wiki-2881",
+  "ok": true,
+  "q": "Which album came out first, Your Body Above Me or We'Re Here With You?",
+  "pred": "Your Body Above Me came out first, released on October 21, 1997, while We'Re Her",
+  "S": [
+   {
+    "need": "What is the release date of 'Your Body Above Me'?",
+    "value": "1995",
+    "frag": 4,
+    "state": "INFERRED"
+   },
+   {
+    "need": "What is the release date of 'We'Re Here With You'?",
+    "value": "October 21, 1997",
+    "frag": 3,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "How many years after 'Your Body Above Me' was 'We'Re Here With You' released?",
+    "value": "8",
+    "frag": 4,
+    "state": "INFERRED"
+   },
+   {
+    "need": "Which album came out first, 'Your Body Above Me' or 'We'Re Here With You'?",
+    "value": "'Your Body Above Me'",
+    "frag": null,
+    "state": "MISSING"
+   }
+  ],
+  "raw": null,
+  "tok": 167
+ },
+ {
+  "n": 21,
+  "id": "hqa-70",
+  "ok": false,
+  "q": "Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the \"Teen Titans\"?",
+  "pred": "Raven",
+  "S": [
+   {
+    "need": "Which character does Tara Strong voice in Teen Titans?",
+    "value": "Raven",
+    "frag": 2,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 33
+ },
+ {
+  "n": 22,
+  "id": "2wiki-1269",
+  "ok": false,
+  "q": "What nationality is Catherine Of Lorraine, Margravine Of Baden-Baden's father?",
+  "pred": "Based on the document evidence, Catherine Of Lorraine, Margravine Of Baden-Baden",
+  "S": [
+   {
+    "need": "Who is Catherine Of Lorraine, Margravine Of Baden-Baden's father?",
+    "value": "Jacob",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "What nationality is Jacob?",
+    "value": "German",
+    "frag": 3,
+    "state": "CONTRADICTED"
+   }
+  ],
+  "raw": null,
+  "tok": 66
+ },
+ {
+  "n": 23,
+  "id": "2wiki-6275",
+  "ok": true,
+  "q": "Which film has the director born later, Juanita (1935 Film) or No Es Bueno Que El Hombre Esté Solo?",
+  "pred": "No Es Bueno Que El Hombre Esté Solo",
+  "S": [
+   {
+    "need": "What is the director of Juanita (1935 Film)?",
+    "value": "Pierre Caron",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "What is the director of No Es Bueno Que El Hombre Esté Solo?",
+    "value": "Pedro Olea",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Pierre Caron born?",
+    "value": "15 August 1901",
+    "frag": 3,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Pedro Olea born?",
+    "value": "30 June 1938",
+    "frag": 4,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 153
+ },
+ {
+  "n": 24,
+  "id": "hqa-61",
+  "ok": true,
+  "q": "What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?",
+  "pred": "Ronald Shusett",
+  "S": [
+   {
+    "need": "Who co-authored the story for the Alien screenplay?",
+    "value": "Ronald Shusett",
+    "frag": 15,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 37
+ },
+ {
+  "n": 25,
+  "id": "hqa-103",
+  "ok": false,
+  "q": "Where is the stadium at which 1964 Georgia Tech Yellow Jackets football team played their home game located? ",
+  "pred": "Grant Field in Atlanta, Georgia",
+  "S": [
+   {
+    "need": "Where did the 1964 Georgia Tech Yellow Jackets football team play their home games?",
+    "value": "Grant Field in Atlanta, Georgia",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 46
+ },
+ {
+  "n": 26,
+  "id": "2wiki-4471",
+  "ok": true,
+  "q": "Which film has the director who died later, Majhli Didi or Dream Of The Rhine?",
+  "pred": "Majhli Didi",
+  "S": [
+   {
+    "need": "Who directed Majhli Didi?",
+    "value": "Sabyasachi",
+    "frag": 3,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Who directed Dream of the Rhine?",
+    "value": "Herbert Selpin",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Herbert Selpin born and died?",
+    "value": "29 May 1904 – 1 August 1942",
+    "frag": 4,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Sabyasachi born and died?",
+    "value": "unknown in provided text",
+    "frag": null,
+    "state": "CONTRADICTED"
+   }
+  ],
+  "raw": null,
+  "tok": 147
+ },
+ {
+  "n": 27,
+  "id": "2wiki-11395",
+  "ok": false,
+  "q": "What nationality is the performer of song Harabo Toke?",
+  "pred": "Bangladeshi",
+  "S": [
+   {
+    "need": "Who are the actors in the music video for Harabo Toke?",
+    "value": "Shakib Khan and Srabanti Chatterjee",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 46
+ },
+ {
+  "n": 28,
+  "id": "hqa-134",
+  "ok": false,
+  "q": "This American crime film set in South Los Angeles was written and directed by the same director and writer of screenwriter of \"Street Kings\", \"End of Watch\", \"Sabotage\", \"Fury\" and what other film? ",
+  "pred": "Training Day",
+  "S": [
+   {
+    "need": "What is the name of the American crime film set in South Los Angeles written and directed by David Ayer?",
+    "value": "Training Day",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 45
+ },
+ {
+  "n": 29,
+  "id": "2wiki-8486",
+  "ok": false,
+  "q": "Where was the director of film Acta General De Chile born?",
+  "pred": "Chile",
+  "S": [
+   {
+    "need": "Who directed Acta General de Chile?",
+    "value": "Miguel Littín",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Where was Miguel Ernesto Littin Cucumides born?",
+    "value": "Chile",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 67
+ },
+ {
+  "n": 30,
+  "id": "2wiki-4892",
+  "ok": true,
+  "q": "Which film whose director is younger, The Tiger Makes Out or La Vérité Sur Bébé Donge?",
+  "pred": "The Tiger Makes Out has the younger director. Arthur Hiller (director of The Tig",
+  "S": [
+   {
+    "need": "Who directed The Tiger Makes Out?",
+    "value": "Arthur Hiller",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Who directed La Vérité Sur Bébé Donge?",
+    "value": "Henri Decoin",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Arthur Hiller born?",
+    "value": "1923",
+    "frag": 4,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Henri Decoin born?",
+    "value": "1890",
+    "frag": 4,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 129
+ },
+ {
+  "n": 31,
+  "id": "hqa-160",
+  "ok": false,
+  "q": "Who held the record for the longest service in the Australian Parliament for a woman, and was surpassed by  a former Australian politician who was the 29th Speaker of the House of Representatives?",
+  "pred": "Dorothy Tangney held the record for the longest service in the Australian Parlia",
+  "S": [
+   {
+    "need": "Who held the record for the longest service in the Australian Parliament for a woman?",
+    "value": "Dorothy Tangney",
+    "frag": 3,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 42
+ },
+ {
+  "n": 32,
+  "id": "hqa-54",
+  "ok": false,
+  "q": "Ellie Goulding worked with what other writers on her third studio album, Delirium?",
+  "pred": "Ellie Goulding worked with Savan Kotecha, Ilya Salmanzadeh, Tove Lo, Max Martin,",
+  "S": [
+   {
+    "need": "Who wrote 'On My Mind'?",
+    "value": "Goulding, Max Martin, Savan Kotecha, Ilya Salmanzadeh",
+    "frag": 3,
+    "state": "INFERRED"
+   },
+   {
+    "need": "What are the other writers on 'On My Mind' besides Goulding and Martin/Salmanzadeh/Kotecha?",
+    "value": "Tove Lo, Ali Payami",
+    "frag": 1,
+    "state": "INFERRED"
+   },
+   {
+    "need": "Who did Goulding collaborate with on 'Starry Eyed' and 'The Writer'?",
+    "value": "Jonny Lattimer",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "Who shared writing credits with Fraser T Smith on 'Your Biggest Mistake'?",
+    "value": "Goulding",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 184
+ },
+ {
+  "n": 33,
+  "id": "2wiki-4246",
+  "ok": true,
+  "q": "What is the date of birth of the director of film A Single Shot?",
+  "pred": "The director of the film \"A Single Shot\" is David M. Rosenthal (also known as Da",
+  "S": [
+   {
+    "need": "Who directed A Single Shot?",
+    "value": "David M. Rosenthal",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was David M. Rosenthal born?",
+    "value": "March 23, 1969",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 71
+ },
+ {
+  "n": 34,
+  "id": "hqa-142",
+  "ok": true,
+  "q": "Both Truth in Science and Discovery embrace what campaign?",
+  "pred": "Both Truth in Science and Discovery embrace the \"Teach the Controversy\" campaign",
+  "S": [
+   {
+    "need": "What campaign does Truth in Science promote?",
+    "value": "Teach the Controversy",
+    "frag": 2,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "What campaign does Discovery embrace?",
+    "value": "Teach the Controversy",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 67
+ },
+ {
+  "n": 35,
+  "id": "hqa-43",
+  "ok": true,
+  "q": "The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?",
+  "pred": "The Battle of Adwa, in which Giuseppe Arimondi lost his life, secured Ethiopian ",
+  "S": [
+   {
+    "need": "Who lost his life at Adwa?",
+    "value": "Giuseppe Arimondi",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "What did the Battle of Adwa secure for Ethiopia?",
+    "value": "Ethiopian sovereignty and freedom from colonization",
+    "frag": 4,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 73
+ },
+ {
+  "n": 36,
+  "id": "hqa-92",
+  "ok": false,
+  "q": "Where does the hotel and casino located in which Bill Cosby's third album was recorded?",
+  "pred": "Flamingo Hotel in Las Vegas, Nevada",
+  "S": [
+   {
+    "need": "Where was Bill Cosby's third album recorded?",
+    "value": "Flamingo Hotel in Las Vegas, Nevada",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 39
+ },
+ {
+  "n": 37,
+  "id": "2wiki-320",
+  "ok": false,
+  "q": "Which country Dexter Young's mother is from?",
+  "pred": "Hong Kong",
+  "S": [
+   {
+    "need": "What country is Dexter Young from?",
+    "value": "Hong Kong",
+    "frag": 1,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 30
+ },
+ {
+  "n": 38,
+  "id": "2wiki-11864",
+  "ok": true,
+  "q": "Which film was released more recently, Hollow Point or Ploy?",
+  "pred": "Hollow Point was released more recently than Ploy. Ploy premiered on June 7, 200",
+  "S": [
+   {
+    "need": "When did Ploy premiere?",
+    "value": "June 7, 2007",
+    "frag": 1,
+    "state": "VERIFIED"
+   },
+   {
+    "need": "When was Hollow Point released?",
+    "value": "December 16, 2016",
+    "frag": 1,
+    "state": "INFERRED"
+   }
+  ],
+  "raw": null,
+  "tok": 72
+ },
+ {
+  "n": 39,
+  "id": "hqa-120",
+  "ok": true,
+  "q": "What major truck road is located in Backford Cross?",
+  "pred": "The A41 is the major truck road located in Backford Cross. Backford Cross is sit",
+  "S": [
+   {
+    "need": "What major trunk road is located in Backford Cross?",
+    "value": "A41/A5117",
+    "frag": 2,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 40
+ },
+ {
+  "n": 40,
+  "id": "2wiki-5507",
+  "ok": true,
+  "q": "Which film has the director who is older than the other, A Hungarian Fairy Tale or The Hero Of My Dreams?",
+  "pred": "The Hero Of My Dreams",
+  "S": [
+   {
+    "need": "Who directed The Hero Of My Dreams?",
+    "value": "Arthur Maria Rabenalt",
+    "frag": 3,
+    "state": "VERIFIED"
+   }
+  ],
+  "raw": null,
+  "tok": 34
+ }
+]

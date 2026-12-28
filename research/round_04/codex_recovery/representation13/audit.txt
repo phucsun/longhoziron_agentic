@@ -1,0 +1,4 @@
+Counter({('G', True): 190, ('G', False): 32, ('both', False): 26, ('F', False): 25})
+both 26 0 5 0 0
+F 25 0 6 0 0
+G 222 163 86 165 133

@@ -1,0 +1,14 @@
+ep22_dev.jsonl 120 ca 24 cơ chế | ô lệch hiện tại 1600 | vi phạm bất biến hiện tại 0 đích 0 | lệch sau 30 sự kiện nếu không sửa 2290
+f5b-o   hư hại gỡ được 25.9% [22.0;30.8] | sau 30 sự kiện 45.7% [42.1;49.9] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 18 | ca xấu hơn hiện tại 0
+f5b-g1  hư hại gỡ được 22.0% [18.8;25.8] | sau 30 sự kiện 42.9% [39.7;46.4] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 1 | ca xấu hơn hiện tại 0
+f5b-gt  hư hại gỡ được 21.8% [18.7;25.5] | sau 30 sự kiện 42.8% [39.7;46.1] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+f5b-c   hư hại gỡ được 30.0% [25.4;35.0] | sau 30 sự kiện 47.9% [43.3;52.4] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+f5b-t   hư hại gỡ được 24.4% [21.0;28.3] | sau 30 sự kiện 44.7% [40.9;48.7] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0 | hoàn tác trọn 1 | hành động bù từ đầu 15/360 | ms 331
+mien-o  hư hại gỡ được 46.0% [39.1;52.0] | sau 30 sự kiện 59.5% [54.2;64.5] | ca khác R(τ) thật 1/120 (0.8% [0.0;2.5]; ô 2) | ca vi phạm bất biến 29 | ca xấu hơn hiện tại 0
+mien-g1 hư hại gỡ được 38.9% [31.9;45.2] | sau 30 sự kiện 54.5% [49.1;59.6] | ca khác R(τ) thật 1/120 (0.8% [0.0;2.5]; ô 2) | ca vi phạm bất biến 1 | ca xấu hơn hiện tại 0
+mien-gt hư hại gỡ được 38.6% [31.5;44.7] | sau 30 sự kiện 54.3% [48.7;59.4] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+mien-c  hư hại gỡ được 46.2% [38.7;52.8] | sau 30 sự kiện 60.0% [54.3;65.0] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+mien-t  hư hại gỡ được 36.8% [30.5;42.6] | sau 30 sự kiện 52.4% [47.7;57.0] | ca khác R(τ) thật 0/120 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0 | hoàn tác trọn 9 | hành động bù từ đầu 91/360 | ms 316
+mot-o   hư hại gỡ được 69.8% [56.0;80.8] | sau 30 sự kiện 76.7% [65.9;84.7] | ca khác R(τ) thật 15/120 (12.5% [8.3;16.7]; ô 32) | ca vi phạm bất biến 18 | ca xấu hơn hiện tại 0
+mot-c   hư hại gỡ được 71.4% [58.0;82.2] | sau 30 sự kiện 78.2% [68.3;85.8] | ca khác R(τ) thật 14/120 (11.7% [6.7;17.5]; ô 31) | ca vi phạm bất biến 5 | ca xấu hơn hiện tại 0
+mot-t   hư hại gỡ được 68.6% [53.9;80.5] | sau 30 sự kiện 75.9% [64.7;84.5] | ca khác R(τ) thật 14/120 (11.7% [6.7;17.5]; ô 36) | ca vi phạm bất biến 5 | ca xấu hơn hiện tại 0 | hoàn tác trọn 69 | hành động bù từ đầu 213/360 | ms 27

@@ -1,0 +1,297 @@
+
+#1 3hop1__593288_720914_4 Q: How many times did plague occur in the place of death of the creator of Violante?
+  vàng ['Titian', 'Venice', '22']
+  [1] creator of Violante — 1 bộ
+       Violante | Titian (the painting is "attributed to" Titian) | c 1
+       nguồn: Violante is an oil painting attributed to Titian, dated to around 1515 and now held at the Kunsthistorisches Museum in Vienna.
+  [2] place of death of #1 — 5 bộ
+       Étienne Ficquet | Paris | c 1
+       Jake Porter | Los Angeles | c 1
+       Christian Ackermann | Tallinn (implied: he was "active in Tallinn… until his death in 1710") | c 1
+       Ulfat Idilbi | Paris | c 3
+       Ignacio López Rayón | Mexico City | c 3
+       nguồn: The Martyrdom of Saint Lawrence is a 1558 painting by Titian, now in the church of I Gesuiti in Venice. It so impressed Philip II of Spain that he commissioned a second version in 1567 for the basilica at El Escorial.
+  [3] How many times did plague occur in #2 ? — 6 bộ
+       Constantinople | 37 larger and smaller epidemics between 1701 and 1750 | c 1
+       Constantinople | 31 more epidemics between 1751 and 1800 | c 1
+       Algiers | 5 outbreaks (1620–21, 1654–57, 1665, 1691, 1740–42) | c 1
+       Islamic world | plague present in at least one location virtually every year between 1500 and 1850 | c 1
+       Venice | 22 times (between 1361 and 1528) | c 3
+       Russia | 25 times (between 1350 and 1490) | c 3
+       nguồn: In 1466, perhaps 40,000 people died of the plague in Paris. During the 16th and 17th centuries, the plague was present in Paris around 30 per cent of the time. The Black Death ravaged Europe for three years before it continued on into Russia, where the disease was present somewhere in the country 25 times between 1350 to 1490. P
+  ra {'FULL': '**22**', 'SEQ': '22 times (between 1361 and 1528)', 'OPEN': 'NONE', 'OPENL': '**22 times** (between 1361 and 1528)', 'FWD': '22 times'}
+
+#2 4hop1__94201_642284_13 Q: What treaty ceded territory to the US extending west to the body of water by the city where the designer of Southeast Library died?
+  vàng ['Ralph Rapson', 'Minneapolis', 'Mississippi River', 'Treaty of Paris']
+  [1] The designer for Southeast Library was? — 1 bộ
+       Southeast Library | Ralph Rapson | c 0
+       nguồn: Southeast Library's building was designed by master architect Ralph Rapson and originally functioned as a credit union for university and state employees. It opened as a library in 1967. The State Capitol Credit Union building at 1222 Fourth Street Southeast was purchased to be converted into a library on December 29, 1966. It o
+  [2] place of death of #1 — 5 bộ
+       Eyup | Constantinople | c 0
+       David Daube | Berkeley, California | c 2
+       Ian Brownlie | Cairo | c 2
+       Phạm Văn Phú | Saigon, South Vietnam | c 2
+       Adolf Overweg | Maduari, Chad | c 3
+       nguồn: Riverside Plaza is a modernist and brutalist apartment complex designed by Ralph Rapson that opened in Minneapolis, Minnesota in 1973. Situated on the edge of downtown Minneapolis in the Cedar-Riverside neighborhood, and next to both the University of Minnesota's West Bank and Augsburg University, the site contains the 39-story 
+  [3] Which is the body of water by #2 ? — 9 bộ
+       Minneapolis | Mississippi River | c 0
+       Falling Waters, West Virginia | Potomac River | c 1
+       Portage Diversion | Assiniboine River | c 1
+       nguồn: Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the
+  [4] What treaty ceded territory to the US extending west to #3 ? — 1 bộ
+       Mississippi River | Treaty of Paris | c 3
+       nguồn: In the Treaty of Paris after the Revolution, the British had ceded the lands between the Appalachian Mountains and the Mississippi River to the United States, without consulting the Shawnee, Cherokee, Choctaw and other smaller tribes who lived there. Because many of the tribes had fought as allies of the British, the United Stat
+  ra {'FULL': '**Treaty of Paris**', 'SEQ': 'Treaty of Paris', 'OPEN': 'NONE', 'OPENL': 'Treaty of Paris', 'FWD': 'Treaty of Paris'}
+
+#3 3hop1__136016_87694_12 Q: On what date did Governor of the location where the basilica named after the same saint as Leeds Minster and the head of the catholic religion end?
+  vàng ['Peter', 'Vatican City', '1952']
+  [1] What is Leeds Minster named after? — 2 bộ
+       Leeds Minster | Saint Peter | c 0
+       Sant'Eustachio | Saint Eustace | c 1
+       nguồn: Leeds Minster, or the Minster and Parish Church of Saint Peter-at-Leeds, (formerly Leeds Parish Church), in Leeds, West Yorkshire is a large Church of England foundation of major architectural and liturgical significance. A church is recorded on the site as early as the 7th century, although the present structure is a Gothic Rev
+  [2] st. #1 ’s basilica the head of the catholic religion is located in — 2 bộ
+       St. Peter's Basilica | Vatican City | c 2
+       St. Peter's Basilica | Vatican City | c 3
+       nguồn: The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.
+  [3] On what date did Governor of #2 end? — 1 bộ
+       Governor of Vatican City | 1952 (the post was last held until Camillo Serafini's death in 1952 and no successor was appoin | c 0
+       nguồn: The post of Governor of Vatican City (Governatore dello Stato della Città del Vaticano in Italian) was held by Marchese Camillo Serafini from the foundation of the state in 1929 until his death in 1952. No successor was appointed, and the post itself was not mentioned in the Fundamental Law of Vatican City State issued by Pope J
+  ra {'FULL': "Leeds Minster: St Peter. St. Peter's Basilica is in Vatican ", 'SEQ': '22 February 2001', 'OPEN': 'NONE', 'OPENL': '**1952**', 'FWD': '1952'}
+
+#4 3hop1__254856_400692_5 Q: What is the name of the castle found in the birthplace of the performer of Falling Out?
+  vàng ['Serena Ryder', 'Toronto', 'Casa Loma']
+  [1] performer of Falling Out — 1 bộ
+       Falling Out | Serena Ryder | c 3
+       nguồn: Falling Out is the debut studio album by Millbrook, Ontario singer Serena Ryder, released in Peterborough, Ontario, Canada in December 1999 by the independent record label Mime Radio.
+  [2] place of birth of #1 — 4 bộ
+       Claus von Stauffenberg | Stauffenberg castle of Jettingen (between Ulm and Augsburg, Swabia, Kingdom of Bavaria) | c 1
+       Fletcher Steele | Rochester, New York, United States | c 2
+       Giuseppe Demachi | Alessandria, Italy | c 2
+       Jenna Boyd | Bedford, Texas | c 3
+       nguồn: Sekou Lumumba is a Canadian musician, based in Toronto, who has been drummer for such artists and groups as The Illegal Jazz Poets, Thornley, Edwin & the Pressure, Goodbye Glory, Ivana Santilli, Kardinal Offishall, Serena Ryder, 24-7 Spyz and Bedouin Soundclash.
+  [3] what is the name of the castle in #2 — 6 bộ
+       Jettingen | Stauffenberg castle | c 1
+       Pidhirtsi | Pidhirtsi Castle | c 1
+       Parish of Cumnock (Dumfries House policies), East Ayrshire, Scotland | Terringzean Castle (also called Taringzean or Craufordstone/Craufurdstoun) | c 2
+       Dumfries House (near the stables) | Lefnoreis Castle / Lochnorris Castle (it once stood there) | c 2
+       Dischingen municipality, Heidenheim district, Baden-Württemberg, Germany | Katzenstein Castle | c 2
+       Milwaukee, Wisconsin, United States | Pythian Castle Lodge (a lodge building, not a true castle) | c 2
+       nguồn: Casa Loma (Spanish for ``Hill House '') is a Gothic Revival style mansion and garden in midtown Toronto, Ontario, Canada, that is now a historic house museum and landmark. It was constructed from 1911 to 1914 as a residence for financier Sir Henry Pellatt. The architect was E. J. Lennox, who designed several other city landmarks
+  ra {'FULL': '**Casa Loma**', 'SEQ': 'NONE', 'OPEN': 'NONE', 'OPENL': '**Casa Loma**', 'FWD': 'NONE'}
+
+#5 4hop1__668178_765799_2 Q: What is the seat of the county sharing a border with the county where Don Werner was born?
+  vàng ['Appleton', 'Outagamie County', 'Brown County', 'Green Bay']
+  [1] place of birth of Don Werner — 2 bộ
+       Don Werner | NONE (Don Werner is not mentioned in the text) | c 0
+       Don Werner | Appleton, Wisconsin | c 1
+       nguồn: Donald Paul Werner (born March 8, 1953 in Appleton, Wisconsin) is a retired Major League Baseball catcher. He played during seven seasons at the major league level, playing for the Cincinnati Reds and Texas Rangers (baseball). In 1978, the Reds starting catcher, Johnny Bench, sat out 20 plus games with an injury which gave Don a
+  [2] capital of of #1 — 21 bộ
+       Province of Toledo | Toledo | c 0
+       Warmian-Masurian Voivodeship | Olsztyn | c 0
+       Protectorate of Nigeria | Lagos | c 0
+       nguồn: John C. Petersen (November 2, 1842 – July 10, 1887) was an American butcher and farmer from Appleton, Wisconsin who served as a member of the Wisconsin State Assembly from Outagamie County. He was elected in 1878 as a Greenbacker, and was re-elected the next year as a "Greenback Democrat" (even though he was opposed by a Democra
+  [3] shares border with of #2 — 31 bộ
+       Province of Toledo | Madrid | c 0
+       Province of Toledo | Cuenca | c 0
+       Province of Toledo | Ciudad Real | c 0
+       nguồn: Pulaski High School is a public high school in Pulaski, Wisconsin, in Brown County, Wisconsin (school district also serves parts of Shawano, Outagamie and Oconto counties), that serves students in grades 9 through 12. Its mascot is the Red Raider.
+  [4] capital of #3 — 20 bộ
+       Province of Toledo | Toledo | c 0
+       Warmian-Masurian Voivodeship | Olsztyn | c 0
+       Protectorate of Nigeria | Lagos | c 0
+       nguồn: Born in Green Bay, Wisconsin, Quinn was a realtor and served on the Green Bay Common Council, the Brown County, Wisconsin Board of Supervisors, the local Board of Education, and the Wisconsin State Assembly from 1955 until 1973. He was a Republican.
+  ra {'FULL': '**Green Bay**', 'SEQ': 'Green Bay', 'OPEN': 'NONE', 'OPENL': '**Green Bay**', 'FWD': 'Green Bay'}
+
+#6 3hop1__136016_87694_64 Q: When did the place where the Basilica that is named after the same person as Leeds Minister located in become its own country?
+  vàng ['Peter', 'Vatican City', '11 February 1929']
+  [1] What is Leeds Minster named after? — 6 bộ
+       Sant'Eustachio | Saint Eustace | c 0
+       Irene Marie Models | Irene Marie | c 0
+       Leeds Minster | Saint Peter | c 3
+       Bacarra Church | St. Andrew | c 3
+       Cathedral Basilica of Lima | St John, Apostle and Evangelist | c 3
+       Esztergom Basilica | Saint Mary of the Assumption and Saint Adalbert | c 3
+       nguồn: Leeds Minster, or the Minster and Parish Church of Saint Peter-at-Leeds, (formerly Leeds Parish Church), in Leeds, West Yorkshire is a large Church of England foundation of major architectural and liturgical significance. A church is recorded on the site as early as the 7th century, although the present structure is a Gothic Rev
+  [2] st. #1 ’s basilica the head of the catholic religion is located in — 2 bộ
+       St. Peter's Basilica | Vatican City | c 0
+       St. Peter's Basilica | Vatican City | c 1
+       nguồn: The Papal Basilica of St. Peter in the Vatican (Italian: Basilica Papale di San Pietro in Vaticano), or simply St. Peter's Basilica (Latin: Basilica Sancti Petri), is an Italian Renaissance church in Vatican City, the papal enclave within the city of Rome.
+  [3] when did #2 become its own country — 1 bộ
+       Vatican City | 11 February 1929 (Lateran Treaty established the modern city-state) | c 1
+       nguồn: The name Vatican city was first used in the Lateran Treaty, signed on 11 February 1929, which established the modern city - state. The name is taken from Vatican Hill, the geographic location of the state. ``Vatican ''is derived from the name of an Etruscan settlement, Vatica or Vaticum meaning garden, located in the general are
+  ra {'FULL': "Leeds Minster → Saint Peter → St. Peter's Basilica → Vatican", 'SEQ': '11 February 1929', 'OPEN': 'NONE', 'OPENL': '11 February 1929', 'FWD': '11 February 1929'}
+
+#7 4hop1__40316_497223_15 Q: What were the Genesis's advantages over the game system with a 3 letter abbreviation, featuring a game named after the football league that the Los Angeles Rams are representative of?
+  vàng ['NFL', 'Nintendo Entertainment System', 'NES', 'built on 16-bit architectures and offered improved graphics and sound']
+  [1] The Los Angeles Rams are an example of what kind of sports team? — 4 bộ
+       Los Angeles Rams | NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft | c 0
+       Los Angeles Rams | professional American football team (NFL) | c 1
+       Los Angeles Rams | American football team (National Football League team) | c 2
+       Los Angeles Rams | NFL (professional football) team | c 3
+       nguồn: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angeles Clippers); MLB (Los Angeles Dodgers, Los Angeles Angels of Anaheim, San Diego Padres); NHL (Los Angeles Kings, Anaheim Ducks); and MLS (LA Galaxy).
+  [2] platform of #1 — 2 bộ
+       Nokia Lumia 530 | Windows Phone 8.1 | c 1
+       NFL (video game) | Nintendo Entertainment System | c 3
+       nguồn: NFL is a 1989 football video game, developed by Atlus and published by LJN exclusively for the Nintendo Entertainment System.
+  [3] What is the abbreviation of #2 ? — 26 bộ
+       Nintendo Entertainment System | NES | c 1
+       nguồn: The Nintendo Entertainment System (also abbreviated as NES) is an 8-bit home video game console that was developed and manufactured by Nintendo. It was initially released in Japan as the Family Computer (Japanese: ファミリーコンピュータ, Hepburn: Famirī Konpyūta?) (also known by the portmanteau abbreviation Famicom (ファミコン, Famikon?) and ab
+  [4] What were the Genesis's advantages over the #3 ? — 1 bộ
+       NES (8-bit) | 16-bit architecture with improved graphics and sound | c 0
+       nguồn: To compete with the popular Family Computer in Japan, NEC Home Electronics launched the PC Engine in 1987, and Sega Enterprises followed suit with the Mega Drive in 1988. The two platforms were later launched in North America in 1989 as the TurboGrafx-16 and the Genesis respectively. Both systems were built on 16-bit architectur
+  ra {'FULL': 'Improved graphics and sound', 'SEQ': 'Improved graphics and sound.** The text says this about the ', 'OPEN': '16-bit architecture with improved graphics and sound', 'OPENL': '16-bit architecture with improved graphics and sound', 'FWD': '16-bit architecture with improved graphics and sound'}
+
+#8 3hop1__159728_91191_15 Q: What was the name of the spouse of the first convert to the most prevalent religion in Jordan?
+  vàng ['Islam', 'Ali', "Khawlah bint Ja'far"]
+  [1] What religion is discussed in this sentence? — 20 bộ
+       Religion in Jordan | Islam | c 1
+       2011 Census of India | Islam | c 1
+       Identity of the first male Muslim | Islam | c 2
+       nguồn: Some issues, however, such as religious conversion, are controversial. Although conversion to Islam is relatively free of legal complications, those wishing to leave Islam risk the loss of civil rights and face immense societal pressure. Among the restrictions against religious minorities are:
+  [2] who was the first convert to the faith called #1 — 2 bộ
+       Islam | Zayd ibn Harithah (first male convert, according to one account in Tabari) | c 2
+       Islam | Ali (described as the first person to convert to Islam, though some dispute this) | c 2
+       nguồn: One account in Tabari says that the first male convert is Zayd ibn Harithah, a freed slave who had become Muhammad's adopted son. It is known that Ali is the first person to convert to Islam, however some dispute this arguing he was only 12 years old at the time he embraced Islam.
+  [3] What is #2 's spouse's name? — 18 bộ
+       Ali | Khawlah bint Ja'far | c 0
+       nguồn: Ali had four children with Fatimah: Hasan ibn Ali, Husayn ibn Ali, Zaynab bint Ali and Umm Kulthum bint Ali. His other well-known sons were al-Abbas ibn Ali, born to Fatima binte Hizam (Um al-Banin), and Muhammad ibn al-Hanafiyyah. Muhammad ibn al-Hanafiyyah was Ali's son from another wife from the Bani Hanifa tribe of central A
+  ra {'FULL': '**Fatimah**', 'SEQ': 'Elizabeth Bennet', 'OPEN': 'NONE', 'OPENL': 'Fatimah', 'FWD': 'Elizabeth Bennet'}
+
+#9 3hop1__106688_160713_7 Q: What is the Arabic dictionary meaning, of the word for the majority religion in the part of British India, that became India when the country that released Mushkil was created?
+  vàng ['Pakistan', 'Hindu', 'the country of India']
+  [1] What country released Mushkil? — 1 bộ
+       Mushkil | Pakistan | c 2
+       nguồn: Mushkil (Urdu: , "lit." difficult) is an Urdu film which was released on 1995 across theaters in Pakistan. The film dealt with the issue of child-camel-jockeys illegally trafficked from the third world into the numerous Arab countries. The super-hit film music was composed by Amjad Bobby. Hit tracks included "Dil Ho Gaya Hai Ter
+  [2] What was the majority religion in the area of British India that become India when #1 was created? — 2 bộ
+       Partition of India | Hindu | c 2
+       Dominion of India | Hindu | c 3
+       nguồn: Abul Kalam Azad expressed concern over the likelihood of violent riots, to which Mountbatten replied:At least on this question I shall give you complete assurance. I shall see to it that there is no bloodshed and riot. I am a soldier and not a civilian. Once the partition is accepted in principle, I shall issue orders to see tha
+  [3] what is the meaning of #2 in arabic dictionary — 1 bộ
+       Hind | India (country) | c 2
+       nguồn: The word Hindu is derived from the Indo - Aryan and Sanskrit word Sindhu, which means ``a large body of water '', covering`` river, ocean''. It was used as the name of the Indus river and also referred to its tributaries. The actual term 'hindu' first occurs, states Gavin Flood, as ``a Persian geographical term for the people wh
+  ra {'FULL': '**The country of India.**', 'SEQ': 'The country of India (Al-Hind)', 'OPEN': 'NONE', 'OPENL': 'India', 'FWD': 'The country of India'}
+
+#10 3hop1__222979_40769_64 Q: When did the RX 350 from the Scion owner's luxury division change body style?
+  vàng ['Toyota', 'Lexus', 'Sales began worldwide in April 2012']
+  [1] owned by of Scion — 3 bộ
+       Scion | Toyota | c 0
+       Scion (Scion Fuse) | Toyota | c 1
+       Scion | Toyota | c 2
+       nguồn: Scion is a discontinued marque of Toyota that started in 2003. It was designed as an extension of its efforts to appeal towards younger customers. The Scion brand primarily featured sports compact vehicles (primarily badge engineered from Toyota's international models), a simplified "pure price" model, and eschewed trim levels i
+  [2] Name a luxury division of #1 . — 5 bộ
+       Honda | Acura | c 0
+       Toyota | Lexus | c 0
+       Nissan | Infiniti | c 0
+       Honda | Acura | c 1
+       Hyundai Motor Group | Genesis Motors | c 3
+       nguồn: Some buyers lamented the small size of the first Japanese compacts, and both Toyota and Nissan (then known as Datsun) introduced larger cars such as the Toyota Corona Mark II, the Toyota Cressida, the Mazda 616 and Datsun 810, which added passenger space and amenities such as air conditioning, power steering, AM-FM radios, and e
+  [3] when did #2 rx 350 change body style — 1 bộ
+       Lexus RX 350 | 2012 (facelift unveiled at the March 2012 Geneva Motor Show; RX 350 sales began worldwide in Ap | c 2
+       nguồn: A facelift was designed through late 2010 and patented on 7 January 2011 under design registration number 001845801 - 0004. The facelift was unveiled at the March 2012 Geneva Motor Show with new wheels, interior colors, new head and tail lamps and new grilles. New LED running lights were introduced as well. The F Sport was intro
+  ra {'FULL': '**April 2012**', 'SEQ': 'April 2012 (facelift unveiled March 2012)', 'OPEN': '2012', 'OPENL': '2012', 'FWD': '2012'}
+
+#11 3hop1__672543_503371_2 Q: When was the Palau de la Generalitat built in the place of death of Martin, of the region containing Piedratajada?
+  vàng ['Aragon', 'Barcelona', 'built in the 15th century']
+  [1] located in the administrative territorial entity of Piedratajada — 1 bộ
+       Piedratajada | province of Zaragoza | c 0
+       nguồn: Piedratajada (Piedratallada or Pietallada), is a municipality located in the province of Zaragoza, Aragon, Spain. According to the 2004 census (INE), the municipality has a population of 168 inhabitants.
+  [2] place of death of Martin of #1 — 0 bộ
+       nguồn: Martin the Humane (29 July 1356 – 31 May 1410), also called the Elder and the Ecclesiastic, was King of Aragon, Valencia, Sardinia and Corsica and Count of Barcelona from 1396 and King of Sicily from 1409 (as Martin II). He failed to secure the accession of his illegitimate grandson, Frederic, Count of Luna, and with him the rul
+  [3] When was the Palau de la Generalitat in #2 constructed? — 1 bộ
+       Palau de la Generalitat in Barcelona | 15th century | c 2
+       nguồn: The Palais des Papes in Avignon is the best complete large royal palace, alongside the Royal palace of Olite, built during the 13th and 14th centuries for the kings of Navarre. The Malbork Castle built for the master of the Teutonic order is an example of Brick Gothic architecture. Partial survivals of former royal residences in
+  ra {'FULL': '**15th century**', 'SEQ': '15th century', 'OPEN': 'NONE', 'OPENL': '15th century', 'FWD': '15th century'}
+
+#12 3hop1__843207_755530_8 Q: Where is the Bridge of Sighs located in the place of death of Sonata pian'e forte's composer?
+  vàng ['Giovanni Gabrieli', 'Venice', 'passes over the Rio di Palazzo']
+  [1] composer of Sonata pian' e forte — 1 bộ
+       Sonata pian' e forte | Giovanni Gabrieli | c 2
+       nguồn: Sonata pian' e forte was written by Giovanni Gabrieli, an Italian composer and organist in 1597. This is the earliest known piece of music to call for specific brass instruments.
+  [2] place of death of #1 — 4 bộ
+       Albert Eichhorn | Braunschweig | c 0
+       Vladimir Rapoport | Moscow | c 1
+       Simon Sabiani | Barcelona, Spain | c 2
+       Roald Bakke | Texas Tower 4 | c 3
+       nguồn: A child prodigy, he became a member of the Bückeburg Court choir at 11, learned the organ from Cornelius Conradus, succeeded him as organist, and was then, like Heinrich Schütz, awarded a scholarship to study with Giovanni Gabrieli in Venice. While there, Grabbe published his "Primo libro" of madrigals as his graduation thesis.
+  [3] where is the bridge of sighs located in #2 — 1 bộ
+       Bridge of Sighs | Venice, northern Italy (over the Rio di Palazzo) | c 3
+       nguồn: The Bridge of Sighs (Italian: Ponte dei Sospiri) is a bridge located in Venice, northern Italy. The enclosed bridge is made of white limestone, has windows with stone bars, passes over the Rio di Palazzo, and connects the New Prison (Prigioni Nuove) to the interrogation rooms in the Doge's Palace. It was designed by Antonio Cont
+  ra {'FULL': '**Over the Rio di Palazzo**, connecting the New Prison to th', 'SEQ': 'Over the Rio di Palazzo, connecting the New Prison to the Do', 'OPEN': 'NONE', 'OPENL': 'Over the Rio di Palazzo in Venice', 'FWD': 'Over the Rio di Palazzo'}
+
+#13 4hop1__61681_53706_795 Q: What city shares a border with the city where a person went to work during the gold rush in the biggest state in the USA by population?
+  vàng ['California', 'Samuel Brannan', 'Sacramento', 'Rio Linda']
+  [1] which is the biggest state in usa by population — 1 bộ
+       United States | California | c 0
+       nguồn: As of April 1, 2010, the date of the 2010 United States Census, the nine most populous U.S. states contain slightly more than half of the total population. The 25 least populous states contain less than one - sixth of the total population. California, the most populous state, contains more people than the 21 least populous state
+  [2] someone who went to #1 during the gold rush — 2 bộ
+       American River | Samuel Brannan | c 0
+       Salt Lake City | Gold Rush gold seekers | c 1
+       nguồn: Rumors of the discovery of gold were confirmed in March 1848 by San Francisco newspaper publisher and merchant Samuel Brannan. Brannan hurriedly set up a store to sell gold prospecting supplies, and walked through the streets of San Francisco, holding aloft a vial of gold, shouting ``Gold! Gold! Gold from the American River! ''
+  [3] work location of #2 — 10 bộ
+       Kęstutis Stoškus | National Museum of Lithuania | c 0
+       Charles Augustus Rosenheimer Campbell | San Antonio, Texas | c 0
+       Pedro Madueño | Barcelona (La Vanguardia) | c 2
+       nguồn: The history of Sacramento, California, began with its founding by Samuel Brannan and John Augustus Sutter, Jr. in 1848 around an embarcadero that his father, John Sutter, Sr. constructed at the confluence of the American and Sacramento Rivers a few years prior.
+  [4] shares border with of #3 — 28 bộ
+       Paramun | Serbia | c 0
+       Murtino | Strumica Municipality | c 0
+       Murtino | Bosilovo Municipality | c 0
+       nguồn: Rio Linda High School is a high school located in Rio Linda, Sacramento, CA. It has an enrollment of 2,035 students. It is part of the Twin Rivers Unified School District, and was formerly part of the Grant Unified School District.
+  ra {'FULL': '**Rio Linda**', 'SEQ': 'NONE', 'OPEN': 'NONE', 'OPENL': '**Kentucky**, though this is a weak guess. The chain breaks ', 'FWD': 'NONE'}
+
+#14 3hop1__337705_132457_4 Q: Where do Greyhound buses leave from in the city where the band that recorded the album Never Too Loud formed?
+  vàng ['Danko Jones', 'Toronto', 'Toronto Coach Terminal']
+  [1] performer of Never Too Loud — 1 bộ
+       Never Too Loud | Danko Jones | c 2
+       nguồn: Never Too Loud is the fourth studio album by Canadian hard rock band Danko Jones. It was recorded at Studio 606 in Los Angeles, with the Grammy Award winning record producer Nick Raskulinecz.
+  [2] What city was #1 formed in? — 3 bộ
+       Danko Jones | Toronto | c 2
+       Central Park Brass | New York City | c 2
+       Fischerspooner | New York City | c 3
+       nguồn: Danko Jones is a Canadian rock trio from Toronto, Ontario. The band consists of Danko Jones (vocals/guitar), John 'JC' Calabrese (bass guitar) and Rich Knox (drums). The band's rock music includes elements of punk and they are known for their humorous lyrics and energetic live shows.
+  [3] where do greyhound buses leave from in #2 — 2 bộ
+       Toronto | Toronto Coach Terminal (610 Bay Street), which has been leased to Greyhound Canada and Coach Ca | c 1
+       Philadelphia | Philadelphia Greyhound Terminal, 1001 Filbert Street, Center City Philadelphia | c 3
+       nguồn: The Toronto Coach Terminal is the central bus station for inter-city services in Toronto, Ontario, Canada. It is located at 610 Bay Street, in the city's Downtown. The terminal is owned by Toronto Coach Terminal Inc., a wholly owned subsidiary of the Toronto Transit Commission (TTC). The TTC managed the station directly until Ju
+  ra {'FULL': 'Toronto Coach Terminal', 'SEQ': 'Toronto Coach Terminal', 'OPEN': 'Toronto Coach Terminal', 'OPENL': 'Toronto Coach Terminal (610 Bay Street)', 'FWD': 'Toronto Coach Terminal'}
+
+#15 3hop1__79039_131926_87 Q: What is the direction of flow of the body of water by the home of the juicy lucy?
+  vàng ['Minneapolis', 'Mississippi River', 'rises in northern Minnesota and meanders slowly southwards']
+  [1] where is the home of the juicy lucy — 1 bộ
+       Jucy Lucy | Minneapolis | c 1
+       nguồn: A Jucy Lucy (sic) or Juicy Lucy is a cheeseburger that has the cheese inside the meat patty instead of on top, resulting in a melted core of cheese within the patty. Two bars in Minneapolis claim to be the inventor of the burger, though other bars and restaurants have created their own interpretations on the style.
+  [2] Which is the body of water by #1 ? — 17 bộ
+       Minneapolis | Mississippi River | c 0
+       Mamaroneck (Town and Village) | Mamaroneck River | c 0
+       Savannah, Georgia | Savannah River | c 1
+       Richmond, Virginia | James River | c 1
+       Richmond, Virginia region | Appomattox River | c 1
+       Richmond, Virginia region | Chickahominy River | c 1
+       nguồn: Minneapolis lies on both banks of the Mississippi River, just north of the river's confluence with the Minnesota River, and adjoins Saint Paul, the state's capital. The city is abundantly rich in water, with 13 lakes, wetlands, the Mississippi River, creeks and waterfalls; many connected by parkways in the Chain of Lakes and the
+  [3] what is the direction of flow of #2 — 7 bộ
+       Šešuvis | southwest | c 0
+       Mamaroneck River | south | c 0
+       Mississippi River | southwards | c 0
+       Straits of Mackinac (Lake Michigan–Huron) | generally eastward | c 0
+       Contoocook River | north | c 1
+       Catherine Creek | northwest | c 1
+       Silver Lake | via the West Branch, through the Ossipee Pine Barrens to Ossipee Lake and ultimately to the Sac | c 2
+       nguồn: The Mississippi River is the chief river of the second - largest drainage system on the North American continent, second only to the Hudson Bay drainage system. Flowing entirely in the United States (although its drainage basin reaches into Canada), it rises in northern Minnesota and meanders slowly southwards for 2,320 miles (3
+  ra {'FULL': 'Southwards', 'SEQ': 'Southwards', 'OPEN': 'NONE', 'OPENL': 'southwards', 'FWD': 'southwards'}
+
+#16 3hop1__21282_692112_23 Q: In what country is women's football played in the country where the German chancellor criticized by The Sun held citizenship?
+  vàng ['Angela Merkel', 'East Germany', 'GDR']
+  [1] Which German chancellor was criticized by The Sun? — 1 bộ
+       The Sun (United Kingdom) | Angela Merkel | c 1
+       nguồn: The Sun has been openly antagonistic towards other European nations, particularly the French and Germans. During the 1980s and 1990s, the nationalities were routinely described in copy and headlines as "frogs", "krauts" or "hun". As the paper is opposed to the EU it has referred to foreign leaders who it deemed hostile to the UK
+  [2] country of citizenship of #1 — 23 bộ
+       Konrad Adenauer | Germany | c 2
+       Hans Leussink | Germany | c 2
+       nguồn: Merkel was born in Hamburg in then-West Germany and moved to East Germany as an infant when her father, a Lutheran clergyman, received a pastorate in Perleberg. She obtained a doctorate in quantum chemistry in 1986 and worked as a research scientist until 1989. Merkel entered politics in the wake of the Revolutions of 1989, and 
+  [3] country of Women's football in #2 — 4 bộ
+       Norway women's national football team | Norway | c 0
+       Brazil women's national football team | Brazil | c 1
+       Women's football in East Germany | East Germany (GDR) | c 2
+       Switzerland women's national football team | Switzerland | c 3
+       nguồn: In the GDR women's football clubs existed since the late 1960s. While local leagues existed since 1970 a national championship was first held in 1979 and a cup was incepted only in 1987.
+  ra {'FULL': '**East Germany**', 'SEQ': 'East Germany (GDR)', 'OPEN': 'NONE', 'OPENL': 'Merkel is a German citizen. The facts list "Women\'s football', 'FWD': 'East Germany'}

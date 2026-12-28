@@ -1,0 +1,16 @@
+quên hẳn                             [0.76, 0.97, 1.02, 1.64] +0.0% [+0.0;+0.0]
+lọc, s từ độ giống từ ngữ            [0.71, 0.93, 1.07, 1.57] -2.4% [-8.7;+3.5]
+lọc, ORACLE nhu cầu đổi              [1.05, 1.32, 2.02, 2.86] +59.0% [+36.0;+102.8]
+lọc, ORACLE nhu cầu, phạt sàn 0.8    [0.73, 0.93, 1.04, 1.64] -0.8% [-2.4;+2.6]
+lọc, ORACLE nhu cầu, phạt sàn 0.6    [0.7, 0.94, 1.06, 1.6] -1.7% [-3.9;+5.4]
+lọc, ORACLE nhu cầu, phạt sàn 0.4    [0.75, 0.93, 1.21, 1.54] +0.8% [-3.5;+10.5]
+lọc, độ giống từ ngữ, sàn 0.8        [0.76, 0.93, 1.05, 1.59] -0.8% [-2.6;+1.0]
+lọc, độ giống từ ngữ, sàn 0.6        [0.75, 0.92, 1.03, 1.59] -1.3% [-3.3;+1.3]
+lọc, độ giống từ ngữ, sàn 0.4        [0.72, 0.94, 1.02, 1.6] -1.4% [-4.8;+1.9]
+quên + ORACLE đã đủ bằng chứng       [0.62, 0.76, 0.85, 1.21] -20.4% [-27.5;-12.0]
+lọc + ORACLE đã đủ bằng chứng        [0.62, 0.78, 0.88, 1.23] -19.0% [-26.0;-9.5]
+ORACLE vòng nào đọc cũng vô ích      [0.48, 0.58, 0.64, 0.88] -39.7% [-47.0;-27.8]
+('cùng nhu cầu', 'giống <0,4') chunk chứa đoạn thiếu, vòng trước im lặng: nay trúng 13/26, điểm BM25 TB 0.77
+('cùng nhu cầu', 'giống ≥0,4') chunk chứa đoạn thiếu, vòng trước im lặng: nay trúng 9/41, điểm BM25 TB 0.59
+('khác nhu cầu', 'giống <0,4') chunk chứa đoạn thiếu, vòng trước im lặng: nay trúng 26/48, điểm BM25 TB 0.84
+('khác nhu cầu', 'giống ≥0,4') chunk chứa đoạn thiếu, vòng trước im lặng: nay trúng 5/21, điểm BM25 TB 0.65

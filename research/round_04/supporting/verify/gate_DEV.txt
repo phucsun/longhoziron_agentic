@@ -1,0 +1,5 @@
+T5 37 luôn xem 41 chỉ xem khi báo thiếu 40 đối chứng: chỉ xem khi dưới 3 mảnh 38 | câu ghép được hợp lệ 100 / 100 | báo: câu sai 55 câu đúng 22
+CHỈ câu ghép hợp lệ: 100 {'ok': 37, 'look': 41, 'gate': 40, 'cnt': 38}
+look (chỉ câu ghép hợp lệ) S→Đ 11 Đ→S 7
+gate (chỉ câu ghép hợp lệ) S→Đ 8 Đ→S 5
+cnt (chỉ câu ghép hợp lệ) S→Đ 2 Đ→S 1

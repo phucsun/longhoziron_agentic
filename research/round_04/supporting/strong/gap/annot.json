@@ -1,0 +1,256 @@
+{
+ "1": {
+  "edges": [
+   "S",
+   "I",
+   "S"
+  ],
+  "alias": [],
+  "rel": []
+ },
+ "2": {
+  "edges": [
+   "S",
+   "I",
+   "S",
+   "S"
+  ],
+  "alias": [],
+  "rel": []
+ },
+ "3": {
+  "edges": [
+   "S",
+   "A",
+   "A"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    2,
+    "St. Peter's Basilica",
+    "Saint Peter",
+    null
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "Vatican City",
+    null
+   ]
+  ]
+ },
+ "4": {
+  "edges": [
+   "S",
+   "I",
+   "I"
+  ],
+  "alias": [],
+  "rel": []
+ },
+ "5": {
+  "edges": [
+   "S",
+   "I",
+   "I",
+   "I"
+  ],
+  "alias": [],
+  "rel": []
+ },
+ "6": {
+  "edges": [
+   "S",
+   "A",
+   "S"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    2,
+    "St. Peter's Basilica",
+    "Saint Peter",
+    null
+   ]
+  ]
+ },
+ "7": {
+  "edges": [
+   "A",
+   "A",
+   "S",
+   "S"
+  ],
+  "alias": [
+   [
+    "NFL (American football) team, implied because they drafted Goldberg in the 1990 NFL draft",
+    "NFL"
+   ],
+   [
+    "professional American football team (NFL)",
+    "NFL"
+   ],
+   [
+    "American football team (National Football League team)",
+    "NFL"
+   ],
+   [
+    "NFL (professional football) team",
+    "NFL"
+   ]
+  ],
+  "rel": []
+ },
+ "8": {
+  "edges": [
+   "A",
+   "S",
+   "S"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    1,
+    "Religion in Jordan",
+    "religion",
+    null
+   ]
+  ]
+ },
+ "9": {
+  "edges": [
+   "S",
+   "A",
+   "A"
+  ],
+  "alias": [
+   [
+    "Hind",
+    "Hindu"
+   ]
+  ],
+  "rel": [
+   [
+    2,
+    "Partition of India",
+    "Pakistan",
+    null
+   ],
+   [
+    2,
+    "Dominion of India",
+    "Pakistan",
+    null
+   ]
+  ]
+ },
+ "10": {
+  "edges": [
+   "S",
+   "S",
+   "A"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    3,
+    "Lexus RX 350",
+    "Lexus",
+    null
+   ]
+  ]
+ },
+ "11": {
+  "edges": [
+   "A",
+   "I",
+   "A"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    1,
+    "Piedratajada",
+    "Piedratajada",
+    "Aragon"
+   ],
+   [
+    3,
+    "Palau de la Generalitat in Barcelona",
+    "Barcelona",
+    null
+   ]
+  ]
+ },
+ "12": {
+  "edges": [
+   "S",
+   "I",
+   "A"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    3,
+    "Bridge of Sighs",
+    "Venice",
+    "over the Rio di Palazzo"
+   ]
+  ]
+ },
+ "13": {
+  "edges": [
+   "S",
+   "W",
+   "I",
+   "I"
+  ],
+  "alias": [
+   [
+    "United States",
+    "usa"
+   ]
+  ],
+  "rel": []
+ },
+ "14": {
+  "edges": [
+   "S",
+   "S",
+   "S"
+  ],
+  "alias": [],
+  "rel": []
+ },
+ "15": {
+  "edges": [
+   "A",
+   "S",
+   "S"
+  ],
+  "alias": [
+   [
+    "Jucy Lucy",
+    "juicy lucy"
+   ]
+  ],
+  "rel": []
+ },
+ "16": {
+  "edges": [
+   "S",
+   "I",
+   "A"
+  ],
+  "alias": [],
+  "rel": [
+   [
+    3,
+    "Women's football in East Germany",
+    "East Germany",
+    null
+   ]
+  ]
+ }
+}

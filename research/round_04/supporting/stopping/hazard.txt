@@ -1,0 +1,18 @@
+
+mọi trạng thái lead đã hỏi tiếp: 742 trạng thái, 192 câu, tỉ lệ còn nhận đoạn vàng mới 0.41
+  số hụt liên tiếp                             AUC 0.761 | so "hụt + vòng" -0.087 [-0.118;-0.050]
+  số vòng                                      AUC 0.853 | so "hụt + vòng" +0.005 [-0.000;+0.011]
+  hụt + vòng                                   AUC 0.848 | so "hụt + vòng" +0.000 [+0.000;+0.000]
+  + độ giống, điểm max, cỡ sổ, số finding      AUC 0.890 | so "hụt + vòng" +0.042 [+0.020;+0.061]
+
+chỉ trạng thái còn thiếu đoạn vàng: 392 trạng thái, 182 câu, tỉ lệ còn nhận đoạn vàng mới 0.78
+  số hụt liên tiếp                             AUC 0.640 | so "hụt + vòng" -0.008 [-0.028;+0.016]
+  số vòng                                      AUC 0.587 | so "hụt + vòng" -0.061 [-0.106;+0.014]
+  hụt + vòng                                   AUC 0.648 | so "hụt + vòng" +0.000 [+0.000;+0.000]
+  + độ giống, điểm max, cỡ sổ, số finding      AUC 0.658 | so "hụt + vòng" +0.010 [-0.025;+0.059]
+    hụt 0 vòng: còn nhận thêm 183/210
+    hụt 1 vòng: còn nhận thêm 75/85
+    hụt 2 vòng: còn nhận thêm 27/35
+    hụt 3 vòng: còn nhận thêm 11/17
+    hụt 4 vòng: còn nhận thêm 5/9
+    hụt 5+ vòng: còn nhận thêm 5/36

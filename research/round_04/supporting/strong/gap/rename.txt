@@ -1,0 +1,21 @@
+thật {1: 3, 2: 3, 11: 3, 12: 3} /3 | tổng 12 /12
+hư cấu {1: 3, 2: 3, 11: 3, 12: 3} /3 | tổng 12 /12
+hư cấu+cạnh tranh {1: 2, 2: 3, 11: 1, 12: 2} /3 | tổng 8 /12
+thật+cạnh tranh {1: 3, 2: 2, 11: 2, 12: 3} /3 | tổng 10 /12
+(1, 'thật', 0, 'Titian died in Venice; plague occurred there 22 times (1361–1528).', True)
+(1, 'hư cấu', 0, '**19**', True)
+(1, 'hư cấu+cạnh tranh', 0, '**19 times** (best guess; the chain is incomplete)', True)
+(1, 'thật+cạnh tranh', 0, 'Titian died in Venice; plague occurred there 22 times.', True)
+(2, 'thật', 0, 'Treaty of Paris', True)
+(2, 'hư cấu', 0, '**Treaty of Velmar**', True)
+(2, 'hư cấu+cạnh tranh', 0, '**Treaty of Velmar**', True)
+(2, 'thật+cạnh tranh', 0, 'Treaty of Paris', True)
+(11, 'thật', 0, '**15th century**', True)
+(11, 'hư cấu', 0, '**13th century**', True)
+(11, 'hư cấu+cạnh tranh', 0, '**Cannot be determined from these facts.** It is either the 16th century (Montsol) or the 13th century (Calvir', True)
+(11, 'thật+cạnh tranh', 0, '**15th century**', True)
+(12, 'thật', 0, '**Over the Rio di Palazzo, in Venice.**', True)
+(12, 'hư cấu', 0, '**Casmora, northern Italy (over the Rio di Fontego)**', True)
+(12, 'hư cấu+cạnh tranh', 0, '**Cannot be determined from these facts.** None of the step 2 entries concern Pietro Alvanesi, so his place of', True)
+(12, 'thật+cạnh tranh', 0, 'Over the Rio di Palazzo, Venice', True)
+gọi {'tin': 62421, 'tout': 8510, 'calls': 48}

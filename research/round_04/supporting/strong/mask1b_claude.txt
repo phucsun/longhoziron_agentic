@@ -1,0 +1,17 @@
+3hop1__593288_720914_4 22 | nối 0 tên 0 Venice mã 0 37 larger and smaller epidem | ô đúng có trong bảng 1 một mã True True
+4hop1__94201_642284_13 Treaty of Paris | nối 0 tên 1 Treaty of Paris mã 1 Treaty of Paris | ô đúng có trong bảng 1 một mã True True
+3hop1__136016_87694_12 1952 | nối 0 tên 1 1952 mã 1 1952 | ô đúng có trong bảng 1 một mã True True
+3hop1__254856_400692_5 Casa Loma | nối 0 tên 0 Stauffenberg castle mã 0 Stauffenberg castle | ô đúng có trong bảng 0 một mã True True
+4hop1__668178_765799_2 Green Bay | nối 0 tên 0 Windhoek mã 0 Kampong Cham | ô đúng có trong bảng 0 một mã True True
+3hop1__136016_87694_64 11 February 1929 | nối 0 tên 1 11 February 1929 mã 1 11 February 1929 | ô đúng có trong bảng 1 một mã True True
+4hop1__40316_497223_15 built on 16-bit architect | nối 0 tên 0 16-bit architecture with imp mã 0 16-bit architecture with imp | ô đúng có trong bảng 0 một mã True True
+3hop1__159728_91191_15 Khawlah bint Ja'far | nối 0 tên 1 Fatimah mã 1 Fatimah | ô đúng có trong bảng 1 một mã True True
+3hop1__106688_160713_7 the country of India | nối 0 tên 1 India mã 1 India | ô đúng có trong bảng 1 một mã True True
+3hop1__222979_40769_64 Sales began worldwide in  | nối 1 tên 1 2012 mã 1 2012 | ô đúng có trong bảng 1 một mã True True
+3hop1__672543_503371_2 built in the 15th century | nối 0 tên 1 15th century mã 1 15th century | ô đúng có trong bảng 1 một mã True True
+3hop1__843207_755530_8 passes over the Rio di Pa | nối 0 tên 0 Venice mã 0 Venice | ô đúng có trong bảng 0 một mã True False
+4hop1__61681_53706_795 Rio Linda | nối 0 tên 0 Kentucky mã 0 Kentucky | ô đúng có trong bảng 0 một mã True True
+3hop1__337705_132457_4 Toronto Coach Terminal | nối 1 tên 1 Toronto Coach Terminal mã 1 Toronto Coach Terminal | ô đúng có trong bảng 1 một mã True True
+3hop1__79039_131926_87 rises in northern Minneso | nối 0 tên 1 southwards mã 1 southwards | ô đúng có trong bảng 1 một mã True False
+3hop1__21282_692112_23 GDR | nối 0 tên 1 East Germany mã 1 East Germany | ô đúng có trong bảng 1 một mã True True
+nối, chọn ô có tên, chọn ô chỉ có mã, ô đúng có trong bảng: [2, 10, 10, 11]

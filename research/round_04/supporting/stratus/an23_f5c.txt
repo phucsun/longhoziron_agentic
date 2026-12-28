@@ -1,0 +1,21 @@
+ep23_f5c.jsonl 240 ca 12 cơ chế | ô lệch hiện tại 3026 | vi phạm bất biến hiện tại 0 đích 0 | lệch sau 30 sự kiện nếu không sửa 4503
+nay     hư hại gỡ được 15.9% [14.1;18.0] | sau 30 sự kiện 44.3% [42.6;46.2] | ca khác R(τ) thật 0/240 (0.0% [0.0;0.0]; ô 0) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0 | hoàn tác trọn 0 | hành động bù từ đầu 0/720 | ms 0
+f5b-o   hư hại gỡ được 37.7% [28.3;48.7] | sau 30 sự kiện 58.2% [52.3;65.7] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 47 | ca xấu hơn hiện tại 0
+f5b-g1  hư hại gỡ được 32.4% [24.6;42.3] | sau 30 sự kiện 54.5% [49.3;61.2] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 4 | ca xấu hơn hiện tại 0
+f5b-gt  hư hại gỡ được 31.9% [24.4;41.5] | sau 30 sự kiện 54.2% [49.1;60.7] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+f5b-c   hư hại gỡ được 40.8% [32.9;50.2] | sau 30 sự kiện 58.7% [53.7;65.0] | ca khác R(τ) thật 2/240 (0.8% [0.0;2.1]; ô 4) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+f5b-t   hư hại gỡ được 29.3% [23.9;36.4] | sau 30 sự kiện 52.5% [48.5;57.8] | ca khác R(τ) thật 2/240 (0.8% [0.0;2.1]; ô 4) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0 | hoàn tác trọn 12 | hành động bù từ đầu 157/720 | ms 586
+mien-o  hư hại gỡ được 51.4% [42.0;61.0] | sau 30 sự kiện 65.9% [59.4;72.7] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 44 | ca xấu hơn hiện tại 0
+mien-g1 hư hại gỡ được 45.5% [35.8;55.2] | sau 30 sự kiện 61.9% [55.2;68.6] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 1 | ca xấu hơn hiện tại 0
+mien-gt hư hại gỡ được 45.4% [35.8;55.1] | sau 30 sự kiện 61.8% [55.2;68.5] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+mien-c  hư hại gỡ được 51.9% [42.8;60.8] | sau 30 sự kiện 65.4% [59.2;71.6] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0
+mien-t  hư hại gỡ được 39.4% [32.4;46.4] | sau 30 sự kiện 58.3% [53.2;63.6] | ca khác R(τ) thật 1/240 (0.4% [0.0;1.2]; ô 2) | ca vi phạm bất biến 0 | ca xấu hơn hiện tại 0 | hoàn tác trọn 28 | hành động bù từ đầu 267/720 | ms 305
+vi phạm bất biến % ca mien-o +18.33 [+14.17;+22.50] | cơ chế có vi phạm 12
+vi phạm bất biến % ca mien-c +0.00 [+0.00;+0.00] | cơ chế có vi phạm 0
+vi phạm bất biến % ca mien-gt +0.00 [+0.00;+0.00] | cơ chế có vi phạm 0
+vi phạm bất biến % ca f5b-o +19.58 [+14.58;+24.17] | cơ chế có vi phạm 12
+vi phạm bất biến % ca f5b-c +0.00 [+0.00;+0.00] | cơ chế có vi phạm 0
+Δ hư hại gỡ được mien-c − mien-gt +6.44 [+5.14;+7.76] | cơ chế hơn/kém 12 0 | bỏ một cơ chế: thấp nhất 5.97
+Δ hư hại gỡ được f5b-c − f5b-gt +8.96 [+7.26;+10.83] | cơ chế hơn/kém 12 0 | bỏ một cơ chế: thấp nhất 8.43
+Δ hư hại gỡ được mien-c − mien-o +0.46 [-1.98;+2.98] | cơ chế hơn/kém 7 3 | bỏ một cơ chế: thấp nhất -0.44
+Δ hư hại gỡ được f5b-c − f5b-o +3.14 [+0.63;+5.79] | cơ chế hơn/kém 9 3 | bỏ một cơ chế: thấp nhất 2.31

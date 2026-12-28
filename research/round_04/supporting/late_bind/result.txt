@@ -1,0 +1,6 @@
+n 48 giây 596
+triple đúng 0.08 nhận nhiễu 0.04
+quote đúng 0.25 nhận nhiễu 0.38
+raw đúng 0.35 nhận nhiễu 0.31
+quote − triple đúng +0.17 [+0.06, +0.27] nhiễu +0.33 [+0.18, +0.47]
+quote − raw đúng -0.10 [-0.26, +0.06] nhiễu +0.06 [-0.04, +0.17]

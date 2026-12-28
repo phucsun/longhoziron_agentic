@@ -1,0 +1,13 @@
+e2.jsonl 52 câu thiếu đoạn vàng; chứa ĐỦ phần thiếu: {'biên≤3': (39, 0.6), 'BM25@1': (27, 1.0), 'BM25@2': (35, 2.0), 'BM25@3': (41, 3.0), 'BM25@5': (45, 5.0), 'BM25@5 trừ biên': (7, 4.5), 'biên∪BM25@5': (48, 5.1)}
+e2s.jsonl 42 câu thiếu đoạn vàng; chứa ĐỦ phần thiếu: {'biên≤3': (31, 0.5), 'BM25@1': (19, 1.0), 'BM25@2': (27, 2.0), 'BM25@3': (35, 3.0), 'BM25@5': (38, 5.0), 'BM25@5 trừ biên': (8, 4.6), 'biên∪BM25@5': (40, 5.1)}
+
+MuSiQue diag: 222 bước chặng kế (từ chặng 2); tỉ lệ chứa đoạn kế, số đoạn TB:
+  biên≤3                       31%  1.0
+  ngược≤3                      52%  2.6
+  BM25(câu hỏi)@5              31%  5.0
+  BM25(câu hỏi+mảnh)@5         55%  5.0
+  BM25(..)@10                  73%  10.0
+  biên∪ngược≤5                 68%  4.2
+  biên∪BM25@5                  64%  5.5
+  BM25(câu hỏi con vàng)@1     69%  1.0
+  BM25(câu hỏi con vàng)@5     95%  5.0

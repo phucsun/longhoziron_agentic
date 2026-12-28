@@ -1,0 +1,9 @@
+NOOP      đúng 0/8 | còn sai 128/128 | phá 0
+SNAP      đúng 0/8 | còn sai 76/128 | phá 581
+OBJ       đúng 0/8 | còn sai 109/128 | phá 10
+CAS       đúng 0/8 | còn sai 109/128 | phá 0
+RETRO     đúng 8/8 | còn sai 0/128 | phá 0
+DIRECT    ca 8 đúng 5 [1, 0, 0, 1, 0, 1, 1, 1] | còn sai 6/128 | phá 0 | lỗi định dạng 0 | khớp lịch sử - | token ra 2575
+DIRECT_H  ca 8 đúng 8 [1, 1, 1, 1, 1, 1, 1, 1] | còn sai 0/128 | phá 0 | lỗi định dạng 0 | khớp lịch sử - | token ra 5324
+PROG      ca 8 đúng 8 [1, 1, 1, 1, 1, 1, 1, 1] | còn sai 0/128 | phá 0 | lỗi định dạng 0 | khớp lịch sử [([0], 1), ([0], 1), ([0], 1), ([0], 1), ([0], 1), ([0], 1), ([0], 1), ([0], 1)] | token ra 3565
+CODE      ca 8 đúng 7 [1, 1, 1, 1, 1, 0, 1, 1] | còn sai 2/128 | phá 5 | lỗi định dạng 0 | khớp lịch sử [([0], 1), ([0], 1), ([0], 1), ([0], 1), ([0], 1), ([6], 0), ([0], 1), ([0], 1)] | token ra 3052

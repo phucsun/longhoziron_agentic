@@ -1,0 +1,202 @@
+[
+ {
+  "id": "3hop1__593288_720914_41132",
+  "hops": [
+   {
+    "q": "Violante >> creator",
+    "a": "Titian",
+    "u": 1,
+    "uv": 1,
+    "b": 1,
+    "n": 3,
+    "btext": "Titian",
+    "bound": false,
+    "near": [
+     [
+      "Violante",
+      "Titian"
+     ],
+     [
+      "Violante",
+      "Titian"
+     ]
+    ]
+   },
+   {
+    "q": "#1 >> place of death",
+    "a": "Venice",
+    "u": 0,
+    "uv": 0,
+    "b": 0,
+    "n": 4,
+    "btext": "NONE",
+    "bound": true,
+    "near": []
+   },
+   {
+    "q": "How many times did plague occur in #2 ?",
+    "a": "22",
+    "u": 1,
+    "uv": 1,
+    "b": 1,
+    "n": 11,
+    "btext": "22 times",
+    "bound": true,
+    "near": [
+     [
+      "Venice",
+      "22"
+     ]
+    ]
+   }
+  ],
+  "use": 193
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "hops": [
+   {
+    "q": "The designer for Southeast Library was?",
+    "a": "Ralph Rapson",
+    "u": 1,
+    "uv": 1,
+    "b": 1,
+    "n": 2,
+    "btext": "Ralph Rapson",
+    "bound": false,
+    "near": [
+     [
+      "Southeast Library",
+      "Ralph Rapson"
+     ],
+     [
+      "Southeast Library",
+      "Ralph Rapson"
+     ]
+    ]
+   },
+   {
+    "q": "#1 >> place of death",
+    "a": "Minneapolis",
+    "u": 0,
+    "uv": 0,
+    "b": 0,
+    "n": 3,
+    "btext": "NONE",
+    "bound": true,
+    "near": []
+   },
+   {
+    "q": "Which is the body of water by #2 ?",
+    "a": "Mississippi River",
+    "u": 0,
+    "uv": 0,
+    "b": 1,
+    "n": 3,
+    "btext": "Mississippi River",
+    "bound": true,
+    "near": []
+   },
+   {
+    "q": "What treaty ceded territory to the US extending west to #3 ?",
+    "a": "Treaty of Paris",
+    "u": 0,
+    "uv": 0,
+    "b": 1,
+    "n": 3,
+    "btext": "Treaty of Paris",
+    "bound": true,
+    "near": []
+   }
+  ],
+  "use": 425
+ },
+ {
+  "id": "3hop1__136016_87694_124169",
+  "hops": [
+   {
+    "q": "What is Leeds Minster named after?",
+    "a": "Peter",
+    "u": 1,
+    "uv": 1,
+    "b": 1,
+    "n": 4,
+    "btext": "Saint Peter",
+    "bound": false,
+    "near": [
+     [
+      "Leeds Minster",
+      "Saint Peter"
+     ]
+    ]
+   },
+   {
+    "q": "st. #1 ’s basilica the head of the catholic religion is located in",
+    "a": "Vatican City",
+    "u": 0,
+    "uv": 0,
+    "b": 1,
+    "n": 4,
+    "btext": "Vatican City",
+    "bound": true,
+    "near": []
+   },
+   {
+    "q": "On what date did Governor of #2 end?",
+    "a": "1952",
+    "u": 1,
+    "uv": 1,
+    "b": 1,
+    "n": 4,
+    "btext": "1952",
+    "bound": true,
+    "near": [
+     [
+      "Governor of Vatican City",
+      "1952"
+     ]
+    ]
+   }
+  ],
+  "use": 128
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "hops": [
+   {
+    "q": "Falling Out >> performer",
+    "a": "Serena Ryder",
+    "u": 0,
+    "uv": 0,
+    "b": 1,
+    "n": 3,
+    "btext": "Serena Ryder",
+    "bound": false,
+    "near": []
+   },
+   {
+    "q": "#1 >> place of birth",
+    "a": "Toronto",
+    "u": 0,
+    "uv": 0,
+    "b": 0,
+    "n": 4,
+    "btext": "NONE",
+    "bound": true,
+    "near": []
+   },
+   {
+    "q": "what is the name of the castle in #2",
+    "a": "Casa Loma",
+    "u": 0,
+    "uv": 0,
+    "b": 1,
+    "n": 4,
+    "btext": "Casa Loma",
+    "bound": true,
+    "near": []
+   }
+  ],
+  "use": 120
+ }
+]

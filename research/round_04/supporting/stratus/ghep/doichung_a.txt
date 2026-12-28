@@ -1,0 +1,23 @@
+
+## sau | lần gọi h0 sai 27 có trong danh sách TGT0 19 | lần gọi đổi đầu vào 283 dài danh sách 125
+gỡ % khi hỏi 1-3 lần:
+   số ghi đổi         82.6
+   có ghi đổi         80.5
+   DIV                87.0
+   DIV V              84.9
+   TGT0               87.1
+   TGT0 V             87.7
+   TGTA               87.0
+   TGTA V             87.5
+   IND                83.8
+   IND V              84.4
+   DIV hoán vị        77.1
+   TGT0 hoán vị       77.1
+   TGTA hoán vị       77.2
+   IND hoán vị        77.3
+phát hiện, trên 147 ô h0 sửa: ô bị nghi, đúng là sai | rủi ro 75% | cùng điểm nhưng hoán vị trong cơ chế: TB, tỉ lệ hoán vị tốt bằng hoặc hơn
+   DIV          16 11 | 10.7 | 16.1 0.0 | ô sai trúng khi hoán vị TB 3.9
+   TGT0         35 19 | 5.4 | 15.0 0.0 | ô sai trúng khi hoán vị TB 8.2
+   TGTA         32 19 | 5.2 | 15.3 0.0 | ô sai trúng khi hoán vị TB 7.4
+   IND          7 7 | 12.9 | 16.6 0.0 | ô sai trúng khi hoán vị TB 1.8
+   số ghi đổi   123 25 | 18.4 | 18.6 0.477 | ô sai trúng khi hoán vị TB 21.1

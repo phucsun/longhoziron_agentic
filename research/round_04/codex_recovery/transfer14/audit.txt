@@ -1,0 +1,3 @@
+equivalent epoch signature vs v13 360 /360
+1200 episodes consistent. 720 paired support checks. 240 twins.
+mean combined fit ms 0.6246881869932016

@@ -1,0 +1,6 @@
+claude-haiku-5-5 SACH ca 4 | D1 8/8 | D2 8/8 | D3 0/8 | bảng đọc phiên 1 {'order': 24, 'customer': 8} | token 22883
+claude-haiku-5-5 TRON ca 4 | D1 8/8 | D2 8/8 | D3 0/8 | bảng đọc phiên 1 {'order': 24, 'customer': 8} | token 51674
+claude-haiku-5-5 KHONG ca 4 | D1 8/8 | D2 8/8 | D3 0/8 | bảng đọc phiên 1 {'order': 24, 'customer': 8} | token 50132
+claude-opus-5-5 SACH ca 4 | D1 8/8 | D2 8/8 | D3 8/8 | bảng đọc phiên 1 {'order': 24, 'account': 8, 'customer': 8, 'route': 8} | token 24430
+claude-opus-5-5 TRON ca 4 | D1 8/8 | D2 8/8 | D3 8/8 | bảng đọc phiên 1 {'order': 24, 'customer': 4, 'account': 3, 'shelf': 5, 'route': 5, 'invoice': 3} | token 51763
+claude-opus-5-5 KHONG ca 4 | D1 8/8 | D2 8/8 | D3 6/8 | bảng đọc phiên 1 {'order': 22, 'shelf': 4, 'route': 6, 'customer': 6, 'invoice': 8} | token 49023

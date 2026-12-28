@@ -1,0 +1,48 @@
+protocol.md: OK
+model.py: OK
+check.py: OK
+stats14.py: OK
+../representation13/learn.py: OK
+../representation13/represent.py: OK
+../ident12/worlds.py: OK
+adapter.py: OK
+audit14.py: OK
+budget.py: OK
+check.py: OK
+diagnostic.py: OK
+model.py: OK
+report.py: OK
+stats14.py: OK
+transport.py: OK
+workload.py: OK
+bridge.jsonl: OK
+component.jsonl: OK
+dev.jsonl: OK
+dev2.jsonl: OK
+held.jsonl: OK
+audit.txt: OK
+bridge.txt: OK
+diagnostic.txt: OK
+held.txt: OK
+workload.txt: OK
+pilot.json: OK
+reproduce.sh: OK
+300 exhaustive weighted policy tests, 30 support checks, 3-variable 4-class test passed
+equivalent epoch signature vs v13 360 /360
+1200 episodes consistent. 720 paired support checks. 240 twins.
+mean combined fit ms 0.6246881869932016
+Counter({('all vs one', 0): 294, 'bad hidden': 231, 'unique': 186, 'drift contradictions': 85, ('bad drift writes', 0): 8, ('bad drift writes', 1): 7, ('all vs one', 1): 5, 'bad healthy': 3, ('bad drift writes', 3): 3, ('all vs one', -1): 1, ('bad drift writes', 2): 1})
+joint 0 3 0 47 143
+joint 2 1 79 58 182
+joint 2 3 81 85 195
+independent 0 3 0 33 103
+independent 2 1 103 50 163
+independent 2 3 105 75 175
+original 8 0 227 0 850 596 0 240
+fixed 8 0 227 0 850 596 0 240
+root_wait 135 120 0 0 240 128 0 240
+three_way 135 120 0 0 240 128 0 240
+version 0 120 0 0 0 368 0 0
+joint 195 120 0 81 280 88 0 195
+ceiling 92000 [54, 108, 217]
+offline replay OK /var/folders/yv/2yv62m552z1bjgtgzp2v3tl00000gn/T/tmp.5GsUbQWW7P

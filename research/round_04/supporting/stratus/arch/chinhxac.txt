@@ -1,0 +1,16 @@
+EXEC-15 đúng họ | gỡ có chứng nhận 96.7 [95.2;98.1] | ca xác định trọn (không TOP) 208 / 240 | sửa sai 0 phá 0
+EXEC-15 họ rộng | gỡ có chứng nhận 92.3 [90.8;93.8] | ca xác định trọn (không TOP) 179 / 240 | sửa sai 0 phá 0
+EXEC-23 đúng họ | gỡ có chứng nhận 95.7 [94.2;97.3] | ca xác định trọn (không TOP) 200 / 240 | sửa sai 0 phá 0
+EXEC-23 họ rộng | gỡ có chứng nhận 90.0 [88.4;91.9] | ca xác định trọn (không TOP) 168 / 240 | sửa sai 0 phá 0
+EXEC-26 đúng họ | gỡ có chứng nhận 98.9 [98.3;99.4] | ca xác định trọn (không TOP) 225 / 240 | sửa sai 0 phá 0
+EXEC-26 họ rộng | gỡ có chứng nhận 97.2 [96.1;98.1] | ca xác định trọn (không TOP) 214 / 240 | sửa sai 0 phá 0
+RÚT MỘT DẠNG LUẬT THẬT khỏi họ rộng (720 ca x các dạng)
+inactive  ca 400 | tập rỗng, phát hiện được 391 | còn nghiệm 9, trong đó có ô sửa sai 0 ca, 0 ô, phá 0 | gỡ khi rỗng 32.8 [31.3;34.4]
+limit     ca 320 | tập rỗng, phát hiện được 319 | còn nghiệm 1, trong đó có ô sửa sai 1 ca, 3 ô, phá 1 | gỡ khi rỗng 42.6 [38.1;47.6]
+het       ca 320 | tập rỗng, phát hiện được 163 | còn nghiệm 157, trong đó có ô sửa sai 4 ca, 14 ô, phá 4 | gỡ khi rỗng 36.8 [33.1;39.6]
+phi       ca 400 | tập rỗng, phát hiện được 354 | còn nghiệm 46, trong đó có ô sửa sai 5 ca, 5 ô, phá 0 | gỡ khi rỗng 40.4 [37.0;44.2]
+san       ca 560 | tập rỗng, phát hiện được 554 | còn nghiệm 6, trong đó có ô sửa sai 0 ca, 0 ô, phá 0 | gỡ khi rỗng 51.2 [49.4;53.0]
+xa        ca 480 | tập rỗng, phát hiện được 478 | còn nghiệm 2, trong đó có ô sửa sai 0 ca, 0 ô, phá 0 | gỡ khi rỗng 49.9 [48.6;51.3]
+lo        ca 220 | tập rỗng, phát hiện được 137 | còn nghiệm 83, trong đó có ô sửa sai 3 ca, 6 ô, phá 0 | gỡ khi rỗng 56.0 [51.9;61.2]
+tran      ca 220 | tập rỗng, phát hiện được 196 | còn nghiệm 24, trong đó có ô sửa sai 1 ca, 2 ô, phá 0 | gỡ khi rỗng 58.3 [54.9;62.6]
+dat       ca 280 | tập rỗng, phát hiện được 230 | còn nghiệm 50, trong đó có ô sửa sai 2 ca, 8 ô, phá 7 | gỡ khi rỗng 62.3 [57.5;67.4]

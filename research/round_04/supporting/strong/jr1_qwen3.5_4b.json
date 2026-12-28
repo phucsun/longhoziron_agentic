@@ -1,0 +1,2771 @@
+[
+ {
+  "id": "3hop1__593288_720914_41132",
+  "G": [
+   "22"
+  ],
+  "gold": [
+   "Titian",
+   "Venice",
+   "22"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1787,
+   "tout": 4,
+   "calls": 3,
+   "depth": 3,
+   "a": "NONE",
+   "V": [
+    "Titian",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Violante",
+    "Caryl Churchill",
+    0
+   ],
+   [
+    2,
+    "John P. Surma",
+    "Pittsburgh, Pennsylvania",
+    0
+   ],
+   [
+    3,
+    "Black Death",
+    "75 to 200 million",
+    0
+   ],
+   [
+    1,
+    "Violante",
+    "Titian",
+    1
+   ],
+   [
+    2,
+    "Christian Ackermann",
+    "1710",
+    1
+   ],
+   [
+    3,
+    "Constantinople",
+    "37",
+    1
+   ],
+   [
+    1,
+    "Violante",
+    "2010 Elazığ earthquake",
+    2
+   ],
+   [
+    1,
+    "Violante",
+    "Titian",
+    3
+   ],
+   [
+    2,
+    "Jean Lambert-Rucki",
+    "Kraków",
+    3
+   ],
+   [
+    3,
+    "Paris",
+    "40,000",
+    3
+   ],
+   [
+    3,
+    "Venice",
+    "22",
+    3
+   ],
+   [
+    3,
+    "Norway",
+    "Over 60% (implied count of population loss, not frequency)",
+    3
+   ],
+   [
+    3,
+    "London",
+    "6",
+    3
+   ],
+   [
+    3,
+    "Amsterdam",
+    "4",
+    3
+   ],
+   [
+    3,
+    "Vienna",
+    "1",
+    3
+   ],
+   [
+    3,
+    "Italy (Italian Plague)",
+    "1",
+    3
+   ],
+   [
+    3,
+    "Russia",
+    "25",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16665,
+   "tout": 193,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18258,
+   "tout": 195,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Caryl Churchill",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "How many times did plague occur in NONE ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "22"
+    }
+   ],
+   "V": [
+    "Caryl Churchill",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18322,
+   "tout": 195,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Caryl Churchill",
+     "v": "NONE",
+     "hint": 10,
+     "has": true,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "How many times did plague occur in NONE ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "22"
+    }
+   ],
+   "V": [
+    "Caryl Churchill",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16962,
+   "tout": 194,
+   "calls": 5,
+   "depth": 2,
+   "a": "0",
+   "ok": 0
+  }
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "G": [
+   "Treaty of Paris"
+  ],
+  "gold": [
+   "Ralph Rapson",
+   "Minneapolis",
+   "Mississippi River",
+   "Treaty of Paris"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 3111,
+   "tout": 15,
+   "calls": 4,
+   "depth": 4,
+   "a": "Treaty of Guadalupe Hidalgo",
+   "V": [
+    "Ralph Rapson",
+    "NONE",
+    "NONE",
+    "Treaty of Guadalupe Hidalgo"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Southeast Library",
+    "Ralph Rapson",
+    0
+   ],
+   [
+    1,
+    "Southeast Library",
+    "Ralph Rapson",
+    1
+   ],
+   [
+    1,
+    "Southeast Library",
+    "Gratia Countryman",
+    3
+   ],
+   [
+    2,
+    "Dith Pran",
+    "Maduari, Chad",
+    3
+   ],
+   [
+    3,
+    "Secchi disk",
+    "water",
+    3
+   ],
+   [
+    4,
+    "Louisiana Purchase",
+    "Mississippi River",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 15975,
+   "tout": 425,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18419,
+   "tout": 436,
+   "calls": 7,
+   "depth": 4,
+   "a": "Treaty of Guadalupe Hidalgo",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Ralph Rapson",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Minneapolis"
+    },
+    {
+     "i": 3,
+     "s": "Which is the body of water by NONE ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Mississippi River"
+    },
+    {
+     "i": 4,
+     "s": "What treaty ceded territory to the US extending west to NONE ?",
+     "v": "Treaty of Guadalupe Hidalgo",
+     "hint": 0,
+     "has": false,
+     "gold": "Treaty of Paris"
+    }
+   ],
+   "V": [
+    "Ralph Rapson",
+    "NONE",
+    "NONE",
+    "Treaty of Guadalupe Hidalgo"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18512,
+   "tout": 435,
+   "calls": 7,
+   "depth": 4,
+   "a": "Treaty of Cahuenga",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Ralph Rapson",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Minneapolis"
+    },
+    {
+     "i": 3,
+     "s": "Which is the body of water by NONE ?",
+     "v": "Lake Manitoba",
+     "hint": 1,
+     "has": false,
+     "gold": "Mississippi River"
+    },
+    {
+     "i": 4,
+     "s": "What treaty ceded territory to the US extending west to Lake Manitoba ?",
+     "v": "Treaty of Cahuenga",
+     "hint": 0,
+     "has": false,
+     "gold": "Treaty of Paris"
+    }
+   ],
+   "V": [
+    "Ralph Rapson",
+    "NONE",
+    "Lake Manitoba",
+    "Treaty of Cahuenga"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16192,
+   "tout": 428,
+   "calls": 5,
+   "depth": 2,
+   "a": "Louisiana Purchase",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_124169",
+  "G": [
+   "1952"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "1952"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1828,
+   "tout": 9,
+   "calls": 3,
+   "depth": 3,
+   "a": "1952",
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1952"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    0
+   ],
+   [
+    2,
+    "Vatican City",
+    "Pope John Paul II",
+    0
+   ],
+   [
+    3,
+    "Governor of Vatican City",
+    "1952",
+    0
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "Saint Cuthbert",
+    1
+   ],
+   [
+    2,
+    "Vatican City",
+    "Pope",
+    1
+   ],
+   [
+    3,
+    "New York",
+    "1801",
+    1
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "St. Leodegar",
+    2
+   ],
+   [
+    2,
+    "Vatican City",
+    "head of the catholic religion",
+    2
+   ],
+   [
+    3,
+    "Kiribati",
+    "6 December 1810",
+    2
+   ],
+   [
+    1,
+    "Edward Pugh",
+    "Leeds University",
+    3
+   ],
+   [
+    2,
+    "Vatican City",
+    "St. Peter's Basilica",
+    3
+   ],
+   [
+    3,
+    "Belinda Chang",
+    "1963",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16655,
+   "tout": 128,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 17124,
+   "tout": 131,
+   "calls": 5,
+   "depth": 2,
+   "a": "1952",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+     "v": "Vatican City",
+     "hint": 0,
+     "has": false,
+     "gold": "Vatican City"
+    }
+   ],
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1952"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 17171,
+   "tout": 131,
+   "calls": 5,
+   "depth": 2,
+   "a": "1952",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "st. Saint Peter ’s basilica the head of the catholic religion is located in",
+     "v": "Vatican City",
+     "hint": 4,
+     "has": true,
+     "gold": "Vatican City"
+    }
+   ],
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1952"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 16935,
+   "tout": 132,
+   "calls": 5,
+   "depth": 2,
+   "a": "1952",
+   "ok": 1
+  }
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "G": [
+   "Casa Loma"
+  ],
+  "gold": [
+   "Serena Ryder",
+   "Toronto",
+   "Casa Loma"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1971,
+   "tout": 8,
+   "calls": 3,
+   "depth": 3,
+   "a": "NONE",
+   "V": [
+    "Serena Ryder",
+    "Millbrook, Ontario",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Falling Out",
+    "The Three Stooges (2012 film)",
+    0
+   ],
+   [
+    1,
+    "Falling Out",
+    "The Fray",
+    1
+   ],
+   [
+    1,
+    "Falling Out",
+    "The Fray",
+    2
+   ],
+   [
+    1,
+    "Falling Out",
+    "Millbrook, Ontario",
+    3
+   ],
+   [
+    2,
+    "Serena Ryder",
+    "Peterborough, Ontario",
+    3
+   ],
+   [
+    3,
+    "Casa Loma",
+    "Toronto",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16063,
+   "tout": 120,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 17749,
+   "tout": 122,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of birth of The Three Stooges (2012 film)",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Toronto"
+    },
+    {
+     "i": 3,
+     "s": "what is the name of the castle in NONE",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Casa Loma"
+    }
+   ],
+   "V": [
+    "The Three Stooges (2012 film)",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 17781,
+   "tout": 122,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of birth of The Three Stooges (2012 film)",
+     "v": "NONE",
+     "hint": 1,
+     "has": false,
+     "gold": "Toronto"
+    },
+    {
+     "i": 3,
+     "s": "what is the name of the castle in NONE",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Casa Loma"
+    }
+   ],
+   "V": [
+    "The Three Stooges (2012 film)",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16254,
+   "tout": 123,
+   "calls": 5,
+   "depth": 2,
+   "a": "Casa Loma",
+   "ok": 1
+  }
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "G": [
+   "Green Bay"
+  ],
+  "gold": [
+   "Appleton",
+   "Outagamie County",
+   "Brown County",
+   "Green Bay"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 2856,
+   "tout": 9,
+   "calls": 4,
+   "depth": 4,
+   "a": "Windhoek",
+   "V": [
+    "Appleton, Wisconsin",
+    "NONE",
+    "Namibia",
+    "Windhoek"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Don Werner",
+    "Appleton, Wisconsin",
+    1
+   ],
+   [
+    2,
+    "Namibia",
+    "Windhoek",
+    1
+   ],
+   [
+    3,
+    "Namibia",
+    "Botswana",
+    1
+   ],
+   [
+    4,
+    "Saint Barthélemy",
+    "Paris",
+    1
+   ],
+   [
+    2,
+    "Cuevas de San Clemente",
+    "Burgos",
+    3
+   ],
+   [
+    3,
+    "Chol Kiri District",
+    "Kampong Chhnang",
+    3
+   ],
+   [
+    4,
+    "Sleen",
+    "Coevorden",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16585,
+   "tout": 503,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18548,
+   "tout": 508,
+   "calls": 7,
+   "depth": 4,
+   "a": "Windhoek",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "capital of of Appleton, Wisconsin",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Outagamie County"
+    },
+    {
+     "i": 3,
+     "s": "shares border with of NONE",
+     "v": "Namibia",
+     "hint": 0,
+     "has": false,
+     "gold": "Brown County"
+    },
+    {
+     "i": 4,
+     "s": "capital of Namibia",
+     "v": "Windhoek",
+     "hint": 0,
+     "has": false,
+     "gold": "Green Bay"
+    }
+   ],
+   "V": [
+    "Appleton, Wisconsin",
+    "NONE",
+    "Namibia",
+    "Windhoek"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18413,
+   "tout": 511,
+   "calls": 7,
+   "depth": 4,
+   "a": "Lobaye region",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "capital of of Appleton, Wisconsin",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Outagamie County"
+    },
+    {
+     "i": 3,
+     "s": "shares border with of NONE",
+     "v": "Sinzongo",
+     "hint": 2,
+     "has": false,
+     "gold": "Brown County"
+    },
+    {
+     "i": 4,
+     "s": "capital of Sinzongo",
+     "v": "Lobaye region",
+     "hint": 0,
+     "has": false,
+     "gold": "Green Bay"
+    }
+   ],
+   "V": [
+    "Appleton, Wisconsin",
+    "NONE",
+    "Sinzongo",
+    "Lobaye region"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16792,
+   "tout": 509,
+   "calls": 5,
+   "depth": 2,
+   "a": "Kampong Chhnang",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__136016_87694_64412",
+  "G": [
+   "11 February 1929"
+  ],
+  "gold": [
+   "Peter",
+   "Vatican City",
+   "11 February 1929"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1602,
+   "tout": 9,
+   "calls": 3,
+   "depth": 3,
+   "a": "1929",
+   "V": [
+    "Saint Peter",
+    "Vatican City",
+    "1929"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Leeds Minster",
+    "named after St. Leodegar",
+    0
+   ],
+   [
+    2,
+    "St. Peter's Basilica",
+    "Vatican City",
+    0
+   ],
+   [
+    3,
+    "Republic of the Congo",
+    "1960",
+    0
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "named after St. Peter's Basilica",
+    1
+   ],
+   [
+    2,
+    "Vatican City",
+    "head of the catholic religion",
+    1
+   ],
+   [
+    3,
+    "Comoros",
+    "own country",
+    1
+   ],
+   [
+    3,
+    "Vatican City",
+    "own country",
+    1
+   ],
+   [
+    1,
+    "Leeds Minster",
+    "Saint Peter",
+    3
+   ],
+   [
+    2,
+    "Vatican City",
+    "St. Peter's Basilica",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16308,
+   "tout": 141,
+   "calls": 4,
+   "depth": 1,
+   "a": "own country",
+   "cuts": [],
+   "V": [
+    "named after St. Peter's Basilica",
+    "Vatican City",
+    "own country"
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 16308,
+   "tout": 141,
+   "calls": 4,
+   "depth": 1,
+   "a": "own country",
+   "cuts": [],
+   "V": [
+    "named after St. Peter's Basilica",
+    "Vatican City",
+    "own country"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 16308,
+   "tout": 141,
+   "calls": 4,
+   "depth": 1,
+   "a": "own country",
+   "cuts": [],
+   "V": [
+    "named after St. Peter's Basilica",
+    "Vatican City",
+    "own country"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16554,
+   "tout": 145,
+   "calls": 5,
+   "depth": 2,
+   "a": "1960",
+   "ok": 0
+  }
+ },
+ {
+  "id": "4hop1__40316_497223_15840_36002",
+  "G": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "gold": [
+   "NFL",
+   "Nintendo Entertainment System",
+   "NES",
+   "built on 16-bit architectures and offered improved graphics and sound"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 3179,
+   "tout": 12,
+   "calls": 4,
+   "depth": 4,
+   "a": "NONE",
+   "V": [
+    "professional American football team",
+    "National Football League (NFL)",
+    "NFL",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Los Angeles Rams",
+    "American professional football team",
+    0
+   ],
+   [
+    2,
+    "Super Nintendo Entertainment System",
+    "TurboGrafx-16",
+    0
+   ],
+   [
+    4,
+    "PC Engine",
+    "improved graphics and sound over the 8-bit NES",
+    0
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "professional American football team",
+    1
+   ],
+   [
+    2,
+    "Macintosh",
+    "Windows 3.0",
+    1
+   ],
+   [
+    3,
+    "Macintosh",
+    "Wintel",
+    1
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "National Football Conference (NFC) champion",
+    2
+   ],
+   [
+    2,
+    "Los Angeles Rams",
+    "Rose Bowl",
+    2
+   ],
+   [
+    3,
+    "Los Angeles Rams",
+    "LIII",
+    2
+   ],
+   [
+    1,
+    "Los Angeles Rams",
+    "professional sports team (NFL)",
+    3
+   ],
+   [
+    2,
+    "Los Angeles Kings",
+    "National Hockey League (NHL)",
+    3
+   ],
+   [
+    3,
+    "Los Angeles Kings",
+    "NHL",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16256,
+   "tout": 157,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18573,
+   "tout": 165,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "platform of American professional football team",
+     "v": "National Football League (NFL)",
+     "hint": 0,
+     "has": false,
+     "gold": "Nintendo Entertainment System"
+    },
+    {
+     "i": 3,
+     "s": "What is the abbreviation of National Football League (NFL) ?",
+     "v": "NFL",
+     "hint": 0,
+     "has": false,
+     "gold": "NES"
+    },
+    {
+     "i": 4,
+     "s": "What were the Genesis's advantages over the NFL ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "built on 16-bit architectures and offered improved graphics and sound"
+    }
+   ],
+   "V": [
+    "American professional football team",
+    "National Football League (NFL)",
+    "NFL",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18604,
+   "tout": 165,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "platform of American professional football team",
+     "v": "National Football League (NFL)",
+     "hint": 0,
+     "has": false,
+     "gold": "Nintendo Entertainment System"
+    },
+    {
+     "i": 3,
+     "s": "What is the abbreviation of National Football League (NFL) ?",
+     "v": "NFL",
+     "hint": 1,
+     "has": false,
+     "gold": "NES"
+    },
+    {
+     "i": 4,
+     "s": "What were the Genesis's advantages over the NFL ?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "built on 16-bit architectures and offered improved graphics and sound"
+    }
+   ],
+   "V": [
+    "American professional football team",
+    "National Football League (NFL)",
+    "NFL",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16559,
+   "tout": 168,
+   "calls": 5,
+   "depth": 2,
+   "a": "improved graphics and sound over the 8-bit NES",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__159728_91191_156667",
+  "G": [
+   "Khawlah bint Ja'far",
+   "Fatimah",
+   "Fatima"
+  ],
+  "gold": [
+   "Islam",
+   "Ali",
+   "Khawlah bint Ja'far"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 2791,
+   "tout": 6,
+   "calls": 3,
+   "depth": 3,
+   "a": "Elizabeth Bennet",
+   "V": [
+    "Christianity",
+    "NONE",
+    "Elizabeth Bennet"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Eswatini",
+    "Christianity",
+    0
+   ],
+   [
+    2,
+    "Florence L. Crawford",
+    "Apostolic Faith Church",
+    0
+   ],
+   [
+    3,
+    "Elizabeth Bennet",
+    "Mr. Darcy",
+    0
+   ],
+   [
+    1,
+    "Religion in Jordan",
+    "Islam",
+    1
+   ],
+   [
+    1,
+    "Identity of the first male Muslim",
+    "Islam",
+    2
+   ],
+   [
+    2,
+    "Identity of the first male Muslim",
+    "Zayd ibn Harithah",
+    2
+   ],
+   [
+    3,
+    "George Wickham",
+    "Lydia Bennet",
+    2
+   ],
+   [
+    1,
+    "Egypt",
+    "Islam, Christianity, and Judaism",
+    3
+   ],
+   [
+    3,
+    "Rachel Berry",
+    "Jesse St. James",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16228,
+   "tout": 108,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18085,
+   "tout": 112,
+   "calls": 6,
+   "depth": 3,
+   "a": "Elizabeth Bennet",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "who was the first convert to the faith called Christianity",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Ali"
+    },
+    {
+     "i": 3,
+     "s": "What is NONE 's spouse's name?",
+     "v": "Elizabeth Bennet",
+     "hint": 0,
+     "has": false,
+     "gold": "Khawlah bint Ja'far"
+    }
+   ],
+   "V": [
+    "Christianity",
+    "NONE",
+    "Elizabeth Bennet"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18154,
+   "tout": 111,
+   "calls": 6,
+   "depth": 3,
+   "a": "Fatimah",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "who was the first convert to the faith called Christianity",
+     "v": "Ali",
+     "hint": 3,
+     "has": false,
+     "gold": "Ali"
+    },
+    {
+     "i": 3,
+     "s": "What is Ali 's spouse's name?",
+     "v": "Fatimah",
+     "hint": 0,
+     "has": false,
+     "gold": "Khawlah bint Ja'far"
+    }
+   ],
+   "V": [
+    "Christianity",
+    "Ali",
+    "Fatimah"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 16462,
+   "tout": 112,
+   "calls": 5,
+   "depth": 2,
+   "a": "Lydia Bennet",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__106688_160713_77246",
+  "G": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "gold": [
+   "Pakistan",
+   "Hindu",
+   "the country of India"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 2999,
+   "tout": 6,
+   "calls": 3,
+   "depth": 3,
+   "a": "Al - Hind",
+   "V": [
+    "Pakistan",
+    "Hindu",
+    "Al - Hind"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Mushkil",
+    "Israel",
+    0
+   ],
+   [
+    2,
+    "India",
+    "Hinduism",
+    0
+   ],
+   [
+    1,
+    "Mushkil",
+    "Bangladesh",
+    1
+   ],
+   [
+    2,
+    "British India",
+    "Hinduism",
+    1
+   ],
+   [
+    1,
+    "Mushkil",
+    "Pakistan",
+    2
+   ],
+   [
+    2,
+    "India",
+    "Hindu",
+    2
+   ],
+   [
+    2,
+    "British India",
+    "Hindu or Muslim majorities",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16043,
+   "tout": 84,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18160,
+   "tout": 86,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "What was the majority religion in the area of British India that become India when Israel was created?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Hindu"
+    },
+    {
+     "i": 3,
+     "s": "what is the meaning of NONE in arabic dictionary",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "the country of India"
+    }
+   ],
+   "V": [
+    "Israel",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18160,
+   "tout": 86,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "What was the majority religion in the area of British India that become India when Israel was created?",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Hindu"
+    },
+    {
+     "i": 3,
+     "s": "what is the meaning of NONE in arabic dictionary",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "the country of India"
+    }
+   ],
+   "V": [
+    "Israel",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16260,
+   "tout": 86,
+   "calls": 5,
+   "depth": 2,
+   "a": "Nothing found",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__222979_40769_64047",
+  "G": [
+   "Sales began worldwide in April 2012"
+  ],
+  "gold": [
+   "Toyota",
+   "Lexus",
+   "Sales began worldwide in April 2012"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1985,
+   "tout": 6,
+   "calls": 3,
+   "depth": 3,
+   "a": "NONE",
+   "V": [
+    "Tweedie family",
+    "NONE",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Scion",
+    "Toyota",
+    0
+   ],
+   [
+    2,
+    "Acura",
+    "Honda",
+    0
+   ],
+   [
+    1,
+    "Scion",
+    "Five Axis Models",
+    1
+   ],
+   [
+    2,
+    "Acura",
+    "MDX",
+    1
+   ],
+   [
+    3,
+    "RX J1856.5−3754",
+    "nearby neutron star in the constellation Corona Australis",
+    1
+   ],
+   [
+    1,
+    "Scion",
+    "Toyota",
+    2
+   ],
+   [
+    3,
+    "Lexus RX",
+    "2012",
+    2
+   ],
+   [
+    1,
+    "Scion",
+    "Toyota Racing Development",
+    3
+   ],
+   [
+    2,
+    "Genesis Motors",
+    "Genesis",
+    3
+   ],
+   [
+    3,
+    "[any] rx 350",
+    "The text does not contain information regarding when the RX 350 changed body style.",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 15852,
+   "tout": 136,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 16510,
+   "tout": 138,
+   "calls": 5,
+   "depth": 2,
+   "a": "2012",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "Name a luxury division of Toyota .",
+     "v": "Lexus",
+     "hint": 0,
+     "has": false,
+     "gold": "Lexus"
+    }
+   ],
+   "V": [
+    "Toyota",
+    "Lexus",
+    "2012"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 16566,
+   "tout": 138,
+   "calls": 5,
+   "depth": 2,
+   "a": "2012",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "Name a luxury division of Toyota .",
+     "v": "Lexus",
+     "hint": 3,
+     "has": true,
+     "gold": "Lexus"
+    }
+   ],
+   "V": [
+    "Toyota",
+    "Lexus",
+    "2012"
+   ],
+   "ok": 1
+  },
+  "OPENL": {
+   "tin": 16103,
+   "tout": 140,
+   "calls": 5,
+   "depth": 2,
+   "a": "2012",
+   "ok": 1
+  }
+ },
+ {
+  "id": "3hop1__672543_503371_21711",
+  "G": [
+   "built in the 15th century",
+   "15th century"
+  ],
+  "gold": [
+   "Aragon",
+   "Barcelona",
+   "built in the 15th century"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1776,
+   "tout": 7,
+   "calls": 3,
+   "depth": 3,
+   "a": "15th century",
+   "V": [
+    "Aragon",
+    "NONE",
+    "15th century"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Piedratajada",
+    "Spain",
+    0
+   ],
+   [
+    2,
+    "Martin of Tours",
+    "France",
+    0
+   ],
+   [
+    3,
+    "Barcelona",
+    "1349",
+    0
+   ],
+   [
+    1,
+    "Virginia Dare",
+    "Piedratajada",
+    1
+   ],
+   [
+    2,
+    "Martin of Aragon",
+    "31 May 1410",
+    1
+   ],
+   [
+    1,
+    "Palais des Papes",
+    "Avignon",
+    2
+   ],
+   [
+    2,
+    "Conciergerie",
+    "Paris",
+    2
+   ],
+   [
+    3,
+    "Palau de la Generalitat",
+    "Barcelona",
+    2
+   ],
+   [
+    1,
+    "Île de la Cité",
+    "Place du Parvis de Notre - Dame",
+    3
+   ],
+   [
+    2,
+    "Louis XVI",
+    "Place de la Révolution",
+    3
+   ],
+   [
+    3,
+    "Palau de la Música",
+    "Valencia",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16058,
+   "tout": 122,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 17275,
+   "tout": 127,
+   "calls": 6,
+   "depth": 3,
+   "a": "15th century",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Martin of Spain",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Barcelona"
+    },
+    {
+     "i": 3,
+     "s": "When was the Palau de la Generalitat in NONE constructed?",
+     "v": "15th century",
+     "hint": 0,
+     "has": false,
+     "gold": "built in the 15th century"
+    }
+   ],
+   "V": [
+    "Spain",
+    "NONE",
+    "15th century"
+   ],
+   "ok": 1
+  },
+  "TWO": {
+   "tin": 16590,
+   "tout": 127,
+   "calls": 5,
+   "depth": 2,
+   "a": "Valencia",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of Martin of Spain",
+     "v": "Palau de la Música",
+     "hint": 3,
+     "has": true,
+     "gold": "Barcelona"
+    }
+   ],
+   "V": [
+    "Spain",
+    "Palau de la Música",
+    "Valencia"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16320,
+   "tout": 126,
+   "calls": 5,
+   "depth": 2,
+   "a": "1349",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__843207_755530_88011",
+  "G": [
+   "passes over the Rio di Palazzo"
+  ],
+  "gold": [
+   "Giovanni Gabrieli",
+   "Venice",
+   "passes over the Rio di Palazzo"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1745,
+   "tout": 11,
+   "calls": 3,
+   "depth": 3,
+   "a": "Venice, northern Italy",
+   "V": [
+    "Giovanni Gabrieli",
+    "NONE",
+    "Venice, northern Italy"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Charles Darwin",
+    "bicentenary of his birth",
+    0
+   ],
+   [
+    1,
+    "George Frideric Handel",
+    "Sonata pian' e forte",
+    1
+   ],
+   [
+    2,
+    "Vladimir Rapoport",
+    "Moscow",
+    1
+   ],
+   [
+    1,
+    "composer of Sonata pian' e forte",
+    "Giovanni Gabrieli",
+    2
+   ],
+   [
+    1,
+    "Franz Schubert",
+    "1839",
+    3
+   ],
+   [
+    2,
+    "Frédéric Chopin",
+    "Warsaw",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16508,
+   "tout": 118,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 17937,
+   "tout": 121,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of bicentenary of his birth",
+     "v": "Messel",
+     "hint": 0,
+     "has": false,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "where is the bridge of sighs located in Messel",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "passes over the Rio di Palazzo"
+    }
+   ],
+   "V": [
+    "bicentenary of his birth",
+    "Messel",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 17937,
+   "tout": 121,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "place of death of bicentenary of his birth",
+     "v": "Messel",
+     "hint": 0,
+     "has": false,
+     "gold": "Venice"
+    },
+    {
+     "i": 3,
+     "s": "where is the bridge of sighs located in Messel",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "passes over the Rio di Palazzo"
+    }
+   ],
+   "V": [
+    "bicentenary of his birth",
+    "Messel",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16716,
+   "tout": 120,
+   "calls": 5,
+   "depth": 2,
+   "a": "Moscow",
+   "ok": 0
+  }
+ },
+ {
+  "id": "4hop1__61681_53706_795904_580996",
+  "G": [
+   "Rio Linda"
+  ],
+  "gold": [
+   "California",
+   "Samuel Brannan",
+   "Sacramento",
+   "Rio Linda"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 3000,
+   "tout": 7,
+   "calls": 4,
+   "depth": 4,
+   "a": "Murtino",
+   "V": [
+    "Tennessee",
+    "NONE",
+    "NONE",
+    "Murtino"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "California",
+    "most populous state",
+    0
+   ],
+   [
+    2,
+    "Samuel Brannan",
+    "set up a store to sell gold prospecting supplies",
+    0
+   ],
+   [
+    3,
+    "Metropolis Coffee Company",
+    "1039 W. Granville Avenue and 3057 N. Rockwell Avenue in Chicago, Illinois",
+    0
+   ],
+   [
+    4,
+    "Pernik Province",
+    "Serbian border",
+    0
+   ],
+   [
+    1,
+    "Texas",
+    "28635700",
+    1
+   ],
+   [
+    2,
+    "California",
+    "John Augustus Sutter, Jr.",
+    1
+   ],
+   [
+    3,
+    "Houston",
+    "oil and natural gas",
+    1
+   ],
+   [
+    4,
+    "Amman Governorate",
+    "Saudi Arabia",
+    1
+   ],
+   [
+    1,
+    "Texas",
+    "25th largest state by population (implied as biggest by area, but text does not explicitly state \"biggest state in usa by population\")",
+    2
+   ],
+   [
+    3,
+    "Harvard University",
+    "$38,000 annual tuition / $57,000 total cost of attendance",
+    2
+   ],
+   [
+    4,
+    "Kon Tum Province",
+    "Laos and Cambodia",
+    2
+   ],
+   [
+    1,
+    "Tennessee",
+    "36th largest and 17th most populous of the 50 United States",
+    3
+   ],
+   [
+    2,
+    "Black Hills Gold Rush",
+    "Dakota Territory",
+    3
+   ],
+   [
+    3,
+    "Rio Linda High School",
+    "Twin Rivers Unified School District",
+    3
+   ],
+   [
+    4,
+    "Tennessee",
+    "Kentucky, Virginia, North Carolina, Georgia, Alabama, Mississippi, Arkansas, Missouri",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16498,
+   "tout": 1679,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 18417,
+   "tout": 1692,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "someone who went to most populous state during the gold rush",
+     "v": "Mormon converts and Gold Rush gold seekers",
+     "hint": 0,
+     "has": false,
+     "gold": "Samuel Brannan"
+    },
+    {
+     "i": 3,
+     "s": "work location of Mormon converts and Gold Rush gold seekers",
+     "v": "Salt Lake City",
+     "hint": 0,
+     "has": false,
+     "gold": "Sacramento"
+    },
+    {
+     "i": 4,
+     "s": "shares border with of Salt Lake City",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Rio Linda"
+    }
+   ],
+   "V": [
+    "most populous state",
+    "Mormon converts and Gold Rush gold seekers",
+    "Salt Lake City",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 18463,
+   "tout": 1692,
+   "calls": 7,
+   "depth": 4,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "someone who went to most populous state during the gold rush",
+     "v": "Mormon converts and Gold Rush gold seekers",
+     "hint": 0,
+     "has": false,
+     "gold": "Samuel Brannan"
+    },
+    {
+     "i": 3,
+     "s": "work location of Mormon converts and Gold Rush gold seekers",
+     "v": "Salt Lake City",
+     "hint": 4,
+     "has": false,
+     "gold": "Sacramento"
+    },
+    {
+     "i": 4,
+     "s": "shares border with of Salt Lake City",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Rio Linda"
+    }
+   ],
+   "V": [
+    "most populous state",
+    "Mormon converts and Gold Rush gold seekers",
+    "Salt Lake City",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16901,
+   "tout": 1681,
+   "calls": 5,
+   "depth": 2,
+   "a": "Tennessee",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__337705_132457_47686",
+  "G": [
+   "Toronto Coach Terminal"
+  ],
+  "gold": [
+   "Danko Jones",
+   "Toronto",
+   "Toronto Coach Terminal"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 1468,
+   "tout": 9,
+   "calls": 3,
+   "depth": 3,
+   "a": "610 Bay Street",
+   "V": [
+    "Danko Jones",
+    "Toronto",
+    "610 Bay Street"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "Never Too Loud",
+    "The Black Keys",
+    0
+   ],
+   [
+    2,
+    "The Black Keys",
+    "Detroit",
+    0
+   ],
+   [
+    3,
+    "The Black Keys",
+    "Chicago",
+    0
+   ],
+   [
+    1,
+    "Billy Harper Quintet in Europe",
+    "American jazz saxophonist Billy Harper",
+    1
+   ],
+   [
+    2,
+    "Melbourne",
+    "Australia",
+    1
+   ],
+   [
+    3,
+    "Toronto Coach Terminal",
+    "Greyhound Canada",
+    1
+   ],
+   [
+    1,
+    "Danko Jones",
+    "Never Too Loud is the fourth studio album by Canadian hard rock band Danko Jones.",
+    2
+   ],
+   [
+    2,
+    "Toronto, Ontario",
+    "Danko Jones is a Canadian rock trio from Toronto, Ontario.",
+    2
+   ],
+   [
+    3,
+    "New Delhi",
+    "Buses are operated by the state-owned Delhi Transport Corporation (DTC), which owns largest fleet of compressed natural gas (CNG)-fueled buses in the world.",
+    2
+   ],
+   [
+    1,
+    "Never Too Loud",
+    "The 1970s British rock band",
+    3
+   ],
+   [
+    2,
+    "The 1970s British rock band",
+    "London",
+    3
+   ],
+   [
+    3,
+    "New York City",
+    "Philadelphia Greyhound Terminal",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 15924,
+   "tout": 183,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    3
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 16875,
+   "tout": 184,
+   "calls": 5,
+   "depth": 2,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 3,
+     "s": "where do greyhound buses leave from in Detroit",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Toronto Coach Terminal"
+    }
+   ],
+   "V": [
+    "The Black Keys",
+    "Detroit",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 16875,
+   "tout": 184,
+   "calls": 5,
+   "depth": 2,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 3,
+     "s": "where do greyhound buses leave from in Detroit",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "Toronto Coach Terminal"
+    }
+   ],
+   "V": [
+    "The Black Keys",
+    "Detroit",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16239,
+   "tout": 184,
+   "calls": 5,
+   "depth": 2,
+   "a": "Chicago",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__79039_131926_87157",
+  "G": [
+   "rises in northern Minnesota and meanders slowly southwards",
+   "Minnesota"
+  ],
+  "gold": [
+   "Minneapolis",
+   "Mississippi River",
+   "rises in northern Minnesota and meanders slowly southwards"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 2041,
+   "tout": 7,
+   "calls": 3,
+   "depth": 3,
+   "a": "southwards",
+   "V": [
+    "Minneapolis",
+    "Mississippi River",
+    "southwards"
+   ],
+   "ok": 1
+  },
+  "T": [
+   [
+    1,
+    "Lucy Kennedy",
+    "Sandycove, Dublin",
+    0
+   ],
+   [
+    2,
+    "Mamaroneck River",
+    "Long Island Sound",
+    0
+   ],
+   [
+    3,
+    "Šešuvis",
+    "southwest",
+    0
+   ],
+   [
+    1,
+    "Jucy Lucy",
+    "Minneapolis",
+    1
+   ],
+   [
+    2,
+    "Rhine",
+    "Lake Constance",
+    1
+   ],
+   [
+    3,
+    "Beaurivage River",
+    "north to Saint-Gilles, Quebec",
+    1
+   ],
+   [
+    3,
+    "Contoocook Lake",
+    "north to the Merrimack River in Penacook, New Hampshire",
+    1
+   ],
+   [
+    1,
+    "Henry Lamin Massaquoi",
+    "Sierra Leone",
+    2
+   ],
+   [
+    1,
+    "Lucy and Ricky Ricardo",
+    "city",
+    3
+   ],
+   [
+    2,
+    "Niagara Falls",
+    "Horseshoe Falls",
+    3
+   ],
+   [
+    3,
+    "Niagara Falls",
+    "south",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 16116,
+   "tout": 505,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    2
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 17193,
+   "tout": 509,
+   "calls": 6,
+   "depth": 3,
+   "a": "NONE",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "Which is the body of water by Sandycove, Dublin ?",
+     "v": "Lucy Kennedy",
+     "hint": 0,
+     "has": false,
+     "gold": "Mississippi River"
+    },
+    {
+     "i": 3,
+     "s": "what is the direction of flow of Lucy Kennedy",
+     "v": "NONE",
+     "hint": 0,
+     "has": false,
+     "gold": "rises in northern Minnesota and meanders slowly southwards"
+    }
+   ],
+   "V": [
+    "Sandycove, Dublin",
+    "Lucy Kennedy",
+    "NONE"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 16615,
+   "tout": 510,
+   "calls": 5,
+   "depth": 2,
+   "a": "north to the Merrimack River in Penacook, New Hampshire",
+   "cuts": [
+    {
+     "i": 2,
+     "s": "Which is the body of water by Sandycove, Dublin ?",
+     "v": "Contoocook Lake",
+     "hint": 4,
+     "has": false,
+     "gold": "Mississippi River"
+    }
+   ],
+   "V": [
+    "Sandycove, Dublin",
+    "Contoocook Lake",
+    "north to the Merrimack River in Penacook, New Hampshire"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16374,
+   "tout": 506,
+   "calls": 5,
+   "depth": 2,
+   "a": "south",
+   "ok": 0
+  }
+ },
+ {
+  "id": "3hop1__21282_692112_236857",
+  "G": [
+   "GDR",
+   "East Germany"
+  ],
+  "gold": [
+   "Angela Merkel",
+   "East Germany",
+   "GDR"
+  ],
+  "FULL": {
+   "tin": 0,
+   "tout": 0,
+   "calls": 0,
+   "depth": 1,
+   "a": "BỎ (num_ctx 8192 không chứa nổi 16K)",
+   "ok": 0
+  },
+  "SEQ": {
+   "tin": 2585,
+   "tout": 6,
+   "calls": 3,
+   "depth": 3,
+   "a": "West Germany",
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "West Germany"
+   ],
+   "ok": 0
+  },
+  "T": [
+   [
+    1,
+    "The Sun",
+    "Angela Merkel",
+    0
+   ],
+   [
+    1,
+    "Angela Merkel",
+    "Germany",
+    1
+   ],
+   [
+    2,
+    "Mike Godwin",
+    "United States",
+    1
+   ],
+   [
+    3,
+    "Brazil",
+    "Brazil",
+    1
+   ],
+   [
+    2,
+    "Sandra Day O'Connor",
+    "United States",
+    2
+   ],
+   [
+    1,
+    "Angela Merkel",
+    "Germany",
+    3
+   ],
+   [
+    2,
+    "Angela Merkel",
+    "Germany",
+    3
+   ],
+   [
+    3,
+    "Sandra Betschart",
+    "Switzerland",
+    3
+   ]
+  ],
+  "OPEN": {
+   "tin": 15830,
+   "tout": 93,
+   "calls": 4,
+   "depth": 1,
+   "a": "NONE",
+   "cuts": [
+    3
+   ],
+   "ok": 0
+  },
+  "FWD": {
+   "tin": 16645,
+   "tout": 95,
+   "calls": 5,
+   "depth": 2,
+   "a": "West Germany",
+   "cuts": [
+    {
+     "i": 3,
+     "s": "country of Women's football in Germany",
+     "v": "West Germany",
+     "hint": 0,
+     "has": false,
+     "gold": "GDR"
+    }
+   ],
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "West Germany"
+   ],
+   "ok": 0
+  },
+  "TWO": {
+   "tin": 16645,
+   "tout": 95,
+   "calls": 5,
+   "depth": 2,
+   "a": "West Germany",
+   "cuts": [
+    {
+     "i": 3,
+     "s": "country of Women's football in Germany",
+     "v": "West Germany",
+     "hint": 0,
+     "has": false,
+     "gold": "GDR"
+    }
+   ],
+   "V": [
+    "Angela Merkel",
+    "Germany",
+    "West Germany"
+   ],
+   "ok": 0
+  },
+  "OPENL": {
+   "tin": 16025,
+   "tout": 94,
+   "calls": 5,
+   "depth": 2,
+   "a": "Germany",
+   "ok": 1
+  }
+ }
+]

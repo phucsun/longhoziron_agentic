@@ -1,0 +1,20 @@
+1|hqa-7|1|EVA|1|3,677 đúng số ghế, chỉ thiếu từ seated.
+2|hqa-31|1|EVA|1|Japan đúng cấp quốc gia tương ứng với Canada.
+3|hqa-32|0|EVA|-|Nhãn vàng thiếu họ, mảnh chưa phân biệt hai phi công.
+4|hqa-47|1|EVA|1|Tên hội nghị đúng, nhãn vàng chỉ trích một phần.
+5|2wiki-7305|0|COR|-|Nguồn nêu va đầu, stroke chỉ thuộc thành ngữ.
+6|hqa-63|0|ACQ|-|Chỉ nhận bài Billy Boy, thiếu bài đồng dao cần tìm.
+7|hqa-70|?|EVA|-|Câu hỏi nhập nhằng giữa vai diễn và hai phim.
+8|2wiki-1269|0|ACQ|-|Xác định được cha nhưng thiếu nguồn về quốc tịch.
+9|hqa-77|1|EVA|1|Nguồn xác nhận Ais, không xác nhận Apalachees.
+10|hqa-82|1|EVA|1|Draft đồng nghĩa với conscription trong ngữ cảnh này.
+11|hqa-92|0|ACQ|-|Thiếu đoạn khách sạn xác định vị trí tại Paradise.
+12|hqa-103|1|EVA|1|Atlanta đúng địa điểm, câu hỏi không yêu cầu giao lộ.
+13|hqa-111|1|EVA|1|Three đủ nghĩa vì câu hỏi đã cho đơn vị.
+14|2wiki-11395|0|EXT|-|Đoạn bài hát có tên ca sĩ nhưng mảnh bỏ sót.
+15|2wiki-320|0|ACQ|-|Thiếu tiểu sử người mẹ xác nhận nơi sinh tại Trung Quốc.
+16|hqa-123|1|EVA|1|Kohlberg Kravis Roberts là tên đầy đủ của KKR.
+17|hqa-125|0|ACQ|-|Chưa nhận đoạn Casino nằm bên sông Richmond.
+18|hqa-143|1|EVA|1|Ian Watkins đúng người được hỏi, nhãn vàng quá dài.
+19|hqa-180|1|EVA|2|Cả hai podcast đều xác nhận Hardwick từng làm khách.
+20|hqa-192|0|ACQ|-|Thiếu tiểu sử Ibn Khaldun xác nhận nguồn gốc Arab.

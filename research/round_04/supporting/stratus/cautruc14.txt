@@ -1,0 +1,12 @@
+bị bác 539
+167 reorder: chạm trần, chương trình không có trần | vết nguồn CHƯA thấy nhánh thật này | chương trình 24 cơ chế 6
+155 shop: hết hàng | chương trình CÓ nhánh, nội dung khác | vết nguồn CHƯA thấy nhánh thật này | chương trình 27 cơ chế 7
+112 reorder: không chạm trần, chương trình không có trần | vết nguồn CHƯA thấy nhánh thật này | chương trình 8 cơ chế 2
+58 repricer: giá | vết nguồn ĐÃ thấy nhánh thật này | chương trình 10 cơ chế 4
+30 reorder: chạm trần, chương trình có min/if trần | vết nguồn ĐÃ thấy nhánh thật này | chương trình 4 cơ chế 1
+9 shop: hết hàng | chương trình THIẾU nhánh | vết nguồn CHƯA thấy nhánh thật này | chương trình 1 cơ chế 1
+6 shop: total | vết nguồn ĐÃ thấy nhánh thật này | chương trình 2 cơ chế 1
+2 reorder: không chạm trần, chương trình không có trần | vết nguồn ĐÃ thấy nhánh thật này | chương trình 2 cơ chế 1
+số sự kiện bị bác mỗi ca [(1, 165), (2, 144), (3, 72), (4, 55), (5, 55), (6, 25), (7, 10), (8, 7), (10, 2), (11, 2), (12, 1), (13, 1)]
+số loại lỗi khác nhau mỗi ca {2: 164, 1: 333, 3: 38, 4: 4}
+sees dict_keys([901, 900, 902, 903, 904, 905, 906, 907, 908, 909])

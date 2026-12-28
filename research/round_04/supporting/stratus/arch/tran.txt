@@ -1,0 +1,15 @@
+chi_lich_su   tra_bang   gỡ 16.7 [14.6;19.3] | ca khôi phục đúng hoàn toàn 14 / 240
+chi_lich_su   nhat_tri   gỡ 92.6 [89.7;95.6] | ca khôi phục đúng hoàn toàn 149 / 240
+chi_lich_su   mode       gỡ 79.0 [63.4;91.1] | ca khôi phục đúng hoàn toàn 127 / 240
+chi_lich_su   bayes      gỡ 78.4 [63.1;90.5] | ca khôi phục đúng hoàn toàn 112 / 240
+   số trạng thái R(0) khả dĩ trung vị 20 | ca chỉ còn 1: 6 | phá ô đúng (bayes) 560
+nhat_ky       tra_bang   gỡ 23.8 [21.3;27.0] | ca khôi phục đúng hoàn toàn 17 / 240
+nhat_ky       nhat_tri   gỡ 99.4 [99.2;99.7] | ca khôi phục đúng hoàn toàn 230 / 240
+nhat_ky       mode       gỡ 99.5 [99.1;99.8] | ca khôi phục đúng hoàn toàn 233 / 240
+nhat_ky       bayes      gỡ 99.5 [99.1;99.8] | ca khôi phục đúng hoàn toàn 233 / 240
+   số trạng thái R(0) khả dĩ trung vị 1 | ca chỉ còn 1: 225 | phá ô đúng (bayes) 7
++30 su kien   tra_bang   gỡ 25.7 [23.1;29.0] | ca khôi phục đúng hoàn toàn 17 / 240
++30 su kien   nhat_tri   gỡ 99.5 [99.3;99.7] | ca khôi phục đúng hoàn toàn 232 / 240
++30 su kien   mode       gỡ 99.4 [99.0;99.7] | ca khôi phục đúng hoàn toàn 233 / 240
++30 su kien   bayes      gỡ 99.4 [99.0;99.7] | ca khôi phục đúng hoàn toàn 233 / 240
+   số trạng thái R(0) khả dĩ trung vị 1 | ca chỉ còn 1: 228 | phá ô đúng (bayes) 9

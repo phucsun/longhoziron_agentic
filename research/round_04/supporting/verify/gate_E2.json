@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "2wiki-5238",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What country is Guillaume Poyet from?",
+   "What country is Pierre-Alexis Delamair from?",
+   "Are #1 and #2 the same country?"
+  ],
+  "st": [
+   {
+    "need": "What country is Guillaume Poyet from?",
+    "value": "France",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What country is Pierre-Alexis Delamair from?",
+    "value": "French",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Are France and French the same country?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-192",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who did Georges-Henri Bousquet translate?",
+   "What is the heritage of the historian translated by Georges-Henri Bousquet?"
+  ],
+  "st": [
+   {
+    "need": "Who did Georges-Henri Bousquet translate?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the heritage of the historian translated by Georges-Henri Bousquet?",
+    "value": "Tunisian",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-7373",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who directed Nightworld (Film)?",
+   "Where was #1 born?"
+  ],
+  "st": [
+   {
+    "need": "Who directed Nightworld (Film)?",
+    "value": "Patricio Valladares",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where was Patricio Valladares born?",
+    "value": "Chillán, Chile",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-6455",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who is the father of William Herbert, 18th Earl of Pembroke?",
+   "Which country is #1 from?"
+  ],
+  "st": [
+   {
+    "need": "Who is the father of William Herbert, 18th Earl of Pembroke?",
+    "value": "Henry Herbert, 17th Earl of Pembroke",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which country is Henry Herbert, 17th Earl of Pembroke from?",
+    "value": "England",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-8849",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who was Conall Mac Comgaill's father?",
+   "When did #1 die?"
+  ],
+  "st": [
+   {
+    "need": "Who was Conall Mac Comgaill's father?",
+    "value": "Comgall mac Domangairt",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "When did #1 die?",
+    "value": "537, 538, 542, or 545",
+    "frag": 2,
+    "state": "INFERRED",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "hqa-31",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Where does Buck-Tick hail from?",
+   "#1"
+  ],
+  "st": [
+   {
+    "need": "Where does Buck-Tick hail from?",
+    "value": "Japan",
+    "frag": 2,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "#1",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "hqa-128",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Where is Bubblegum Alley located in California?",
+   "Is Bubblegum Alley similar to Gum Wall?",
+   "What is the location of Gum Wall in California?"
+  ],
+  "st": [
+   {
+    "need": "Where is Bubblegum Alley located in California?",
+    "value": "San Luis Obispo, California",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Is Bubblegum Alley similar to Gum Wall?",
+    "value": "true",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "What is the location of Gum Wall in California?",
+    "value": "downtown San Luis Obispo, California",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-187",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who hosted The Joe Schmo Show?",
+   "What travel parody series featured #1?",
+   "Did #2 feature #3?"
+  ],
+  "st": [
+   {
+    "need": "Who hosted The Joe Schmo Show?",
+    "value": "Ralph Garman",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What travel parody series featured Ralph Garman?",
+    "value": "Hidden America with Jonah Ray",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Did Hidden America with Jonah Ray feature #3?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "2wiki-12543",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who directed the film O Anjo Da Noite?",
+   "Where did #1 die?"
+  ],
+  "st": [
+   {
+    "need": "Who directed the film O Anjo Da Noite?",
+    "value": "Walter Hugo Khouri",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where did Walter Hugo Khouri die?",
+    "value": "São Paulo",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-125",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "What town is Mummulgum a stop on the Bruxner Highway before reaching?",
+   "On which river does this town sit?"
+  ],
+  "st": [
+   {
+    "need": "What town is Mummulgum a stop on the Bruxner Highway before reaching?",
+    "value": "Tenterfield",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "On which river does this town sit?",
+    "value": "Shannon Brook",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-63",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "What nursery rhyme inspired What Are Little Girls Made Of?",
+   "What is the Roud Folk Song Index number for that nursery rhyme?"
+  ],
+  "st": [
+   {
+    "need": "What nursery rhyme inspired What Are Little Girls Made Of?",
+    "value": "Billy Boy",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the Roud Folk Song Index number for that nursery rhyme?",
+    "value": "326",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-7140",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who directed In The Midst Of My Days?",
+   "Who directed Outcasts Of The Trail?",
+   "Who was born first between #1 and #2?"
+  ],
+  "st": [
+   {
+    "need": "Who directed In The Midst Of My Days?",
+    "value": "Jakov Sedlar",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who directed Outcasts Of The Trail?",
+    "value": "Philip Ford",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who was born first between Jakov Sedlar and Philip Ford?",
+    "value": "October 16, 1900",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-133",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who has an album titled Unapologetic?",
+   "Which Eminem album included vocals from #1?"
+  ],
+  "st": [
+   {
+    "need": "Who has an album titled Unapologetic?",
+    "value": "Barbadian singer Rihanna",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which Eminem album included vocals from Barbadian singer Rihanna?",
+    "value": "Unapologetic",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-3595",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What country was The Hideout (Film) produced in?",
+   "What country was Trieste Mia! produced in?",
+   "Are these two countries the same?"
+  ],
+  "st": [
+   {
+    "need": "What country was The Hideout (Film) produced in?",
+    "value": "Italy",
+    "frag": 2,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "What country was Trieste Mia! produced in?",
+    "value": "Italy",
+    "frag": 3,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "Are these two countries the same?",
+    "value": "true",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-2503",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What is the release year of Espoir: Sierra De Teruel?",
+   "What is the release year of The Trygon Factor?",
+   "Which film has the later release year between #1 and #2?"
+  ],
+  "st": [
+   {
+    "need": "What is the release year of Espoir: Sierra De Teruel?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the release year of The Trygon Factor?",
+    "value": "1966",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which film has the later release year between #1 and 1966?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "hqa-181",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "Where did Randall Cunningham II go to high school?",
+   "In which Nevada city is that high school located?"
+  ],
+  "st": [
+   {
+    "need": "Where did Randall Cunningham II go to high school?",
+    "value": "Bishop Gorman High School",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "In which Nevada city is that high school located?",
+    "value": "Summerlin",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-22",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "What program was Apple Remote originally designed to control?",
+   "What other device can control that program?"
+  ],
+  "st": [
+   {
+    "need": "What program was Apple Remote originally designed to control?",
+    "value": "Front Row media program on the iSight iMac G5",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What other device can control that program?",
+    "value": "Apple's Macintosh computers and Apple TV for navigating and viewing video, photos, podcasts, and music from a computer, optical disc, or the Internet through a 10-foot user interface (similar to Windo",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-108",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who is the former Indian cricketer who made his ODI debut during the 2000 ICC KnockOut Trophy?",
+   "When was #1 born?"
+  ],
+  "st": [
+   {
+    "need": "Who is the former Indian cricketer who made his ODI debut during the 2000 ICC KnockOut Trophy?",
+    "value": "Zaheer Khan, Yuvraj Singh and Marlon Samuels",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When was Zaheer Khan, Yuvraj Singh and Marlon Samuels born?",
+    "value": "7 October 1978",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-122",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "What fantasy film starring Sarah Bolger features a New England family discovering magical creatures?",
+   "Who stars in this film?",
+   "What is the name of the film?"
+  ],
+  "st": [
+   {
+    "need": "What fantasy film starring Sarah Bolger features a New England family discovering magical creatures?",
+    "value": "The Spiderwick Chronicles",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who stars in this film?",
+    "value": "Freddie Highmore, Sarah Bolger, Mary-Louise Parker, Martin Short, Nick Nolte, and Seth Rogen",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the name of the film?",
+    "value": "The Spiderwick Chronicles",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-2881",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What album came out first, Your Body Above Me or We'Re Here With You?",
+   "Which artist released Your Body Above Me?",
+   "When was We'Re Here With You released?",
+   "When was Your Body Above Me released?"
+  ],
+  "st": [
+   {
+    "need": "What album came out first, Your Body Above Me or We'Re Here With You?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which artist released Your Body Above Me?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "When was We'Re Here With You released?",
+    "value": "October 21, 1997",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When was Your Body Above Me released?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-70",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who voices Tara Strong in Teen Titans?",
+   "What animated series is associated with that role?",
+   "Is that series based on DC Comics?"
+  ],
+  "st": [
+   {
+    "need": "Who voices Tara Strong in Teen Titans?",
+    "value": "Tara Strong",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What animated series is associated with that role?",
+    "value": "Teen Titans",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Is that series based on DC Comics?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-1269",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who is Catherine Of Lorraine, Margravine Of Baden-Baden's father?",
+   "What is the nationality of #1?"
+  ],
+  "st": [
+   {
+    "need": "Who is Catherine Of Lorraine, Margravine Of Baden-Baden's father?",
+    "value": "Jacob",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the nationality of Jacob?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-6275",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who directed Juanita (1935 Film)?",
+   "Who directed No Es Bueno Que El Hombre Esté Solo?",
+   "Who was born later between #1 and #2?"
+  ],
+  "st": [
+   {
+    "need": "Who directed Juanita (1935 Film)?",
+    "value": "Pierre Caron",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who directed No Es Bueno Que El Hombre Esté Solo?",
+    "value": "Pedro Olea",
+    "frag": 2,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "Who was born later between Pierre Caron and #2?",
+    "value": "15 August 1901",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "hqa-61",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "What film has a score composed by Jerry Goldsmith?",
+   "Who is the executive producer of that film?",
+   "What is the name of #2?"
+  ],
+  "st": [
+   {
+    "need": "What film has a score composed by Jerry Goldsmith?",
+    "value": "Alien",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who is the executive producer of that film?",
+    "value": "Ronald Shusett",
+    "frag": 5,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the name of Ronald Shusett?",
+    "value": "Ronald Shusett",
+    "frag": 7,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-103",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Where did the 1964 Georgia Tech Yellow Jackets football team play their home games?",
+   "Where is the stadium at which #1 played located?"
+  ],
+  "st": [
+   {
+    "need": "Where did the 1964 Georgia Tech Yellow Jackets football team play their home games?",
+    "value": "Grant Field in Atlanta, Georgia",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where is the stadium at which Grant Field in Atlanta, Georgia played located?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-4471",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who directed Majhli Didi?",
+   "When did #1 die?",
+   "Who directed Dream Of The Rhine?",
+   "When did #3 die?"
+  ],
+  "st": [
+   {
+    "need": "Who directed Majhli Didi?",
+    "value": "Sabyasachi",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Sabyasachi die?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Who directed Dream Of The Rhine?",
+    "value": "Herbert Selpin",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "When did Herbert Selpin die?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-11395",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who performed the song Harabo Toke?",
+   "What is the nationality of #1?"
+  ],
+  "st": [
+   {
+    "need": "Who performed the song Harabo Toke?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "What is the nationality of #1?",
+    "value": "Bangladeshi",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "hqa-134",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "Who directed Street Kings?",
+   "What other film was also written and directed by that same director?"
+  ],
+  "st": [
+   {
+    "need": "Who directed Street Kings?",
+    "value": "David Ayer",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What other film was also written and directed by that same director?",
+    "value": "Harsh Times",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-8486",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "Who directed Acta General De Chile?",
+   "Where was #1 born?"
+  ],
+  "st": [
+   {
+    "need": "Who directed Acta General De Chile?",
+    "value": "Miguel Littín",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Where was Miguel Littín born?",
+    "value": "Chile",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-4892",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who directed The Tiger Makes Out?",
+   "Who directed La Vérité Sur Bébé Donge?",
+   "Which director is younger between #1 and #2?"
+  ],
+  "st": [
+   {
+    "need": "Who directed The Tiger Makes Out?",
+    "value": "Arthur Hiller",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who directed La Vérité Sur Bébé Donge?",
+    "value": "Henri Decoin",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Which director is younger between Arthur Hiller and Henri Decoin?",
+    "value": "",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-160",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who was the 29th Speaker of the House of Representatives in Australia?",
+   "Who held the record for the longest service in the Australian Parliament before being surpassed by #1?"
+  ],
+  "st": [
+   {
+    "need": "Who was the 29th Speaker of the House of Representatives in Australia?",
+    "value": "Bronwyn Kathleen Bishop (née Setright)",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who held the record for the longest service in the Australian Parliament before being surpassed by Bronwyn Kathleen Bishop (née Setright)?",
+    "value": "Kelly Vincent",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-54",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "What is the third studio album by Ellie Goulding?",
+   "Who are the writers on Delirium?"
+  ],
+  "st": [
+   {
+    "need": "What is the third studio album by Ellie Goulding?",
+    "value": "Delirium",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who are the writers on Delirium?",
+    "value": "Goulding, Max Martin, Savan Kotecha and Ilya Salmanzadeh",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-4246",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who directed A Single Shot?",
+   "What is the date of birth of #1?"
+  ],
+  "st": [
+   {
+    "need": "Who directed A Single Shot?",
+    "value": "David M. Rosenthal",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What is the date of birth of David M. Rosenthal?",
+    "value": "March 23, 1969",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-142",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What campaign do both Truth in Science and Discovery embrace?",
+   "What campaign do both Truth in Science and Discovery embrace?"
+  ],
+  "st": [
+   {
+    "need": "What campaign do both Truth in Science and Discovery embrace?",
+    "value": "The Discovery Institute's Teach the Controversy campaign",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "What campaign do both Truth in Science and Discovery embrace?",
+    "value": "Teach the Controversy",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-43",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "Who lost his life in the battle against Italy?",
+   "What battle did Giuseppe Arimondi die in?",
+   "What did the Battle of Adwa secure for Ethiopia?"
+  ],
+  "st": [
+   {
+    "need": "Who lost his life in the battle against Italy?",
+    "value": "Giuseppe Edoardo Arimondi",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What battle did Giuseppe Arimondi die in?",
+    "value": "Adwa",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What did the Battle of Adwa secure for Ethiopia?",
+    "value": "Ethiopian sovereignty",
+    "frag": 4,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-92",
+  "ok": false,
+  "flag": false,
+  "plan": [
+   "Where was Bill Cosby's third album recorded?",
+   "What hotel and casino is located there?"
+  ],
+  "st": [
+   {
+    "need": "Where was Bill Cosby's third album recorded?",
+    "value": "Flamingo Hotel in Las Vegas, Nevada",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What hotel and casino is located there?",
+    "value": "Flamingo Hotel",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-320",
+  "ok": false,
+  "flag": true,
+  "plan": [
+   "Who is Dexter Young's mother?",
+   "Which country is #1 from?"
+  ],
+  "st": [
+   {
+    "need": "Who is Dexter Young's mother?",
+    "value": "null",
+    "frag": null,
+    "state": "MISSING",
+    "open": false
+   },
+   {
+    "need": "Which country is #1 from?",
+    "value": "Hong Kong",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": true
+   }
+  ]
+ },
+ {
+  "id": "2wiki-11864",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "What year was Hollow Point released?",
+   "What year was Ploy released?"
+  ],
+  "st": [
+   {
+    "need": "What year was Hollow Point released?",
+    "value": "December 16, 2016",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "What year was Ploy released?",
+    "value": "June 7, 2007",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "hqa-120",
+  "ok": true,
+  "flag": false,
+  "plan": [
+   "What major road is located in Backford Cross?",
+   "What major truck road is #1?"
+  ],
+  "st": [
+   {
+    "need": "What major road is located in Backford Cross?",
+    "value": "A41/A5117",
+    "frag": 2,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "What major truck road is A41/A5117?",
+    "value": "A41",
+    "frag": 1,
+    "state": "VERIFIED",
+    "open": false
+   }
+  ]
+ },
+ {
+  "id": "2wiki-5507",
+  "ok": true,
+  "flag": true,
+  "plan": [
+   "Who directed A Hungarian Fairy Tale?",
+   "Who directed The Hero Of My Dreams?",
+   "Who is older between #1 and #2?"
+  ],
+  "st": [
+   {
+    "need": "Who directed A Hungarian Fairy Tale?",
+    "value": "Gyula Gazdag",
+    "frag": 3,
+    "state": "VERIFIED",
+    "open": false
+   },
+   {
+    "need": "Who directed The Hero Of My Dreams?",
+    "value": "Arthur Maria Rabenalt",
+    "frag": 2,
+    "state": "INFERRED",
+    "open": false
+   },
+   {
+    "need": "Who is older between Gyula Gazdag and #2?",
+    "value": "57 years old",
+    "frag": 1,
+    "state": "INFERRED",
+    "open": true
+   }
+  ]
+ }
+]

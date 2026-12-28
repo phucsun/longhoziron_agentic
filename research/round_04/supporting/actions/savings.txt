@@ -1,0 +1,19 @@
+Oracle dừng khi đủ mảnh: tổng 1361/3827 lượt đọc chunk = 35.6%; mỗi câu TB 5.32, trung vị 0.0, p75 4, p90 16, p95 40, max 60; % theo câu: TB 14.4, trung vị 0.0; câu có lợi 68/256; 10 câu lớn nhất 40%
+   CI95 theo câu [28.1;42.1]
+   độ nhạy: bỏ 5 câu lợi nhất -> 30.7%   độ nhạy: bỏ 10 câu lợi nhất -> 25.6%   độ nhạy: bỏ 24 câu lợi nhất -> 13.2%
+   chỉ câu tự kết thúc (232): 20.8%; chỉ câu hết lượt: 61.4%
+Trần 6 vòng: tổng 1037/3827 lượt đọc chunk = 27.1%; mỗi câu TB 4.05, trung vị 0.0, p75 0, p90 18, p95 40, max 45; % theo câu: TB 7.4, trung vị 0.0; câu có lợi 35/256; 10 câu lớn nhất 40%
+   CI95 theo câu [20.9;32.6]
+   độ nhạy: bỏ 5 câu lợi nhất -> 23.7%   độ nhạy: bỏ 10 câu lợi nhất -> 19.8%   độ nhạy: bỏ 24 câu lợi nhất -> 6.7%
+   chỉ câu tự kết thúc (232): 7.7%; chỉ câu hết lượt: 61.1%
+10 câu lợi nhất (oracle):
+   2wiki-10447 compositional 15 vòng, cắt được 12 | hết lượt ['?', 'EVA'] | trần 6 lấy được 45 / 60 | A,F 0 0
+   2wiki-6371 compositional 16 vòng, cắt được 15 | hết lượt ['1', 'REA'] | trần 6 lấy được 40 / 60 | A,F 0 0
+   2wiki-8702 comparison 16 vòng, cắt được 14 | hết lượt ['?', 'EVA'] | trần 6 lấy được 40 / 56 | A,F 0 0
+   2wiki-4543 compositional 16 vòng, cắt được 14 | hết lượt ['0', 'COR'] | trần 6 lấy được 40 / 56 | A,F 0 0
+   2wiki-3788 inference 16 vòng, cắt được 14 | hết lượt ['1', 'TER'] | trần 6 lấy được 40 / 56 | A,F 0 1
+   2wiki-6865 compositional 16 vòng, cắt được 14 | hết lượt ['1', 'TER'] | trần 6 lấy được 40 / 56 | A,F 0 1
+   hqa-29 bridge 15 vòng, cắt được 11 | hết lượt ['1', 'TER'] | trần 6 lấy được 45 / 55 | A,F 1 0
+   2wiki-7999 compositional 16 vòng, cắt được 13 | hết lượt ['0', 'COR'] | trần 6 lấy được 40 / 52 | A,F 0 0
+   hqa-172 bridge 16 vòng, cắt được 13 | hết lượt ['1', 'TER'] | trần 6 lấy được 40 / 52 | A,F 0 0
+   2wiki-7612 bridge_comparison 15 vòng, cắt được 12 | hết lượt ['1', 'TER'] | trần 6 lấy được 36 / 48 | A,F 0 1

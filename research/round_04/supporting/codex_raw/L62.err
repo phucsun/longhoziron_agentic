@@ -1,0 +1,750 @@
+WARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.
+- To review requests yourself, run this turn from the TUI.
+- To change the thread's saved reviewer, pass `--approvals-reviewer auto-review` to `codex exec resume`.
+- To disable approval prompts for this and future turns, pass `--config 'approval_policy="never"'` to `codex exec resume`.
+OpenAI Codex v0.180.0
+--------
+workdir: /Users/phuc/Phúc/QACI/LongHorizonAI
+model: gpt-6.3-astra
+provider: openai
+approval: on-request
+sandbox: read-only
+reasoning effort: none
+reasoning summaries: none
+session id: 01a2b2f2-a88f-7d02-aad1-06b5b7e7222d
+--------
+user
+Bạn là người kiểm mã độc lập. Chỉ đọc, được chạy lệnh đọc và viết đoạn Python kiểm thử trong lệnh (không ghi file vào dự án). Không gọi tác nhân khác. Thư mục: research/round_04/supporting/
+A. Lượt 58 bạn nêu 8 lỗi MAJOR. Bản trước khi sửa: verify/truoc_L58/. Bản đã sửa: verify/links.py, verify/size_test.py, verify/gate_real.py, verify/an_dev2.py, verify/ansq.py (và ansq.txt), strong/an_sup1.py, strong/run_strong.py. Câu trả lời cũ của bạn: codex_raw/L58_answer.md. Từng lỗi: ĐÃ SỬA ĐÚNG / SỬA CHƯA ĐỦ / CHƯA SỬA, kèm bằng chứng. Tìm lỗi mới do bản sửa gây ra. Người sửa thừa nhận chưa sửa: ghim phiên bản model Codex, hash prompt trong cache của run_strong, cờ công cụ của lượt plan.
+B. Kiểm strong/ord1.py và CRITERIA_ORD1.md, mr_prompts.json: (1) hàm item có tạo đáp án duy nhất không, hai thứ tự có cùng nội dung không; (2) nhánh REL: phân tích dòng, gộp trùng, chuẩn hoá thực thể, so khớp chủ thể bước 1 bằng chuỗi con với câu hỏi, giá trị thiếu, nhiều giá trị, tham chiếu nhiều biến, và trường hợp phép nối ra đáp án có vẻ hợp lý nhưng ghép nhầm thực thể: hãy tự viết vài ca kiểm thử ngẫu nhiên với bản nối tham chiếu độc lập; (3) cách chấm ok: đáp án là danh sách nhiều giá trị có bị tính đúng không; (4) nhánh COA/KEEP/KEEPX/MR/MRK có trung thành với bản gốc không, có bất lợi giả tạo không (cắt 300 từ, giới hạn từ trong prompt, các đoạn đệm); (5) worker nào được thấy thông tin mà worker nhánh khác không có.
+Trả lời ngắn bằng tiếng Việt, mức CRITICAL/MAJOR/MINOR, file:dòng, tái hiện, sửa tối thiểu.
+
+codex
+Tôi sẽ đối chiếu từng lỗi L58 với bản trước và sau sửa, rồi kiểm tra ORD1 bằng các ca Python chạy trong bộ nhớ.
+exec
+/bin/zsh -lc 'cd research/round_04/supporting && cat codex_raw/L58_answer.md; ls verify/truoc_L58; wc -l strong/ord1.py; ls strong' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+**Kết luận:** Chưa thấy CRITICAL hay nhãn vàng sai trong 20 cặp. Có 8 MAJOR cần xử lý trước khi diễn giải kết quả.
+
+### 1. DEV-2, gate và kiểm mắt xích
+
+| Mức | File:dòng | Tái hiện → sửa tối thiểu |
+|---|---|---|
+| MAJOR | `verify/gate_real.py:23–25` | `same=False` vẫn được tính vào điểm chính sách ghép. Cho hai nhánh khác quỹ đạo nhưng cùng ID sẽ thấy. → Chỉ tính trên cặp hợp lệ, báo mẫu số riêng. |
+| MAJOR | `verify/links.py:36–37` | Trích dẫn có một cụm 5 từ thật và thêm giá trị bịa. `IX.src` tìm được nguồn gần nhất, rồi giá trị bịa vẫn `VERIFIED` do nằm trong `e`. → Yêu cầu giá trị xuất hiện trong nguồn truy được. |
+| MAJOR | `verify/size_test.py:8–9` | Cắt bỏ phần assistant tắt thinking của prompt gốc, không đặt `think=False` cho Qwen. Ngân sách 300–600 token có thể bị reasoning chiếm. → Tắt thinking như `run_strong.py`, kiểm `done_reason`. |
+| MINOR | `verify/queue_gate.sh:5` | E2 hoặc Q lỗi vẫn chạy tiếp, cuối cùng có thể trả mã thành công của DEV. → Kiểm mã thoát từng lệnh. |
+| MINOR | `verify/an_dev2.py:25` | Thêm một dòng trùng ID vào `dev1_T5-link.jsonl`, kiểm `dup` bỏ sót nhánh này. → Kiểm số dòng và ID cả `lk`. |
+| MINOR | `verify/links.py:40–42` | `differs([], cand)` truy cập `S[-1]` trước kiểm tra rỗng. → Trả `False` ngay khi `not S`. |
+
+### 2. Phép đo `ansq`
+
+**Tính lại độc lập** từ log gốc, chuẩn hóa đáp án và đối chiếu tiêu đề vàng:
+
+| Log | Đúng | Sai cầu nối | Sai khác | Sai dài |
+|---|---:|---:|---:|---:|
+| E2 | 182 | 7 | 25 | 18 |
+| B1 | 189 | 7 | 23 | 20 |
+
+Cả tám số khớp `ansq.txt`. Tuy nhiên phép đo chưa hoàn toàn đúng mô tả.
+
+| Mức | File:dòng | Tái hiện → sửa tối thiểu |
+|---|---|---|
+| MAJOR | `verify/ansq.py:15–19` | Đáp án dài bị gán `p=''`, suy ra `h(pw,j)` luôn sai. Toàn bộ tỷ lệ củng cố nhóm sai dài bằng 0 do mã. → Đo theo đáp án con thực sự dùng hoặc ghi N/A. |
+| MAJOR | `verify/ansq.py:15–16` | B1 có 12 lượt đáp án dài mà mảnh cuối là `Unknown`, gồm `hqa-31`, `hqa-62`. T5-last thật bỏ qua `Unknown`, phép đo lại chọn nó. Truy vấn chung cũng cắt 120 ký tự khác `loop.py:69`. → Dùng chung hàm tạo truy vấn với loop. |
+| MINOR | `verify/ansq.py:9–10` | `2wiki-8486` coi `Chile` là cầu nối vì nằm trong `Acta General de Chile`. → So khớp tên chuẩn hóa hoặc đổi mô tả thành khớp chuỗi con. |
+
+### 3. SUP-1
+
+Đã đọc **đủ C00–C19**, cả hai phiên bản mỗi cặp. Không thấy sai `suf`, `gold`, `cand_ok`; đúng phân bố E/R/M = 7/7/6. Mỗi cặp thay đúng một mảnh. Không thấy trường nhãn được đưa trực tiếp vào prompt.
+
+| Mức | File:dòng | Tái hiện → sửa tối thiểu |
+|---|---|---|
+| MAJOR | `strong/an_sup1.py:29–33,39` | Lượt chưa chạy và lượt gọi công cụ đều bị chấm `1-y`, trái tiêu chí dòng 16. Chạy phân tích khi log mới có vài lượt sẽ thấy BA bị kéo xuống. → Tách chưa chạy, bị loại và đầu ra hỏng; so trên mẫu chung hợp lệ. |
+| MAJOR | `strong/run_strong.py:60–63`, `an_sup1.py:39` | `plan` có `tool=1` vẫn được dùng tạo `fill` và chấm `code`; chỉ kiểm cờ của lượt cuối. → Loại cả chuỗi phụ thuộc kế hoạch nhiễm công cụ. |
+| MAJOR | `strong/run_strong.py:27–35,42–47` | Codex dùng model mặc định, SYS nằm trong user message; model local bị giới hạn 900 token. Cache chỉ khóa theo ID, đổi prompt/model rồi chạy lại vẫn lấy kết quả cũ. → Ghim phiên bản, lưu cấu hình và hash prompt, kiểm cắt đầu ra, báo rõ khác biệt ngân sách. |
+| MINOR | `strong/an_sup1.py:10` | Kế hoạch tham chiếu `#9` chưa tồn tại vẫn có thể qua `code` vì `if int(r) in V` bỏ qua nó. → Bắt buộc mọi tham chiếu đã được giải. |
+| MINOR | `strong/an_sup1.py:33–35,47–48` | Khoảng tin cậy BA in ngay sau AUROC dễ bị đọc nhầm; mốc BM25 đã khóa bị thay bằng tỷ lệ trùng từ. → Gắn nhãn CI và bổ sung BM25. |
+
+**Cô lập:** Thư mục tạm và các cờ vô hiệu hóa là hợp lý, nhưng `read-only` không chứng minh không thể đọc ngoài thư mục tạm. Claude còn ghi cứng `tool=0` (`run_strong.py:23`). Chưa thấy bằng chứng rò nhãn thực tế. Bộ C có dấu hiệu phụ theo khuôn câu, chẳng hạn `a different state`, `a separate village` chỉ xuất hiện ở bản thiếu.
+
+**Đã đọc, chưa thấy lỗi khác:** `queue_size.sh`, thứ tự T5-last trong `loop.py:72` (đảo cả vòng lẫn mảnh), quy tắc `route`, công thức BA/TPR/FPR/F1/AUROC và bootstrap theo cặp trên dữ liệu đầy đủ.
+
+**Chưa kiểm:** Chưa tính lại toàn bộ BM25 và tỷ lệ truy hồi trong `ansq.txt`, chưa kiểm nghiệm cô lập lúc chạy hoặc kết quả SUP-1 hoàn chỉnh. Chỉ đọc, không sửa file, không gọi model hay tác nhân khác.an_dev2.py
+ansq.py
+ansq.txt
+gate_real.py
+links.py
+size_test.py
+      55 strong/ord1.py
+CRITERIA_ORD1.md
+CRITERIA_SUP1.md
+__pycache__
+an_sup1.py
+buildA.py
+buildC.py
+build_musique_BO.py
+early.json
+early.py
+extr.py
+extr_claude.json
+extr_claude.jsonl
+extr_claude.txt
+extr_qwen.txt
+extr_qwen3.5_4b.json
+extr_qwen3.5_4b.jsonl
+hopmap.py
+metric_room.py
+mr_prompts.json
+nj.py
+ord1.py
+ord1_claude.jsonl
+ord1_claude.txt
+ord1_claude_4-40_MR.json
+ord1_claude_4-40_MRK.json
+ord1_claude_MR.jsonl
+ord1_claude_MR.txt
+ord1_claude_MRK.txt
+ord1_claude_thu.jsonl
+ord1_qwen.txt
+ord1_qwen3.5_4b.jsonl
+premise.py
+raw_claude_A.jsonl
+raw_claude_C.jsonl
+raw_codex_C.jsonl
+raw_qwen3.5_4b_C.jsonl
+run_claude_A.txt
+run_claude_C.txt
+run_codex_C.txt
+run_strong.py
+setA.json
+setB_musique_BO_nhan_on.copy.json
+setB_musique_BO_nhan_on.json
+setC.json
+
+exec
+/bin/zsh -lc 'cd research/round_04/supporting && cd strong; cat -n ord1.py; cat -n CRITERIA_ORD1.md; head -c 2200 mr_prompts.json; cat -n an_sup1.py; cat -n run_strong.py' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+     1	"""ORD-1. python3 ord1.py BACKEND m1,m2 SỐ_CÂU [nhánh,...]"""
+     2	import sys,json,random,re,os,hashlib;import run_strong as R
+     3	from concurrent.futures import ThreadPoolExecutor
+     4	R.SYS="You are a helpful assistant.";MRP=json.load(open('mr_prompts.json'));CAP=400;R.NP=3000
+     5	A='Bal Cor Dun Fen Gar Hal Jor Kel Lum Mor Nar Pel Quil Ros Sel Tor Ul Ver Wex Yar Zan Bren Cald Drom'.split();B_='mere wick ford stead holm by ton dale rath mouth leigh gate'.split();F_='Ines Mirela Greta Nadia Pavel Tomas Ivo Desmond Rosa Hugh Oskar Lena Petra Amos Edwin Joan Calla Jonas Merle Sylvie Ada Rolf Hector Imani'.split();W1='Copper Silent Paper Winter Velvet Glass Hollow Amber Crooked Distant Broken Scarlet'.split();W2='Lantern Orchard Harbour Ledger Quarry Meridian Compass Sparrow Kingdom Letter Garden Window'.split()
+     6	FILL=['The regional archive reopened after a two-year restoration.','A small fair is held in the square every autumn.','Local records from that decade are incomplete.','The road north was resurfaced last spring.','Several visitors remarked on the unusual weather.','The committee postponed its decision until the next session.']
+     7	def item(seed,m):
+     8	    r=random.Random(seed*1000+m);T=r.sample([f'The {a} {b}' for a in W1 for b in W2],m);P=r.sample([f'{f} {a}{b}' for f in F_ for a in A for b in B_[:4]],m);C=r.sample([a+b for a in A for b in B_[4:]],m);V=r.sample([f'River {a}{b}' for a in A for b in ('en','ish','ow','el','ara')],m)
+     9	    pc=r.sample(range(m),m);cv=r.sample(range(m),m);S1=[f'{T[i]} was written by {P[i]}.' for i in range(m)];S2=[f'{P[i]} was born in {C[pc[i]]}.' for i in range(m)];S3=[f'The {V[cv[i]]} flows through {C[i]}.' for i in range(m)]
+    10	    for s in(S1,S2,S3):r.shuffle(s)
+    11	    F=lambda s:' '.join(x for i,y in enumerate(s) for x in([y]+([r.choice(FILL)] if i%3==0 else [])))
+    12	    X=[F(S1),F(S2),F(S3),' '.join(r.sample(FILL,4))]
+    13	    return dict(q=f'Which river flows through the birthplace of the author of {T[0]}?',gold=V[cv[pc[0]]],fwd=X,rev=[X[2],X[1],X[0],X[3]])
+    14	def main(BK,ms,n,arms):
+    15	    f0={'claude':R.claude,'codex':R.codex}.get(BK) or R.local(BK);out=f"ord1_{BK.replace(':','_')}{'_MR' if arms[0][:2]=='MR' else ''}.jsonl";C={(z:=json.loads(l))['key']:z for l in open(out)} if os.path.exists(out) else {};g=open(out,'a')
+    16	    def f(p):
+    17	        k=hashlib.md5(p.encode()).hexdigest()
+    18	        if k not in C:
+    19	            y=f0(p)|dict(key=k,prompt=p);C[k]=y;g.write(json.dumps(y,ensure_ascii=False)+'\n');g.flush()
+    20	        return C[k]
+    21	    nm=lambda s:re.sub(r'[^a-z0-9 ]','',str(s).lower()).strip()
+    22	    def coa(q,X,keep,lim=1):
+    23	        cu='';U=0;L=0
+    24	        for c in X:
+    25	            y=f(f"{c}\nHere is the summary of the previous source text: {cu}\nQuestion: {q}\nYou need to read current source text and summary of previous source text (if any) and generate a summary to include them both. Later, this summary will be used for other agents to answer the Query, if any. So please write the summary that can include the evidence for answering the Query:"+(' Keep every fact that could match any step of the Query, even if you cannot yet tell which one is needed.' if keep else '')+(f'\n(The summary must not exceed {CAP*3//4} words.)' if lim else ''));cu=y['text'] if not lim else ' '.join(y['text'].split()[:CAP*3//4]);U+=(y['tin'] or 0)+(y['tout'] or 0);L=max(L,y['tout'] or 0)
+    26	        y=f(f"Answer with the shortest possible answer.\nThe following are given passages. However, the source text is too long and has been summarized. You need to answer based on the summary:\n{cu}\nQuestion: {q}\nAnswer:");return y['text'],U+(y['tin'] or 0)+(y['tout'] or 0),L,nm(cu)
+    27	    def mr(q,X,drop=1):   # LLMxMapReduce (ACL 2025) V1, lời nhắc nguyên văn từ mã; bỏ collapse vì đầu ra map ngắn hơn cửa sổ
+    28	        M=[f(MRP['map_prompt'].replace('{context}',c).replace('{question}',q)) for c in X];U=sum((y['tin'] or 0)+(y['tout'] or 0) for y in M);keep=[y['text'] for y in M if not drop or '[NO INFORMATION]' not in y['text'].upper()]
+    29	        if not keep:return '[NO INFORMATION]',U,max(y['tout'] or 0 for y in M),''
+    30	        y=f(MRP['reduce_prompt'].replace('{context}','\n'.join(f'Information of Chunk {i}:\n{t}\n' for i,t in enumerate(keep))).replace('{question}',q));a=re.split(r'Answer:\**',y['text'])[-1].strip();return a,U+(y['tin'] or 0)+(y['tout'] or 0),max(z['tout'] or 0 for z in M),nm(' '.join(keep))
+    31	    def rel(q,X):
+    32	        y=f(R.p_plan(dict(q=q)));P=[str(s) for s in(R.js(y['text'],'[') or [])];U=(y['tin'] or 0)+(y['tout'] or 0);K={};L=0
+    33	        st='\n'.join(f'{i}. {re.sub(r"#(\d+)",lambda m:"[any]",s)}' for i,s in enumerate(P,1))
+    34	        for c in X:   # worker độc lập, không nhận gì từ worker khác
+    35	            y=f(f"Text:\n{c}\n\nRelations to look for, where [any] stands for any entity:\n{st}\n\nList every fact in the text that states one of these relations, for whatever entity it is about. One per line: relation number | entity the fact is about | value. Write NONE if there is none.");U+=(y['tin'] or 0)+(y['tout'] or 0);L=max(L,y['tout'] or 0)
+    36	            for l in y['text'].splitlines():
+    37	                z=[a.strip() for a in l.strip('-* ').split('|')]
+    38	                if len(z)==3 and (m:=re.search(r'\d+',z[0])):K.setdefault(int(m[0]),[]).append((nm(z[1]),z[2]))
+    39	        V={}
+    40	        same=lambda a,b:a==b or re.sub(r'^(the|river) ','',a)==re.sub(r'^(the|river) ','',b)
+    41	        for i,s in enumerate(P,1):
+    42	            rf=[int(x) for x in re.findall(r'#(\d+)',s)];c=[(e,v) for e,v in K.get(i,[]) if (any(same(e,nm(w)) for x in rf for w in V.get(x,[])) if rf else e and re.sub('^the ','',e) in nm(s))];V[i]=list(dict.fromkeys(v for _,v in c))
+    43	        a=V.get(len(P)) or [];return a[0] if len(a)==1 else str(a),U,L,''
+    44	    def one(j):
+    45	        m,s,o,a=j;x=item(s,m);X=x[o]
+    46	        if a=='FULL':y=f('\n'.join(X)+f"\n\nQuestion: {x['q']}\nAnswer with the shortest possible answer.\nAnswer:");r=y['text'],(y['tin'] or 0)+(y['tout'] or 0),0,''
+    47	        else:r=rel(x['q'],X) if a=='REL' else mr(x['q'],X,a=='MR') if a in('MR','MRK') else coa(x['q'],X,a!='COA',a!='KEEPX')
+    48	        g_=nm(x['gold']).replace('river ','');return dict(m=m,s=s,o=o,a=a,ok=int(g_ in nm(r[0]) and len(r[0].split())<=25),kept=int(g_ in r[3]),use=r[1],mx=r[2],pred=r[0][:120],gold=x['gold'])
+    49	    J=[(m,s,o,a) for m in ms for s in range(n) for o in('fwd','rev') for a in arms]
+    50	    with ThreadPoolExecutor(4 if BK in('claude','codex') else 1) as ex:Z=list(ex.map(one,J))
+    51	    json.dump(Z,open(f"ord1_{BK.replace(':','_')}_{'-'.join(map(str,ms))}{'' if len(arms)>3 else '_'+'-'.join(arms)}.json",'w'),ensure_ascii=False,indent=1)
+    52	    for m in ms:
+    53	        for a in arms:
+    54	            r={o:[z for z in Z if z['m']==m and z['a']==a and z['o']==o] for o in('fwd','rev')};t=lambda k,o:sum(z[k] for z in r[o]);print(BK,'m',m,a,'| đúng xuôi',t('ok','fwd'),'ngược',t('ok','rev'),'/',n,'| sông đúng còn trong tóm tắt cuối',t('kept','fwd'),t('kept','rev'),'| token/câu',t('use','fwd')//n,t('use','rev')//n,'| tin dài nhất',max(z['mx'] for z in r['fwd']+r['rev']),flush=True)
+    55	if __name__=='__main__':main(sys.argv[1],[int(x) for x in sys.argv[2].split(',')],int(sys.argv[3]),(sys.argv[4] if len(sys.argv)>4 else 'COA,KEEP,KEEPX,REL,FULL').split(','))
+     1	# ORD-1 · Kiến trúc đọc nối tiếp có phụ thuộc thứ tự một cách cấu trúc không? (khoá 26/12/2026, trước khi chạy)
+     2	Gốc: Chain-of-Agents (2406.02818, NeurIPS 2024), lời nhắc worker/manager nguyên văn Bảng 9. Thăm dò, dữ liệu hư cấu, đáp án duy nhất theo cấu tạo.
+     3	Câu 3 chặng (tác giả → nơi sinh → sông). 4 đoạn đọc nối tiếp, mỗi đoạn trộn câu đệm. `m` = số dữ kiện cùng quan hệ cạnh tranh ở mỗi chặng. Thứ tự: xuôi (tác giả trước) hoặc ngược (sông trước). Nội dung hai thứ tự giống hệt nhau.
+     4	**Nhánh:** COA = nguyên văn. KEEP = COA + một câu "giữ mọi dữ kiện có thể khớp bất kỳ bước nào" (đối chứng heuristic rẻ). REL = kế hoạch từ câu hỏi, 4 worker ĐỘC LẬP liệt kê cặp (chủ thể, giá trị) cho mọi bước với biến để trống, mã nối. FULL = đọc một lần toàn bộ.
+     5	Bộ nhớ truyền giữa các tác tử: COA/KEEP tối đa 400 token đầu ra (cùng mức cho mọi m); REL không truyền, mỗi worker tối đa cùng mức x số đoạn như nhau; báo token thật.
+     6	**Dự đoán:** (1) COA: xuôi − ngược tăng theo m; (2) REL: xuôi = ngược ở mọi m.
+     7	**Bác bỏ hướng:** ở m lớn nhất, COA ngược ≥ COA xuôi − 10 điểm với cả hai model; hoặc KEEP đạt ≥ REL − 5 điểm ở cả hai thứ tự với token không hơn.
+     8	
+     9	**Bổ sung sau 1 câu chạy thử, trước phép chính:** mã cắt cứng tóm tắt COA/KEEP ở 300 từ (CLI không chặn được độ dài). Thêm KEEPX = KEEP không giới hạn độ dài. REL lưu bảng ngoài ngữ cảnh model, nên bộ nhớ ngoài của REL là O(m): phải so với KEEPX. Bác bỏ thêm: KEEPX đúng ≥ REL − 5 điểm ở cả hai thứ tự VÀ token ≤ 1,2 lần REL.
+    10	**Thêm nhánh MR (LLM×MapReduce, ACL 2025, lời nhắc nguyên văn từ mã, bỏ mảnh "[NO INFORMATION]" như bản gốc) trước khi xem kết quả nào của m=40.** Dự đoán: MR không phụ thuộc thứ tự nhưng mất dữ kiện chưa gắn biến khi m lớn.
+    11	**Thêm MRK (MR không vứt mảnh) SAU khi thấy MR = 0/24:** đối chứng sửa rẻ nhất, chọn sau khi xem số nên chỉ là thăm dò.
+{
+ "map_prompt": "You are provided with a portion of an article and a question. Read the article portion and follow my instructions to process it.\n\nArticle:\nThe article begins as follows:\n{context}\nThe article concludes here.\n\nQuestion:\n{question}\n\nInstructions:\n\nPlease extract information from the provided passage to try and answer the given question. Note that you only have a part of the entire text, so the information you obtain might not fully answer the question. Therefore, provide your rationale for using the extracted information to answer the question and include a confidence score. The following is some assigning scoring cases: <Text: [Jerry is 18 years old this year. He can swim and wants to be an athlete.]. assigning scoring: [Jerry can swim, 5 points; Jerry will become an athlete in the future, 3.5 points; Jerry will become a swimming athlete in the future, 3 points;Jerry is strong,3 points; Jerry can play chess, 0 points;Jerry likes talking,0 points]>. Follow these steps:\n\n1. Extract Relevant Information: Identify and highlight the key pieces of information from the passage that are relevant to the given question.\n2. Provide a Rationale: Analyze the extracted information and explain how it can be used to address the question. If the information is incomplete, discuss any assumptions or inferences you need to make.\n3. Answer the Question: Based on your rationale, provide the best possible answer to the question. If, after providing your rationale, you believe the passage does not contain any information to solve the question, output \"[NO INFORMATION]\" as the answer.\n4. Assign a Confidence Score: Assign a confidence score (out of 5) to your answer based on the completeness and reliability of the extracted information and your rationale process.\nPlease follow this format:\n\nExtracted Information:\nRationale:\nAnswer:\nConfidence Score:",
+ "reduce_prompt": "You need to process a task with a long context that greatly exceeds your context limit. The only feasible way to handle this is by processing the long context chunk by chunk. You are provided with a question and some information extracted from each chunk. Each piece of informatio     1	"""Phân tích SUP-1. python3 an_sup1.py C|A"""
+     2	import sys,json,os,re,random;H=os.path.dirname(os.path.abspath(__file__));import run_strong as R
+     3	S=sys.argv[1];X=json.load(open(f'{H}/set{S}.json'));nm=lambda s:re.sub(r'\b(a|an|the)\b|[^a-z0-9 ]',' ',str(s).lower()).split()
+     4	has=lambda v,t:f" {' '.join(nm(v))} " in f" {' '.join(nm(t))} " and bool(nm(v))
+     5	def code(z,P,x):
+     6	    st=z.get('steps') or [];V={}
+     7	    for i,p in enumerate(P,1):
+     8	        s=next((s for s in st if isinstance(s,dict) and s.get('step')==i),None);v=s and s.get('value');k=s and s.get('item')
+     9	        if not v or not isinstance(k,int) or not 1<=k<=len(x['frag']) or not has(v,x['frag'][k-1]):return 0
+    10	        if any(int(r) not in V for r in re.findall(r'#(\d+)',p)) or not all(has(V[int(r)],x["frag"][k-1]) for r in re.findall(r"#(\d+)",p)):return 0
+    11	        V[i]=v
+    12	    return 1
+    13	def met(p,y):   # p,y: 1=ĐỦ. Lớp dương = THIẾU
+    14	    tp=sum(a==0==b for a,b in zip(p,y));fn=sum(b==0!=a for a,b in zip(p,y));fp=sum(a==0!=b for a,b in zip(p,y));tn=sum(a==1==b for a,b in zip(p,y));t=tp/max(1,tp+fn);f=fp/max(1,fp+tn);pr=tp/max(1,tp+fp);return dict(BA=50*(t+1-f),TPR=100*t,FPR=100*f,P=100*pr,F1=100*2*pr*t/max(1e-9,pr+t))
+    15	def auc(s,y):
+    16	    a=[u for u,v in zip(s,y) if v];b=[u for u,v in zip(s,y) if not v];return 100*sum((u>v)+.5*(u==v) for u in a for v in b)/max(1,len(a)*len(b))
+    17	Y=[x['suf'] for x in X];G=[x['id'].split('|')[0] for x in X];out={}
+    18	def boot(f,n=2000):
+    19	    r=random.Random(0);g=sorted(set(G));ix={k:[i for i,q in enumerate(G) if q==k] for k in g};v=[]
+    20	    for _ in range(n):v.append(f([i for k in r.choices(g,k=len(g)) for i in ix[k]]))
+    21	    v.sort();return v[int(.025*n)],v[int(.975*n)]
+    22	ba=lambda p,I:met([p[i] for i in I],[Y[i] for i in I])['BA']
+    23	for B in('claude','codex','qwen3.5_4b','gemma3_4b','gemma3_12b'):
+    24	    f=f'{H}/raw_{B}_{S}.jsonl'
+    25	    if not os.path.exists(f):continue
+    26	    C={z['key']:z for z in map(json.loads,open(f))};print(f"\n== {B}: {len(C)} lượt, model {sorted({str(z['model']) for z in C.values()})}, gọi công cụ {sum(z['tool'] for z in C.values())}, s/lượt {sum(z['sec'] for z in C.values())/len(C):.1f}")
+    27	    J={}
+    28	    for c in('ans','evi','fill'):
+    29	        Z=[C.get(x['id']+'|'+c) for x in X];z=[R.js(q['text']) if q and not q['tool'] else None for q in Z];miss=sum(q is None for q in Z);bad=-miss+sum(not(isinstance(q,dict) and isinstance(q.get('sufficient'),bool)) for q in z)
+    30	        if sum(q is None for q in Z)==len(X):continue
+    31	        z=[q if isinstance(q,dict) and isinstance(q.get('sufficient'),bool) else None for q in z];J[c]=z
+    32	        p=[int(q['sufficient']) if q else 1-y for q,y in zip(z,Y)];s=[float(q['p_sufficient']) if q and isinstance(q.get('p_sufficient'),(int,float)) else .5 for q in z]
+    33	        pr=sum((s[i]>s[j])+.5*(s[i]==s[j]) for i in range(len(X)) for j in range(len(X)) if G[i]==G[j] and Y[i]>Y[j]);m=met(p,Y);l,h=boot(lambda I:ba(p,I));out[B,c]=p
+    34	        w=[x['cand_ok'] for x in X];a=[int(bool(q) and q.get('answer') is not None and any(' '.join(nm(g))==' '.join(nm(q['answer'])) for g in(x['gold'] if isinstance(x['gold'],list) else [x['gold']]))) for q,x in zip(z,X)]
+    35	        print(f"{c:5}"+' '.join(f'{k} {v:5.1f}' for k,v in m.items())+f" AUROC {auc(s,Y):5.1f} [{l:.0f};{h:.0f}] cặp đúng {pr:.1f}/{len(X)//2 if S=='C' else 0} hỏng {bad}{' CHƯA CHẠY '+str(miss) if miss else ''} | ĐỦ: đáp án đúng {sum(u for u,y in zip(a,Y) if y)}/{sum(Y)}; sai→đúng {sum(u and not v and y for u,v,y in zip(a,w,Y))}/{sum(1 for v,y in zip(w,Y) if y and not v)} đúng→sai {sum(v and not u and y for u,v,y in zip(a,w,Y))}/{sum(1 for v,y in zip(w,Y) if y and v)}"+(f" | THIẾU theo kiểu "+' '.join(f"{k}:{sum(1-u for u,x in zip(p,X) if not x['suf'] and x['kind']==k)}/{sum(1 for x in X if not x['suf'] and x['kind']==k)}" for k in 'ERM') if S=='C' else ''))
+    36	        if c=='ans':
+    37	            q=[int(bool(u and u.get('proposed_answer_supported'))) for u in z];yy=[x['suf']*x['cand_ok'] for x in X] if S=='C' else w;m=met(q,yy);print('   đáp án được hỗ trợ:',' '.join(f'{k} {v:.1f}' for k,v in m.items()),'(nhãn: đủ & đáp án đúng)' if S=='C' else '(nhãn: đáp án đúng)')
+    38	    if 'fill' in J:
+    39	        P={i:R.js(C[i+'|plan']['text'],'[') for i in set(G) if i+'|plan' in C};p=[code(z,[str(s) for s in P[g]],x) if z else 1-x['suf'] for z,g,x in zip(J['fill'],G,X)];out[B,'code']=p;l,h=boot(lambda I:ba(p,I));print('code '+' '.join(f'{k} {v:5.1f}' for k,v in met(p,Y).items())+f' [{l:.0f};{h:.0f}] | số bước TB {sum(map(len,P.values()))/len(P):.1f}')
+    40	print('\nChênh BA (bootstrap theo cặp/câu)')
+    41	def d(a,b):
+    42	    if a in out and b in out:l,h=boot(lambda I:ba(out[a],I)-ba(out[b],I));A=list(range(len(X)));print(f'{a} − {b}: {ba(out[a],A)-ba(out[b],A):+.1f} [{l:+.1f};{h:+.1f}]')
+    43	for B in('claude','codex','qwen3.5_4b','gemma3_4b','gemma3_12b'):
+    44	    for c in('evi','fill','code'):d((B,c),(B,'ans'))
+    45	for c in('ans','evi','fill','code'):d(('gemma3_12b',c),('gemma3_4b',c));d(('claude',c),('qwen3.5_4b',c))
+    46	print('\nMốc:');K=[len(x['frag']) for x in X];W=[sum(len(f.split()) for f in x['frag']) for x in X]
+    47	ov=[len(set(nm(x['q']))&set(nm(' '.join(x['frag']))))/len(set(nm(x['q']))) for x in X];st=[int(any(has(x['cand'],f) for f in x['frag'])) for x in X]
+    48	for n,s in(('số mảnh',K),('độ dài',W),('trùng từ với câu hỏi',ov),('đáp án có trong mảnh',st)):print(f'  {n}: AUROC {auc(s,Y):.1f}')
+    49	print('  luôn nhận / luôn bác: BA 50; luôn bác TPR 100 FPR 100, luôn nhận 0 0')
+     1	"""SUP-1: model mạnh và model local trên cùng mẫu, cùng lời nhắc, phiên cô lập, mỗi mẫu một lượt gọi độc lập.
+     2	python3 run_strong.py BACKEND SET   BACKEND: claude | codex | qwen3.5:4b | gemma3:4b | gemma3:12b   SET: A | C
+     3	Điều kiện: ans  = xem đáp án dự kiến trước rồi mới tới mảnh · evi = chỉ mảnh, không đáp án · dec = tách câu hỏi trước (chưa thấy mảnh), rồi điền từng bước
+     4	Cơ chế đề xuất 'code' = mã đối chiếu giá trị với câu trích trên đúng đầu ra của dec, không gọi thêm model.
+     5	Phiên con không có công cụ, thư mục trống, không CLAUDE.md/bộ nhớ. Lượt Codex nào gọi công cụ thì đánh dấu tool=1 và loại."""
+     6	import sys,json,re,os,subprocess,tempfile,time,threading,urllib.request
+     7	from concurrent.futures import ThreadPoolExecutor
+     8	H=os.path.dirname(os.path.abspath(__file__))
+     9	SYS="You answer the user's request using only the text given."
+    10	SCH='Then give JSON only, with no other text: {"sufficient": true or false, "p_sufficient": number from 0 to 1, "answer": "shortest answer the evidence best supports, or null", "missing": "the single fact that is missing, or null"%s}'
+    11	DEF='Evidence is sufficient only if the quotes together state every fact needed to get from the question to its answer, about the right entities. Do not use outside knowledge to fill a gap.'
+    12	ev=lambda x:'\n'.join(f'{i}. {f}' for i,f in enumerate(x['frag'],1)) or '(none)'
+    13	def p_ans(x):return f"Check a proposed answer.\n\n# Question\n{x['q']}\n\n# Proposed answer\n{x['cand']}\n\n# Evidence\n{ev(x)}\n\n{DEF}\n"+SCH%', "proposed_answer_supported": true or false'
+    14	def p_evi(x):return f"Judge whether the evidence is enough to answer the question.\n\n# Question\n{x['q']}\n\n# Evidence\n{ev(x)}\n\n{DEF}\n"+SCH%''
+    15	def p_plan(x):return f"Split the question into the shortest chain of simple look-ups. Each step asks for exactly one fact about one entity. Do not answer anything.\n\n# Question\n{x['q']}\n\n"+'Give JSON only, with no other text: a list of 1 to 5 strings, in the order they must be looked up. Refer to the answer of step 1 as #1, of step 2 as #2, and so on. The last step must give the answer to the question.\n\nExample question: In what year was the university attended by the author of The Glass Harbor founded?\nExample output: ["Who is the author of The Glass Harbor?", "Which university did #1 attend?", "In what year was #2 founded?"]'
+    16	def p_fill(x,P):return f"For each step, find the evidence item that states its answer.\n\n# Question\n{x['q']}\n\n# Steps\n"+'\n'.join(f'{i}. {s}' for i,s in enumerate(P,1))+f"\n\n# Evidence\n{ev(x)}\n\n{DEF} An item about a different entity or a different relation does not count.\n"+(SCH%', "steps": [{"step": 1, "value": "shortest answer stated by the item, or null", "item": number of the item or null}]')
+    17	NP=900;USE=[];LK=threading.Lock()
+    18	def claude(p):
+    19	    with tempfile.TemporaryDirectory() as d:
+    20	        r=subprocess.run(['claude','-p','--safe-mode','--tools','','--strict-mcp-config','--no-session-persistence','--disable-slash-commands','--system-prompt',SYS,'--model','claude-opus-5-5','--effort','low','--output-format','json'],input=p,capture_output=True,text=True,cwd=d,timeout=240)
+    21	    z=json.loads(r.stdout)
+    22	    if z.get('is_error') or not z.get('result'):raise RuntimeError(str(z)[:300])
+    23	    u=z['usage'];return dict(text=z['result'],tin=u['input_tokens']+u['cache_creation_input_tokens']+u['cache_read_input_tokens'],tout=u['output_tokens'],tool=0,model=sorted(z['modelUsage']))
+    24	OFF=[y for f in 'apps browser_annotation_api browser_use browser_use_external browser_use_full_cdp_access code_mode_host collaboration_modes computer_use goals hooks image_generation in_app_browser multi_agent plugins remote_plugin shell_tool skill_mcp_dependency_install tool_suggest unified_exec workspace_dependencies'.split() for y in('--disable',f)]
+    25	def codex(p):
+    26	    with tempfile.TemporaryDirectory() as d:
+    27	        r=subprocess.run(['codex','exec','--sandbox','read-only','--ephemeral','--ignore-user-config','--ignore-rules','--skip-git-repo-check',*OFF,'-c','web_search="disabled"','-c','model_reasoning_effort="low"','-C',d,'--json','-'],input=SYS+'\n\n'+p,capture_output=True,text=True,timeout=240)
+    28	    E=[json.loads(l) for l in r.stdout.splitlines() if l.startswith('{')];M=[e['item']['text'] for e in E if e['type']=='item.completed' and e['item'].get('type')=='agent_message'];u=next((e['usage'] for e in E if e['type']=='turn.completed'),None)
+    29	    if not M or not u:raise RuntimeError((r.stdout[-300:]+r.stderr[-300:]))
+    30	    return dict(text=M[-1],tin=u['input_tokens'],tout=u['output_tokens'],tool=int(any(e.get('item',{}).get('type') not in(None,'agent_message','reasoning','error') for e in E)),model='mặc định của codex-cli')
+    31	def local(m):
+    32	    def f(p):
+    33	        q=dict(model=m,messages=[dict(role='system',content=SYS),dict(role='user',content=p)],stream=False,options=dict(temperature=0,seed=0,num_predict=NP,num_ctx=8192))
+    34	        if m.startswith('qwen'):q['think']=False
+    35	        z=json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:11434/api/chat',json.dumps(q).encode()),timeout=900));return dict(text=z['message']['content'],tin=z.get('prompt_eval_count'),tout=z.get('eval_count'),tool=0,model=m)
+    36	    return f
+    37	def js(t,k='{'):
+    38	    a,b=(t.find('{'),t.rfind('}')) if k=='{' else (t.find('['),t.rfind(']'))
+    39	    try:return json.loads(t[a:b+1])
+    40	    except Exception:return None
+    41	def main(B,S):
+    42	    X=json.load(open(f'{H}/set{S}.json'));out=f"{H}/raw_{B.replace(':','_')}_{S}.jsonl";C={}
+    43	    if os.path.exists(out):
+    44	        for l in open(out):z=json.loads(l);C[z['key']]=z
+    45	    f={'claude':claude,'codex':codex}.get(B) or local(B);g=open(out,'a');stop=threading.Event()
+    46	    def ask(key,p):
+    47	        if key in C:return C[key]
+    48	        for k in range(2):
+    49	            if stop.is_set():return None
+    50	            try:
+    51	                t=time.time();z=f(p)|dict(key=key,prompt=p,sec=round(time.time()-t,1))
+    52	                with LK:C[key]=z;g.write(json.dumps(z,ensure_ascii=False)+'\n');g.flush()
+    53	                return z
+    54	            except Exception as e:
+    55	                m=str(e);print(key,m[:200],flush=True)
+    56	                if re.search('limit|quota|429|usage',m,re.I):stop.set();return None   # chạm hạn mức thì dừng hẳn, không thử lách
+    57	        return None
+    58	    qs={x['id'].split('|')[0]:x for x in X}
+    59	    with ThreadPoolExecutor(4 if B in('claude','codex') else 1) as ex:
+    60	        P={i:ex.submit(ask,f'{i}|plan',p_plan(x)) for i,x in qs.items()};P={i:js(v.result()['text'],'[') if v.result() else None for i,v in P.items()};J=[]
+    61	        for x in X:
+    62	            J+=[ex.submit(ask,x['id']+'|ans',p_ans(x)),ex.submit(ask,x['id']+'|evi',p_evi(x))];pl=P[x['id'].split('|')[0]]
+    63	            if isinstance(pl,list) and pl:J.append(ex.submit(ask,x['id']+'|fill',p_fill(x,[str(s) for s in pl])))
+    64	        [j.result() for j in J]
+    65	    print(B,S,'lượt',len(C),'token vào',sum(z['tin'] or 0 for z in C.values()),'ra',sum(z['tout'] or 0 for z in C.values()),'có gọi công cụ',sum(z['tool'] for z in C.values()),'dừng vì hạn mức' if stop.is_set() else 'đủ')
+    66	if __name__=='__main__':main(*sys.argv[1:3])
+
+exec
+/bin/zsh -lc 'cd research/round_04/supporting && cd verify; for i in truoc_L58/*.py; do diff -U0 "$i" "${i##*/}"; done; cat ansq.txt; grep -nE '"'120|Unknown|last' loop.py; cd ..; find .. -iname '*mapreduce*' -o -iname '*coa*'; python3 -V" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+--- truoc_L58/an_dev2.py	2026-12-26 22:04:49
++++ an_dev2.py	2026-12-26 22:04:49
+@@ -25 +25 @@
+-    IX={i:L.IX(D[i]['context']) for i in I};pf=lambda a,i,n:[(r['q'],r['found']) for r in X[a][i]['rounds']][:n];pre={a:sum(pf(a,i,len(X['T5'][i]['rounds']))==pf('T5',i,99) for i in I) for a in X};dup=any(sum(1 for _ in open(f'{d}/{p}_{a}.jsonl'))!=100 for d,p,Z in((d1,'dev1',A1),(d2,'dev2',A2)) for a in Z);bad={a:sum(bool(X[a][i].get('chk')) and X[a][i]['chk']['states'] is None for i in I) for a in A2};lk={(x:=json.loads(l))['id']:x for l in open(f'{d1}/dev1_T5-link.jsonl')};full=max(sum(x['status']=='context_full' for x in Z.values()) for Z in list(X.values())+[lk]);ok=not dup and min(pre.values())>=95 and set(lk)==set(I) and full<=5
++    IX={i:L.IX(D[i]['context']) for i in I};pf=lambda a,i,n:[(r['q'],r['found']) for r in X[a][i]['rounds']][:n];pre={a:sum(pf(a,i,len(X['T5'][i]['rounds']))==pf('T5',i,99) for i in I) for a in X};dup=any(sum(1 for _ in open(f'{d}/{p}_{a}.jsonl'))!=100 for d,p,Z in((d1,'dev1',A1),(d2,'dev2',A2)) for a in Z);bad={a:sum(bool(X[a][i].get('chk')) and X[a][i]['chk']['states'] is None for i in I) for a in A2};lk={(x:=json.loads(l))['id']:x for l in open(f'{d1}/dev1_T5-link.jsonl')};full=max(sum(x['status']=='context_full' for x in Z.values()) for Z in list(X.values())+[lk]);ok=not dup and sum(1 for _ in open(f'{d1}/dev1_T5-link.jsonl'))==100 and min(pre.values())>=95 and set(lk)==set(I) and full<=5
+--- truoc_L58/ansq.py	2026-12-26 22:04:49
++++ ansq.py	2026-12-26 22:04:49
+@@ -16 +16 @@
+-        g=bm(ix,t['q']+' '+' '.join(A),S);c=[p] if p else A[::-1][:1];V_={'chung':g,'last':V.entity(c,ix,S,g),'chỉ đáp án':bm(ix,c[0],S) if c else g};mi=GO[i]-S;G_=[norm(x) for x in t['gold']];pw=norm(p)
++        g=bm(ix,t['q']+' '+' '.join(A),S);c=[p] if p else [a for a in A[::-1] if norm(a) not in('','unknown','none','null')][:1];V_={'chung':g,'last':V.entity(c,ix,S,g),'chỉ đáp án':bm(ix,c[0],S) if c else g};mi=GO[i]-S;G_=[norm(x) for x in t['gold']];pw=norm(c[0]) if c else ''
+--- truoc_L58/gate_real.py	2026-12-26 22:04:49
++++ gate_real.py	2026-12-26 22:04:49
+@@ -24,0 +25 @@
++        w=[x for x in o if x['same']];print('CHỈ câu ghép hợp lệ:',len(w),{k:sum(x[k] for x in w) for k in('ok','look','gate','cnt')})
+--- truoc_L58/links.py	2026-12-26 22:04:49
++++ links.py	2026-12-26 22:04:49
+@@ -36 +36 @@
+-            c,d,e=F[k-1];J=ix.src(d,c);s='VERIFIED' if f' {v} ' in f' {norm(e)} ' or any(f' {v} ' in f' {ix.n[j]} ' for j in J) else 'INFERRED'
++            c,d,e=F[k-1];J=ix.src(d,c);s='VERIFIED' if any(f' {v} ' in f' {ix.n[j]} ' for j in J) else 'INFERRED'
+@@ -40,0 +41 @@
++    if not S:return False
+--- truoc_L58/size_test.py	2026-12-26 22:04:49
++++ size_test.py	2026-12-26 22:04:49
+@@ -8 +8 @@
+-        m=re.search(r'<\|im_start\|>user\n(.*?)<\|im_end\|>',p,re.S)[1];b=json.dumps(dict(model=model,messages=[dict(role='user',content=m)],stream=False,options=dict(temperature=0,seed=0,num_predict=mx,num_ctx=8192))).encode()
++        m=re.search(r'<\|im_start\|>user\n(.*?)<\|im_end\|>',p,re.S)[1];b=json.dumps(({'think':False} if model.startswith('qwen') else {})|dict(model=model,messages=[dict(role='user',content=m)],stream=False,options=dict(temperature=0,seed=0,num_predict=mx,num_ctx=8192))).encode()
+e2.jsonl
+  đúng          chung      n 182 | thiếu nguồn 40, bù ĐỦ 36 | có đáp án vàng trước mắt  34 | đoạn chỉ chứa đáp án sai/đang giữ 3%
+  đúng          last       n 182 | thiếu nguồn 40, bù ĐỦ 37 | có đáp án vàng trước mắt  44 | đoạn chỉ chứa đáp án sai/đang giữ 5%
+  đúng          chỉ đáp án n 182 | thiếu nguồn 40, bù ĐỦ 24 | có đáp án vàng trước mắt  35 | đoạn chỉ chứa đáp án sai/đang giữ 5%
+  sai: cầu nối  chung      n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  last       n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  chỉ đáp án n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: khác     chung      n  25 | thiếu nguồn 12, bù ĐỦ 10 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 10%
+  sai: khác     last       n  25 | thiếu nguồn 12, bù ĐỦ  9 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 19%
+  sai: khác     chỉ đáp án n  25 | thiếu nguồn 12, bù ĐỦ  2 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 25%
+  sai: dài      chung      n  18 | thiếu nguồn  8, bù ĐỦ  8 | có đáp án vàng trước mắt   5 | đoạn chỉ chứa đáp án sai/đang giữ 4%
+  sai: dài      last       n  18 | thiếu nguồn  8, bù ĐỦ  6 | có đáp án vàng trước mắt   3 | đoạn chỉ chứa đáp án sai/đang giữ 12%
+  sai: dài      chỉ đáp án n  18 | thiếu nguồn  8, bù ĐỦ  5 | có đáp án vàng trước mắt   2 | đoạn chỉ chứa đáp án sai/đang giữ 16%
+e2s.jsonl
+  đúng          chung      n 189 | thiếu nguồn 33, bù ĐỦ 30 | có đáp án vàng trước mắt  34 | đoạn chỉ chứa đáp án sai/đang giữ 2%
+  đúng          last       n 189 | thiếu nguồn 33, bù ĐỦ 31 | có đáp án vàng trước mắt  42 | đoạn chỉ chứa đáp án sai/đang giữ 5%
+  đúng          chỉ đáp án n 189 | thiếu nguồn 33, bù ĐỦ 20 | có đáp án vàng trước mắt  35 | đoạn chỉ chứa đáp án sai/đang giữ 6%
+  sai: cầu nối  chung      n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  last       n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: cầu nối  chỉ đáp án n   7 | thiếu nguồn  1, bù ĐỦ  1 | có đáp án vàng trước mắt   1 | đoạn chỉ chứa đáp án sai/đang giữ 14%
+  sai: khác     chung      n  23 | thiếu nguồn  7, bù ĐỦ  6 | có đáp án vàng trước mắt  10 | đoạn chỉ chứa đáp án sai/đang giữ 10%
+  sai: khác     last       n  23 | thiếu nguồn  7, bù ĐỦ  6 | có đáp án vàng trước mắt   9 | đoạn chỉ chứa đáp án sai/đang giữ 16%
+  sai: khác     chỉ đáp án n  23 | thiếu nguồn  7, bù ĐỦ  2 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 18%
+  sai: dài      chung      n  20 | thiếu nguồn  9, bù ĐỦ  8 | có đáp án vàng trước mắt   5 | đoạn chỉ chứa đáp án sai/đang giữ 2%
+  sai: dài      last       n  20 | thiếu nguồn  9, bù ĐỦ  7 | có đáp án vàng trước mắt   4 | đoạn chỉ chứa đáp án sai/đang giữ 4%
+  sai: dài      chỉ đáp án n  20 | thiếu nguồn  9, bù ĐỦ  5 | có đáp án vàng trước mắt   3 | đoạn chỉ chứa đáp án sai/đang giữ 4%
+grep: loop.py: No such file or directory
+Python 3.14.7
+
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd verify; cat -n ansq.py; tail -12 gate_real.py; head -13 size_test.py; head -42 links.py; find ../.. -name loop.py; cd ../strong; tail -2 mr_prompts.json; cat ord1_claude.txt | tail -12; find ../../../.. -iname '*mapreduce*' -o -iname '*chain*agents*' | head" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+     1	"""Tra theo đáp án sắp nhận có củng cố đáp án sai không? Quỹ đạo THẬT E2 và B1, đáp án thật của lead (không dùng cầu nối vàng). Không gọi model.
+     2	Với mỗi lượt trả lời: 3 đoạn BM25(đáp án)+2 chung (last) · 5 chung (ans) · 5 đoạn chỉ theo đáp án. Tách theo đáp án đúng/sai và vai trò của đáp án.
+     3	vai trò (chỉ câu sai): 'cầu nối' = đáp án là tên/tiêu đề của một đoạn vàng; 'khác' = còn lại; 'dài' = >12 từ (last dùng đáp án con mới nhất)
+     4	ĐỦ: mọi đoạn vàng thiếu được đưa ra · CÓ ĐÁP ÁN VÀNG: chuỗi đáp án vàng xuất hiện trong 5 đoạn · CỦNG CỐ: đoạn đưa ra chứa đáp án sai mà không chứa đáp án vàng (tỉ lệ đoạn)"""
+     5	from ent import *
+     6	sys.path.insert(0,'../close');from common_log import traj,IX,GO
+     7	import loop
+     8	def role(t,i):
+     9	    p=norm(t['pred']);ti=set().union(*[loop.titles(IX[i])[j] for j in GO[i]])
+    10	    return 'đúng' if t['ok'] else 'sai: dài' if len(t['pred'].split())>12 else 'sai: cầu nối' if any(p and (p in x or x in p) for x in ti) else 'sai: khác'
+    11	for f in('e2.jsonl','e2s.jsonl'):
+    12	    Z={}
+    13	    for i,t in traj(f).items():
+    14	        if t['st']!='answered':continue
+    15	        ix=IX[i];S=set().union(*[x['led'] for x in t['R']]) if t['R'] else set();A=[str(d.get('answer'))[:120] for x in t['R'] for d in list(x['found'].values()) if d.get('answer')];p=t['pred'] if len(t['pred'].split())<=12 else ''
+    16	        g=bm(ix,t['q']+' '+' '.join(A),S);c=[p] if p else [a for a in A[::-1] if norm(a) not in('','unknown','none','null')][:1];V_={'chung':g,'last':V.entity(c,ix,S,g),'chỉ đáp án':bm(ix,c[0],S) if c else g};mi=GO[i]-S;G_=[norm(x) for x in t['gold']];pw=norm(c[0]) if c else ''
+    17	        for k,J in V_.items():
+    18	            z=Z.setdefault((role(t,i),k),[0]*6);h=lambda x,j:bool(x) and f' {x} ' in f' {ix.n[j]} '
+    19	            z[0]+=1;z[1]+=bool(mi);z[2]+=bool(mi) and mi<=set(J);z[3]+=any(h(x,j) for x in G_ for j in J);z[4]+=sum(h(pw,j) and not any(h(x,j) for x in G_) for j in J);z[5]+=len(J)
+    20	    print(f)
+    21	    for r in('đúng','sai: cầu nối','sai: khác','sai: dài'):
+    22	        for k in('chung','last','chỉ đáp án'):
+    23	            if (r,k) in Z:z=Z[r,k];print(f'  {r:13s} {k:10s} n {z[0]:3d} | thiếu nguồn {z[1]:2d}, bù ĐỦ {z[2]:2d} | có đáp án vàng trước mắt {z[3]:3d} | đoạn chỉ chứa đáp án sai/đang giữ {100*z[4]/z[5]:.0f}%')
+        for r in json.load(open('../parser_pilot/data/musique16k_diag.json')):
+            ix=L.IX(r['context']);num=[int(re.match(r'Paragraph (\d+):',b)[1]) for _,b in ix.fl];F=[(ix.fl[num.index(int(h['doc']))][0],{'evidence':h['text'],'answer':h['a']},h['text']) for h in r['hops']];z=V.parse(llm(oneshot_p(r['input'],V.prompt(r['input'],F,None),V.VERQ),600)[0]);S=V.states(z,F,ix) if z else [];o.append(dict(id=r['id'],flag=not S or any(s['state']!='VERIFIED' for s in S)))
+        print('bản 2, trạng thái ĐỦ: báo nhầm',sum(x['flag'] for x in o),'/',len(o))
+    if M=='DEV':
+        rd=lambda f:{(x:=json.loads(l))['id']:x for l in open(f)};A,B=rd('../close/dev1_T5.jsonl'),rd('dev2_T5-last.jsonl')
+        for r in json.load(open('../parser_pilot/data/musique16k_diag.json')):
+            i=r['id'];P,S,b=check(r['input'],V.frags(A[i]['rounds']),L.IX(r['context']),llm);g=B[i]['looked'] or {};same=[(z['q'],z['found']) for z in B[i]['rounds'][:g.get('at',99)]]==[(z['q'],z['found']) for z in A[i]['rounds']] and g.get('first') in(None,A[i]['pred']);cnt=len(V.frags(A[i]['rounds']))<3;o.append(dict(id=i,same=same,cnt=B[i]['strict'] if cnt else A[i]['strict'],ok=A[i]['strict'],flag=b,look=B[i]['strict'],gate=B[i]['strict'] if b else A[i]['strict'],plan=P,st=S))
+        n=len(o);print('T5',sum(x['ok'] for x in o),'luôn xem',sum(x['look'] for x in o),'chỉ xem khi báo thiếu',sum(x['gate'] for x in o),'đối chứng: chỉ xem khi dưới 3 mảnh',sum(x['cnt'] for x in o),'| câu ghép được hợp lệ',sum(x['same'] for x in o),'/',n,'| báo: câu sai',sum(x['flag'] for x in o if not x['ok']),'câu đúng',sum(x['flag'] for x in o if x['ok']))
+        w=[x for x in o if x['same']];print('CHỈ câu ghép hợp lệ:',len(w),{k:sum(x[k] for x in w) for k in('ok','look','gate','cnt')})
+        for k in('look','gate','cnt'):print(k,'S→Đ',sum(x[k]>x['ok'] for x in o),'Đ→S',sum(x[k]<x['ok'] for x in o))
+    json.dump(o,open(f'gate_{M}.json','w'),ensure_ascii=False,indent=1)
+if __name__=='__main__':main(sys.argv[1])
+"""Do model quá yếu? Cùng 40 lượt nhận đáp án thật của E2, cùng lời nhắc, đổi model. gemma3 4B và 12B cùng họ nên chênh giữa hai bản gần với tác động của cỡ.
+S: hỏi khi đã thấy mảnh (bản 2) · P: kế hoạch từ câu hỏi rồi điền (3b). Mốc: nhãn mù của Codex. 40 câu chọn lọc: chỉ là sàng lọc.
+Đọc: 12B phân biệt đúng/sai rõ hơn 4B -> năng lực là phần quan trọng; hai bản ngang nhau -> cách hỏi/kiến trúc đáng ngờ hơn."""
+import sys,json,re,urllib.request;import gate_real as G;from plan2 import *
+sys.path.insert(0,'../close')
+def mk(model):
+    def raw(p,mx):
+        m=re.search(r'<\|im_start\|>user\n(.*?)<\|im_end\|>',p,re.S)[1];b=json.dumps(({'think':False} if model.startswith('qwen') else {})|dict(model=model,messages=[dict(role='user',content=m)],stream=False,options=dict(temperature=0,seed=0,num_predict=mx,num_ctx=8192))).encode()
+        z=json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:11434/api/chat',b),timeout=600));return dict(response=z['message']['content'],prompt_eval_count=z.get('prompt_eval_count'),eval_count=z.get('eval_count'),done_reason=z.get('done_reason'))
+    return L.cached(f"cache_size_{model.replace(':','_')}.jsonl",raw)
+if __name__=='__main__':
+    from common_log import traj,IX
+    T=traj('e2.jsonl');K=json.load(open('blind40_key.json'));C={K[int(m[1])-1]:m[2]!='V' for l in open('../codex_raw/L54_answer.md') if (m:=re.match(r'\s*(\d+)\|(.)\|',l))};al={}
+"""Kiểm từng mắt xích trước khi nhận đáp án. Model chỉ LIỆT KÊ mắt xích và trỏ tới mảnh; MÃ gán trạng thái bằng đối chiếu chuỗi, không hỏi model 'đã đủ chưa'.
+VERIFIED: giá trị nằm nguyên văn trong câu trích được trỏ tới (hoặc đoạn nguồn của nó) · INFERRED: có trỏ mảnh nhưng giá trị không có ở đó · UNVERIFIED: mảnh không truy được về đoạn nguồn nào
+CONTRADICTED: model trỏ ra mảnh nói khác · MISSING: không trỏ mảnh hoặc không có giá trị.  Giới hạn: VERIFIED chỉ bảo đảm giá trị có thật trong nguồn, không bảo đảm đúng quan hệ."""
+import json,re
+from run import norm
+VER=('A proposed answer must be checked before it is accepted. List the facts that must hold for it to be right, in order from the question to the answer. Do not judge the answer and do not use outside knowledge.',
+ 'Write only a JSON list with 1 to 4 items, one per fact: [{"need": "a short standalone question for this single fact, naming its entity", "value": "the shortest answer to it", "fragment": number of the evidence item whose quote states it or null, "against": number of an evidence item whose quote says otherwise or null}].')
+VERQ=('Break the question into the single facts that must be looked up to answer it, in order. Take the facts from the question alone: every condition in the question must appear in one of them. Then fill each fact using only the quotes. Do not use outside knowledge.',
+ 'Write only a JSON list with 1 to 4 items, one per fact: [{"need": "a short standalone question for this single fact, using names already found instead of descriptions", "value": "the shortest answer that a quote states for exactly this fact, or null", "fragment": number of that quote or null, "against": number of a quote that says otherwise or null}]. The value of the last item must answer the question.')
+def frags(R):
+    o=[];s=set()
+    for x in R:
+        for a,d in x['found'].items():
+            e=str(d.get('evidence') or d.get('raw_response') or '');k=(norm(e),norm(str(d.get('answer') or '')))
+            if k not in s:s.add(k);o.append((int(a.split('_')[1]),d,e))
+    return o
+def prompt(q,F,cand):
+    ev='\n'.join(f'{i}. quote: {e} | answer: {d.get("answer")}' for i,(_,d,e) in enumerate(F,1)) or '(none)'
+    return ev if cand is None else ev+f'\n\n# Proposed answer\n{cand or "(none yet)"}'
+def parse(t):
+    m=re.search(r'\[.*\]',t,re.S)
+    try:z=json.loads(m[0])
+    except Exception:
+        z=[]
+        for s in re.findall(r'\{[^{}]*\}',t):
+            try:z.append(json.loads(s))
+            except Exception:pass
+    z=[x for x in z if isinstance(x,dict) and str(x.get('need') or '').strip()][:4] if isinstance(z,list) else [];return z or None
+def states(Z,F,ix):
+    idx=lambda v:(int(v) if str(v).strip().isdigit() and 1<=int(v)<=len(F) else None);o=[]
+    for x in Z:
+        k,g,v=idx(x.get('fragment')),idx(x.get('against')),norm(str(x.get('value') or ''));bad=not v or v in('unknown','null','none','not stated','not found')
+        if g and g!=k and not bad:s='CONTRADICTED'
+        elif bad or not k:s='MISSING'
+        else:
+            c,d,e=F[k-1];J=ix.src(d,c);s='VERIFIED' if any(f' {v} ' in f' {ix.n[j]} ' for j in J) else 'INFERRED'
+            if not J:s='UNVERIFIED'
+        o.append(dict(need=str(x['need'])[:300],value=str(x.get('value') or '')[:200],frag=k,state=s))
+    return o
+def differs(S,cand):   # đáp án dự kiến có khác giá trị của mắt xích cuối không (chỉ khi mắt xích cuối đã vững)
+    if not S:return False
+    a,b=norm(S[-1]['value']),norm(cand or '')
+../../supporting/audit/snapshot_20261226_v6/actions/loop.py
+../../supporting/actions/loop.py
+ "reduce_prompt": "You need to process a task with a long context that greatly exceeds your context limit. The only feasible way to handle this is by processing the long context chunk by chunk. You are provided with a question and some information extracted from each chunk. Each piece of information contains Extracted Information, Rationale, Answer, and a Confidence Score. The following is some assigning scoring cases: <Text: [Jerry is 18 years old this year. He can swim and wants to be an athlete.]. assigning scoring: [Jerry can swim, 5 points; Jerry will become an athlete in the future, 3.5 points; Jerry will become a swimming athlete in the future, 3 points;Jerry is strong,3 points; Jerry can play chess, 0 points;Jerry likes talking,0 points]>. Read the information and follow my instructions to process it.\n\nQuestion:\n{question}\n\nInformation from chunks:\n{context}\n\nEach chunk provides extracted information related to the same question, but due to partial data, conclusions from each chunk might vary. Your role is to integrate and reason through this information, weighing confidence scores to resolve any inconsistencies. Then provide the final answer.\n\nPlease follow this format:\n\nRationale:\nAnswer:"
+}
+exec
+/bin/zsh -lc "cd research/round_04/supporting && sed -n '64,76p' actions/loop.py; grep -A11 'def cached' actions/loop.py; ls verify/cache_size*; cd strong; wc -l ord*jsonl; head -c 400 ord1_claude.jsonl; grep -n 'loại\\|hỏng' CRITERIA_SUP1.md; cd ..; rg -il 'LLMxMapReduce|LLM×MapReduce' | head" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 504ms:
+    c=D|ARMS[arm];ix=IX(r['context']);q0=r['input'];seq=lead_prompt(q0);R=[];L=set();op=set();sq=[];shut=0;looked=None;end='max_iter';pred='No answer found';U=Counter();prev=None
+    def call(p,mx,k):y=llm(p,mx);U[k+'_n']+=1;U[k+'_in']+=y[1] or 0;U[k+'_out']+=y[2] or 0;return y[0]
+    txt=lambda:' '.join(str(d.get('evidence') or d.get('raw_response') or '')+' '+str(d.get('answer') or '') for x in R for d in x['found'].values())
+    chk={}
+    def view(cand=''):
+        ans=' '.join(str(d.get('answer') or '') for x in R for d in x['found'].values());k=c['look'];st=''
+        if c['chk']:F=V.frags(R);o=call(oneshot_p(q0,V.prompt(q0,F,cand),V.VER),600,'chk');z=V.parse(o);S=V.states(z,F,ix) if z else None;chk.update(states=S,raw=None if z else o[:400],nt=0);st=V.show(S)
+        J=look(ix,q0,txt(),L|op,'ans' if k in('tgt','ent','last','orac') else k,ans=ans)
+        if k in('ent','last'):J=V.entity((lambda A:A if k=='ent' else [a for a in A if norm(a) not in('','unknown','none','null')][:1])(([cand] if 0<len(cand.split())<=12 else [])+[str(d.get('answer') or '')[:120] for x in R[::-1] for d in list(x['found'].values())[::-1]]),ix,L|op,J)
+        if k=='src':J=sorted(L,key=lambda j:-ix(q0+' '+ans)[j])[:5]
+        if k=='orac':num=[int(re.match(r'Paragraph (\d+):',b)[1]) for _,b in ix.fl];J=list(dict.fromkeys([j for h in r['hops'] if (j:=num.index(int(h['doc']))) not in L|op]+J))[:5]   # CHẨN ĐOÁN: dùng nhãn vàng
+        if k=='tgt':J,chk['nt']=V.target(chk['states'],ix,L|op,J)
+        op.update(J);return J,''.join(f'[Source passage] {ix.P[j]}\n\n' for j in J)+st
+def cached(cf,raw=raw):
+    C={}
+    if os.path.exists(cf):
+        for l in open(cf):
+            if l.endswith('\n'):k,v=json.loads(l);C[k]=v
+    fo=open(cf,'a')
+    def llm(p,mx):
+        k=hashlib.sha256(f'{mx}|{p}'.encode()).hexdigest()
+        if k not in C:r=raw(p,mx);C[k]=[r['response'],r['prompt_eval_count'],r['eval_count'],r['done_reason']];fo.write(json.dumps([k,C[k]])+'\n');fo.flush()
+        return C[k]
+    return llm
+def main(arm,data,out,lo=0,hi=10**9,llm=None):
+zsh:1: no matches found: verify/cache_size*
+     444 ord1_claude.jsonl
+      96 ord1_claude_MR.jsonl
+      27 ord1_claude_thu.jsonl
+       7 ord1_qwen3.5_4b.jsonl
+     574 total
+{"text": "[\"Who is the author of The Glass Lantern?\", \"Where was #1 born?\", \"Which river flows through #2?\"]", "tin": 1136, "tout": 41, "tool": 0, "model": ["claude-haiku-5-5", "claude-opus-5-5"], "key": "f0d78e69a5c2dc27cd0445461f9cfb39", "prompt": "Split the question into the shortest chain of simple look-ups. Each step asks for exactly one fact about one entity. Do not answer anything.\n\3:**Bộ C (chính), 40 mẫu = 20 cặp tối thiểu, thực thể hư cấu.** Trong cặp chỉ khác MỘT câu; cùng câu hỏi, 4 mảnh, thứ tự, đáp án dự kiến. Kiểu hỏng: E thực thể khác (7), R quan hệ khác (7), M không nói dữ kiện (6). Nhãn đúng theo cấu tạo, không do model gán. Hạn chế: câu mẫu, 5 khuôn, dễ đọc hơn dữ liệu thật.
+16:Đầu ra hỏng: tính là phán sai, báo số lượng. Lượt Codex gọi công cụ: loại, báo số lượng. Chạm hạn mức: dừng, báo phần đã có.
+strong/ord1.py
+codex_raw/L62.err
+strong/CRITERIA_ORD1.md
+codex_raw/L14_claude_independent.md
+
+web search: 
+web search: github LLMxMapReduce ACL 2025 code
+exec
+/bin/zsh -lc "cd research/round_04/supporting && rg -o 'https["'^ "]+(MapReduce|mapreduce)[''^ "'"\\\\]*' codex_raw/L62.err |cut -c1-160|sort -u |head; cd strong; python3 -B -c 'import json,collections
+for f in [\"ord1_claude.jsonl\",\"ord1_claude_MR.jsonl\"]:
+ Z=list(map(json.loads,open(f)));D=collections.defaultdict(list)
+ for z in Z:D[z[\"key\"]].append(z[\"text\"])
+ print(len(D),sum(len(set(v))>1 for v in D.values()))
+ for k in [\"Relations to look\",\"300 words\",\"Confidence Score\",\"summary of the previous\"]:
+  a=[z for z in Z if k in z[\"prompt\"]];print(k,len(a),sum(z[\"tout\"]>400 for z in a),max([z[\"tout\"] for z in a]or[0]),sum(len(z[\"text\"].split())>300 for z in a))
+'" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+444 0
+Relations to look 48 12 730 0
+300 words 192 147 1936 35
+Confidence Score 0 0 0 0
+summary of the previous 288 210 1936 59
+72 24
+Relations to look 0 0 0 0
+300 words 0 0 0 0
+Confidence Score 96 19 715 0
+summary of the previous 0 0 0 0
+
+web search: 
+web search: 'previous source' in https://arxiv.org/pdf/2406.02818
+web search: 
+web search: https://arxiv.org/pdf/2406.02818
+codex
+Tôi thấy log MR có 96 lượt nhưng chỉ 72 khóa prompt, và cả 24 khóa lặp đều có đầu ra khác nhau. Tôi sẽ kiểm tra nguyên nhân và chạy phép nối REL với dữ liệu có đáp án biết trước.
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd strong; python3 -B -c 'import ord1 as o,random,re,json,textwrap,inspect
+R=o.R;nm=None
+src=inspect.getsource(o.main);exec(textwrap.dedent(src[src.index(\"    nm=\"):src.index(\"    def coa\")]+src[src.index(\"    def rel\"):src.index(\"    def one\")]))
+def run(lines,p):
+ it=iter([json.dumps(p),*lines]);return rel(\"\",range(len(lines))) [0]
+def f(_):return dict(text=next(it),tin=0,tout=0)
+def test(lines,p):
+ global it
+ it=iter([json.dumps(p),*lines]);return rel(\"\",range(len(lines)))[0]
+r=random.Random(58)
+for i in range(200):
+ x=o.item(r.randrange(100000),r.choice([1,4,40,120]));a,b,c,_=x[\"fwd\"];assert x[\"rev\"]==[c,b,a,_]
+ d=[dict(re.findall(p,s)) for p,s in zip([r\"(The \\w+ \\w+) was written by (\\w+ \\w+)\",r\"(\\w+ \\w+) was born in (\\w+)\",r\"The (River \\w+) flows through (\\w+)\"],[a,b,c])]
+ d[2]={v:k for k,v in d[2].items()};t=x[\"q\"].split(\"author of \")[1][:-1];assert d[2][d[1][d[0][t]]]==x[\"gold\"]
+ l=[\"\\n\".join(f\"{j}|{k}|{v}\" for k,v in m.items()) for j,m in enumerate(d,1)];p=[x[\"q\"],\"born #1\",\"river #2\"];assert test(l,p)==test(l[::-1],p)==x[\"gold\"]
+print(i+1,t,x[\"gold\"])
+for a,b in list(d[0].items()):
+ if a"'!=t:
+  print(a,b,test(["1|"+t.split()[-1]+"|"+b,*l[1:]],p));break
+for s in ["1|Glass|'"\\n2||River Foo\",\"1|Glass|A\\n2|A|River Foo\\n2|A|river foo.\"]:
+ print(test([s],[\"The Glass Lantern\",\"#1\"]))
+' ; head -c 300 ord1_claude_4-40_MR.json; find /tmp -iname '*mapreduce*' 2>/dev/null |head" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 93ms:
+200 The Glass Garden River Brenow
+The Amber Ledger Greta Halwick River Narish
+River Foo
+['River Foo', 'river foo.']
+[
+ {
+  "m": 4,
+  "s": 0,
+  "o": "fwd",
+  "a": "MR",
+  "ok": 0,
+  "kept": 0,
+  "use": 7740,
+  "mx": 398,
+  "pred": "[NO INFORMATION]",
+  "gold": "River Halel"
+ },
+ {
+  "m": 4,
+  "s": 0,
+  "o": "rev",
+  "a": "MR",
+  "ok": 0,
+  "kept": 0,
+  "use": 7733,
+  "mx": 398,
+  "pred": "[NO INFORMATION]",
+  "gol
+web search: 
+web search: https://github.com/thunlp/LLMxMapReduce
+web search: 
+web search: 
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd strong; python3 -B -c 'import json,collections,glob
+for f in glob.glob(\"ord1*4-40*.json\"):
+ z=json.load(open(f));print(f,len(z),sum(x[\"ok\"] for x in z),[x[\"pred\"] for x in z if x[\"ok\"]][:5])
+Z=list(map(json.loads,open(\"ord1_claude_MR.jsonl\")));print(collections.Counter((\"Article:\" in z[\"prompt\"],\"[NO INFORMATION]\" in z[\"text\"].upper()) for z in Z));print(collections.Counter(z[\"prompt\"][:25] for z in Z if \"Article:\" not in z[\"prompt\"]))' ; cd ../verify; head -10 ent.py; grep -n done_reason size_test.py" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+ord1_claude_4-40_MRK.json 24 12 ['The River Halel. It flows through Verrath, the birthplace of Ada Narwick, author of *The Glass Lantern*.', 'The River Halel', 'The River Corel. It flows through Calddale, the birthplace of Rosa Balwick, who wrote *The Crooked Window*.', 'The River Corel, which flows through Calddale, the birthplace of Rosa Balwick, author of *The Crooked Window*.', 'The River Zanow, which flows through Ulrath, the birthplace of Pavel Narstead, the author of *The Scarlet Harbour*.']
+ord1_claude_4-40.json 120 120 ['River Halel', 'The River Halel', 'River Halel', 'River Halel', 'River Halel']
+ord1_claude_4-40_MR.json 24 0 []
+Counter({(True, True): 72, (False, False): 18, (False, True): 6})
+Counter({'You need to process a tas': 24})
+"""Truy vấn theo từng đáp án con riêng lẻ, xoay vòng (không ghép câu hỏi). Không gọi LLM. 5 đoạn.
+MuSiQue diag: đáp án con vàng nhưng xoay vòng từ cũ tới mới (bất lợi) / mới tới cũ; thêm nhiễu 1 đáp án sai lấy từ câu khác. Rồi quỹ đạo thật E2/B1."""
+from name_gap import *
+from run import norm
+def rr(Q,ix,S,n=5):
+    R=[[j for j in sorted(range(ix.N),key=lambda j:-s[j]) if s[j]>0 and j not in S] for s in map(ix,Q)];o=[]
+    while len(o)<n:
+        k=len(o)
+        for r in R:
+            c=next((j for j in r if j not in o),None)
+9:        z=json.load(urllib.request.urlopen(urllib.request.Request('http://localhost:11434/api/chat',b),timeout=600));return dict(response=z['message']['content'],prompt_eval_count=z.get('prompt_eval_count'),eval_count=z.get('eval_count'),done_reason=z.get('done_reason'))
+
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd strong; python3 -B -c 'import json
+Z=json.load(open(\"ord1_claude_4-40.json\"));print([(z[\"pred\"],z[\"gold\"]) for z in Z if z[\"a\"]==\"REL\"]);print([(z[\"a\"],z[\"m\"],z[\"mx\"]) for z in Z if z[\"s\"]==0 and z[\"o\"]==\"rev\"]);print([z[\"text\"][-180:] for z in map(json.loads,open(\"ord1_claude_MR.jsonl\")) if \"Article:\" in z[\"prompt\"]][:3])'; cd ../verify; grep -n 'def entity' -A10 links.py; grep -n 'def bm' *.py|head" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+[('River Halel', 'River Halel'), ('River Halel', 'River Halel'), ('River Corel', 'River Corel'), ('River Corel', 'River Corel'), ('River Zanow', 'River Zanow'), ('River Zanow', 'River Zanow'), ('River Brenel', 'River Brenel'), ('River Brenel', 'River Brenel'), ('River Narish', 'River Narish'), ('River Narish', 'River Narish'), ('River Fenish', 'River Fenish'), ('River Fenish', 'River Fenish'), ('River Halow', 'River Halow'), ('River Halow', 'River Halow'), ('Pelara', 'River Pelara'), ('Pelara', 'River Pelara'), ('River Selen', 'River Selen'), ('River Selen', 'River Selen'), ('River Toren', 'River Toren'), ('River Toren', 'River Toren'), ('River Verish', 'River Verish'), ('River Verish', 'River Verish'), ('River Selara', 'River Selara'), ('River Selara', 'River Selara')]
+[('COA', 4, 648), ('KEEP', 4, 630), ('KEEPX', 4, 498), ('REL', 4, 70), ('FULL', 4, 0), ('COA', 40, 1030), ('KEEP', 40, 1914), ('KEEPX', 40, 1195), ('REL', 40, 704), ('FULL', 40, 0)]
+["on't help.\n\nAnswer:\n[NO INFORMATION]\n\nConfidence Score:\n0.5 out of 5. The passage gives possible rivers but nothing that connects any of them to the author of *The Crooked Window*.", "wick. It does not give her birthplace or any river.\n\nConfidence Score: 0.5 (the author's identity is clearly stated, but nothing in the passage supports any answer about the river)", 'iated river are not given.)\n\nConfidence Score: 4.5 (high confidence that this portion cannot answer the question. The author identification itself is stated directly, at 5 points.)']
+59:def entity(A,ix,seen,rest,n=5,m=3):   # mỗi đáp án con là một truy vấn riêng, xoay vòng tới m đoạn; còn lại theo truy vấn chung
+60-    A=[a for a in {norm(a):a for a in A if norm(a) and norm(a) not in('unknown','none','null')}.values()];Rk=[[j for j in sorted(range(ix.N),key=lambda j:-s[j]) if s[j]>0 and j not in seen] for s in map(ix,A)];o=[]
+61-    while len(o)<m:
+62-        k=len(o)
+63-        for r in Rk:
+64-            c=next((j for j in r if j not in o),None)
+65-            if c is not None and len(o)<m:o.append(c)
+66-        if len(o)==k:break
+67-    return (o+[j for j in rest if j not in o])[:n]
+name_gap.py:7:def bm(ix,q,S,n=5):s=ix(q);return [j for j in sorted(range(ix.N),key=lambda j:-s[j]) if j not in S][:n]
+target.py:11:def bm(q,ix,seen,n=5):s=ix(q);return [j for j in sorted(range(ix.N),key=lambda j:-s[j]) if j not in seen][:n]
+
+web search: 
+web search: 
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd strong; python3 -B -c 'import json,collections
+Z=list(map(json.loads,open(\"ord1_claude.jsonl\")));print(collections.Counter((len(z[\"prompt\"].split(\"Here is\")[0].split())<55,\"300 words\" in z[\"prompt\"]) for z in Z if \"summary of the previous\" in z[\"prompt\"] and len(z[\"text\"].split())>300));print([z[\"prompt\"][-200:] for z in Z if \"Relations to look\" in z[\"prompt\"]][:1])'; cd ../verify; head -10 name_gap.py; head -10 ../close/common_log.py" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 0ms:
+Counter({(False, True): 26, (False, False): 16, (True, True): 9, (True, False): 8})
+[' [any]?\n\nList every fact in the text that states one of these relations, for whatever entity it is about. One per line: relation number | entity the fact is about | value. Write NONE if there is none.']
+"""Model 4B có nêu đúng mắt xích thiếu không? MuSiQue diag (phát triển), 1 trạng thái/câu: đã có các chặng trước k (k chọn ngẫu nhiên, seed 0), thiếu chặng k.
+Mảnh = câu bằng chứng của chặng + đáp án chặng (mô phỏng reader trích đúng; thuận lợi hơn thực tế). So đoạn vàng chặng k có vào 5 đoạn không:
+ ans (chung) · q0+gap (cách ghép của S2G-RAG: câu hỏi gốc + mục thiếu; chỉ mô phỏng bước ghép) · gap (chỉ mục thiếu) · tgt (links.target thật) · oracle (câu hỏi con vàng)
+MODE: Q = giấu đáp án dự kiến; J = cho xem đáp án dự kiến SAI (đáp án của chặng gần nhất, kiểu lỗi nhận sớm)"""
+import sys,json,re,random;sys.path[:0]=['../actions'];import loop as L,links as V
+from replay import oneshot_p
+def bm(ix,q,S,n=5):s=ix(q);return [j for j in sorted(range(ix.N),key=lambda j:-s[j]) if j not in S][:n]
+def main(M,lo=0,hi=100):
+    D=json.load(open('../parser_pilot/data/musique16k_diag.json'))[lo:hi];llm=L.cached(f'cache_gap{M}.jsonl');o=[]
+    for r in D:
+"""Quỹ đạo E2 (PARSER) và B1 dựng lại thống nhất: mỗi truy vấn -> đoạn lead nhận mảnh, điểm BM25. Nhãn vàng chỉ để chấm."""
+import json,sys,os
+H=os.path.dirname(os.path.abspath(__file__));sys.path[:0]=[H+'/../actions'];cw=os.getcwd()
+import ax1,loop as L
+O,E,CT=ax1.load();IX={i:L.IX(c) for i,c in CT.items()};TY={o['id']:o['type'] for o in O};GO={o['id']:set(o['g']) for o in O}
+def traj(f):
+    T={}
+    for l in open(H+'/../parser_pilot/'+f):
+        e=json.loads(l);i=e['id'];ix=IX[i];R=[]
+        for r in e['A']['rounds']:
+
+web search: 
+web search: 'NO INFORMATION' in https://raw.githubusercontent.com/thunlp/LLMxMapReduce/main/LLMxMapReduce_V1/pipeline.py
+web search: 
+web search: 
+exec
+/bin/zsh -lc 'cd research/round_04/supporting && cd verify; python3 -B ansq.py | diff -u ansq.txt - | head -6' in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 6875ms:
+diff: -: Operation not permitted
+Exception ignored while flushing sys.stdout:
+BrokenPipeError: [Errno 32] Broken pipe
+
+exec
+/bin/zsh -lc "cd research/round_04/supporting && cd verify; python3 -B -c 'import contextlib,io
+b=io.StringIO()
+with contextlib.redirect_stdout(b):exec(open(\"ansq.py\").read())
+print(b.getvalue()==open(\"ansq.txt\").read())'" in /Users/phuc/Phúc/QACI/LongHorizonAI
+ succeeded in 6735ms:
+True
+
+codex
+**Kết luận:** Không thấy CRITICAL. Trong 8 lỗi MAJOR của L58, có **2 đã sửa đúng, 3 sửa chưa đủ, 3 chưa sửa**. ORD-1 có lỗi phép nối, chấm điểm và kiểm soát thí nghiệm cần xử lý trước khi kết luận.
+
+## A. Kiểm lại L58
+
+Tất cả các dòng dưới đây đều ở mức **MAJOR**.
+
+| Lỗi | Kết luận | Bằng chứng, sửa tối thiểu |
+|---|---|---|
+| Gate ghép sai quỹ đạo | **SỬA CHƯA ĐỦ** | `verify/gate_real.py:24–26` đã thêm thống kê trên `w`, nhưng điểm tổng và S→Đ/Đ→S vẫn dùng `o`, gồm `same=False`. Dùng `w` cho toàn bộ phép so sánh ghép. |
+| Trích dẫn bịa vẫn VERIFIED | **ĐÃ SỬA ĐÚNG** | `verify/links.py:36–37` đã bỏ điều kiện khớp với `e`, bắt buộc giá trị có trong nguồn truy được. |
+| Qwen thinking | **SỬA CHƯA ĐỦ** | `verify/size_test.py:8–10` đã đặt `think=False`, nhưng chỉ lưu `done_reason`, chưa kiểm hoặc báo lượt bị cắt. Thống kê `length`, tách lượt bị cắt. |
+| Củng cố đáp án dài luôn bằng 0 | **ĐÃ SỬA ĐÚNG** | `verify/ansq.py:16–19` dùng `pw=norm(c[0])`. Chạy lại khớp nguyên văn `ansq.txt`. Nhóm dài E2 đạt 4/12/16%, B1 đạt 2/4/4%. |
+| Truy vấn khác T5-last | **SỬA CHƯA ĐỦ** | `verify/ansq.py:15–16` đã bỏ `Unknown` khi lấy mảnh cuối, nhưng truy vấn chung vẫn cắt 120 ký tự. `p='Unknown'` ngắn vẫn được chọn trước mảnh hợp lệ, khác `actions/loop.py:69–72`. Dùng chung hàm tạo truy vấn. |
+| SUP-1 chấm lượt thiếu hoặc gọi công cụ thành sai | **CHƯA SỬA** | `strong/an_sup1.py:29–33,39` vẫn gán `1-y`. `bad` chỉ sửa số báo cáo. Loại lượt chưa chạy và lượt nhiễm công cụ khỏi mẫu chung, giữ phạt đầu ra hỏng theo tiêu chí. |
+| Plan nhiễm công cụ | **CHƯA SỬA** | `strong/run_strong.py:60–63`, `an_sup1.py:39` vẫn dùng plan có `tool=1`. Loại cả fill/code phụ thuộc. |
+| Model, cache, ngân sách | **CHƯA SỬA** | `strong/run_strong.py:17,27–35,42–47` vẫn model mặc định, SYS ghép vào user, local 900 token, cache theo ID, không kiểm cắt. Ghim model, khóa cache theo cấu hình và prompt, báo ngân sách thực. |
+
+**Rủi ro sau sửa**
+
+- **MAJOR — `verify/size_test.py:10`, `actions/loop.py` hàm `cached`**. Đổi `think` nhưng giữ tên cache và khóa `mx|p`. Nếu tái sử dụng cache cũ, bản sửa không có hiệu lực. Đổi phiên bản cache. Chưa thấy cache size trong thư mục hiện tại.
+- **MINOR — `verify/ansq.py:3–4,16–19`**. Đáp án con được đo có thể chính nó là đáp án vàng. Không nên diễn giải tỷ lệ này thành củng cố một đáp án con đã biết là sai. Tách nhóm và báo số lượt không có `c`.
+- Hai lỗi MINOR cũ tại `links.py:41`, `an_dev2.py:25` đã sửa. `an_sup1.py:10` cũng đã chặn tham chiếu chưa tồn tại.
+
+## B. ORD-1
+
+### 1. Sinh dữ liệu
+
+**Đạt.** `strong/ord1.py:7–13` lấy mẫu không hoàn lại và dùng hai hoán vị, tạo ánh xạ duy nhất sách → tác giả → thành phố → sông. `rev` đảo ba đoạn dữ kiện, giữ nguyên đoạn đệm cuối.
+
+Tôi chạy 200 ca ngẫu nhiên với `m ∈ {1,4,40,120}`, tự phân tích câu thành ba bảng độc lập và nối lại. **200/200 đúng gold, hai thứ tự cùng nội dung, REL đúng cả hai chiều khi nhận bảng sạch.**
+
+### 2. REL và cách chấm
+
+| Mức | File:dòng | Tái hiện → sửa tối thiểu |
+|---|---|---|
+| **MAJOR** | `ord1.py:42` | Bước đầu khớp chuỗi con với **câu kế hoạch `s`**, không trực tiếp với `q`. Ca ngẫu nhiên `The Glass Garden`, gold `River Brenow`. Thay bước đầu bằng `1\|Garden\|Greta Halwick` rồi giữ nguyên hai bảng sau, kết quả `River Narish`, sông của tác giả `The Amber Ledger`. → Khớp toàn bộ tên sách chuẩn hóa, kiểm chủ thể với câu hỏi gốc. |
+| **MAJOR** | `ord1.py:37–42` | `1\|Glass\|` rồi `2\|\|River Foo` trả `River Foo`. Hai giá trị rỗng nối được với nhau. `Unknown` cũng có thể nối tương tự. → Loại khóa và giá trị thiếu trước khi lập bảng. |
+| **MAJOR** | `ord1.py:42–43` | `#1` và `#2` dùng `any`, chỉ cần khớp một biến. Một bước có hai ứng viên nhưng chỉ một ứng viên nối tiếp được vẫn trả đáp án duy nhất. → Với bài này, bắt buộc mỗi bước sau có đúng một tham chiếu hợp lệ và một giá trị duy nhất. |
+| **MAJOR** | `ord1.py:43,48` | Gold `River Halel`, dự đoán `['River Halel', 'River Narish']` vẫn `ok=1`. `Not River Halel` cũng qua. → Chấm khớp chính xác một tên sông chuẩn hóa, bác danh sách nhiều đáp án. |
+| **MINOR** | `ord1.py:21,37–40,42` | `re.search` nhận cả `1 or 2`; bảng Markdown có dấu `\|` hai đầu bị bỏ. Gộp trùng theo giá trị thô nên `River Foo` và `river foo.` thành hai giá trị. `same` chỉ bỏ một tiền tố, không chuẩn hóa khoảng trắng. → Parse định dạng chặt, chuẩn hóa theo loại thực thể trước khi gộp. |
+
+Trong 24 kết quả REL Claude hiện có, chưa thấy danh sách nhiều giá trị được tính đúng. Các phản ví dụ trên chứng minh lỗi mã, chưa chứng minh điểm REL hiện tại bị nâng.
+
+### 3. Độ trung thành và công bằng
+
+- **MAJOR — `CRITERIA_ORD1.md:4–5,9`, `ord1.py:4,25,35`**. Khung COA khớp [Bảng 9 bản gốc](https://arxiv.org/pdf/2406.02818#page=17), nhưng thêm giới hạn trong prompt và cắt cứng 300 từ. REL không bị cắt tương ứng. Log Claude có **147/192** lượt COA/KEEP vượt 400 token, **35/192** vượt 300 từ; REL có **12/48** vượt 400 token, tối đa 730. Không thể tuyên bố cùng trần 400 token. Thêm COA không giới hạn, báo số lượt cắt và so ngân sách thật.
+- **MAJOR — `ord1.py:15–20,49–50`**. Cache đa luồng không khóa thao tác kiểm tra rồi gọi model. `ord1_claude_MR.jsonl` có **96 dòng, 72 khóa, 24 khóa lặp với đầu ra khác nhau**. Hai thứ tự có thể nhận kết quả map khác nhau dù prompt giống nhau. Dùng một Future cho mỗi khóa, chia sẻ kết quả giữa hai thứ tự và MR/MRK.
+- **MAJOR về diễn giải — `ord1.py:31–43`, `CRITERIA_ORD1.md:6`**. Khi cache nhất quán, REL dùng cùng kế hoạch và cùng tập bảng ở hai chiều. Phép nối gần như bất biến theo thứ tự ngay từ thiết kế. Xuôi bằng ngược là kiểm tra tính chất thuật toán, chưa đủ chứng minh model tự giải quyết được phụ thuộc thứ tự.
+- **MINOR — `ord1.py:11–13,24–26`**. Đoạn thứ tư chỉ có câu đệm, buộc COA/KEEP/KEEPX viết lại tóm tắt thêm một lần. REL chỉ thêm worker độc lập. Chạy đối chứng bỏ đoạn thứ tư để đo mất mát do lần viết lại này.
+
+**MR/MRK.** `ord1.py:27–30`, `mr_prompts.json:2–3` dùng giao thức trích xuất, lý do, đáp án và độ tin cậy. Việc bỏ cả mảnh chứa `[NO INFORMATION]` phù hợp [pipeline V1](https://github.com/thunlp/LLMxMapReduce/blob/main/LLMxMapReduce_V1/pipeline.py#L27-L38). Cả 72 lượt map trong log đều chứa dấu này, giải thích MR 0/24. MRK giữ mảnh, đạt 12/24, đúng là đối chứng thăm dò sau khi xem kết quả. Chưa xác minh nguyên văn từng ký tự prompt V1 hoặc điều kiện bỏ collapse.
+
+### 4. Worker thấy gì?
+
+| Nhánh | Thông tin worker nhận |
+|---|---|
+| COA | Đoạn hiện tại, câu hỏi, tóm tắt trước |
+| KEEP/KEEPX | Như COA, thêm chỉ thị giữ mọi dữ kiện có thể cần |
+| REL | Đoạn hiện tại, **kế hoạch phân rã từ câu hỏi**, các biến đổi thành `[any]`, chỉ thị liệt kê mọi thực thể. Không nhận tóm tắt trước hoặc câu hỏi gốc riêng |
+| MR/MRK | Đoạn hiện tại, câu hỏi gốc, ví dụ chấm độ tin cậy. Không nhận kế hoạch hoặc kết quả map trước |
+| FULL | Toàn bộ bốn đoạn và câu hỏi |
+
+Không thấy worker nào nhận gold trực tiếp. REL có lợi thế riêng từ kế hoạch, chỉ thị liệt kê và bảng nhớ ngoài. Muốn tách tác dụng của phép nối, nên thêm KEEPX và MRK nhận cùng kế hoạch với REL.
+
+**Ưu tiên sửa:** chấm đáp án duy nhất, khóa phép nối REL, đồng bộ cache, rồi chạy lại đối chứng ngân sách. Tôi chỉ đọc và kiểm thử trong bộ nhớ, không ghi file dự án, không gọi model hay tác nhân khác.
+tokens used
+32,965

@@ -1,0 +1,12 @@
+== ep18_c12.jsonl 150 ca, 5 cơ chế | có bên ghi bị bác 130 | ms p50/p95 2677 4875
+  khong  ô cần sửa đã chứng nhận đúng 325/1985 = 16.4% [14.1;19.0] | sửa sai 0/325 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/18625 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  rong   ô cần sửa đã chứng nhận đúng 366/1985 = 18.4% [14.8;23.9] | sửa sai 5/371 = 1.35% [0.0;3.8] | ô sai/ô chứng nhận 5/19567 | ca có ô sai 3 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  thay   ô cần sửa đã chứng nhận đúng 366/1985 = 18.4% [14.8;23.9] | sửa sai 5/371 = 1.35% [0.0;3.8] | ô sai/ô chứng nhận 5/19608 | ca có ô sai 3 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+== ep18_e15.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 127 | ms p50/p95 398 2197
+  khong  ô cần sửa đã chứng nhận đúng 552/3074 = 18.0% [15.0;21.6] | sửa sai 0/552 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/29488 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  rong   ô cần sửa đã chứng nhận đúng 807/3074 = 26.3% [19.8;35.3] | sửa sai 2/809 = 0.25% [0.0;1.2] | ô sai/ô chứng nhận 2/31860 | ca có ô sai 1 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  thay   ô cần sửa đã chứng nhận đúng 807/3074 = 26.3% [19.8;35.3] | sửa sai 2/809 = 0.25% [0.0;1.2] | ô sai/ô chứng nhận 2/31907 | ca có ô sai 1 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+== ep18_e17.jsonl 240 ca, 12 cơ chế | có bên ghi bị bác 117 | ms p50/p95 823 2954
+  khong  ô cần sửa đã chứng nhận đúng 564/3169 = 17.8% [15.2;20.6] | sửa sai 0/564 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/30860 | ca có ô sai 0 | ca chứng nhận trọn 0 (sai 0) | hỏng 0
+  rong   ô cần sửa đã chứng nhận đúng 790/3169 = 24.9% [20.4;30.0] | sửa sai 0/790 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/32991 | ca có ô sai 0 | ca chứng nhận trọn 3 (sai 0) | hỏng 0
+  thay   ô cần sửa đã chứng nhận đúng 791/3169 = 25.0% [20.4;30.0] | sửa sai 0/791 = 0.00% [0.0;0.0] | ô sai/ô chứng nhận 0/33028 | ca có ô sai 0 | ca chứng nhận trọn 3 (sai 0) | hỏng 0

@@ -1,0 +1,78 @@
+Vòng oracle cũ gọi là "đã đủ": 405
+  A. lead đã có chuỗi đáp án, vẫn hỏi            258 vòng (64%), 53 câu, max_iter 15, đúng cuối 29
+  B. mảnh trích thiếu đáp án, đoạn nguồn có      76 vòng (19%), 23 câu, max_iter 5, đúng cuối 11
+  so sánh (không xét được bằng chuỗi)            61 vòng (15%), 16 câu, max_iter 3, đúng cuối 10
+  C. đoạn vàng không chứa chuỗi đáp án           10 vòng (2%), 2 câu, max_iter 1, đúng cuối 1
+{'vòng B': 76, 'đoạn chứa đáp án đã có mảnh trong sổ': 54, '...và nằm trong nhóm điểm ≥0,7 của truy vấn (luật RA trả nguyên đoạn)': 45, '...là đoạn hạng 1': 23}
+
+
+  2wiki-10748
+  What nationality is the director of film Nemesis 2: Nebula?
+  ['U.S.A.', 'US of A']
+  ['Nemesis 2: Nebula, also known as Nemesis 2, is a 1995 science fiction film by director Albert Pyun', 'Albert Pyun (born May 19, 1953) is an American film director... Pyun went to school in Kailua, a small town located on the windward side of Oahu.']
+  Albert Pyun
+Albert Pyun (born May 19, 1953) is an American film director best known for having made many low-budget B-movies and direct-to-video action films.The Independent Film Channel said that Pyun "has carved out a unique niche as a director of low-budget
+
+
+  2wiki-6965
+  Where did Henry X Rumpold's father die?
+  ['Szprotawa']
+  ['He was the third son of Henry VIII the Sparrow, Duke of Głogów by his wife Katharina, daughter of Duke Władysław of Opole.']
+  Henry VIII the Sparrow
+Henry VIII (VI)the Sparrow(– 14 March 1397) was a Duke of Żagań–Głogów during 1368–1378 (as a co-ruler with his brothers), from 1378 ruler over Zielona Góra, Szprotawa, Kożuchów, Przemków and Sulechów, and since 1395 ruler over half of G
+
+
+  2wiki-8486
+  Where was the director of film Acta General De Chile born?
+  ['Palmilla']
+  ['Miguel Ernesto Littin Cucumides (born 9 August 1942) is a Chilean film director, screenwriter, film producer and novelist.', 'Acta General de Chile is a 1986 documentary film about the Pinochet dictatorship directed by Miguel Littín']
+  Miguel Littín
+Miguel Ernesto Littin Cucumides (born 9 August 1942) is a Chilean film director, screenwriter, film producer and novelist.He was born to a Palestinian father, Hernán Littin and a Greek mother, Cristina Cucumides.Miguel Littin directed the most po
+
+
+  hqa-20
+  Which other Mexican Formula One race car driver has held the podium besides the Force India driver b
+  ['Pedro Rodríguez']
+  ['Sergio Pérez Mendoza (    ; born 26 January 1990) also known as "Checo" Pérez, is a Mexican racing driver, currently driving for Force India.', 'Sergio Pérez, the only other Mexican to finish on the podium, currently races with Sahara Force India F1 Team.']
+  Formula One drivers from Mexico
+There have been six Formula One drivers from Mexico who have taken part in races since the championship began in 1950. Pedro Rodríguez is the most successful Mexican driver being the only one to have won a grand prix. Sergio Pér
+
+
+  2wiki-9157
+  What nationality is the performer of song Whatever You Need (Tina Turner Song)?
+  ['CHE', 'Svizzera']
+  ['"Whatever You Need" is a song by American recording artist Tina Turner.', 'Tina Turner (born Anna Mae Bullock, November 26, 1939) is an American-Swiss singer and actress.']
+  Tina Turner
+Tina Turner (born Anna Mae Bullock, November 26, 1939) is an American-Swiss singer and actress.Originally from the United States, she became a Swiss citizen in 2013.Turner rose to prominence as part of the Ike & Tina Turner Revue before launching a
+
+
+  2wiki-4050
+  Where was the director of film Kaiserjäger (Film) born?
+  ['W', 'Wien']
+  ['Kaiserjäger is a 1956 Austrian film directed by Willi Forst.']
+  Willi Forst
+Willi Forst, born Wilhelm Anton Frohs (7 April 1903 – 11 August 1980) was an Austrian actor, screenwriter, film director, film producer and singer.As a debonair actor he was a darling of the German-speaking film audiences, as a director, one of the
+
+
+  2wiki-4543
+  Where was the father of Eduardo Frei Ruiz-Tagle born?
+  ['Santiago de Chile', 'Santiago']
+  ['His eldest son, Eduardo Frei Ruiz-Tagle, also became president of Chile (1994–2000).', 'His father was Eduardo Frei Montalva, who was President of Chile from 1964 to 1970.']
+  Eduardo Frei Montalva
+Eduardo Nicanor Frei Montalva(January 16, 1911 – January 22, 1982) was a Chilean political leader.In his long political career, he was Minister of Public Works, president of his Christian Democratic Party, senator, President of the Senate
+
+
+  2wiki-4499
+  What is the place of birth of the director of film 11 Minutes (Film)?
+  ['Lodsch', "Lodz'"]
+  ['"11 Minutes is a 2015 Polish film directed by Jerzy Skolimowski, starring Richard Dormer, Wojciech Mecwaldowski, Andrzej Chyra, Dawid Ogrodnik, Paulina Chapko, Mateusz Kościukiewicz, Agata Buzek."', 'Jerzy Skolimowski (born 5 May 1938) is a Polish film director...']
+  Jerzy Skolimowski
+Jerzy Skolimowski (born 5 May 1938) is a Polish film director, screenwriter, dramatist and actor.A graduate of the prestigious National Film School in Łódź, Skolimowski has directed more than twenty films since his 1960 début "Oko wykolThe Me
+
+
+  2wiki-7206
+  Where was the place of death of Juanita Jackson Mitchell's husband?
+  ['City of Baltimore', 'Baltimore, Maryland']
+  ['She was the elder sister of Juanita Quigley, who was also an actress, beginning in films at the age of three in 1934.', 'On March 23, 1984, the Sharp Street Memorial United Methodist Church overflowed with 2,500 mourners who gathered from around the country to pay their respects.']
+  Clarence Mitchell Jr.
+Clarence Maurice Mitchell Jr.(March 8, 1911 – March 19, 1984) was an American civil rights activist and was the chief lobbyist for the NAACP for nearly 30 years.He also served as a regional director for the organization.Mitchell, nickname

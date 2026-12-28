@@ -1,0 +1,9 @@
+800 
+305 ["reorder", [["qty", "", ""], ["stock", "", ""]]]
+261 null
+75 ["shop", [["status", "backorder", "ok"], ["stock", "", ""], ["total", "", ""]]]
+63 ["shop", [["status", "backorder", "review"], ["stock", "", ""], ["total", "", ""]]]
+58 ["repricer", [["price", "", ""]]]
+26 ["shop", [["status", "backorder", "rejected"]]]
+6 ["reorder", [["item", "", ""], ["qty", "", ""], ["stock", "", ""]]]
+6 ["shop", [["total", "", ""]]]

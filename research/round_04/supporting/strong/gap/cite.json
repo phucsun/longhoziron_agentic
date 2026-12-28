@@ -1,0 +1,182 @@
+[
+ [
+  1,
+  "22 times (between 1361 and 1528)",
+  [
+   "1",
+   "K (none of rows 2–6 is about Titian; I know he died in Venice in 1576)",
+   "11"
+  ],
+  true,
+  "ANSWER: 22 times (between 1361 and 1528)\n\n1 | Titian | 1\n2 | Venice | K (none of rows 2–6 is about Titian; I know he died in Venice in 1576)\n3 | 22 times (1361–1528) | 11"
+ ],
+ [
+  2,
+  "Treaty of Paris",
+  [
+   "1",
+   "K",
+   "7",
+   "16"
+  ],
+  true,
+  "Ralph Rapson died in Minneapolis (none of the step 2 rows are about him; I used general knowledge).\n\nANSWER: Treaty of Paris\n1 | Ralph Rapson | 1\n2 | Minneapolis | K\n3 | Mississippi River | 7\n4 | Treaty of Paris | 16"
+ ],
+ [
+  3,
+  "1952",
+  [
+   "1",
+   "3, 4",
+   "5"
+  ],
+  true,
+  "ANSWER: 1952\n1 | Saint Peter | 1\n2 | Vatican City | 3, 4\n3 | 1952 | 5"
+ ],
+ [
+  4,
+  "Casa Loma",
+  [
+   "1",
+   "K",
+   "K"
+  ],
+  true,
+  "ANSWER: Casa Loma\n\n1 | Serena Ryder | 1\n2 | Toronto, Ontario | K\n3 | Casa Loma | K\n\nRow 1 names Serena Ryder as the performer. None of the Step 2 rows are about her; they cover Stauffenberg, Steele, Demachi and Boyd. So I used my own knowledge that she was born in Toronto. None of the Step 3 rows are about Toronto either, so the castle, Casa Loma, also comes from my own knowledge. The rows about Jettingen and Stauffenberg castle are about the wrong person and don't apply."
+ ],
+ [
+  5,
+  "Green Bay",
+  [
+   "2",
+   "K (Appleton is mostly in Outagamie County. No row is about Appleton; rows 3–23 concern unrelated places.)",
+   "K (Outagamie also borders Winnebago, Calumet, Waupaca, Shawano and Menominee counties. I picked Brown, so this is a choice rather than the only answer. No row is about Outagamie.)",
+   "K (Green Bay is the seat of Brown County. No row is about Brown County.)"
+  ],
+  true,
+  "No row covers anything past Don Werner's birthplace, so steps 2–4 rely on my own knowledge. The final answer is one choice among several valid ones.\n\nANSWER: Green Bay\n\n1 | Appleton, Wisconsin | 2\n2 | Outagamie County | K (Appleton is mostly in Outagamie County. No row is about Appleton; rows 3–23 concern unrelated places.)\n3 | Brown County | K (Outagamie also borders Winnebago, Calumet, Waupaca, Shawano and Menominee counties. I picked Brown, so this is a choice rather than the only answer. No row is about Outagamie.)\n4 | Green Bay | K (Green Bay is the seat of Brown County. No row is about Brown County.)"
+ ],
+ [
+  6,
+  "11 February 1929",
+  [
+   "3",
+   "7, 8",
+   "9"
+  ],
+  true,
+  "ANSWER: 11 February 1929\n1 | Saint Peter | 3\n2 | Vatican City | 7, 8\n3 | 11 February 1929 | 9"
+ ],
+ [
+  7,
+  "16-bit architecture with improved graphics and sound",
+  [
+   "1, 2, 3, 4",
+   "6",
+   "12",
+   "33"
+  ],
+  true,
+  "ANSWER: 16-bit architecture with improved graphics and sound\n1 | NFL (National Football League) | 1, 2, 3, 4\n2 | Nintendo Entertainment System | 6\n3 | NES | 12\n4 | 16-bit architecture with improved graphics and sound | 33"
+ ],
+ [
+  8,
+  "Fatimah",
+  [
+   "3",
+   "22",
+   "25"
+  ],
+  true,
+  "ANSWER: Fatimah\n1 | Islam | 3\n2 | Ali | 22\n3 | Fatimah | 25"
+ ],
+ [
+  9,
+  "India",
+  [
+   "1",
+   "2, 3",
+   "K"
+  ],
+  true,
+  "ANSWER: India\n\n1 | Pakistan | 1\n2 | Hindu | 2, 3\n3 | India | K\n\nRow 4 gives the meaning of \"Hind\", not \"Hindu\". So it is about a related word, not the right entity. I used my own knowledge that \"Hindu\" comes from \"Hind\", the Arabic and Persian name for India."
+ ],
+ [
+  10,
+  "2012",
+  [
+   "1, 2, 3",
+   "5",
+   "9"
+  ],
+  true,
+  "ANSWER: 2012\n1 | Toyota | 1, 2, 3\n2 | Lexus | 5\n3 | 2012 | 9"
+ ],
+ [
+  11,
+  "15th century",
+  [
+   "1",
+   "K",
+   "2"
+  ],
+  true,
+  "ANSWER: 15th century\n\n1 | province of Zaragoza (which lies in Aragon) | 1\n2 | Barcelona | K\n3 | 15th century | 2\n\nStep 1 comes from row 1. That row gives the province of Zaragoza. The question asks for the \"region,\" which points to Aragon, the region that contains that province.\n\nStep 2 had no row. I used my own knowledge: \"Martin of Aragon\" (King Martin the Humane) died in Barcelona in 1410.\n\nStep 3 comes from row 2. That row is about the Palau de la Generalitat in Barcelona, which matches the place from step 2."
+ ],
+ [
+  12,
+  "Venice, over the Rio di Palazzo",
+  [
+   "1",
+   "K",
+   "6"
+  ],
+  false,
+  "ANSWER: Venice, over the Rio di Palazzo\n1 | Giovanni Gabrieli | 1\n2 | Venice | K\n3 | Venice, northern Italy (over the Rio di Palazzo) | 6\n\nNone of the step 2 rows (2–5) are about Giovanni Gabrieli, so they don't count. Gabrieli died in Venice, which I know from general knowledge. Row 6 then places the Bridge of Sighs in Venice, over the Rio di Palazzo."
+ ],
+ [
+  13,
+  "Daly City",
+  [
+   "1",
+   "2",
+   "K (no row covers Samuel Brannan's work location; rows 4–13 are about other people)",
+   "K (no row covers San Francisco's borders; rows 14–41 are about other places)"
+  ],
+  false,
+  "ANSWER: Daly City\n\n1 | California | 1\n2 | Samuel Brannan | 2\n3 | San Francisco | K (no row covers Samuel Brannan's work location; rows 4–13 are about other people)\n4 | Daly City | K (no row covers San Francisco's borders; rows 14–41 are about other places)"
+ ],
+ [
+  14,
+  "Toronto Coach Terminal (610 Bay Street)",
+  [
+   "1",
+   "2",
+   "5"
+  ],
+  true,
+  "ANSWER: Toronto Coach Terminal (610 Bay Street)\n1 | Danko Jones | 1\n2 | Toronto | 2\n3 | Toronto Coach Terminal (610 Bay Street) | 5"
+ ],
+ [
+  15,
+  "southwards",
+  [
+   "1",
+   "2",
+   "21"
+  ],
+  true,
+  "ANSWER: southwards\n1 | Minneapolis | 1\n2 | Mississippi River | 2\n3 | southwards | 21"
+ ],
+ [
+  16,
+  "Germany",
+  [
+   "1",
+   "K",
+   "K"
+  ],
+  true,
+  "ANSWER: Germany\n1 | Angela Merkel | 1\n2 | Germany | K\n3 | Germany | K\n\nStep 2: None of the rows are about Angela Merkel. Rows 13 and 14 list Germany, but they describe Konrad Adenauer and Hans Leussink, so they do not count. I used general knowledge that Merkel is a German citizen.\n\nStep 3: No row covers women's football in Germany. Row 27 is about East Germany (GDR), which is a different entity. Women's football in Germany is played in Germany, which comes from general knowledge."
+ ]
+]

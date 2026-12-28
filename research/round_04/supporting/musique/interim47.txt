@@ -1,0 +1,12 @@
+n 47 A: đủ memory 0.98
+10% {'ghép-short': '0.09', 'giữ-short': '0.09', 'ghép-long': '0.06', 'giữ-long': '0.00', 'ghép-old': '0.00', 'giữ-old': '0.00'}
+20% {'ghép-short': '0.21', 'giữ-short': '0.26', 'ghép-long': '0.09', 'giữ-long': '0.00', 'ghép-old': '0.02', 'giữ-old': '0.02'}
+30% {'ghép-short': '0.34', 'giữ-short': '0.36', 'ghép-long': '0.28', 'giữ-long': '0.04', 'ghép-old': '0.11', 'giữ-old': '0.09'}
+45% {'ghép-short': '0.55', 'giữ-short': '0.53', 'ghép-long': '0.53', 'giữ-long': '0.26', 'ghép-old': '0.19', 'giữ-old': '0.15'}
+60% {'ghép-short': '0.83', 'giữ-short': '0.85', 'ghép-long': '0.72', 'giữ-long': '0.49', 'ghép-old': '0.55', 'giữ-old': '0.45'}
+75% {'ghép-short': '0.85', 'giữ-short': '0.85', 'ghép-long': '0.81', 'giữ-long': '0.64', 'ghép-old': '0.74', 'giữ-old': '0.62'}
+45% ghép-short − giữ-short 0.021 [-0.064, 0.128] thắng 3 thua 2
+B: bước đúng 0.30, chuỗi đủ 0/47
+{'đúng': '0.30', 'có thực thể đúng, sai bước/vai': '0.28', 'đúng bước, sai đáp án': '0.21', 'đáp án đúng, sai tên đầu': '0.15', 'chỉ trích bước khác': '0.05', 'không trích gì': '0.01'}
+B: số bước đúng theo vị trí ['0.62', '0.17', '0.11', '0.35'] số bước thiếu mỗi câu [(1, 9), (2, 15), (3, 17), (4, 6)]
+B: fact nhiễu mỗi đoạn 2.4

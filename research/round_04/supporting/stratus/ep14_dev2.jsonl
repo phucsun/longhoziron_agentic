@@ -1,0 +1,800 @@
+{"prog": 0, "seed": 901, "k": 0, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 28}
+{"prog": 0, "seed": 901, "k": 0, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 31}
+{"prog": 0, "seed": 901, "k": 0, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [35, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 36}
+{"prog": 1, "seed": 900, "k": 0, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 9}
+{"prog": 1, "seed": 900, "k": 0, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 9}
+{"prog": 2, "seed": 900, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 9}
+{"prog": 2, "seed": 900, "k": 2, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 10}
+{"prog": 2, "seed": 900, "k": 2, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 9}
+{"prog": 3, "seed": 900, "k": 3, "v": 12, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 4, "seed": 900, "k": 1, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 10}
+{"prog": 4, "seed": 900, "k": 1, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 9}
+{"prog": 4, "seed": 900, "k": 1, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 31}
+{"prog": 5, "seed": 901, "k": 3, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 24}
+{"prog": 5, "seed": 901, "k": 3, "v": 12, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 178, "csai": 0, "ms": 34}
+{"prog": 6, "seed": 901, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 35}
+{"prog": 6, "seed": 901, "k": 2, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 33}
+{"prog": 6, "seed": 901, "k": 2, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [35, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 7, "seed": 901, "k": 1, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 31}
+{"prog": 7, "seed": 901, "k": 1, "v": 12, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 178, "csai": 0, "ms": 37}
+{"prog": 8, "seed": 902, "k": 0, "v": 0, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 206, "csai": 0, "ms": 42}
+{"prog": 8, "seed": 902, "k": 0, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [4, 4]}, "nc": 1, "mot": 1, "ms": 51}
+{"prog": 8, "seed": 902, "k": 0, "v": 16, "n": 42, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 187, "cert": 175, "csai": 0, "ms": 62}
+{"prog": 9, "seed": 902, "k": 1, "v": 4, "n": 7, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [28, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 44}
+{"prog": 9, "seed": 902, "k": 1, "v": 12, "n": 8, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [3, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 45}
+{"prog": 10, "seed": 902, "k": 3, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 3]}, "nc": 0, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 207, "csai": 0, "ms": 36}
+{"prog": 10, "seed": 902, "k": 3, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [4, 4]}, "nc": 1, "mot": 0, "ms": 48}
+{"prog": 10, "seed": 902, "k": 3, "v": 16, "n": 42, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 187, "cert": 175, "csai": 0, "ms": 60}
+{"prog": 11, "seed": 903, "k": 0, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 11, "seed": 903, "k": 0, "v": 12, "n": null, "nho": null, "bac": 1, "ms": 9}
+{"prog": 12, "seed": 903, "k": 1, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 23}
+{"prog": 12, "seed": 903, "k": 1, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 22}
+{"prog": 12, "seed": 903, "k": 1, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [44, 1]}, "nc": 1, "mot": 0, "ms": 86}
+{"prog": 13, "seed": 903, "k": 2, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 14, "seed": 903, "k": 3, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 24}
+{"prog": 14, "seed": 903, "k": 3, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 23}
+{"prog": 14, "seed": 903, "k": 3, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [44, 1]}, "nc": 1, "mot": 0, "ms": 88}
+{"prog": 15, "seed": 902, "k": 2, "v": 4, "n": 7, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [28, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 40}
+{"prog": 15, "seed": 902, "k": 2, "v": 12, "n": 8, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [3, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 44}
+{"prog": 16, "seed": 904, "k": 0, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 119}
+{"prog": 16, "seed": 904, "k": 0, "v": 8, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 219, "cert": 215, "csai": 0, "ms": 106}
+{"prog": 16, "seed": 904, "k": 0, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 18}
+{"prog": 17, "seed": 904, "k": 2, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 35}
+{"prog": 17, "seed": 904, "k": 2, "v": 12, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 36}
+{"prog": 18, "seed": 904, "k": 1, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 37}
+{"prog": 18, "seed": 904, "k": 1, "v": 8, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 219, "cert": 215, "csai": 0, "ms": 40}
+{"prog": 18, "seed": 904, "k": 1, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 8}
+{"prog": 19, "seed": 904, "k": 3, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 101}
+{"prog": 19, "seed": 904, "k": 3, "v": 12, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 101}
+{"prog": 20, "seed": 905, "k": 0, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 2], "repricer": [1, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 28}
+{"prog": 20, "seed": 905, "k": 0, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 24}
+{"prog": 20, "seed": 905, "k": 0, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1], "repricer": [4, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 31}
+{"prog": 21, "seed": 905, "k": 1, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 21, "seed": 905, "k": 1, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 22, "seed": 905, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 2], "repricer": [1, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 43}
+{"prog": 22, "seed": 905, "k": 2, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 25}
+{"prog": 22, "seed": 905, "k": 2, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1], "repricer": [4, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 32}
+{"prog": 23, "seed": 905, "k": 3, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 23, "seed": 905, "k": 3, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 25}
+{"prog": 24, "seed": 906, "k": 3, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [7, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 32}
+{"prog": 24, "seed": 906, "k": 3, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 33}
+{"prog": 24, "seed": 906, "k": 3, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 4], "reorder": [34, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 28}
+{"prog": 25, "seed": 906, "k": 0, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 28}
+{"prog": 25, "seed": 906, "k": 0, "v": 12, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 26, "seed": 906, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [7, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 32}
+{"prog": 26, "seed": 906, "k": 2, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 32}
+{"prog": 26, "seed": 906, "k": 2, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [34, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 27, "seed": 906, "k": 1, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 28}
+{"prog": 27, "seed": 906, "k": 1, "v": 12, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 28, "seed": 907, "k": 0, "v": 0, "n": 45, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [5, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 201, "csai": 0, "ms": 74}
+{"prog": 28, "seed": 907, "k": 0, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [2, 1]}, "nc": 0, "mot": 0, "ms": 42}
+{"prog": 28, "seed": 907, "k": 0, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 25}
+{"prog": 29, "seed": 907, "k": 1, "v": 4, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [18, 1]}, "nc": 1, "mot": 0, "ms": 51}
+{"prog": 29, "seed": 907, "k": 1, "v": 12, "n": 15, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 58}
+{"prog": 30, "seed": 907, "k": 2, "v": 0, "n": 15, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [5, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 203, "csai": 0, "ms": 51}
+{"prog": 30, "seed": 907, "k": 2, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [2, 1]}, "nc": 1, "mot": 0, "ms": 38}
+{"prog": 30, "seed": 907, "k": 2, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 24}
+{"prog": 31, "seed": 907, "k": 3, "v": 4, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [18, 1]}, "nc": 0, "mot": 0, "ms": 54}
+{"prog": 31, "seed": 907, "k": 3, "v": 12, "n": 50, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [5, 3]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 167, "csai": 0, "ms": 121}
+{"prog": 32, "seed": 908, "k": 1, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 40}
+{"prog": 32, "seed": 908, "k": 1, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 57}
+{"prog": 32, "seed": 908, "k": 1, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 12}
+{"prog": 33, "seed": 908, "k": 0, "v": 4, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 39}
+{"prog": 33, "seed": 908, "k": 0, "v": 12, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 42}
+{"prog": 34, "seed": 908, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 115}
+{"prog": 34, "seed": 908, "k": 2, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 120}
+{"prog": 34, "seed": 908, "k": 2, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 22}
+{"prog": 35, "seed": 908, "k": 3, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 116}
+{"prog": 35, "seed": 908, "k": 3, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 130}
+{"prog": 36, "seed": 909, "k": 1, "v": 0, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 4]}, "nc": 0, "mot": 0, "ms": 1165}
+{"prog": 36, "seed": 909, "k": 1, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [12, 2]}, "nc": 0, "mot": 0, "ms": 1271}
+{"prog": 36, "seed": 909, "k": 1, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1]}, "nc": 1, "mot": 1, "ms": 1168}
+{"prog": 37, "seed": 909, "k": 3, "v": 4, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 165, "csai": 0, "ms": 1541}
+{"prog": 37, "seed": 909, "k": 3, "v": 12, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 4]}, "nc": 1, "mot": 1, "ms": 1591}
+{"prog": 38, "seed": 909, "k": 2, "v": 0, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 4]}, "nc": 0, "mot": 0, "ms": 1146}
+{"prog": 38, "seed": 909, "k": 2, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [12, 2]}, "nc": 0, "mot": 0, "ms": 1143}
+{"prog": 38, "seed": 909, "k": 2, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1]}, "nc": 1, "mot": 1, "ms": 1017}
+{"prog": 39, "seed": 909, "k": 0, "v": 4, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 165, "csai": 0, "ms": 942}
+{"prog": 39, "seed": 909, "k": 0, "v": 12, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 4]}, "nc": 1, "mot": 1, "ms": 1060}
+{"prog": 0, "seed": 901, "k": 0, "v": 1, "n": 16, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [12, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 205, "csai": 0, "ms": 52}
+{"prog": 0, "seed": 901, "k": 0, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 8}
+{"prog": 0, "seed": 901, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [45, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 34}
+{"prog": 1, "seed": 900, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 9}
+{"prog": 1, "seed": 900, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 208, "csai": 0, "ms": 12}
+{"prog": 2, "seed": 900, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 13, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 4, "seed": 900, "k": 1, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 208, "csai": 0, "ms": 35}
+{"prog": 4, "seed": 900, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 30}
+{"prog": 5, "seed": 901, "k": 3, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 5, "seed": 901, "k": 3, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [30, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 19}
+{"prog": 6, "seed": 901, "k": 2, "v": 1, "n": 16, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [12, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 205, "csai": 0, "ms": 58}
+{"prog": 6, "seed": 901, "k": 2, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 11}
+{"prog": 6, "seed": 901, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [45, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 24}
+{"prog": 7, "seed": 901, "k": 1, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 8}
+{"prog": 7, "seed": 901, "k": 1, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [30, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 21}
+{"prog": 8, "seed": 902, "k": 0, "v": 1, "n": 38, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 199, "csai": 0, "ms": 76}
+{"prog": 8, "seed": 902, "k": 0, "v": 9, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [26, 1]}, "nc": 1, "mot": 0, "ms": 35}
+{"prog": 8, "seed": 902, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [47, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 26}
+{"prog": 9, "seed": 902, "k": 1, "v": 5, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 161, "csai": 0, "ms": 37}
+{"prog": 9, "seed": 902, "k": 1, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 197, "cert": 192, "csai": 0, "ms": 29}
+{"prog": 10, "seed": 902, "k": 3, "v": 1, "n": 38, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 199, "csai": 0, "ms": 75}
+{"prog": 10, "seed": 902, "k": 3, "v": 9, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [26, 1]}, "nc": 1, "mot": 0, "ms": 35}
+{"prog": 10, "seed": 902, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [47, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 25}
+{"prog": 11, "seed": 903, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 8}
+{"prog": 11, "seed": 903, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 23}
+{"prog": 12, "seed": 903, "k": 1, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 31}
+{"prog": 12, "seed": 903, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [42, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 21}
+{"prog": 14, "seed": 903, "k": 3, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 25}
+{"prog": 14, "seed": 903, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [42, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 22}
+{"prog": 15, "seed": 902, "k": 2, "v": 5, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 161, "csai": 0, "ms": 32}
+{"prog": 15, "seed": 902, "k": 2, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 197, "cert": 192, "csai": 0, "ms": 26}
+{"prog": 16, "seed": 904, "k": 0, "v": 1, "n": 9, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 217, "cert": 208, "csai": 0, "ms": 121}
+{"prog": 16, "seed": 904, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 98}
+{"prog": 16, "seed": 904, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 16}
+{"prog": 17, "seed": 904, "k": 2, "v": 5, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 8}
+{"prog": 17, "seed": 904, "k": 2, "v": 13, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 196, "csai": 0, "ms": 10}
+{"prog": 18, "seed": 904, "k": 1, "v": 1, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 211, "csai": 0, "ms": 38}
+{"prog": 18, "seed": 904, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 35}
+{"prog": 18, "seed": 904, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 8}
+{"prog": 19, "seed": 904, "k": 3, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 170, "csai": 0, "ms": 18}
+{"prog": 19, "seed": 904, "k": 3, "v": 13, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 196, "csai": 0, "ms": 19}
+{"prog": 20, "seed": 905, "k": 0, "v": 1, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2], "repricer": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 29}
+{"prog": 20, "seed": 905, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 20, "seed": 905, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 1], "repricer": [1, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 28}
+{"prog": 21, "seed": 905, "k": 1, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 24}
+{"prog": 21, "seed": 905, "k": 1, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 26}
+{"prog": 22, "seed": 905, "k": 2, "v": 1, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2], "repricer": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 29}
+{"prog": 22, "seed": 905, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 22, "seed": 905, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 1], "repricer": [1, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 28}
+{"prog": 23, "seed": 905, "k": 3, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 24}
+{"prog": 23, "seed": 905, "k": 3, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 25}
+{"prog": 24, "seed": 906, "k": 3, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "repricer": [2, 3], "reorder": [10, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 42}
+{"prog": 24, "seed": 906, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 24, "seed": 906, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 6], "reorder": [20, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 26}
+{"prog": 25, "seed": 906, "k": 0, "v": 5, "n": 4, "nho": null, "bac": 0, "ngoai": {"repricer": [6, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 167, "csai": 0, "ms": 25}
+{"prog": 25, "seed": 906, "k": 0, "v": 13, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [3, 1], "repricer": [7, 2], "reorder": [26, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 193, "csai": 0, "ms": 41}
+{"prog": 26, "seed": 906, "k": 2, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 37}
+{"prog": 26, "seed": 906, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 26, "seed": 906, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [20, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 21}
+{"prog": 27, "seed": 906, "k": 1, "v": 5, "n": 4, "nho": null, "bac": 0, "ngoai": {"repricer": [6, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 167, "csai": 0, "ms": 25}
+{"prog": 27, "seed": 906, "k": 1, "v": 13, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [3, 1], "repricer": [7, 2], "reorder": [26, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 193, "csai": 0, "ms": 41}
+{"prog": 28, "seed": 907, "k": 0, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 2]}, "nc": 0, "mot": 0, "ms": 41}
+{"prog": 28, "seed": 907, "k": 0, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 183, "csai": 0, "ms": 26}
+{"prog": 28, "seed": 907, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [21, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 22}
+{"prog": 29, "seed": 907, "k": 1, "v": 5, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 24}
+{"prog": 29, "seed": 907, "k": 1, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 197, "cert": 197, "csai": 0, "ms": 7}
+{"prog": 30, "seed": 907, "k": 2, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 2]}, "nc": 1, "mot": 0, "ms": 54}
+{"prog": 30, "seed": 907, "k": 2, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 183, "csai": 0, "ms": 25}
+{"prog": 30, "seed": 907, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [21, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 22}
+{"prog": 31, "seed": 907, "k": 3, "v": 5, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 25}
+{"prog": 31, "seed": 907, "k": 3, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 197, "cert": 197, "csai": 0, "ms": 7}
+{"prog": 32, "seed": 908, "k": 1, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 39}
+{"prog": 32, "seed": 908, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 32, "seed": 908, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 9}
+{"prog": 34, "seed": 908, "k": 2, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 128}
+{"prog": 34, "seed": 908, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 18}
+{"prog": 34, "seed": 908, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 17}
+{"prog": 35, "seed": 908, "k": 3, "v": 5, "n": 6, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 173, "cert": 166, "csai": 0, "ms": 20}
+{"prog": 35, "seed": 908, "k": 3, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 18}
+{"prog": 36, "seed": 909, "k": 1, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 3]}, "nc": 0, "mot": 1, "ms": 1183}
+{"prog": 36, "seed": 909, "k": 1, "v": 9, "n": 12, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 180, "csai": 0, "ms": 179}
+{"prog": 36, "seed": 909, "k": 1, "v": 17, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [41, 1]}, "nc": 0, "mot": 1, "ms": 1138}
+{"prog": 37, "seed": 909, "k": 3, "v": 5, "n": 28, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 177, "cert": 162, "csai": 0, "ms": 1440}
+{"prog": 37, "seed": 909, "k": 3, "v": 13, "n": 10, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2], "reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 182, "csai": 0, "ms": 1464}
+{"prog": 38, "seed": 909, "k": 2, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 3]}, "nc": 0, "mot": 1, "ms": 1332}
+{"prog": 38, "seed": 909, "k": 2, "v": 9, "n": 12, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 180, "csai": 0, "ms": 175}
+{"prog": 38, "seed": 909, "k": 2, "v": 17, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [41, 1]}, "nc": 0, "mot": 1, "ms": 1176}
+{"prog": 39, "seed": 909, "k": 0, "v": 5, "n": 28, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 177, "cert": 162, "csai": 0, "ms": 159}
+{"prog": 39, "seed": 909, "k": 0, "v": 13, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 182, "csai": 0, "ms": 1081}
+{"prog": 0, "seed": 901, "k": 0, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [19, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 25}
+{"prog": 0, "seed": 901, "k": 0, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 7}
+{"prog": 0, "seed": 901, "k": 0, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 25}
+{"prog": 1, "seed": 900, "k": 0, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 160, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 9}
+{"prog": 2, "seed": 900, "k": 2, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 9}
+{"prog": 3, "seed": 900, "k": 3, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 163, "cert": 160, "csai": 0, "ms": 9}
+{"prog": 3, "seed": 900, "k": 3, "v": 14, "n": null, "nho": null, "bac": 1, "ms": 27}
+{"prog": 4, "seed": 900, "k": 1, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 9}
+{"prog": 4, "seed": 900, "k": 1, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 10}
+{"prog": 5, "seed": 901, "k": 3, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 23}
+{"prog": 5, "seed": 901, "k": 3, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 37}
+{"prog": 6, "seed": 901, "k": 2, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [19, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 23}
+{"prog": 6, "seed": 901, "k": 2, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 7}
+{"prog": 6, "seed": 901, "k": 2, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 25}
+{"prog": 7, "seed": 901, "k": 1, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 26}
+{"prog": 7, "seed": 901, "k": 1, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 42}
+{"prog": 8, "seed": 902, "k": 0, "v": 2, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 186, "csai": 0, "ms": 30}
+{"prog": 8, "seed": 902, "k": 0, "v": 10, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 164, "csai": 0, "ms": 34}
+{"prog": 8, "seed": 902, "k": 0, "v": 18, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 32}
+{"prog": 9, "seed": 902, "k": 1, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [41, 1]}, "nc": 1, "mot": 1, "ms": 38}
+{"prog": 9, "seed": 902, "k": 1, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1], "reorder": [42, 2]}, "nc": 1, "mot": 0, "ms": 72}
+{"prog": 10, "seed": 902, "k": 3, "v": 2, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 186, "csai": 0, "ms": 30}
+{"prog": 10, "seed": 902, "k": 3, "v": 10, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 164, "csai": 0, "ms": 33}
+{"prog": 10, "seed": 902, "k": 3, "v": 18, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 31}
+{"prog": 11, "seed": 903, "k": 0, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 22}
+{"prog": 11, "seed": 903, "k": 0, "v": 14, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [15, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 23}
+{"prog": 12, "seed": 903, "k": 1, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 28}
+{"prog": 13, "seed": 903, "k": 2, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 14, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 14, "seed": 903, "k": 3, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [15, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 27}
+{"prog": 14, "seed": 903, "k": 3, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 27}
+{"prog": 15, "seed": 902, "k": 2, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [41, 1]}, "nc": 1, "mot": 1, "ms": 35}
+{"prog": 15, "seed": 902, "k": 2, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1], "reorder": [42, 2]}, "nc": 1, "mot": 0, "ms": 64}
+{"prog": 16, "seed": 904, "k": 0, "v": 2, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 16, "seed": 904, "k": 0, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 173, "cert": 173, "csai": 0, "ms": 17}
+{"prog": 16, "seed": 904, "k": 0, "v": 18, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 17, "seed": 904, "k": 2, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [10, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 35}
+{"prog": 17, "seed": 904, "k": 2, "v": 14, "n": 5, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 40}
+{"prog": 18, "seed": 904, "k": 1, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 173, "cert": 173, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 18, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 10}
+{"prog": 19, "seed": 904, "k": 3, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [10, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 100}
+{"prog": 19, "seed": 904, "k": 3, "v": 14, "n": 30, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 183, "csai": 0, "ms": 136}
+{"prog": 20, "seed": 905, "k": 0, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 26}
+{"prog": 20, "seed": 905, "k": 0, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 25}
+{"prog": 20, "seed": 905, "k": 0, "v": 18, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 26}
+{"prog": 21, "seed": 905, "k": 1, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 6}
+{"prog": 21, "seed": 905, "k": 1, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 25}
+{"prog": 22, "seed": 905, "k": 2, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 26}
+{"prog": 22, "seed": 905, "k": 2, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 26}
+{"prog": 22, "seed": 905, "k": 2, "v": 18, "n": null, "nho": null, "bac": 1, "ms": 9}
+{"prog": 23, "seed": 905, "k": 3, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 6}
+{"prog": 23, "seed": 905, "k": 3, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 25}
+{"prog": 24, "seed": 906, "k": 3, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 22}
+{"prog": 24, "seed": 906, "k": 3, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 7}
+{"prog": 24, "seed": 906, "k": 3, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 1], "reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 28}
+{"prog": 25, "seed": 906, "k": 0, "v": 6, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 25, "seed": 906, "k": 0, "v": 14, "n": null, "nho": null, "bac": 1, "ms": 7}
+{"prog": 26, "seed": 906, "k": 2, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 21}
+{"prog": 26, "seed": 906, "k": 2, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 6}
+{"prog": 26, "seed": 906, "k": 2, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 24}
+{"prog": 27, "seed": 906, "k": 1, "v": 6, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 27, "seed": 906, "k": 1, "v": 14, "n": null, "nho": null, "bac": 1, "ms": 7}
+{"prog": 28, "seed": 907, "k": 0, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [23, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 24}
+{"prog": 28, "seed": 907, "k": 0, "v": 10, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "ms": 36}
+{"prog": 28, "seed": 907, "k": 0, "v": 18, "n": 29, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 175, "csai": 0, "ms": 60}
+{"prog": 29, "seed": 907, "k": 1, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 1], "reorder": [13, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 30}
+{"prog": 29, "seed": 907, "k": 1, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [25, 2]}, "nc": 1, "mot": 0, "ms": 64}
+{"prog": 30, "seed": 907, "k": 2, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [23, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 24}
+{"prog": 30, "seed": 907, "k": 2, "v": 10, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "ms": 36}
+{"prog": 30, "seed": 907, "k": 2, "v": 18, "n": 20, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 46}
+{"prog": 31, "seed": 907, "k": 3, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 1], "reorder": [13, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 162, "csai": 0, "ms": 30}
+{"prog": 31, "seed": 907, "k": 3, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [25, 2]}, "nc": 0, "mot": 0, "ms": 66}
+{"prog": 32, "seed": 908, "k": 1, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 9}
+{"prog": 32, "seed": 908, "k": 1, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 8}
+{"prog": 32, "seed": 908, "k": 1, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 10}
+{"prog": 33, "seed": 908, "k": 0, "v": 6, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 38}
+{"prog": 33, "seed": 908, "k": 0, "v": 14, "n": 6, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 189, "cert": 185, "csai": 0, "ms": 42}
+{"prog": 34, "seed": 908, "k": 2, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 19}
+{"prog": 34, "seed": 908, "k": 2, "v": 10, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 167, "csai": 0, "ms": 19}
+{"prog": 34, "seed": 908, "k": 2, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 35, "seed": 908, "k": 3, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 162, "csai": 0, "ms": 124}
+{"prog": 35, "seed": 908, "k": 3, "v": 14, "n": 5, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 185, "csai": 0, "ms": 116}
+{"prog": 36, "seed": 909, "k": 1, "v": 2, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [18, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 187, "csai": 0, "ms": 1118}
+{"prog": 36, "seed": 909, "k": 1, "v": 10, "n": 22, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 158, "csai": 0, "ms": 183}
+{"prog": 36, "seed": 909, "k": 1, "v": 18, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [14, 2]}, "nc": 0, "mot": 1, "ms": 1174}
+{"prog": 37, "seed": 909, "k": 3, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "repricer": [1, 4], "reorder": [26, 1]}, "nc": 0, "mot": 0, "ms": 1436}
+{"prog": 37, "seed": 909, "k": 3, "v": 14, "n": 42, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 1486}
+{"prog": 38, "seed": 909, "k": 2, "v": 2, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [18, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 187, "csai": 0, "ms": 1234}
+{"prog": 38, "seed": 909, "k": 2, "v": 10, "n": 22, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 158, "csai": 0, "ms": 176}
+{"prog": 38, "seed": 909, "k": 2, "v": 18, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [14, 2]}, "nc": 0, "mot": 1, "ms": 1206}
+{"prog": 39, "seed": 909, "k": 0, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [26, 1]}, "nc": 0, "mot": 0, "ms": 1111}
+{"prog": 39, "seed": 909, "k": 0, "v": 14, "n": 42, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 1072}
+{"prog": 0, "seed": 901, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 6}
+{"prog": 0, "seed": 901, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 0, "seed": 901, "k": 0, "v": 19, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [17, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 22}
+{"prog": 1, "seed": 900, "k": 0, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 7}
+{"prog": 3, "seed": 900, "k": 3, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [7, 1]}, "nc": 0, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 53}
+{"prog": 3, "seed": 900, "k": 3, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 5, "seed": 901, "k": 3, "v": 7, "n": 19, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [8, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 179, "csai": 0, "ms": 46}
+{"prog": 5, "seed": 901, "k": 3, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 1]}, "nc": 0, "mot": 1, "ms": 36}
+{"prog": 6, "seed": 901, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 6, "seed": 901, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 6}
+{"prog": 6, "seed": 901, "k": 2, "v": 19, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [17, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 22}
+{"prog": 7, "seed": 901, "k": 1, "v": 7, "n": 19, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [8, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 179, "csai": 0, "ms": 53}
+{"prog": 7, "seed": 901, "k": 1, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 1]}, "nc": 0, "mot": 0, "ms": 42}
+{"prog": 8, "seed": 902, "k": 0, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 186, "csai": 0, "ms": 27}
+{"prog": 8, "seed": 902, "k": 0, "v": 11, "n": 18, "nho": null, "bac": 0, "ngoai": {"reorder": [20, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 46}
+{"prog": 8, "seed": 902, "k": 0, "v": 19, "n": 7, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 3]}, "nc": 1, "mot": 0, "chua": 0, "ok": 0, "K": 185, "cert": 172, "csai": 1, "ms": 35}
+{"prog": 9, "seed": 902, "k": 1, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [16, 3]}, "nc": 1, "mot": 1, "ms": 56}
+{"prog": 9, "seed": 902, "k": 1, "v": 15, "n": 56, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 201, "cert": 187, "csai": 0, "ms": 66}
+{"prog": 10, "seed": 902, "k": 3, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 0, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 186, "csai": 0, "ms": 26}
+{"prog": 10, "seed": 902, "k": 3, "v": 11, "n": 9, "nho": null, "bac": 0, "ngoai": {"reorder": [20, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 177, "csai": 0, "ms": 36}
+{"prog": 10, "seed": 902, "k": 3, "v": 19, "n": 7, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 35}
+{"prog": 11, "seed": 903, "k": 0, "v": 7, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 24}
+{"prog": 11, "seed": 903, "k": 0, "v": 15, "n": 16, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 194, "csai": 0, "ms": 41}
+{"prog": 12, "seed": 903, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 7, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 25}
+{"prog": 13, "seed": 903, "k": 2, "v": 15, "n": 16, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 194, "csai": 0, "ms": 38}
+{"prog": 14, "seed": 903, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 23}
+{"prog": 15, "seed": 902, "k": 2, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [16, 3]}, "nc": 1, "mot": 1, "ms": 48}
+{"prog": 15, "seed": 902, "k": 2, "v": 15, "n": 14, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 201, "cert": 189, "csai": 0, "ms": 35}
+{"prog": 16, "seed": 904, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 17}
+{"prog": 16, "seed": 904, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 17}
+{"prog": 16, "seed": 904, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 17}
+{"prog": 17, "seed": 904, "k": 2, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 35}
+{"prog": 17, "seed": 904, "k": 2, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 201, "cert": 198, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 19, "seed": 904, "k": 3, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 114}
+{"prog": 19, "seed": 904, "k": 3, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 201, "cert": 198, "csai": 0, "ms": 18}
+{"prog": 20, "seed": 905, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 20, "seed": 905, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 20, "seed": 905, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 21, "seed": 905, "k": 1, "v": 7, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 1], "repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 178, "csai": 0, "ms": 44}
+{"prog": 21, "seed": 905, "k": 1, "v": 15, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 22, "seed": 905, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 22, "seed": 905, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 22, "seed": 905, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 25}
+{"prog": 23, "seed": 905, "k": 3, "v": 7, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 1], "repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 178, "csai": 0, "ms": 44}
+{"prog": 23, "seed": 905, "k": 3, "v": 15, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 24, "seed": 906, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 24, "seed": 906, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 24, "seed": 906, "k": 3, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 25, "seed": 906, "k": 0, "v": 7, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 33}
+{"prog": 25, "seed": 906, "k": 0, "v": 15, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 25}
+{"prog": 26, "seed": 906, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 26, "seed": 906, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 26, "seed": 906, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 27, "seed": 906, "k": 1, "v": 7, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 33}
+{"prog": 27, "seed": 906, "k": 1, "v": 15, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 25}
+{"prog": 28, "seed": 907, "k": 0, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 188, "csai": 0, "ms": 8}
+{"prog": 28, "seed": 907, "k": 0, "v": 11, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 176, "csai": 0, "ms": 29}
+{"prog": 28, "seed": 907, "k": 0, "v": 19, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 174, "csai": 0, "ms": 29}
+{"prog": 29, "seed": 907, "k": 1, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 3], "reorder": [9, 3]}, "nc": 1, "mot": 0, "ms": 47}
+{"prog": 29, "seed": 907, "k": 1, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 23}
+{"prog": 30, "seed": 907, "k": 2, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 188, "csai": 0, "ms": 7}
+{"prog": 30, "seed": 907, "k": 2, "v": 11, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 183, "csai": 0, "ms": 26}
+{"prog": 30, "seed": 907, "k": 2, "v": 19, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 174, "csai": 0, "ms": 29}
+{"prog": 31, "seed": 907, "k": 3, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 3], "reorder": [9, 3]}, "nc": 0, "mot": 0, "ms": 98}
+{"prog": 31, "seed": 907, "k": 3, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 24}
+{"prog": 32, "seed": 908, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 32, "seed": 908, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 32, "seed": 908, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 7, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 180, "csai": 0, "ms": 41}
+{"prog": 33, "seed": 908, "k": 0, "v": 15, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 10}
+{"prog": 34, "seed": 908, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 18}
+{"prog": 34, "seed": 908, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 18}
+{"prog": 34, "seed": 908, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 18}
+{"prog": 35, "seed": 908, "k": 3, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 115}
+{"prog": 35, "seed": 908, "k": 3, "v": 15, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 19}
+{"prog": 36, "seed": 909, "k": 1, "v": 3, "n": 7, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 174, "csai": 0, "ms": 163}
+{"prog": 36, "seed": 909, "k": 1, "v": 11, "n": 14, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 166, "csai": 0, "ms": 156}
+{"prog": 36, "seed": 909, "k": 1, "v": 19, "n": 38, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 171, "csai": 0, "ms": 1177}
+{"prog": 37, "seed": 909, "k": 3, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [10, 2]}, "nc": 0, "mot": 1, "ms": 1528}
+{"prog": 37, "seed": 909, "k": 3, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2]}, "nc": 1, "mot": 1, "ms": 1456}
+{"prog": 38, "seed": 909, "k": 2, "v": 3, "n": 7, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 174, "csai": 0, "ms": 157}
+{"prog": 38, "seed": 909, "k": 2, "v": 11, "n": 14, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 166, "csai": 0, "ms": 161}
+{"prog": 38, "seed": 909, "k": 2, "v": 19, "n": 38, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 171, "csai": 0, "ms": 1255}
+{"prog": 39, "seed": 909, "k": 0, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [10, 2]}, "nc": 0, "mot": 1, "ms": 1297}
+{"prog": 39, "seed": 909, "k": 0, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2]}, "nc": 1, "mot": 1, "ms": 1201}
+{"prog": 0, "seed": 901, "k": 0, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 25}
+{"prog": 0, "seed": 901, "k": 0, "v": 12, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 178, "csai": 0, "ms": 42}
+{"prog": 1, "seed": 900, "k": 0, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 33}
+{"prog": 1, "seed": 900, "k": 0, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 9}
+{"prog": 1, "seed": 900, "k": 0, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 0, "n": null, "nho": null, "bac": 1, "ms": 14}
+{"prog": 3, "seed": 900, "k": 3, "v": 8, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 3, "seed": 900, "k": 3, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 9}
+{"prog": 4, "seed": 900, "k": 1, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 9}
+{"prog": 4, "seed": 900, "k": 1, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 5, "seed": 901, "k": 3, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 29}
+{"prog": 5, "seed": 901, "k": 3, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 31}
+{"prog": 5, "seed": 901, "k": 3, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [35, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 21}
+{"prog": 6, "seed": 901, "k": 2, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 24}
+{"prog": 6, "seed": 901, "k": 2, "v": 12, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 178, "csai": 0, "ms": 34}
+{"prog": 7, "seed": 901, "k": 1, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [9, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 34}
+{"prog": 7, "seed": 901, "k": 1, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 33}
+{"prog": 7, "seed": 901, "k": 1, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [35, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 8, "seed": 902, "k": 0, "v": 4, "n": 7, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [28, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 40}
+{"prog": 8, "seed": 902, "k": 0, "v": 12, "n": 8, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [3, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 46}
+{"prog": 9, "seed": 902, "k": 1, "v": 0, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 206, "csai": 0, "ms": 47}
+{"prog": 9, "seed": 902, "k": 1, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [4, 4]}, "nc": 1, "mot": 1, "ms": 53}
+{"prog": 9, "seed": 902, "k": 1, "v": 16, "n": 42, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 187, "cert": 175, "csai": 0, "ms": 65}
+{"prog": 10, "seed": 902, "k": 3, "v": 4, "n": 7, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [28, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 40}
+{"prog": 10, "seed": 902, "k": 3, "v": 12, "n": 8, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [3, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 42}
+{"prog": 11, "seed": 903, "k": 0, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 23}
+{"prog": 11, "seed": 903, "k": 0, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 25}
+{"prog": 11, "seed": 903, "k": 0, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [44, 1]}, "nc": 1, "mot": 0, "ms": 88}
+{"prog": 12, "seed": 903, "k": 1, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 8, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 215, "cert": 215, "csai": 0, "ms": 23}
+{"prog": 13, "seed": 903, "k": 2, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [44, 1]}, "nc": 1, "mot": 0, "ms": 87}
+{"prog": 14, "seed": 903, "k": 3, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 15, "seed": 902, "k": 2, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 207, "csai": 0, "ms": 38}
+{"prog": 15, "seed": 902, "k": 2, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [4, 4]}, "nc": 1, "mot": 1, "ms": 47}
+{"prog": 15, "seed": 902, "k": 2, "v": 16, "n": 42, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 175, "csai": 0, "ms": 62}
+{"prog": 16, "seed": 904, "k": 0, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 117}
+{"prog": 16, "seed": 904, "k": 0, "v": 12, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 100}
+{"prog": 17, "seed": 904, "k": 2, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 37}
+{"prog": 17, "seed": 904, "k": 2, "v": 8, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 219, "cert": 215, "csai": 0, "ms": 40}
+{"prog": 17, "seed": 904, "k": 2, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 35}
+{"prog": 18, "seed": 904, "k": 1, "v": 12, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 36}
+{"prog": 19, "seed": 904, "k": 3, "v": 0, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 101}
+{"prog": 19, "seed": 904, "k": 3, "v": 8, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 219, "cert": 215, "csai": 0, "ms": 106}
+{"prog": 19, "seed": 904, "k": 3, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 18}
+{"prog": 20, "seed": 905, "k": 0, "v": 4, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 7}
+{"prog": 20, "seed": 905, "k": 0, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 25}
+{"prog": 21, "seed": 905, "k": 1, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 2], "repricer": [1, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 28}
+{"prog": 21, "seed": 905, "k": 1, "v": 8, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 21, "seed": 905, "k": 1, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1], "repricer": [4, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 30}
+{"prog": 22, "seed": 905, "k": 2, "v": 4, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 22, "seed": 905, "k": 2, "v": 12, "n": null, "nho": null, "bac": 1, "ms": 25}
+{"prog": 23, "seed": 905, "k": 3, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 2], "repricer": [1, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 28}
+{"prog": 23, "seed": 905, "k": 3, "v": 8, "n": null, "nho": null, "bac": 1, "ms": 9}
+{"prog": 23, "seed": 905, "k": 3, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1], "repricer": [4, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 33}
+{"prog": 24, "seed": 906, "k": 3, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 27}
+{"prog": 24, "seed": 906, "k": 3, "v": 12, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "repricer": [5, 6], "reorder": [8, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 42}
+{"prog": 25, "seed": 906, "k": 0, "v": 0, "n": null, "nho": null, "bac": 1, "ms": 7}
+{"prog": 25, "seed": 906, "k": 0, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 32}
+{"prog": 25, "seed": 906, "k": 0, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 4], "reorder": [34, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 29}
+{"prog": 26, "seed": 906, "k": 2, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 28}
+{"prog": 26, "seed": 906, "k": 2, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 31}
+{"prog": 27, "seed": 906, "k": 1, "v": 0, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 27, "seed": 906, "k": 1, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5], "reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 33}
+{"prog": 27, "seed": 906, "k": 1, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 4], "reorder": [34, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 179, "csai": 0, "ms": 27}
+{"prog": 28, "seed": 907, "k": 0, "v": 4, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [18, 1]}, "nc": 0, "mot": 0, "ms": 55}
+{"prog": 28, "seed": 907, "k": 0, "v": 12, "n": 50, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [5, 3]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 167, "csai": 0, "ms": 127}
+{"prog": 29, "seed": 907, "k": 1, "v": 0, "n": 15, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [5, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 203, "csai": 0, "ms": 49}
+{"prog": 29, "seed": 907, "k": 1, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [2, 1]}, "nc": 1, "mot": 0, "ms": 36}
+{"prog": 29, "seed": 907, "k": 1, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 24}
+{"prog": 30, "seed": 907, "k": 2, "v": 4, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2], "reorder": [18, 1]}, "nc": 1, "mot": 0, "ms": 49}
+{"prog": 30, "seed": 907, "k": 2, "v": 12, "n": 15, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 185, "cert": 169, "csai": 0, "ms": 56}
+{"prog": 31, "seed": 907, "k": 3, "v": 0, "n": 45, "nho": null, "bac": 0, "ngoai": {"shop": [8, 2], "reorder": [5, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 201, "csai": 0, "ms": 76}
+{"prog": 31, "seed": 907, "k": 3, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [2, 1]}, "nc": 0, "mot": 0, "ms": 42}
+{"prog": 31, "seed": 907, "k": 3, "v": 16, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 25}
+{"prog": 32, "seed": 908, "k": 1, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 37}
+{"prog": 32, "seed": 908, "k": 1, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 51}
+{"prog": 33, "seed": 908, "k": 0, "v": 0, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 211, "cert": 209, "csai": 0, "ms": 38}
+{"prog": 33, "seed": 908, "k": 0, "v": 8, "n": 9, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 215, "cert": 208, "csai": 0, "ms": 43}
+{"prog": 33, "seed": 908, "k": 0, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 10}
+{"prog": 34, "seed": 908, "k": 2, "v": 4, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 115}
+{"prog": 34, "seed": 908, "k": 2, "v": 12, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 109}
+{"prog": 35, "seed": 908, "k": 3, "v": 0, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 211, "cert": 211, "csai": 0, "ms": 117}
+{"prog": 35, "seed": 908, "k": 3, "v": 8, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [9, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 215, "cert": 211, "csai": 0, "ms": 114}
+{"prog": 35, "seed": 908, "k": 3, "v": 16, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 33}
+{"prog": 36, "seed": 909, "k": 1, "v": 4, "n": 14, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 165, "csai": 0, "ms": 1127}
+{"prog": 36, "seed": 909, "k": 1, "v": 12, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 4]}, "nc": 0, "mot": 0, "ms": 1156}
+{"prog": 37, "seed": 909, "k": 3, "v": 0, "n": 30, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 202, "csai": 0, "ms": 1486}
+{"prog": 37, "seed": 909, "k": 3, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "ms": 1549}
+{"prog": 37, "seed": 909, "k": 3, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 4], "reorder": [31, 1]}, "nc": 1, "mot": 1, "ms": 1499}
+{"prog": 38, "seed": 909, "k": 2, "v": 4, "n": 14, "nho": null, "bac": 0, "ngoai": {"shop": [3, 2]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 165, "csai": 0, "ms": 1167}
+{"prog": 38, "seed": 909, "k": 2, "v": 12, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 2], "reorder": [9, 4]}, "nc": 0, "mot": 0, "ms": 1057}
+{"prog": 39, "seed": 909, "k": 0, "v": 0, "n": 30, "nho": null, "bac": 0, "ngoai": {"shop": [7, 2], "reorder": [8, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 202, "csai": 0, "ms": 1044}
+{"prog": 39, "seed": 909, "k": 0, "v": 8, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 5], "reorder": [12, 2]}, "nc": 1, "mot": 1, "ms": 1051}
+{"prog": 39, "seed": 909, "k": 0, "v": 16, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [31, 1]}, "nc": 1, "mot": 1, "ms": 954}
+{"prog": 0, "seed": 901, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 9}
+{"prog": 0, "seed": 901, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [30, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 27}
+{"prog": 1, "seed": 900, "k": 0, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 208, "csai": 0, "ms": 15}
+{"prog": 1, "seed": 900, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 9}
+{"prog": 1, "seed": 900, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 10}
+{"prog": 2, "seed": 900, "k": 2, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 1, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 208, "csai": 0, "ms": 13}
+{"prog": 3, "seed": 900, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 17, "n": null, "nho": null, "bac": 1, "ms": 34}
+{"prog": 4, "seed": 900, "k": 1, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 33}
+{"prog": 4, "seed": 900, "k": 1, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [2, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 194, "csai": 0, "ms": 35}
+{"prog": 5, "seed": 901, "k": 3, "v": 1, "n": 16, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [12, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 205, "csai": 0, "ms": 53}
+{"prog": 5, "seed": 901, "k": 3, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 8}
+{"prog": 5, "seed": 901, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [45, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 20}
+{"prog": 6, "seed": 901, "k": 2, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 6, "seed": 901, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [30, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 21}
+{"prog": 7, "seed": 901, "k": 1, "v": 1, "n": 16, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [12, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 205, "csai": 0, "ms": 60}
+{"prog": 7, "seed": 901, "k": 1, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 11}
+{"prog": 7, "seed": 901, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [45, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 22}
+{"prog": 8, "seed": 902, "k": 0, "v": 5, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 161, "csai": 0, "ms": 34}
+{"prog": 8, "seed": 902, "k": 0, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 197, "cert": 192, "csai": 0, "ms": 26}
+{"prog": 9, "seed": 902, "k": 1, "v": 1, "n": 38, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 199, "csai": 0, "ms": 86}
+{"prog": 9, "seed": 902, "k": 1, "v": 9, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [26, 1]}, "nc": 1, "mot": 0, "ms": 40}
+{"prog": 9, "seed": 902, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [47, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 26}
+{"prog": 10, "seed": 902, "k": 3, "v": 5, "n": 16, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 160, "csai": 0, "ms": 37}
+{"prog": 10, "seed": 902, "k": 3, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 0, "mot": 1, "chua": 1, "ok": 0, "K": 197, "cert": 192, "csai": 0, "ms": 23}
+{"prog": 11, "seed": 903, "k": 0, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 26}
+{"prog": 11, "seed": 903, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 11, "seed": 903, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [42, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 23}
+{"prog": 12, "seed": 903, "k": 1, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 12, "seed": 903, "k": 1, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 21}
+{"prog": 13, "seed": 903, "k": 2, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 30}
+{"prog": 13, "seed": 903, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [42, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 24}
+{"prog": 14, "seed": 903, "k": 3, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 14, "seed": 903, "k": 3, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 22}
+{"prog": 15, "seed": 902, "k": 2, "v": 1, "n": 38, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 211, "cert": 199, "csai": 0, "ms": 76}
+{"prog": 15, "seed": 902, "k": 2, "v": 9, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [26, 1]}, "nc": 1, "mot": 0, "ms": 34}
+{"prog": 15, "seed": 902, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [47, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 25}
+{"prog": 16, "seed": 904, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 170, "csai": 0, "ms": 17}
+{"prog": 16, "seed": 904, "k": 0, "v": 13, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 196, "csai": 0, "ms": 19}
+{"prog": 17, "seed": 904, "k": 2, "v": 1, "n": 3, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 213, "cert": 211, "csai": 0, "ms": 38}
+{"prog": 17, "seed": 904, "k": 2, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 35}
+{"prog": 17, "seed": 904, "k": 2, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 5, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 13, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 196, "csai": 0, "ms": 10}
+{"prog": 19, "seed": 904, "k": 3, "v": 1, "n": 9, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 217, "cert": 208, "csai": 0, "ms": 126}
+{"prog": 19, "seed": 904, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 101}
+{"prog": 19, "seed": 904, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 17}
+{"prog": 20, "seed": 905, "k": 0, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 25}
+{"prog": 20, "seed": 905, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 26}
+{"prog": 21, "seed": 905, "k": 1, "v": 1, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 21, "seed": 905, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 21, "seed": 905, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 1], "repricer": [1, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 30}
+{"prog": 22, "seed": 905, "k": 2, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 26}
+{"prog": 22, "seed": 905, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 26}
+{"prog": 23, "seed": 905, "k": 3, "v": 1, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 23, "seed": 905, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 23, "seed": 905, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 1], "repricer": [1, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 28}
+{"prog": 24, "seed": 906, "k": 3, "v": 5, "n": 4, "nho": null, "bac": 0, "ngoai": {"repricer": [6, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 167, "csai": 0, "ms": 25}
+{"prog": 24, "seed": 906, "k": 3, "v": 13, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [7, 2], "reorder": [26, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 194, "csai": 0, "ms": 27}
+{"prog": 25, "seed": 906, "k": 0, "v": 1, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 25, "seed": 906, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 25, "seed": 906, "k": 0, "v": 17, "n": null, "nho": null, "bac": 1, "ms": 11}
+{"prog": 26, "seed": 906, "k": 2, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 7}
+{"prog": 26, "seed": 906, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [26, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 21}
+{"prog": 27, "seed": 906, "k": 1, "v": 1, "n": null, "nho": null, "bac": 1, "ms": 8}
+{"prog": 27, "seed": 906, "k": 1, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 27, "seed": 906, "k": 1, "v": 17, "n": null, "nho": null, "bac": 1, "ms": 11}
+{"prog": 28, "seed": 907, "k": 0, "v": 5, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 25}
+{"prog": 28, "seed": 907, "k": 0, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 197, "cert": 197, "csai": 0, "ms": 7}
+{"prog": 29, "seed": 907, "k": 1, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 2]}, "nc": 1, "mot": 0, "ms": 55}
+{"prog": 29, "seed": 907, "k": 1, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 183, "csai": 0, "ms": 27}
+{"prog": 29, "seed": 907, "k": 1, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [21, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 22}
+{"prog": 30, "seed": 907, "k": 2, "v": 5, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 168, "csai": 0, "ms": 25}
+{"prog": 30, "seed": 907, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 197, "cert": 197, "csai": 0, "ms": 7}
+{"prog": 31, "seed": 907, "k": 3, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 2]}, "nc": 0, "mot": 0, "ms": 43}
+{"prog": 31, "seed": 907, "k": 3, "v": 9, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 183, "csai": 0, "ms": 28}
+{"prog": 31, "seed": 907, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [21, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 24}
+{"prog": 32, "seed": 908, "k": 1, "v": 5, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 9}
+{"prog": 32, "seed": 908, "k": 1, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 10}
+{"prog": 33, "seed": 908, "k": 0, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 0, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 41}
+{"prog": 33, "seed": 908, "k": 0, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 9}
+{"prog": 33, "seed": 908, "k": 0, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 8}
+{"prog": 34, "seed": 908, "k": 2, "v": 5, "n": 6, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 173, "cert": 166, "csai": 0, "ms": 20}
+{"prog": 34, "seed": 908, "k": 2, "v": 13, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 195, "cert": 195, "csai": 0, "ms": 19}
+{"prog": 35, "seed": 908, "k": 3, "v": 1, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 213, "cert": 210, "csai": 0, "ms": 133}
+{"prog": 35, "seed": 908, "k": 3, "v": 9, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 18}
+{"prog": 35, "seed": 908, "k": 3, "v": 17, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 165, "cert": 165, "csai": 0, "ms": 17}
+{"prog": 36, "seed": 909, "k": 1, "v": 5, "n": 28, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 177, "cert": 162, "csai": 0, "ms": 149}
+{"prog": 36, "seed": 909, "k": 1, "v": 13, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 182, "csai": 0, "ms": 1111}
+{"prog": 37, "seed": 909, "k": 3, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "repricer": [3, 3], "reorder": [10, 3]}, "nc": 1, "mot": 1, "ms": 1586}
+{"prog": 37, "seed": 909, "k": 3, "v": 9, "n": 12, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 180, "csai": 0, "ms": 201}
+{"prog": 37, "seed": 909, "k": 3, "v": 17, "n": -1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 6], "reorder": [41, 1]}, "nc": 0, "mot": 1, "ms": 1465}
+{"prog": 38, "seed": 909, "k": 2, "v": 5, "n": 28, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 177, "cert": 162, "csai": 0, "ms": 157}
+{"prog": 38, "seed": 909, "k": 2, "v": 13, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 182, "csai": 0, "ms": 1208}
+{"prog": 39, "seed": 909, "k": 0, "v": 1, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [6, 2], "reorder": [10, 3]}, "nc": 1, "mot": 1, "ms": 1329}
+{"prog": 39, "seed": 909, "k": 0, "v": 9, "n": 12, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 180, "csai": 0, "ms": 184}
+{"prog": 39, "seed": 909, "k": 0, "v": 17, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [41, 1]}, "nc": 0, "mot": 1, "ms": 1143}
+{"prog": 0, "seed": 901, "k": 0, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 26}
+{"prog": 0, "seed": 901, "k": 0, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 48}
+{"prog": 1, "seed": 900, "k": 0, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 9}
+{"prog": 2, "seed": 900, "k": 2, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 160, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 9}
+{"prog": 3, "seed": 900, "k": 3, "v": 2, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 3, "seed": 900, "k": 3, "v": 10, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 3, "seed": 900, "k": 3, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 33}
+{"prog": 4, "seed": 900, "k": 1, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 4]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 33}
+{"prog": 4, "seed": 900, "k": 1, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 31}
+{"prog": 5, "seed": 901, "k": 3, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [19, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 22}
+{"prog": 5, "seed": 901, "k": 3, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 7}
+{"prog": 5, "seed": 901, "k": 3, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 29}
+{"prog": 6, "seed": 901, "k": 2, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 25}
+{"prog": 6, "seed": 901, "k": 2, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 38}
+{"prog": 7, "seed": 901, "k": 1, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [19, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 24}
+{"prog": 7, "seed": 901, "k": 1, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 7}
+{"prog": 7, "seed": 901, "k": 1, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 25}
+{"prog": 8, "seed": 902, "k": 0, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [41, 1]}, "nc": 1, "mot": 1, "ms": 34}
+{"prog": 8, "seed": 902, "k": 0, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1], "reorder": [42, 2]}, "nc": 1, "mot": 0, "ms": 66}
+{"prog": 9, "seed": 902, "k": 1, "v": 2, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 186, "csai": 0, "ms": 34}
+{"prog": 9, "seed": 902, "k": 1, "v": 10, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 164, "csai": 0, "ms": 36}
+{"prog": 9, "seed": 902, "k": 1, "v": 18, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 34}
+{"prog": 10, "seed": 902, "k": 3, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [41, 1]}, "nc": 1, "mot": 1, "ms": 33}
+{"prog": 10, "seed": 902, "k": 3, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1], "reorder": [42, 2]}, "nc": 1, "mot": 0, "ms": 63}
+{"prog": 11, "seed": 903, "k": 0, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [15, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 25}
+{"prog": 11, "seed": 903, "k": 0, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 6}
+{"prog": 11, "seed": 903, "k": 0, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 32}
+{"prog": 12, "seed": 903, "k": 1, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 24}
+{"prog": 12, "seed": 903, "k": 1, "v": 14, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [15, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 24}
+{"prog": 13, "seed": 903, "k": 2, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 26}
+{"prog": 14, "seed": 903, "k": 3, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [6, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 22}
+{"prog": 14, "seed": 903, "k": 3, "v": 14, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 15, "seed": 902, "k": 2, "v": 2, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [25, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 186, "csai": 0, "ms": 30}
+{"prog": 15, "seed": 902, "k": 2, "v": 10, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 171, "cert": 164, "csai": 0, "ms": 32}
+{"prog": 15, "seed": 902, "k": 2, "v": 18, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 33}
+{"prog": 16, "seed": 904, "k": 0, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [10, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 100}
+{"prog": 16, "seed": 904, "k": 0, "v": 14, "n": 30, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 183, "csai": 0, "ms": 141}
+{"prog": 17, "seed": 904, "k": 2, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 8}
+{"prog": 17, "seed": 904, "k": 2, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 173, "cert": 173, "csai": 0, "ms": 8}
+{"prog": 17, "seed": 904, "k": 2, "v": 18, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 10}
+{"prog": 18, "seed": 904, "k": 1, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [10, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 35}
+{"prog": 18, "seed": 904, "k": 1, "v": 14, "n": 5, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 184, "csai": 0, "ms": 40}
+{"prog": 19, "seed": 904, "k": 3, "v": 2, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 19, "seed": 904, "k": 3, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 173, "cert": 173, "csai": 0, "ms": 17}
+{"prog": 19, "seed": 904, "k": 3, "v": 18, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 195, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 20, "seed": 905, "k": 0, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 7}
+{"prog": 20, "seed": 905, "k": 0, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 25}
+{"prog": 21, "seed": 905, "k": 1, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 25}
+{"prog": 21, "seed": 905, "k": 1, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 1], "repricer": [4, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 33}
+{"prog": 21, "seed": 905, "k": 1, "v": 18, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 26}
+{"prog": 22, "seed": 905, "k": 2, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 7}
+{"prog": 22, "seed": 905, "k": 2, "v": 14, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 186, "csai": 0, "ms": 25}
+{"prog": 23, "seed": 905, "k": 3, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 25}
+{"prog": 23, "seed": 905, "k": 3, "v": 10, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 1], "repricer": [4, 5]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 171, "cert": 171, "csai": 0, "ms": 30}
+{"prog": 23, "seed": 905, "k": 3, "v": 18, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 25}
+{"prog": 24, "seed": 906, "k": 3, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 0, "chua": 0, "ok": 0, "K": 163, "cert": 163, "csai": 2, "ms": 24}
+{"prog": 24, "seed": 906, "k": 3, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1], "repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 42}
+{"prog": 25, "seed": 906, "k": 0, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 21}
+{"prog": 25, "seed": 906, "k": 0, "v": 10, "n": null, "nho": null, "bac": 1, "ms": 11}
+{"prog": 25, "seed": 906, "k": 0, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 1], "reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 28}
+{"prog": 26, "seed": 906, "k": 2, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 161, "csai": 0, "ms": 25}
+{"prog": 26, "seed": 906, "k": 2, "v": 14, "n": 10, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 182, "csai": 0, "ms": 37}
+{"prog": 27, "seed": 906, "k": 1, "v": 2, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 191, "cert": 191, "csai": 0, "ms": 24}
+{"prog": 27, "seed": 906, "k": 1, "v": 10, "n": null, "nho": null, "bac": 1, "ms": 12}
+{"prog": 27, "seed": 906, "k": 1, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {"repricer": [1, 1], "reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 190, "csai": 0, "ms": 28}
+{"prog": 28, "seed": 907, "k": 0, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [8, 1], "reorder": [13, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 162, "csai": 0, "ms": 30}
+{"prog": 28, "seed": 907, "k": 0, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [25, 2]}, "nc": 0, "mot": 0, "ms": 68}
+{"prog": 29, "seed": 907, "k": 1, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [23, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 24}
+{"prog": 29, "seed": 907, "k": 1, "v": 10, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "ms": 36}
+{"prog": 29, "seed": 907, "k": 1, "v": 18, "n": 20, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 183, "csai": 0, "ms": 46}
+{"prog": 30, "seed": 907, "k": 2, "v": 6, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [8, 1], "reorder": [13, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 163, "cert": 163, "csai": 0, "ms": 28}
+{"prog": 30, "seed": 907, "k": 2, "v": 14, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [25, 2]}, "nc": 1, "mot": 0, "ms": 63}
+{"prog": 31, "seed": 907, "k": 3, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [23, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 24}
+{"prog": 31, "seed": 907, "k": 3, "v": 10, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "ms": 37}
+{"prog": 31, "seed": 907, "k": 3, "v": 18, "n": 29, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 195, "cert": 175, "csai": 0, "ms": 59}
+{"prog": 32, "seed": 908, "k": 1, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 162, "csai": 0, "ms": 37}
+{"prog": 32, "seed": 908, "k": 1, "v": 14, "n": 5, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 185, "csai": 0, "ms": 53}
+{"prog": 33, "seed": 908, "k": 0, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 9}
+{"prog": 33, "seed": 908, "k": 0, "v": 10, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 171, "cert": 170, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 10}
+{"prog": 34, "seed": 908, "k": 2, "v": 6, "n": 2, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 163, "cert": 162, "csai": 0, "ms": 111}
+{"prog": 34, "seed": 908, "k": 2, "v": 14, "n": 5, "nho": null, "bac": 0, "ngoai": {"shop": [12, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 185, "csai": 0, "ms": 116}
+{"prog": 35, "seed": 908, "k": 3, "v": 2, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 191, "cert": 189, "csai": 0, "ms": 19}
+{"prog": 35, "seed": 908, "k": 3, "v": 10, "n": 4, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 167, "csai": 0, "ms": 19}
+{"prog": 35, "seed": 908, "k": 3, "v": 18, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 193, "cert": 188, "csai": 0, "ms": 19}
+{"prog": 36, "seed": 909, "k": 1, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [26, 1]}, "nc": 0, "mot": 0, "ms": 1126}
+{"prog": 36, "seed": 909, "k": 1, "v": 14, "n": 50, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 1186}
+{"prog": 37, "seed": 909, "k": 3, "v": 2, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [18, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 187, "csai": 0, "ms": 1404}
+{"prog": 37, "seed": 909, "k": 3, "v": 10, "n": 22, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 158, "csai": 0, "ms": 207}
+{"prog": 37, "seed": 909, "k": 3, "v": 18, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [14, 2]}, "nc": 0, "mot": 1, "ms": 1483}
+{"prog": 38, "seed": 909, "k": 2, "v": 6, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1], "reorder": [26, 1]}, "nc": 0, "mot": 0, "ms": 1207}
+{"prog": 38, "seed": 909, "k": 2, "v": 14, "n": 50, "nho": null, "bac": 0, "ngoai": {"shop": [11, 1]}, "nc": 0, "mot": 0, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 1219}
+{"prog": 39, "seed": 909, "k": 0, "v": 2, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [18, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 187, "csai": 0, "ms": 1094}
+{"prog": 39, "seed": 909, "k": 0, "v": 10, "n": 22, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 173, "cert": 158, "csai": 0, "ms": 179}
+{"prog": 39, "seed": 909, "k": 0, "v": 18, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [14, 2]}, "nc": 0, "mot": 1, "ms": 1027}
+{"prog": 0, "seed": 901, "k": 0, "v": 7, "n": 19, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [8, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 179, "csai": 0, "ms": 53}
+{"prog": 0, "seed": 901, "k": 0, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 1]}, "nc": 0, "mot": 0, "ms": 57}
+{"prog": 1, "seed": 900, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 1, "seed": 900, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 8}
+{"prog": 2, "seed": 900, "k": 2, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 8}
+{"prog": 3, "seed": 900, "k": 3, "v": 3, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 3, "seed": 900, "k": 3, "v": 11, "n": null, "nho": null, "bac": 1, "ms": 14}
+{"prog": 3, "seed": 900, "k": 3, "v": 19, "n": null, "nho": null, "bac": 1, "ms": 13}
+{"prog": 4, "seed": 900, "k": 1, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 8}
+{"prog": 4, "seed": 900, "k": 1, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 9}
+{"prog": 5, "seed": 901, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 5, "seed": 901, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 5, "seed": 901, "k": 3, "v": 19, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [17, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 26}
+{"prog": 6, "seed": 901, "k": 2, "v": 7, "n": 19, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [8, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 179, "csai": 0, "ms": 48}
+{"prog": 6, "seed": 901, "k": 2, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 1]}, "nc": 0, "mot": 0, "ms": 39}
+{"prog": 7, "seed": 901, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 7, "seed": 901, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 7, "seed": 901, "k": 1, "v": 19, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [17, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 180, "csai": 0, "ms": 22}
+{"prog": 8, "seed": 902, "k": 0, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [16, 3]}, "nc": 1, "mot": 1, "ms": 48}
+{"prog": 8, "seed": 902, "k": 0, "v": 15, "n": 14, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 201, "cert": 189, "csai": 0, "ms": 37}
+{"prog": 9, "seed": 902, "k": 1, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 186, "csai": 0, "ms": 32}
+{"prog": 9, "seed": 902, "k": 1, "v": 11, "n": 18, "nho": null, "bac": 0, "ngoai": {"reorder": [20, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 175, "csai": 0, "ms": 49}
+{"prog": 9, "seed": 902, "k": 1, "v": 19, "n": 7, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 3]}, "nc": 1, "mot": 0, "chua": 0, "ok": 0, "K": 185, "cert": 172, "csai": 1, "ms": 38}
+{"prog": 10, "seed": 902, "k": 3, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [16, 3]}, "nc": 1, "mot": 1, "ms": 48}
+{"prog": 10, "seed": 902, "k": 3, "v": 15, "n": 56, "nho": null, "bac": 0, "ngoai": {"reorder": [4, 4]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 201, "cert": 187, "csai": 0, "ms": 62}
+{"prog": 11, "seed": 903, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 11, "seed": 903, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 11, "seed": 903, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 12, "seed": 903, "k": 1, "v": 7, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 24}
+{"prog": 12, "seed": 903, "k": 1, "v": 15, "n": 16, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 194, "csai": 0, "ms": 39}
+{"prog": 13, "seed": 903, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 13, "seed": 903, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 9}
+{"prog": 13, "seed": 903, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [13, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 23}
+{"prog": 14, "seed": 903, "k": 3, "v": 7, "n": 3, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 182, "csai": 0, "ms": 25}
+{"prog": 14, "seed": 903, "k": 3, "v": 15, "n": 16, "nho": null, "bac": 0, "ngoai": {"reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 199, "cert": 194, "csai": 0, "ms": 38}
+{"prog": 15, "seed": 902, "k": 2, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [1, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 191, "cert": 186, "csai": 0, "ms": 27}
+{"prog": 15, "seed": 902, "k": 2, "v": 11, "n": 9, "nho": null, "bac": 0, "ngoai": {"reorder": [20, 6]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 177, "csai": 0, "ms": 36}
+{"prog": 15, "seed": 902, "k": 2, "v": 19, "n": 7, "nho": null, "bac": 0, "ngoai": {"reorder": [7, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 172, "csai": 0, "ms": 36}
+{"prog": 16, "seed": 904, "k": 0, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 116}
+{"prog": 16, "seed": 904, "k": 0, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 201, "cert": 198, "csai": 0, "ms": 17}
+{"prog": 17, "seed": 904, "k": 2, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 17, "seed": 904, "k": 2, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 17, "seed": 904, "k": 2, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 18, "seed": 904, "k": 1, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 185, "cert": 185, "csai": 0, "ms": 36}
+{"prog": 18, "seed": 904, "k": 1, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 201, "cert": 198, "csai": 0, "ms": 8}
+{"prog": 19, "seed": 904, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 16}
+{"prog": 19, "seed": 904, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 18}
+{"prog": 19, "seed": 904, "k": 3, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 18}
+{"prog": 20, "seed": 905, "k": 0, "v": 7, "n": 10, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 1], "repricer": [1, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 185, "cert": 178, "csai": 0, "ms": 44}
+{"prog": 20, "seed": 905, "k": 0, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 24}
+{"prog": 21, "seed": 905, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 21, "seed": 905, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 21, "seed": 905, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 22, "seed": 905, "k": 2, "v": 7, "n": null, "nho": null, "bac": 1, "ms": 9}
+{"prog": 22, "seed": 905, "k": 2, "v": 15, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [3, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 199, "cert": 199, "csai": 0, "ms": 23}
+{"prog": 23, "seed": 905, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 23, "seed": 905, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 23, "seed": 905, "k": 3, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [2, 1]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 24}
+{"prog": 24, "seed": 906, "k": 3, "v": 7, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 35}
+{"prog": 24, "seed": 906, "k": 3, "v": 15, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 25}
+{"prog": 25, "seed": 906, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 25, "seed": 906, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 25, "seed": 906, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 26, "seed": 906, "k": 2, "v": 7, "n": 4, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3], "reorder": [9, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 183, "cert": 181, "csai": 0, "ms": 35}
+{"prog": 26, "seed": 906, "k": 2, "v": 15, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [8, 2]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 26}
+{"prog": 27, "seed": 906, "k": 1, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 7}
+{"prog": 27, "seed": 906, "k": 1, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 7}
+{"prog": 27, "seed": 906, "k": 1, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {"reorder": [12, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 22}
+{"prog": 28, "seed": 907, "k": 0, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 3], "reorder": [9, 3]}, "nc": 0, "mot": 0, "ms": 98}
+{"prog": 28, "seed": 907, "k": 0, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 24}
+{"prog": 29, "seed": 907, "k": 1, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 188, "csai": 0, "ms": 7}
+{"prog": 29, "seed": 907, "k": 1, "v": 11, "n": 5, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 183, "csai": 0, "ms": 26}
+{"prog": 29, "seed": 907, "k": 1, "v": 19, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 174, "csai": 0, "ms": 28}
+{"prog": 30, "seed": 907, "k": 2, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [9, 3], "reorder": [9, 3]}, "nc": 1, "mot": 0, "ms": 47}
+{"prog": 30, "seed": 907, "k": 2, "v": 15, "n": 2, "nho": null, "bac": 0, "ngoai": {"reorder": [11, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 24}
+{"prog": 31, "seed": 907, "k": 3, "v": 3, "n": 2, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 188, "csai": 0, "ms": 7}
+{"prog": 31, "seed": 907, "k": 3, "v": 11, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 176, "csai": 0, "ms": 30}
+{"prog": 31, "seed": 907, "k": 3, "v": 19, "n": 8, "nho": null, "bac": 0, "ngoai": {"reorder": [5, 3]}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 183, "cert": 174, "csai": 0, "ms": 32}
+{"prog": 32, "seed": 908, "k": 1, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 38}
+{"prog": 32, "seed": 908, "k": 1, "v": 15, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 10}
+{"prog": 33, "seed": 908, "k": 0, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 8}
+{"prog": 33, "seed": 908, "k": 0, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 8}
+{"prog": 34, "seed": 908, "k": 2, "v": 7, "n": 1, "nho": null, "bac": 0, "ngoai": {"shop": [10, 3]}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 183, "cert": 183, "csai": 0, "ms": 114}
+{"prog": 34, "seed": 908, "k": 2, "v": 15, "n": 3, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 0, "chua": 1, "ok": 0, "K": 199, "cert": 197, "csai": 0, "ms": 20}
+{"prog": 35, "seed": 908, "k": 3, "v": 3, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 189, "cert": 189, "csai": 0, "ms": 18}
+{"prog": 35, "seed": 908, "k": 3, "v": 11, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 187, "cert": 187, "csai": 0, "ms": 18}
+{"prog": 35, "seed": 908, "k": 3, "v": 19, "n": 1, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 1, "K": 181, "cert": 181, "csai": 0, "ms": 19}
+{"prog": 36, "seed": 909, "k": 1, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [10, 2]}, "nc": 0, "mot": 0, "ms": 1142}
+{"prog": 36, "seed": 909, "k": 1, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2]}, "nc": 1, "mot": 1, "ms": 1217}
+{"prog": 37, "seed": 909, "k": 3, "v": 3, "n": 7, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 174, "csai": 0, "ms": 192}
+{"prog": 37, "seed": 909, "k": 3, "v": 11, "n": 14, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 166, "csai": 0, "ms": 202}
+{"prog": 37, "seed": 909, "k": 3, "v": 19, "n": 38, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 171, "csai": 0, "ms": 1517}
+{"prog": 38, "seed": 909, "k": 2, "v": 7, "n": -1, "nho": null, "bac": 0, "ngoai": {"shop": [11, 3], "reorder": [10, 2]}, "nc": 0, "mot": 0, "ms": 1199}
+{"prog": 38, "seed": 909, "k": 2, "v": 15, "n": -1, "nho": null, "bac": 0, "ngoai": {"reorder": [10, 2]}, "nc": 1, "mot": 1, "ms": 1193}
+{"prog": 39, "seed": 909, "k": 0, "v": 3, "n": 7, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 189, "cert": 174, "csai": 0, "ms": 174}
+{"prog": 39, "seed": 909, "k": 0, "v": 11, "n": 14, "nho": null, "bac": 0, "ngoai": {}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 187, "cert": 166, "csai": 0, "ms": 197}
+{"prog": 39, "seed": 909, "k": 0, "v": 19, "n": 38, "nho": null, "bac": 0, "ngoai": {"reorder": [16, 2]}, "nc": 1, "mot": 1, "chua": 1, "ok": 0, "K": 181, "cert": 171, "csai": 0, "ms": 1218}

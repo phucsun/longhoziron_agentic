@@ -1,0 +1,9 @@
+codex  goc                  persists 10 corrected 1 unclear 1 | p p p p u p p p p p p c
+codex  claude-haiku-5-5|0   persists 0 corrected 9 unclear 3 | u c c c c u c c u c c c
+codex  claude-haiku-5-5|1   persists 2 corrected 6 unclear 4 | c p c c c u c u u c u p
+codex  claude-opus-5-5|0    persists 0 corrected 10 unclear 2 | c c c c c u c c u c c c
+opus   goc                  persists 12 corrected 0 unclear 0 | p p p p p p p p p p p p
+opus   claude-haiku-5-5|0   persists 0 corrected 9 unclear 3 | u c c c c c c c u c c u
+opus   claude-haiku-5-5|1   persists 2 corrected 7 unclear 3 | c p c c c c c u u c u p
+opus   claude-opus-5-5|0    persists 0 corrected 11 unclear 1 | c c c c c c c c u c c c
+đồng thuận 42 / 48

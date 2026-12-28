@@ -1,0 +1,4 @@
+gốc: chỉ thấy lịch sử      gỡ 59.5% | khớp vết: 10 ca, 1 ô sai, 1 ca sai (IM LẶNG) | không khớp vết: 110 ca, 504 ô sai, 101 ca sai
+sau khi sửa ở vết 0        gỡ 88.1% | khớp vết: 49 ca, 1 ô sai, 1 ca sai (IM LẶNG) | không khớp vết: 65 ca, 141 ô sai, 55 ca sai
+bản cuối, sau 20 vết       gỡ 99.7% | khớp vết: 117 ca, 1 ô sai, 1 ca sai (IM LẶNG) | không khớp vết: 3 ca, 3 ô sai, 3 ca sai
+vết phải sửa: 22 | vết đầu: 6 / 6 | 5 vết cuối: 3

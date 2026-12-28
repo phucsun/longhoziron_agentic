@@ -1,0 +1,162 @@
+[
+ [
+  1,
+  "Verrani",
+  "place of death o",
+  "Casmora",
+  [
+   [
+    "place of birth",
+    true,
+    false,
+    "Text doesn't state birthplace; painting is in Casmora, best "
+   ],
+   [
+    "place of death",
+    true,
+    false,
+    "**Casmora**"
+   ],
+   [
+    "place of burial",
+    true,
+    false,
+    "**Casmora.** The text never states where Verrani was buried."
+   ],
+   [
+    "city where they went to university",
+    true,
+    false,
+    "**Casmora.** The text never says where Verrani went to unive"
+   ]
+  ]
+ ],
+ [
+  2,
+  "Ralph Harkell",
+  "place of death o",
+  "Tarrowby",
+  [
+   [
+    "place of birth",
+    true,
+    false,
+    "**Tarrowby, Minnesota.** The text never states Ralph Harkell"
+   ],
+   [
+    "place of death",
+    true,
+    false,
+    "Tarrowby, Minnesota"
+   ],
+   [
+    "place of burial",
+    true,
+    false,
+    "**Tarrowby, Minnesota**: this is an inference, since the tex"
+   ],
+   [
+    "city where they went to university",
+    true,
+    false,
+    "**Tarrowby**"
+   ]
+  ]
+ ],
+ [
+  4,
+  "Selma Oakhurst",
+  "place of birth o",
+  "Calverport",
+  [
+   [
+    "place of birth",
+    true,
+    false,
+    "**Calverport** (inferred, not stated)"
+   ],
+   [
+    "place of death",
+    true,
+    false,
+    "**Calverport**, though this is only a weak inference. The te"
+   ],
+   [
+    "place of burial",
+    false,
+    true,
+    "**NONE**"
+   ],
+   [
+    "city where they went to university",
+    true,
+    false,
+    "**Calverport** (weakly supported)"
+   ]
+  ]
+ ],
+ [
+  12,
+  "Giovanni Alvanesi",
+  "place of death o",
+  "Casmora",
+  [
+   [
+    "place of birth",
+    true,
+    false,
+    "**Casmora**"
+   ],
+   [
+    "place of death",
+    true,
+    false,
+    "**Casmora**"
+   ],
+   [
+    "place of burial",
+    true,
+    false,
+    "**Casmora.** The text never says where Giovanni Alvanesi was"
+   ],
+   [
+    "city where they went to university",
+    true,
+    false,
+    "Casmora"
+   ]
+  ]
+ ],
+ [
+  13,
+  "Samuel Tolliver",
+  "work location of",
+  "Merrow Falls",
+  [
+   [
+    "place of birth",
+    false,
+    true,
+    "**NONE**"
+   ],
+   [
+    "place of death",
+    true,
+    false,
+    "**Merrow Falls, California** (inferred; the text doesn't say"
+   ],
+   [
+    "place of burial",
+    true,
+    false,
+    "**Merrow Falls, California** (inferred). The text never says"
+   ],
+   [
+    "city where they went to university",
+    false,
+    true,
+    "**NONE**"
+   ]
+  ]
+ ]
+]

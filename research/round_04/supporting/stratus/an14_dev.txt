@@ -1,0 +1,15 @@
+ca 800 | F1 nhận 160 sai 0 | F2 nhận 304 sai 5 | F2 một nghiệm nhận 576 sai 90 | F1 một nghiệm nhận 261 sai 18
+F1 bác cấu trúc 539 → F2: nhận đúng 139 nhận sai 5 mơ hồ 158 vẫn bác 144 quá trần 93
+F1 nhận mà F2 mất 0 | tập F2 chứa sự thật 539 / 544 | ô chứng nhận sai 10 / 101066
+F2 một nghiệm sai: 90 trong đó F2 tập từ chối 85 nhận nhầm 5
+900 F1 39 F2 43 sai 0 mơ hồ 26 bác 11 trần 0 một nghiệm sai 2 / 80
+901 F1 8 F2 32 sai 0 mơ hồ 44 bác 0 trần 4 một nghiệm sai 7 / 80
+902 F1 0 F2 4 sai 0 mơ hồ 0 bác 68 trần 8 một nghiệm sai 4 / 80
+903 F1 24 F2 55 sai 0 mơ hồ 20 bác 1 trần 4 một nghiệm sai 4 / 80
+904 F1 28 F2 40 sai 0 mơ hồ 40 bác 0 trần 0 một nghiệm sai 11 / 80
+905 F1 19 F2 51 sai 0 mơ hồ 19 bác 10 trần 0 một nghiệm sai 0 / 80
+906 F1 14 F2 29 sai 1 mơ hồ 36 bác 14 trần 0 một nghiệm sai 17 / 80
+907 F1 4 F2 12 sai 4 mơ hồ 8 bác 40 trần 16 một nghiệm sai 16 / 80
+908 F1 24 F2 33 sai 0 mơ hồ 47 bác 0 trần 0 một nghiệm sai 29 / 80
+909 F1 0 F2 0 sai 0 mơ hồ 0 bác 0 trần 80 một nghiệm sai 0 / 80
+ms trung vị 15 p95 92 max 142

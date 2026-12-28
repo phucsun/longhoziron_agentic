@@ -1,0 +1,80 @@
+random2 462 371 387 960 524 130 22 632
+model2 465 369 432 688 529 125 19 635
+decision2 474 370 441 348 531 123 7 647
+stable cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 33 6 0 441 487
+late cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 91 20 110 0 350 487
+guard 474 426 373 348 594 60 7 647
+stable cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 101 6 0 373 468
+late cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 53 54 0 373 468
+robust 472 462 438 413 631 23 10 644
+stable cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 34 8 0 438 578
+late cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 24 18 0 438 578
+modelGuard 465 449 411 688 611 43 19 635
+stable cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 54 15 0 411 533
+late cert false, full uncert, partial w reduced damage, unresolved same/worse, strict successes, strict writes 0 38 31 0 411 533
+randomGuard 462 411 353 960 567 87 22 632
+robust0fixed 436 333 225 0 480 174 53 601
+entropy0fixed 436 333 225 0 480 174 53 601
+ec20fixed 436 333 225 0 480 174 53 601
+robust1fixed 461 430 380 480 593 61 22 632
+entropy1fixed 457 410 340 480 567 87 28 626
+ec21fixed 460 425 371 480 587 67 24 630
+robust2fixed 472 462 438 960 631 23 10 644
+entropy2fixed 465 449 411 960 611 43 19 635
+ec22fixed 470 460 427 960 625 29 13 641
+robust modelGuard stable 7 473 0 1.458 0.015625
+(71, [0.52, 2.71], 0.015625)
+(217, [0.47, 2.67], 0.015625)
+robust modelGuard late 13 467 0 2.708 0.000244
+(71, [1.3, 4.44], 0.000977)
+(217, [1.3, 4.38], 0.000488)
+robust modelGuard cert 27 453 0 5.625 0.0
+(71, [3.47, 8.51], 1e-06)
+(217, [3.62, 8.02], 0.0)
+robust decision2 stable 0 478 2 -0.417 0.5
+(71, [-1.15, 0.0], 0.5)
+(217, [-1.12, 0.0], 0.5)
+robust decision2 late 93 386 1 19.167 0.0
+(71, [9.47, 29.45], 0.0)
+(217, [11.34, 27.65], 0.0)
+robust decision2 cert 10 457 13 -0.625 0.677639
+(71, [-2.74, 1.44], 0.691655)
+(217, [-2.65, 1.31], 0.677639)
+robust2fixed entropy2fixed late 13 467 0 2.708 0.000244
+(71, [1.3, 4.44], 0.000977)
+(217, [1.3, 4.38], 0.000488)
+robust2fixed ec22fixed late 2 478 0 0.417 0.5
+(71, [0.0, 1.14], 0.5)
+(217, [0.0, 1.1], 0.5)
+strata stable
+(True, True) 465 Counter({0: 457, 1: 6, 2: 2}) Counter({1: 242, 2: 223}) 960000
+(True, False) 7 Counter({1: 5, 2: 2}) Counter({2: 6, 1: 1}) 960018
+(False, False) 8 Counter({0: 7, 1: 1}) Counter({2: 7, 1: 1}) 960046
+strata late
+(True, True) 449 Counter({0: 449}) Counter({1: 240, 2: 209}) 960000
+(False, False) 18 Counter({0: 15, 1: 3}) Counter({2: 17, 1: 1}) 960010
+(True, False) 13 Counter({1: 9, 2: 4}) Counter({2: 10, 1: 3}) 960018
+cap robust 1 480 333 436 174 53 601
+cap robust 2 614 445 469 40 13 641
+cap robust 3 631 462 472 23 10 644
+cap modelGuard 1 480 333 436 174 53 601
+cap modelGuard 2 599 437 464 55 20 634
+cap modelGuard 3 611 449 465 43 19 635
+cap decision2 1 480 333 436 174 53 601
+cap decision2 2 526 365 473 128 8 646
+cap decision2 3 531 370 474 123 7 647
+cap guard 1 480 333 436 174 53 601
+cap guard 2 583 415 471 71 10 644
+cap guard 3 594 426 474 60 7 647
+cap entropy2fixed 1 480 333 436 174 53 601
+cap entropy2fixed 2 599 437 464 55 20 634
+cap entropy2fixed 3 611 449 465 43 19 635
+cap robust2fixed 1 480 333 436 174 53 601
+cap robust2fixed 2 614 445 469 40 13 641
+cap robust2fixed 3 631 462 472 23 10 644
+cap ec22fixed 1 480 333 436 174 53 601
+cap ec22fixed 2 610 445 468 44 15 639
+cap ec22fixed 3 625 460 470 29 13 641
+robust decision2 safe 91 389 0 18.958 0.0
+(71, [9.47, 28.89], 0.0)
+(217, [11.33, 27.2], 0.0)

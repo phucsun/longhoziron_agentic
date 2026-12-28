@@ -1,0 +1,8 @@
+# Đề xuất độc lập của Claude (viết xong TRƯỚC khi đọc L94_answer.md)
+1. Chẩn đoán: trong EXEC-26, nhật ký gần như đủ (trần 99,5% với đúng họ luật; 98,6% khi chỉ nhận ô nhất trí trong họ rộng). Nút thắt là lớp giả thuyết, không phải thông tin bị mất. Môi trường này KHÔNG phân xử được C.
+2. A ⊆ B ⊆ C về tập chính sách, nên dưới tối ưu Bayes C ≥ B ≥ A là hiển nhiên. Câu hỏi thật là khi nào hơn NGHIÊM NGẶT sau khi trừ chi phí, và khi nào chính sách triển khai được đạt tới.
+3. Nếu mọi truy vấn có thể hỏi trước lỗi cũng hỏi được sau lỗi, với cùng giá, cùng câu trả lời, và hoãn không gây hại, thì hỏi sau luôn không kém (chỉ trả khi có lỗi). C chỉ hơn B khi thông tin DỄ HỎNG (đầu vào phản thực không tái tạo được, trạng thái ẩn bị ghi đè, hậu quả bất khả đảo) hoặc khi hỏi sau đắt hơn.
+4. Tính đảo được của trạng thái khác khả năng phục hồi: có thể ghi được mọi ô mà không biết phải ghi gì; và ngược lại biết đích mà không với tới.
+5. Cơ chế đề xuất: tập truy vấn phản thực Q(a) = các lần gọi bên ghi mà R(0) cần nhưng lịch sử sau a sẽ không chứa. Trừ phần tập cơ chế hiện tại đã xác định, trừ phần tái tạo được sau lỗi. Phần còn lại Π(a) là "nợ thông tin dễ hỏng". Trong các hành động cùng hoàn thành nhiệm vụ, chọn min p·giá trị(Π(a)) + chi phí. Giữ một nhóm đối chứng không bị can thiệp là cách rẻ để giảm Π khi luật dùng chung giữa các đơn vị (điều kiện chồng lấn của suy luận nhân quả).
+6. Phản ví dụ của chính nó: p nhỏ; truy vấn tái tạo được; cơ chế thay đổi theo thời gian; lỗi nằm ở chỗ không dự kiến; nhóm đối chứng bị nhiễu chéo.
+7. Đối thủ: POMDP có trạng thái ẩn gồm cơ chế và thế giới song sinh giải hết về hình thức. Tính mới nếu có chỉ nằm ở việc tính Π(a) không cần lập kế hoạch toàn cục.

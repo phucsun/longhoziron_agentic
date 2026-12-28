@@ -1,0 +1,20 @@
+
+## khớp 0–140 → đo 140–256: 447 vòng, 116 câu
+  M0 chỉ điểm sau sổ                         đường   +0.0% [+0.0;+0.0] | triển khai 1.03 chunk, giữ 93.8% | chunk +0.0% [+0.0;+0.0], giữ +0.0 [+0.0;+0.0]
+  + số vòng                                  đường  -12.6% [-24.4;-1.5] | triển khai 1.30 chunk, giữ 97.4% | chunk +25.9% [+16.7;+37.4], giữ +3.6 [+1.0;+6.5]
+  + độ giống truy vấn cũ                     đường   -6.4% [-23.3;+7.2] | triển khai 1.27 chunk, giữ 96.4% | chunk +23.7% [+12.5;+34.2], giữ +2.6 [+0.5;+5.2]
+  + số vòng, độ giống                        đường   -9.0% [-25.9;+4.4] | triển khai 1.30 chunk, giữ 96.4% | chunk +26.7% [+14.7;+39.1], giữ +2.6 [+0.5;+5.2]
+  G đủ (thêm có tin vòng trước, điểm max)    đường   -8.5% [-25.3;+5.0] | triển khai 1.28 chunk, giữ 96.4% | chunk +24.3% [+13.1;+36.1], giữ +2.6 [+0.5;+5.2]
+  mốc: bỏ vòng khi truy vấn lặp (≥0,8)       đường   +9.1% [-14.6;+34.5] | triển khai 1.01 chunk, giữ 92.7% | chunk -2.0% [-10.2;+4.8], giữ -1.0 [-2.6;+0.0]
+  ORACLE đã đủ bằng chứng                    đường  -22.7% [-33.2;-12.8] | triển khai 0.85 chunk, giữ 93.8% | chunk -17.0% [-25.1;-9.3], giữ +0.0 [+0.0;+0.0]
+  ORACLE vòng vô ích                         đường  -42.3% [-52.8;-29.2] | triển khai 0.66 chunk, giữ 93.8% | chunk -36.3% [-44.6;-25.2], giữ +0.0 [+0.0;+0.0]
+
+## khớp 140–256 → đo 0–140: 551 vòng, 140 câu
+  M0 chỉ điểm sau sổ                         đường   +0.0% [+0.0;+0.0] | triển khai 1.66 chunk, giữ 99.1% | chunk +0.0% [+0.0;+0.0], giữ +0.0 [+0.0;+0.0]
+  + số vòng                                  đường   +1.0% [-12.2;+16.0] | triển khai 1.27 chunk, giữ 96.9% | chunk -23.5% [-29.6;-16.2], giữ -2.2 [-4.5;-0.4]
+  + độ giống truy vấn cũ                     đường   +1.4% [-10.5;+16.0] | triển khai 1.56 chunk, giữ 99.6% | chunk -5.9% [-11.4;+0.7], giữ +0.4 [+0.0;+1.4]
+  + số vòng, độ giống                        đường   +2.3% [-10.8;+21.9] | triển khai 1.36 chunk, giữ 97.3% | chunk -18.0% [-24.8;-9.6], giữ -1.8 [-4.1;+0.4]
+  G đủ (thêm có tin vòng trước, điểm max)    đường   +3.8% [-10.3;+23.0] | triển khai 1.45 chunk, giữ 98.7% | chunk -12.7% [-19.0;-4.7], giữ -0.4 [-2.2;+1.3]
+  mốc: bỏ vòng khi truy vấn lặp (≥0,8)       đường   +3.9% [-10.2;+47.5] | triển khai 1.74 chunk, giữ 98.7% | chunk +5.0% [-0.8;+11.9], giữ -0.4 [-2.2;+0.9]
+  ORACLE đã đủ bằng chứng                    đường  -20.1% [-27.6;-11.4] | triển khai 1.26 chunk, giữ 99.1% | chunk -23.7% [-30.3;-15.0], giữ +0.0 [+0.0;+0.0]
+  ORACLE vòng vô ích                         đường  -39.6% [-48.4;-29.7] | triển khai 0.92 chunk, giữ 99.1% | chunk -44.6% [-52.2;-34.8], giữ +0.0 [+0.0;+0.0]

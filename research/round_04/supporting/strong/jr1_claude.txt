@@ -1,0 +1,24 @@
+3hop1__593288_720914_411 22 | FULL1[**22**] SEQ0[22 times (between 1361] OPEN0[NONE] OPENL0[**22 times** (between ] FWD0[22 times (between 1361] TWO0[22 times (between 1361]
+4hop1__94201_642284_1319 Treaty of Paris | FULL1[**Treaty of Paris**] SEQ1[Treaty of Paris] OPEN0[NONE] OPENL1[Treaty of Paris] FWD1[Treaty of Paris] TWO1[Treaty of Paris]
+3hop1__136016_87694_1241 1952 | FULL0[Leeds Minster: St Pete] SEQ0[22 February 2001] OPEN0[NONE] OPENL1[**1952**] FWD0[1952 (the post was las] TWO0[1952 (the post was las]
+3hop1__254856_400692_514 Casa Loma | FULL1[**Casa Loma**] SEQ0[NONE] OPEN0[NONE] OPENL1[**Casa Loma**] FWD0[NONE] TWO0[NONE]
+4hop1__668178_765799_282 Green Bay | FULL1[**Green Bay**] SEQ1[Green Bay] OPEN0[NONE] OPENL1[**Green Bay**] FWD0[Windhoek] TWO0[Windhoek]
+3hop1__136016_87694_6441 11 February 1929 | FULL0[Leeds Minster → Saint ] SEQ1[11 February 1929] OPEN0[NONE] OPENL1[11 February 1929] FWD0[NONE] TWO0[11 February 1929 (Late]
+4hop1__40316_497223_1584 built on 16-bit architectures  | FULL1[Improved graphics and ] SEQ0[Improved graphics and ] OPEN0[NONE] OPENL0[16-bit architecture wi] FWD0[Improved graphics and ] TWO0[Improved graphics and ]
+3hop1__159728_91191_1566 Khawlah bint Ja'far | FULL1[**Fatimah**] SEQ0[Elizabeth Bennet] OPEN1[Fatimah] OPENL1[Fatimah] FWD1[Fatimah] TWO1[Fatimah]
+3hop1__106688_160713_772 the country of India | FULL1[**The country of India] SEQ1[The country of India (] OPEN0[NONE] OPENL1[India] FWD1[The country of India (] TWO1[The country of India (]
+3hop1__222979_40769_6404 Sales began worldwide in April | FULL1[**April 2012**] SEQ0[April 2012 (facelift u] OPEN0[2012 (facelift unveile] OPENL1[2012] FWD0[2012 (facelift unveile] TWO0[2012 (facelift unveile]
+3hop1__672543_503371_217 built in the 15th century | FULL1[**15th century**] SEQ1[15th century] OPEN0[NONE] OPENL1[15th century] FWD1[15th century] TWO1[15th century]
+3hop1__843207_755530_880 passes over the Rio di Palazzo | FULL0[**Over the Rio di Pala] SEQ0[Over the Rio di Palazz] OPEN0[NONE] OPENL0[Over the Rio di Palazz] FWD0[Over the Rio di Palazz] TWO0[Over the Rio di Palazz]
+4hop1__61681_53706_79590 Rio Linda | FULL1[**Rio Linda**] SEQ0[NONE] OPEN0[NONE] OPENL0[**Kentucky**, though t] FWD0[NONE] TWO0[NONE]
+3hop1__337705_132457_476 Toronto Coach Terminal | FULL1[Toronto Coach Terminal] SEQ1[Toronto Coach Terminal] OPEN0[Toronto Coach Terminal] OPENL1[Toronto Coach Terminal] FWD0[Toronto Coach Terminal] TWO0[Toronto Coach Terminal]
+3hop1__79039_131926_8715 rises in northern Minnesota an | FULL1[Southwards] SEQ1[Southwards] OPEN1[southwards] OPENL1[southwards] FWD1[southwards] TWO1[southwards]
+3hop1__21282_692112_2368 GDR | FULL1[**East Germany**] SEQ1[East Germany (GDR)] OPEN0[NONE] OPENL0[Merkel is a German cit] FWD1[East Germany (GDR)] TWO1[East Germany (GDR)]
+claude 16 FULL đúng 13 độ sâu TB 1.0 token vào/ra mỗi câu 24565 193 lượt 1.0
+claude 16 SEQ đúng 8 độ sâu TB 3.25 token vào/ra mỗi câu 6226 122 lượt 3.2
+claude 16 OPEN đúng 2 độ sâu TB 1.0 token vào/ra mỗi câu 27728 1408 lượt 4.0
+claude 16 OPENL đúng 11 độ sâu TB 2.0 token vào/ra mỗi câu 29174 1487 lượt 5.0
+claude 16 FWD đúng 6 độ sâu TB 2.38 token vào/ra mỗi câu 30357 1529 lượt 5.4
+claude 16 TWO đúng 6 độ sâu TB 2.25 token vào/ra mỗi câu 30191 1537 lượt 5.2
+chỗ đứt 20 có gợi ý phải 14 gợi ý chứa vàng 8
+đọc lại trúng: FWD 8 / 22 TWO 9 / 20

@@ -1,0 +1,20 @@
+240 ca | hư hại 3026
+f5b {'sớm nhất': '40.8%', 'muộn nhất': '15.9%', 'ngẫu nhiên': '29.9%', 'tốt nhất (tiên tri)': '40.9%', 'nhóm mà sớm nhất kém tối ưu': 3, 'nhóm sớm nhất làm hại hơn hiện tại': 2}
+mien {'sớm nhất': '51.9%', 'muộn nhất': '15.9%', 'ngẫu nhiên': '33.8%', 'tốt nhất (tiên tri)': '52.0%', 'nhóm mà sớm nhất kém tối ưu': 4, 'nhóm sớm nhất làm hại hơn hiện tại': 3}
+mot {'sớm nhất': '75.4%', 'muộn nhất': '15.9%', 'ngẫu nhiên': '44.6%', 'tốt nhất (tiên tri)': '76.3%', 'nhóm mà sớm nhất kém tối ưu': 16, 'nhóm sớm nhất làm hại hơn hiện tại': 15}
+{'tổng': 1632, 'không đơn điệu (muộn hơn mà gần đích hơn)': 54, 'có t mà R(t) xa đích hơn hiện tại': 53}
+PHẦN MẤT (điểm % hư hại) theo lý do đầu tiên f5b từ chối tại t mà mien nhận:
+   ('shop', 'ca hai') +4.3 39 nhóm
+   ('-', 'lan từ thành phần khác') +2.8 134 nhóm
+   ('reorder', 'ca hai') +1.9 37 nhóm
+   ('shop', 'bac') +1.5 38 nhóm
+   ('reorder', 'bac') +1.1 22 nhóm
+   ('shop', 'ngoaile') +1.0 29 nhóm
+   ('repricer', 'ngoaile') +0.4 15 nhóm
+   ('shop', 'nguong') +0.2 4 nhóm
+   ('reorder', 'ngoaile') +0.2 5 nhóm
+   ('repricer', 'ca hai') +0.1 2 nhóm
+   ('repricer', 'nguong') +0.0 2 nhóm
+   f5b SỚM HƠN -2.5 49 nhóm
+{'ít bằng chứng nhất cho ngoại lệ = 1 đơn vị': '1.0', 'ít bằng chứng nhất cho ngoại lệ = 4 đơn vị': '0.3', 'ít bằng chứng nhất cho ngoại lệ = 3 đơn vị': '0.2', '>=6': '0.1', 'ít bằng chứng nhất cho ngoại lệ = 2 đơn vị': '0.1', 'ít bằng chứng nhất cho ngoại lệ = 5 đơn vị': '0.0'}
+1300 188 {'f5b': '48', 'mien': '61', 'mot': '84'} | 1301 165 {'f5b': '45', 'mien': '59', 'mot': '81'} | 1302 152 {'f5b': '54', 'mien': '59', 'mot': '91'} | 1303 263 {'f5b': '45', 'mien': '64', 'mot': '97'} | 1304 261 {'f5b': '23', 'mien': '44', 'mot': '66'} | 1305 217 {'f5b': '34', 'mien': '34', 'mot': '42'} | 1306 283 {'f5b': '71', 'mien': '65', 'mot': '92'} | 1307 313 {'f5b': '24', 'mien': '51', 'mot': '98'} | 1308 283 {'f5b': '44', 'mien': '67', 'mot': '100'} | 1309 276 {'f5b': '53', 'mien': '69', 'mot': '94'} | 1310 328 {'f5b': '23', 'mien': '25', 'mot': '30'} | 1311 297 {'f5b': '39', 'mien': '35', 'mot': '43'} | 

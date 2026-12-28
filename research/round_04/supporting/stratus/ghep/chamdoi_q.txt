@@ -1,0 +1,27 @@
+cơ chế đủ nhánh 12 / 12 | bản có đích: TGTQ
+
+## CHỈ SAU KHI AGENT GHI | 12 ca, ô hư hại 151
+                  | token ra | bản hợp lệ TB | đa số: gỡ, phá, ô sửa sai | chỉ sửa ô nhất trí: gỡ, phá, ô sửa sai | ca im lặng sai (mọi bản hợp lệ cùng một đáp án sai) | ca kho có bản đúng
+một chương trình  | 44802 | 1.0 | 75.5% 8 25 | 75.5% 8 25 | 8 | 4
+độc lập, 3        | 133769 | 2.9 | 77.5% 5 22 | 78.1% 4 18 | 4 | 4
+độc lập, 4        | 188367 | 3.9 | 77.5% 5 22 | 78.1% 4 18 | 4 | 4
+tự soát           | 77476 | 1.0 | 75.5% 8 25 | 75.5% 8 25 | 8 | 4
+đa dạng (h0+3)    | 105587 | 4.0 | 74.8% 7 24 | 74.2% 5 14 | 3 | 4
+có đích (h0+3)    | 119493 | 4.0 | 66.9% 17 34 | 68.2% 5 11 | 0 | 4
+có đích, không điểm| 145367 | 4.0 | 70.9% 13 32 | 67.5% 4 6 | 0 | 4
+ORACLE thực đơn   | 25620 | 1.0 | 88.7% 4 11 | 88.7% 4 11 | 5 | 7
+-- Câu 5: h0 so với từng đối thủ hợp lệ
+   độc lập, 4       {'cùng sai khác nhau': 9, 'cùng sai giống nhau': 15, 'h0 đúng, đối thủ đúng': 11} | ca sai được báo 4/8, ca đúng bị báo oan 0/4 | ô sai: 37, bị nghi 7, có đối thủ cho giá trị đúng 3; ô đúng bị nghi oan 6
+   đa dạng (h0+3)   {'cùng sai giống nhau': 13, 'h0 đúng, đối thủ đúng': 12, 'cùng sai khác nhau': 11} | ca sai được báo 5/8, ca đúng bị báo oan 0/4 | ô sai: 37, bị nghi 11, có đối thủ cho giá trị đúng 3; ô đúng bị nghi oan 8
+   có đích, không điểm {'cùng sai khác nhau': 24, 'h0 đúng, đối thủ sai (báo động giả)': 12} | ca sai được báo 8/8, ca đúng bị báo oan 4/4 | ô sai: 37, bị nghi 19, có đối thủ cho giá trị đúng 4; ô đúng bị nghi oan 31
+   có đích (h0+3)   {'cùng sai khác nhau': 24, 'h0 đúng, đối thủ sai (báo động giả)': 12} | ca sai được báo 8/8, ca đúng bị báo oan 4/4 | ô sai: 37, bị nghi 16, có đối thủ cho giá trị đúng 5; ô đúng bị nghi oan 37
+-- Rủi ro theo độ phủ, trên 147 ô h0 sửa, sai 25 | AURC (thấp là tốt); (độ phủ %, rủi ro %)
+   độc lập, 4             13.0 [(95, 12.9), (96, 13.5), (97, 14.7), (100, 17.0)]
+   đa dạng (h0+3)         11.1 [(89, 10.7), (93, 13.9), (98, 16.7), (100, 17.0)]
+   có đích, không điểm    6.7 [(76, 5.4), (85, 8.0), (98, 16.7), (100, 17.0)]
+   có đích (h0+3)         9.9 [(81, 9.2), (85, 9.6), (93, 13.2), (100, 17.0)]
+   chứng thực             6.8 [(16, 0.0), (17, 0.0), (19, 0.0), (31, 6.5), (33, 6.2), (39, 8.8), (49, 6.9)]
+   có đích + chứng thực   6.1 [(16, 0.0), (17, 0.0), (18, 0.0), (30, 4.5), (31, 4.3), (37, 7.3), (48, 5.7)]
+
+Câu 4, khâu CHỌN: chọn bản thật 8 / 26
+Câu 4, khâu SINH: trong 13 ca chưa bản nào đúng ở 3 mẫu; có bản đúng sau 6 mẫu: 0

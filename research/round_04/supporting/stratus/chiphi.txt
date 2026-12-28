@@ -1,0 +1,19 @@
+đơn giá khớp được, USD/triệu token: vào mới 8.10, vào cache 0.30, ra 20.00 | sai số tương đối lớn nhất 0.0%
+
+N=60 | một truy vấn chạy theo tập, gồm cả học lại ràng buộc: 5 ms
+  DIRECT    đúng 5/8 vào 9318 ra 2575 | 1: 12K tok, $0.13 | 2: 24K tok, $0.18 | 5: 59K tok, $0.34 | 10: 119K tok, $0.62 | 20: 238K tok, $1.16 | 50: 595K tok, $2.79
+  DIRECT_H  đúng 8/8 vào 9316 ra 5325 | 1: 15K tok, $0.18 | 2: 29K tok, $0.29 | 5: 73K tok, $0.62 | 10: 146K tok, $1.17 | 20: 293K tok, $2.26 | 50: 732K tok, $5.54
+  PROG      đúng 8/8 vào 9406 ra 3566 | 1: 13K tok, $0.15 | 2: 13K tok, $0.15 | 5: 13K tok, $0.15 | 10: 13K tok, $0.15 | 20: 13K tok, $0.15 | 50: 13K tok, $0.15
+  PROG_H    đúng 8/8 vào 9405 ra 5060 | 1: 14K tok, $0.18 | 2: 14K tok, $0.18 | 5: 14K tok, $0.18 | 10: 14K tok, $0.18 | 20: 14K tok, $0.18 | 50: 14K tok, $0.18
+
+N=240 | một truy vấn chạy theo tập, gồm cả học lại ràng buộc: 19 ms
+  DIRECT    đúng 4/5 vào 31005 ra 6837 | 1: 38K tok, $0.39 | 2: 76K tok, $0.53 | 5: 189K tok, $0.97 | 10: 378K tok, $1.70 | 20: 757K tok, $3.16 | 50: 1892K tok, $7.54
+  DIRECT_H  đúng 5/5 vào 31003 ra 12107 | 1: 43K tok, $0.49 | 2: 86K tok, $0.74 | 5: 216K tok, $1.50 | 10: 431K tok, $2.76 | 20: 862K tok, $5.27 | 50: 2156K tok, $12.81
+  PROG      đúng 5/5 vào 37185 ra 3228 | 1: 40K tok, $0.37 | 2: 40K tok, $0.37 | 5: 40K tok, $0.37 | 10: 40K tok, $0.37 | 20: 40K tok, $0.37 | 50: 40K tok, $0.37
+  PROG_H    đúng 5/5 vào 31093 ra 5806 | 1: 37K tok, $0.37 | 2: 37K tok, $0.37 | 5: 37K tok, $0.37 | 10: 37K tok, $0.37 | 20: 37K tok, $0.37 | 50: 37K tok, $0.37
+
+N=480 | một truy vấn chạy theo tập, gồm cả học lại ràng buộc: 57 ms
+  DIRECT    đúng 4/5 vào 59509 ra 9408 | 1: 69K tok, $0.67 | 2: 138K tok, $0.88 | 5: 345K tok, $1.49 | 10: 689K tok, $2.52 | 20: 1378K tok, $4.58 | 50: 3446K tok, $10.77
+  DIRECT_H  đúng 5/5 vào 83584 ra 19922 | 1: 104K tok, $1.08 | 2: 207K tok, $1.50 | 5: 518K tok, $2.77 | 10: 1035K tok, $4.89 | 20: 2070K tok, $9.12 | 50: 5175K tok, $21.83
+  PROG      đúng 5/5 vào 95695 ra 2786 | 1: 98K tok, $0.83 | 2: 98K tok, $0.83 | 5: 98K tok, $0.83 | 10: 98K tok, $0.83 | 20: 98K tok, $0.83 | 50: 98K tok, $0.83
+  PROG_H    đúng 5/5 vào 95695 ra 7165 | 1: 103K tok, $0.92 | 2: 103K tok, $0.92 | 5: 103K tok, $0.92 | 10: 103K tok, $0.92 | 20: 103K tok, $0.92 | 50: 103K tok, $0.92

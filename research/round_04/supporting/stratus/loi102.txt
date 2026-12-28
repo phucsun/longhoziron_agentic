@@ -1,0 +1,12 @@
+14 ('ngưỡng tồn kho', 'cờ tại đúng sự kiện')
+45 ('nội dung nhánh chưa từng thấy (status backorder)', 'cờ tại đúng sự kiện')
+2 ('sai phụ thuộc/biểu thức lá (price thay cho cost)', 'KHÔNG cờ tại sự kiện lệch (chỉ cờ do chỗ khác)')
+2 ('sai phụ thuộc/biểu thức lá (price thay cho cost)', 'KHÔNG cờ tại sự kiện lệch, chưa có cờ nào')
+29 ('sai phụ thuộc/biểu thức lá (price thay cho cost)', 'cờ tại đúng sự kiện')
+1 ('số học lá: làm tròn sai', 'KHÔNG cờ tại sự kiện lệch (chỉ cờ do chỗ khác)')
+4 ('số học lá: làm tròn sai', 'KHÔNG cờ tại sự kiện lệch, chưa có cờ nào')
+5 ('số học lá: làm tròn sai', 'cờ tại đúng sự kiện')
+ngưỡng tồn kho | chương trình 3 | vết nguồn 3
+nội dung nhánh chưa từng thấy (status backorder) | chương trình 7 | vết nguồn 4
+sai phụ thuộc/biểu thức lá (price thay cho cost) | chương trình 2 | vết nguồn 1
+số học lá: làm tròn sai | chương trình 1 | vết nguồn 1

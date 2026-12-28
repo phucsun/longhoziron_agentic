@@ -1,0 +1,62 @@
+[
+ {
+  "id": "3hop1__593288_720914_41132",
+  "j": 2,
+  "q": "place of death of Titian",
+  "gold": "Venice",
+  "x": 5,
+  "has": true,
+  "loose": 1,
+  "two": 1,
+  "neg_none": 1,
+  "text_has": 1
+ },
+ {
+  "id": "4hop1__94201_642284_131926_13165",
+  "j": 2,
+  "q": "place of death of Ralph Rapson",
+  "gold": "Minneapolis",
+  "x": 1,
+  "has": true,
+  "loose": 1,
+  "two": 1,
+  "neg_none": null,
+  "text_has": 1
+ },
+ {
+  "id": "3hop1__254856_400692_51423",
+  "j": 2,
+  "q": "place of birth of Serena Ryder",
+  "gold": "Toronto",
+  "x": 6,
+  "has": false,
+  "loose": 1,
+  "two": 0,
+  "neg_none": 1,
+  "text_has": 1
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "j": 2,
+  "q": "capital of of Appleton",
+  "gold": "Outagamie County",
+  "x": 6,
+  "has": false,
+  "loose": 0,
+  "two": 0,
+  "neg_none": 1,
+  "text_has": 1
+ },
+ {
+  "id": "4hop1__668178_765799_282674_759393",
+  "j": 3,
+  "q": "shares border with of Outagamie County",
+  "gold": "Brown County",
+  "x": 20,
+  "has": false,
+  "loose": 1,
+  "two": 0,
+  "neg_none": 1,
+  "text_has": 1
+ }
+]

@@ -1,0 +1,34 @@
+
+## đo 140–256
+  M0 chỉ điểm sau sổ                         AUC 0.848 | 88 trúng, 243 vô ích | loại được {90: '68%', 95: '53%', 97: '25%', 99: '21%'}
+      đuôi ('2wiki-7814', 5) P=0.035 còn thiếu điểm max 0.41, giống 0.50 | Babylon dynasty king father death location
+      đuôi ('2wiki-9883', 1) P=0.037 còn thiếu điểm max 0.42, giống 0.12 | Shyam Ramsay Tulsi Ramsay nationality country Bollywood director
+      đuôi ('hqa-116', 1) P=0.041 còn thiếu điểm max 0.44, giống 0.33 | Suicide debut album 1977 Ghost Rider song Marvel Comics
+      đuôi ('2wiki-6455', 1) P=0.102 còn thiếu điểm max 0.63, giống 0.55 | William Herbert 18th Earl of Pembroke father 17th Earl of Pembroke fam
+  + số vòng                                  AUC 0.886 | 88 trúng, 243 vô ích | loại được {90: '79%', 95: '71%', 97: '58%', 99: '25%'}
+      đuôi ('2wiki-7814', 5) P=0.015 còn thiếu điểm max 0.41, giống 0.50 | Babylon dynasty king father death location
+      đuôi ('2wiki-9883', 1) P=0.051 còn thiếu điểm max 0.42, giống 0.12 | Shyam Ramsay Tulsi Ramsay nationality country Bollywood director
+      đuôi ('hqa-116', 1) P=0.057 còn thiếu điểm max 0.44, giống 0.33 | Suicide debut album 1977 Ghost Rider song Marvel Comics
+      đuôi ('hqa-164', 2) P=0.101 còn thiếu điểm max 0.64, giống 0.00 | Bruce Willen Sean Yseult marriage wife husband
+  G đủ (thêm có tin vòng trước, điểm max)    AUC 0.910 | 88 trúng, 243 vô ích | loại được {90: '79%', 95: '66%', 97: '61%', 99: '31%'}
+      đuôi ('2wiki-7814', 5) P=0.014 còn thiếu điểm max 0.41, giống 0.50 | Babylon dynasty king father death location
+      đuôi ('hqa-116', 1) P=0.043 còn thiếu điểm max 0.44, giống 0.33 | Suicide debut album 1977 Ghost Rider song Marvel Comics
+      đuôi ('2wiki-9883', 1) P=0.055 còn thiếu điểm max 0.42, giống 0.12 | Shyam Ramsay Tulsi Ramsay nationality country Bollywood director
+      đuôi ('hqa-149', 1) P=0.067 còn thiếu điểm max 0.65, giống 0.64 | A Lot About Livin' (And a Little 'bout Love) album singles country cha
+
+## đo 0–140
+  M0 chỉ điểm sau sổ                         AUC 0.831 | 95 trúng, 316 vô ích | loại được {90: '68%', 95: '59%', 97: '53%', 99: '20%'}
+      đuôi ('2wiki-8976', 3) P=0.027 còn thiếu điểm max 0.34, giống 0.67 | Christine Juliane Baden-Durlach father parent
+      đuôi ('hqa-101', 3) P=0.068 còn thiếu điểm max 0.53, giống 0.16 | Sandi Patti Kathy Troccoli Michael Crawford Glen Campbell Carman Larne
+      đuôi ('2wiki-7206', 2) P=0.137 còn thiếu điểm max 0.68, giống 0.30 | Clarence M. Mitchell Jr death place location
+      đuôi ('2wiki-5421', 5) P=0.193 còn thiếu điểm max 0.76, giống 0.78 | Jack Lee director born birth date birth year South of Algiers
+  + số vòng                                  AUC 0.897 | 95 trúng, 316 vô ích | loại được {90: '78%', 95: '69%', 97: '58%', 99: '37%'}
+      đuôi ('2wiki-8976', 3) P=0.023 còn thiếu điểm max 0.34, giống 0.67 | Christine Juliane Baden-Durlach father parent
+      đuôi ('hqa-101', 3) P=0.053 còn thiếu điểm max 0.53, giống 0.16 | Sandi Patti Kathy Troccoli Michael Crawford Glen Campbell Carman Larne
+      đuôi ('2wiki-5421', 5) P=0.086 còn thiếu điểm max 0.76, giống 0.78 | Jack Lee director born birth date birth year South of Algiers
+      đuôi ('2wiki-7206', 2) P=0.131 còn thiếu điểm max 0.68, giống 0.30 | Clarence M. Mitchell Jr death place location
+  G đủ (thêm có tin vòng trước, điểm max)    AUC 0.915 | 95 trúng, 316 vô ích | loại được {90: '80%', 95: '66%', 97: '63%', 99: '28%'}
+      đuôi ('2wiki-8976', 3) P=0.014 còn thiếu điểm max 0.34, giống 0.67 | Christine Juliane Baden-Durlach father parent
+      đuôi ('2wiki-5421', 5) P=0.059 còn thiếu điểm max 0.76, giống 0.78 | Jack Lee director born birth date birth year South of Algiers
+      đuôi ('hqa-101', 3) P=0.100 còn thiếu điểm max 0.53, giống 0.16 | Sandi Patti Kathy Troccoli Michael Crawford Glen Campbell Carman Larne
+      đuôi ('2wiki-4681', 5) P=0.111 còn thiếu điểm max 0.98, giống 1.00 | Lieven family origin birthplace

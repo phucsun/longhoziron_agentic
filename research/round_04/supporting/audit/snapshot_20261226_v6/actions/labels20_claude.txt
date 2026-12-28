@@ -1,0 +1,20 @@
+1|hqa-7|1|EVA|1|đúng số
+2|hqa-31|1|INT|1|nêu nước thay vì thành phố
+3|hqa-32|1|EVA|1|vàng là tên đệm
+4|hqa-47|1|EVA|1|câu hỏi mơ hồ
+5|2wiki-7305|0|COR|-|kho không nói nguyên nhân mất
+6|hqa-63|0|ACQ|-|dừng sớm, thiếu đoạn vần
+7|hqa-70|0|ACQ|-|dừng sớm, thiếu đoạn phim
+8|2wiki-1269|0|ACQ|-|chưa lấy người cha, nối nhầm chồng
+9|hqa-77|1|EVA|1|vàng sai bộ tộc
+10|hqa-82|1|EVA|1|đúng nghĩa
+11|hqa-92|0|ACQ|-|dừng sớm, thiếu đoạn khách sạn
+12|hqa-103|0|ACQ|-|dừng sớm, thiếu đoạn sân
+13|hqa-111|1|EVA|1|đúng nghĩa
+14|2wiki-11395|0|ACQ|-|chưa lấy đoạn ca sĩ
+15|2wiki-320|0|ACQ|-|dừng sớm, thiếu đoạn người mẹ
+16|hqa-123|1|EVA|1|đúng công ty
+17|hqa-125|0|ACQ|-|chưa lấy đoạn thị trấn
+18|hqa-143|1|EVA|1|đúng người
+19|hqa-180|1|EVA|2|cả hai podcast đều mời, vàng chỉ nhận một
+20|hqa-192|0|ACQ|-|chưa lấy đoạn sử gia

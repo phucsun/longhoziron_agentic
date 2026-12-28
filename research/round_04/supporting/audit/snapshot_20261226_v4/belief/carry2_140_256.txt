@@ -1,0 +1,65 @@
+
+## sổ=bm | thứ tự đọc, đích=det: 88 vòng, 71 câu | κ học được theo fold [(0.5, 0)]
+  quên lịch sử                               1.062 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.062 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.062 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.062 | chênh +0.000 [+0.000;+0.000]
+  không sổ                                   1.222 | chênh +0.159 [+0.081;+0.247]
+  im lặng xếp cuối                           1.472 | chênh +0.409 [+0.292;+0.530]
+
+## sổ=bm | thứ tự đọc, đích=y: 144 vòng, 80 câu | κ học được theo fold [(0.5, 0)]
+  quên lịch sử                               1.288 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.285 | chênh -0.003 [-0.011;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.288 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.285 | chênh -0.003 [-0.011;+0.000]
+  không sổ                                   1.514 | chênh +0.226 [+0.119;+0.351]
+  im lặng xếp cuối                           1.604 | chênh +0.316 [+0.189;+0.461]
+  DỪNG, mọi vòng (447 vòng): AUC chỉ bm 0.937; thêm lịch sử +0.002 [-0.010;+0.015]
+    cố định 1                1.00 chunk/vòng, giữ 88.0%
+    cố định 2                2.00 chunk/vòng, giữ 97.9%
+    cố định 3                3.00 chunk/vòng, giữ 99.5%
+    ngưỡng 0.3               0.63 chunk/vòng, giữ 87.5%
+    ngưỡng 0.2               0.83 chunk/vòng, giữ 92.7%
+    ngưỡng 0.1               1.35 chunk/vòng, giữ 95.8%
+    ngưỡng 0.05              2.00 chunk/vòng, giữ 97.4%
+    ngưỡng 0.3 + lịch sử     0.65 chunk/vòng, giữ 78.6%
+    ngưỡng 0.2 + lịch sử     0.83 chunk/vòng, giữ 87.5%
+    ngưỡng 0.1 + lịch sử     1.24 chunk/vòng, giữ 95.8%
+    ngưỡng 0.05 + lịch sử    1.77 chunk/vòng, giữ 99.0%
+  ngưỡng 0,1 so cố định 2: tỉ lệ chunk 0.67 [0.58;0.78] | chênh giữ -2.1 [-5.3;+1.0] điểm
+
+## sổ=loc | thứ tự đọc, đích=det: 88 vòng, 71 câu | κ học được theo fold [(0.25, 1)]
+  quên lịch sử                               1.051 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.051 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.040 | chênh -0.011 [-0.037;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.040 | chênh -0.011 [-0.037;+0.000]
+  không sổ                                   1.222 | chênh +0.170 [+0.083;+0.271]
+  im lặng xếp cuối                           1.460 | chênh +0.409 [+0.292;+0.530]
+
+## sổ=loc | thứ tự đọc, đích=y: 144 vòng, 80 câu | κ học được theo fold [(0.25, 1)]
+  quên lịch sử                               1.274 | chênh +0.000 [+0.000;+0.000]
+  Bayes, κ học được                          1.271 | chênh -0.003 [-0.011;+0.000]
+  Bayes, κ học được × độ giống truy vấn      1.264 | chênh -0.010 [-0.028;+0.000]
+  Bayes, κ=1 (giữ nguyên)                    1.264 | chênh -0.010 [-0.028;+0.000]
+  không sổ                                   1.514 | chênh +0.240 [+0.133;+0.364]
+  im lặng xếp cuối                           1.576 | chênh +0.302 [+0.186;+0.436]
+  DỪNG, mọi vòng (447 vòng): AUC chỉ bm 0.924; thêm lịch sử +0.008 [-0.006;+0.024]
+    cố định 1                1.00 chunk/vòng, giữ 88.5%
+    cố định 2                2.00 chunk/vòng, giữ 97.9%
+    cố định 3                3.00 chunk/vòng, giữ 99.5%
+    ngưỡng 0.3               0.67 chunk/vòng, giữ 86.5%
+    ngưỡng 0.2               0.87 chunk/vòng, giữ 92.7%
+    ngưỡng 0.1               1.41 chunk/vòng, giữ 96.4%
+    ngưỡng 0.05              2.07 chunk/vòng, giữ 97.9%
+    ngưỡng 0.3 + lịch sử     0.67 chunk/vòng, giữ 78.1%
+    ngưỡng 0.2 + lịch sử     0.89 chunk/vòng, giữ 86.5%
+    ngưỡng 0.1 + lịch sử     1.29 chunk/vòng, giữ 96.4%
+    ngưỡng 0.05 + lịch sử    1.78 chunk/vòng, giữ 99.0%
+  ngưỡng 0,1 so cố định 2: tỉ lệ chunk 0.70 [0.60;0.81] | chênh giữ -1.6 [-4.6;+1.5] điểm
+
+PHÁN QUYẾT (sổ theo thứ lead nhận)
+C1a thứ tự đọc: không có lợi đáng kể 
+C1b dừng: chưa kết luận 
+C2 im lặng xếp cuối có hại: giữ 
+C3 sổ dương có lợi: giữ 
+C4 ngưỡng 0,1 rẻ hơn cố định 2 mà không kém: chưa kết luận
