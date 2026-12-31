@@ -1,0 +1,35 @@
+patching file runtime.py
+patching file policy.py
+patching file experiment.py
+patching file runtime.py
+patching file experiment.py
+L2-control-0.json None 0
+L2-proposed-0.json None 0
+C-control-0.json None 1
+C-proposed-0.json no authorized consumer action 1
+cache-control-0.json None 1
+L2-control-1.json None 0
+L2-proposed-1.json None 0
+cache-proposed-0.json None 1
+C-control-1.json None 1
+cache-control-1.json None 1
+C-proposed-1.json no authorized consumer action 1
+L2-control-2.json None 0
+L2-proposed-2.json None 0
+cache-proposed-1.json None 1
+C-control-2.json None 1
+C-proposed-2.json no authorized consumer action 1
+L2-control-3.json None 0
+cache-control-2.json None 1
+L2-proposed-3.json None 0
+cache-proposed-2.json None 1
+C-control-3.json None 1
+C-proposed-3.json no authorized consumer action 1
+cache-control-3.json None 1
+L2-control-4.json None 0
+L2-proposed-4.json None 0
+cache-proposed-3.json None 1
+C-control-4.json None 1
+C-proposed-4.json no authorized consumer action 1
+cache-control-4.json None 1
+cache-proposed-4.json None 1

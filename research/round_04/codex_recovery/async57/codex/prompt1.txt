@@ -1,0 +1,12 @@
+Bạn là đồng nghiên cứu độc lập về thuật toán và lý thuyết. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc, không sửa file, không gọi tác nhân khác, không mở api-key.md hay .env. Không cần chạy code dài.
+
+Bài toán (#0057): agent đã ghi sai; log cho thứ tự mọi write và giá trị. Mỗi write j (của controller m, hàm f_m(θ_m, ·)) đọc mỗi biến r ở vị trí ẩn ρ_j(r) trong cửa sổ [slot−1−δ, slot−1]. Phản thực: bỏ write của agent, giữ write ngoại sinh, latch giữ *vị trí* đọc (không giữ số phiên bản), controller điều hòa (level) có lịch riêng. Đặc tả đầy đủ: research/round_04/codex_recovery/async56/SPEC_ORACLE.md. Định lý #0056 (cần bạn kiểm lại, đừng tin): research/round_04/codex_recovery/async56/THEORY.md, đặc biệt T12 (coNP-đầy đủ do vị trí đọc ẩn) và T13c. Không đọc solve56.py, không đọc thư mục async57.
+
+Câu hỏi trung tâm: làm sao xác định hành động phục hồi an toàn tối thiểu mà không liệt kê lịch thực thi?
+
+Nhiệm vụ (tự giải, độc lập):
+1. Phân biệt độ phức tạp của: kiểm một hành động cho trước; quyết định giá trị phản thực xác định được; tồn tại hành động an toàn; tìm can thiệp chi phí tối thiểu; chính sách có quan sát (adaptive). Bài nào khác độ phức tạp, vì sao.
+2. Siết độ khó: lớp nhỏ nhất mà bạn chứng minh được vẫn coNP-khó (miền, δ bị chặn, số write của agent, arity, loại hàm). Nguồn độ khó là thời gian hay là hàm quá mạnh?
+3. Lớp dễ: tham số cấu trúc hoặc tính chất hàm nào cho thuật toán đa thức, chính xác? Thiết kế thuật toán (pseudocode, độ phức tạp), nói rõ nó có phải chỉ là thuật toán chuẩn đã biết không, và công trình gốc là gì.
+4. Ngữ nghĩa phản thực: phản ví dụ cho từng giả định (giữ vị trí đọc, lịch level, write còn bay, trạng thái ổn định).
+Trả lời tiếng Việt, súc tích, có chứng minh phác thảo và phản ví dụ cụ thể. Nêu điều chưa chắc.

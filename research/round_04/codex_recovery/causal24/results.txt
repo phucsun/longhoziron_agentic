@@ -1,0 +1,8 @@
+method manual react new0 new1 drift ood | abstain harm preserve reads keys median_us
+snapshot 0 0 0 0 0 0 | 0 60 0 0 174 2.1
+owner 10 4 10 4 10 6 | 0 0 60 0 60 2.7
+subtract 10 5 10 4 2 6 | 0 12 60 0 78 8.2
+passive 10 4 6 2 0 0 | 36 2 60 0 32 13.4
+cold 10 10 10 10 10 4 | 4 2 60 38 70 411.0
+ours 10 10 10 10 2 4 | 10 4 60 30 66 206.5
+always 10 10 10 10 2 4 | 12 2 60 60 62 427.7

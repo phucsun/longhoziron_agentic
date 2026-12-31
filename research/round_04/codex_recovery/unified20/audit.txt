@@ -1,0 +1,4 @@
+first JSON: 20 errors and 5 controls, separate from restart
+missing from restart: [('quiet', 'static', 402), ('quiet', 'full', 402), ('hot', 'readall', 401), ('hot', 'shared', 402), ('hot', 'full', 402)]
+training Counter({(('env', False, True), 1): 20, (('cache', False, True), 1): 5, (('cache', True, True), 0): 5, (('cache', True, True), 1): 5})
+replayed decisions 116 online responses [(('env', False, True), 0), (('env', False, True), 0), (('env', False, True), 1)]

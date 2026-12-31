@@ -1,0 +1,25 @@
+phase arm exact sourceOK restarts probes harmed_bindings cert refusal
+prior root 1 1 0 1 0 1 -
+prior restricted 1 1 0 1 0 1 -
+prior conservative 0 0 0 1 0 0 unresolved collateral effect
+prior direct 1 1 0 1 0 1 -
+prior full 1 1 0 1 0 1 -
+during root 0 1 0 1 0 0 consumed value mismatch
+during restricted 0 1 1 1 1 0 consumed value mismatch
+during conservative 0 0 0 1 0 0 unresolved collateral effect
+during direct 0 0 0 1 0 0 restart would advance unrelated binding
+during full 0 0 0 1 0 0 unreachable within allowed actions
+late root 0 1 0 1 0 0 consumed value mismatch
+late restricted 1 1 1 1 0 1 -
+late conservative 0 0 0 1 0 0 unresolved collateral effect
+late direct 1 1 1 1 0 1 -
+late full 1 1 1 1 0 1 -
+pilot arm calls tokens tasks_completed objective rollback popped probes execution
+agent original 19 47375 3 0 2 1 0 returned []
+agent checked 21 50229 3 0 3 1 0 returned []
+agent direct 31 129939 3 1 2 1 1 returned []
+agent full 31 129975 3 1 2 1 0 returned []
+bounded original 4 3195 0 0 3 1 0 IterationLimit [4]
+bounded checked 10 14634 2 0 2 1 0 IterationLimit [4, 2, 4]
+bounded direct 9 11878 2 1 2 1 1 IterationLimit [3, 2, 4]
+bounded full 9 12077 2 1 2 1 0 IterationLimit [3, 2, 4]

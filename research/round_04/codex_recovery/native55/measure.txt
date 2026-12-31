@@ -1,0 +1,45 @@
+
+deployment-controller sets ReplicaSet.spec.replicas
+  writes 13973, change the measured output 10724 (77%), objects 6024, families ['aba', 'agent-only', 'composed', 'controller', 'endogenous', 'independent', 'missing-provenance', 'predicate', 'race', 'same-field']
+  object only       distinct inputs 43, with conflicting outputs 25; writes on them 99.6%; best possible lookup 37.5%
+     same object     changing: repeated 16.9%, unanimous 16.9%, unanimous and wrong 1815/1815; unchanged: repeated 16.2%, unanimous 16.2%, unanimous and wrong 10/526
+     any earlier     changing: repeated 99.7%, unanimous 1.1%, unanimous and wrong 18/114; unchanged: repeated 99.8%, unanimous 0.8%, unanimous and wrong 7/26
+     other families  changing: repeated 98.7%, unanimous 2.0%, unanimous and wrong 161/210; unchanged: repeated 99.6%, unanimous 0.8%, unanimous and wrong 13/27
+  +deployment       distinct inputs 116, with conflicting outputs 33; writes on them 78.9%; best possible lookup 93.7%
+     same object     changing: repeated 7.5%, unanimous 7.5%, unanimous and wrong 801/801; unchanged: repeated 0.3%, unanimous 0.3%, unanimous and wrong 0/10
+     any earlier     changing: repeated 99.1%, unanimous 47.5%, unanimous and wrong 10/5094; unchanged: repeated 99.4%, unanimous 73.3%, unanimous and wrong 23/2381
+     other families  changing: repeated 93.0%, unanimous 46.1%, unanimous and wrong 47/4940; unchanged: repeated 97.4%, unanimous 76.2%, unanimous and wrong 172/2476
+  +all ReplicaSets  distinct inputs 374, with conflicting outputs 65; writes on them 27.6%; best possible lookup 93.9%
+     same object     changing: repeated 7.5%, unanimous 7.5%, unanimous and wrong 801/801; unchanged: repeated 0.2%, unanimous 0.2%, unanimous and wrong 0/7
+     any earlier     changing: repeated 97.3%, unanimous 72.9%, unanimous and wrong 34/7817; unchanged: repeated 97.4%, unanimous 72.5%, unanimous and wrong 31/2357
+     other families  changing: repeated 83.8%, unanimous 65.1%, unanimous and wrong 11/6980; unchanged: repeated 86.9%, unanimous 71.1%, unanimous and wrong 217/2311
+
+deployment-controller writes Deployment.status
+  writes 27349, change the measured output 21091 (77%), objects 6258, families ['aba', 'agent-only', 'composed', 'controller', 'endogenous', 'independent', 'missing-provenance', 'predicate', 'race', 'same-field']
+  object only       distinct inputs 104, with conflicting outputs 72; writes on them 99.2%; best possible lookup 51.3%
+     same object     changing: repeated 41.7%, unanimous 39.6%, unanimous and wrong 8357/8357; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 99.5%, unanimous 4.5%, unanimous and wrong 72/939; unchanged: repeated 100.0%, unanimous 0.0%, unanimous and wrong 0/2
+     other families  changing: repeated 95.1%, unanimous 7.0%, unanimous and wrong 559/1481; unchanged: repeated 99.8%, unanimous 0.2%, unanimous and wrong 12/14
+  +deployment       distinct inputs 104, with conflicting outputs 72; writes on them 99.2%; best possible lookup 51.3%
+     same object     changing: repeated 41.7%, unanimous 39.6%, unanimous and wrong 8357/8357; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 99.5%, unanimous 4.5%, unanimous and wrong 72/939; unchanged: repeated 100.0%, unanimous 0.0%, unanimous and wrong 0/2
+     other families  changing: repeated 95.1%, unanimous 7.0%, unanimous and wrong 559/1481; unchanged: repeated 99.8%, unanimous 0.2%, unanimous and wrong 12/14
+  +all ReplicaSets  distinct inputs 375, with conflicting outputs 124; writes on them 89.0%; best possible lookup 82.8%
+     same object     changing: repeated 5.7%, unanimous 5.5%, unanimous and wrong 1120/1167; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 98.2%, unanimous 18.7%, unanimous and wrong 122/3951; unchanged: repeated 99.9%, unanimous 1.0%, unanimous and wrong 2/64
+     other families  changing: repeated 89.2%, unanimous 16.6%, unanimous and wrong 555/3503; unchanged: repeated 99.7%, unanimous 4.5%, unanimous and wrong 11/280
+
+replicaset-controller writes ReplicaSet.status (reads pods, not logged)
+  writes 25925, change the measured output 25897 (100%), objects 6257, families ['aba', 'agent-only', 'composed', 'controller', 'endogenous', 'independent', 'missing-provenance', 'predicate', 'race', 'same-field']
+  object only       distinct inputs 65, with conflicting outputs 30; writes on them 57.3%; best possible lookup 97.8%
+     same object     changing: repeated 3.5%, unanimous 3.5%, unanimous and wrong 298/918; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 99.8%, unanimous 50.0%, unanimous and wrong 30/12951; unchanged: repeated 85.7%, unanimous 75.0%, unanimous and wrong 0/21
+     other families  changing: repeated 98.7%, unanimous 50.6%, unanimous and wrong 87/13103; unchanged: repeated 85.7%, unanimous 75.0%, unanimous and wrong 0/21
+  +deployment       distinct inputs 198, with conflicting outputs 52; writes on them 54.0%; best possible lookup 97.9%
+     same object     changing: repeated 1.3%, unanimous 1.3%, unanimous and wrong 252/324; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 99.3%, unanimous 53.5%, unanimous and wrong 52/13860; unchanged: repeated 75.0%, unanimous 64.3%, unanimous and wrong 0/18
+     other families  changing: repeated 94.9%, unanimous 51.2%, unanimous and wrong 212/13252; unchanged: repeated 75.0%, unanimous 67.9%, unanimous and wrong 1/19
+  +all ReplicaSets  distinct inputs 603, with conflicting outputs 80; writes on them 34.0%; best possible lookup 98.4%
+     same object     changing: repeated 1.1%, unanimous 1.1%, unanimous and wrong 229/286; unchanged: repeated 0.0%, unanimous 0.0%, unanimous and wrong 0/0
+     any earlier     changing: repeated 97.7%, unanimous 76.7%, unanimous and wrong 77/19875; unchanged: repeated 53.6%, unanimous 53.6%, unanimous and wrong 3/15
+     other families  changing: repeated 85.3%, unanimous 68.1%, unanimous and wrong 135/17633; unchanged: repeated 50.0%, unanimous 50.0%, unanimous and wrong 2/14

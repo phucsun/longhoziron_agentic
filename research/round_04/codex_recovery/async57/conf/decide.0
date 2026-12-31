@@ -1,0 +1,11 @@
+{"cond": "known", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 376, "wrong": 0, "need": 8, "fixed": 8, "by_propagation": 376, "residual": 24, "sat_fallback": 0, "no_world": 0}
+{"cond": "unknown", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 351, "wrong": 0, "need": 16, "fixed": 6, "by_propagation": 351, "residual": 49, "sat_fallback": 0, "no_world": 0}
+{"cond": "nodelay", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 365, "wrong": 0, "need": 17, "fixed": 12, "by_propagation": 365, "residual": 35, "sat_fallback": 0, "no_world": 0}
+{"cond": "delay1", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 358, "wrong": 0, "need": 10, "fixed": 2, "by_propagation": 358, "residual": 42, "sat_fallback": 0, "no_world": 0}
+{"cond": "delay6", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 378, "wrong": 0, "need": 6, "fixed": 6, "by_propagation": 377, "residual": 23, "sat_fallback": 0, "no_world": 0}
+{"cond": "delay12", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 351, "wrong": 0, "need": 7, "fixed": 3, "by_propagation": 351, "residual": 49, "sat_fallback": 0, "no_world": 0}
+{"cond": "quiet_sources", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 383, "wrong": 0, "need": 23, "fixed": 22, "by_propagation": 383, "residual": 17, "sat_fallback": 0, "no_world": 0}
+{"cond": "no_levels", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 391, "wrong": 0, "need": 7, "fixed": 3, "by_propagation": 391, "residual": 9, "sat_fallback": 0, "no_world": 0}
+{"cond": "more_levels", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 332, "wrong": 0, "need": 11, "fixed": 7, "by_propagation": 332, "residual": 68, "sat_fallback": 0, "no_world": 0}
+{"cond": "bound_broken", "seed": "c57-0", "cases": 40, "n": 400, "differs_from_sat56": 0, "commit": 225, "wrong": 0, "need": 10, "fixed": 2, "by_propagation": 225, "residual": 35, "sat_fallback": 0, "no_world": 14}
+{"cond": "triggered", "seed": "c57-0", "cases": 40, "n": 98, "differs_from_sat56": 0, "commit": 92, "wrong": 0, "need": 9, "fixed": 8, "by_propagation": 92, "residual": 6, "sat_fallback": 0, "no_world": 0}

@@ -1,0 +1,5 @@
+{"grid": "hard", "cond": "vars4", "seed": "dev1", "n": 2, "ms": {"ve57": [36.0, 39.6], "sat56_merged": [3.14, 2.98]}, "width": [10, 10]}
+{"grid": "hard", "cond": "vars6", "seed": "dev1", "n": 2, "ms": {"ve57": [234.87, 228.91], "sat56_merged": [5.19, 6.02]}, "width": [14, 14]}
+{"grid": "hard", "cond": "vars8", "seed": "dev1", "n": 2, "ms": {"ve57": [1474.52, 733.67], "sat56_merged": [7.93, 8.28]}, "width": [18, 16]}
+{"grid": "hard", "cond": "vars10", "seed": "dev1", "n": 2, "ms": {"ve57": [null, null], "sat56_merged": [27.45, 13.25]}, "width": [21, 22]}
+{"grid": "hard", "cond": "vars12", "seed": "dev1", "n": 2, "ms": {"ve57": [null, null], "sat56_merged": [17.08, 15.98]}, "width": [22, 24]}

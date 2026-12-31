@@ -1,0 +1,48 @@
+actual attainable left/right among initially ambiguous {(True, False): 16, (False, False): 70, (False, True): 1}
+A R 44 4 78
+A P 45 1 78
+B R 39 1 77
+B P 49 5 77
+Pfirst R 43 4 78
+Pfirst P 47 1 78
+MI R 39 1 77
+MI P 50 6 77
+EC2 R 38 1 77
+EC2 P 48 5 77
+A cost 77 43.603 3.962 0.083 77.000
+A cost 104 57.951 6.537 0.101 104.000
+A correct 26 26.000 2.258 0.080 32.710
+A correct 34 34.000 3.032 0.082 52.839
+A correct 44 44.000 4.000 0.083 78.000
+A correct 49 49.000 4.909 0.091 87.318
+A correct 65 65.000 7.818 0.107 117.136
+B cost 77 49.000 5.000 0.093 77.000
+B cost 104 65.000 6.000 0.085 104.000
+B correct 26 26.000 3.686 0.124 26.400
+B correct 34 34.000 4.143 0.109 44.000
+B correct 44 44.000 4.714 0.097 66.000
+B correct 49 49.000 5.000 0.093 77.000
+B correct 65 65.000 6.000 0.085 104.000
+MI cost 77 50.000 6.000 0.107 77.000
+MI cost 104 62.194 6.871 0.099 104.000
+MI correct 26 26.000 4.000 0.133 25.667
+MI correct 34 34.000 4.667 0.121 42.778
+MI correct 44 44.000 5.500 0.111 64.167
+MI correct 49 49.000 5.917 0.108 74.861
+MI correct 65 65.000 7.000 0.097 121.000
+veto cost 77 37.000 0.000 0.000 77.000
+veto cost 104 47.000 0.000 0.000 104.000
+veto correct 26 26.000 0.000 0.000 43.120
+veto correct 34 34.000 0.000 0.000 67.760
+veto correct 44 44.000 0.000 0.000 95.900
+Pfirst cost 77 42.615 3.962 0.085 77.000
+Pfirst cost 104 57.238 7.095 0.110 104.000
+Pfirst correct 26 26.000 2.300 0.081 33.800
+Pfirst correct 34 34.000 3.100 0.084 54.600
+Pfirst correct 44 44.000 4.217 0.087 79.826
+Pfirst correct 49 49.000 5.304 0.098 88.957
+Pfirst correct 65 65.000 8.783 0.119 118.174
+OrderUniform cost 77 25.160 0.000 0.000 77.000
+OrderUniform cost 104 31.750 0.000 0.000 104.000
+OrderUniform correct 26 26.000 0.000 0.000 81.000
+OrderUniform correct 34 34.000 0.000 0.000 113.000

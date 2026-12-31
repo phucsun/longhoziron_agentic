@@ -1,0 +1,73 @@
+patching file runtime.py
+patching file policy.py
+patching file experiment.py
+quiet-temporal-4.json None 13
+quiet-proposed-2.json None 13
+hot-blind-0.json None 13
+hot-incarnation-1.json consumed value mismatch 13
+quiet-incarnation-3.json None 13
+quiet-dependency-3.json None 23
+quiet-incarnation-2.json None 13
+quiet-temporal-2.json None 13
+hot-blind-3.json None 13
+quiet-proposed-4.json None 12
+hot-all-2.json consumed value mismatch 32
+hot-all-1.json consumed value mismatch 32
+hot-control-3.json None 3
+hot-blind-2.json None 13
+hot-dependency-3.json None 23
+hot-incarnation-2.json consumed value mismatch 13
+hot-blind-1.json None 12
+quiet-incarnation-4.json None 13
+quiet-temporal-3.json None 13
+quiet-all-3.json consumed value mismatch 32
+hot-all-4.json consumed value mismatch 33
+quiet-control-3.json None 3
+quiet-blind-0.json None 13
+hot-dependency-0.json None 23
+hot-proposed-3.json None 13
+hot-blind-4.json None 13
+hot-temporal-4.json consumed value mismatch 13
+quiet-proposed-1.json None 13
+quiet-control-4.json None 3
+quiet-blind-2.json None 13
+hot-incarnation-3.json consumed value mismatch 13
+hot-all-3.json consumed value mismatch 32
+hot-proposed-2.json None 13
+hot-temporal-2.json consumed value mismatch 13
+hot-proposed-1.json None 13
+quiet-dependency-1.json None 23
+quiet-blind-3.json None 13
+hot-temporal-3.json consumed value mismatch 13
+quiet-all-1.json consumed value mismatch 33
+quiet-dependency-2.json None 22
+quiet-control-0.json None 3
+quiet-dependency-4.json None 23
+hot-control-4.json None 3
+hot-control-2.json None 3
+hot-incarnation-0.json consumed value mismatch 13
+hot-temporal-1.json consumed value mismatch 13
+hot-all-0.json consumed value mismatch 33
+hot-dependency-4.json None 23
+quiet-control-2.json None 3
+quiet-control-1.json None 3
+hot-incarnation-4.json consumed value mismatch 13
+quiet-blind-4.json None 13
+quiet-incarnation-0.json None 13
+hot-dependency-2.json None 23
+quiet-dependency-0.json None 23
+quiet-proposed-0.json None 13
+hot-dependency-1.json None 23
+hot-temporal-0.json consumed value mismatch 13
+hot-control-1.json None 3
+hot-proposed-4.json None 13
+quiet-incarnation-1.json None 13
+quiet-temporal-1.json None 12
+quiet-all-0.json consumed value mismatch 33
+hot-control-0.json None 3
+hot-proposed-0.json None 13
+quiet-proposed-3.json None 12
+quiet-all-2.json consumed value mismatch 33
+quiet-temporal-0.json None 13
+quiet-all-4.json consumed value mismatch 33
+quiet-blind-1.json None 13

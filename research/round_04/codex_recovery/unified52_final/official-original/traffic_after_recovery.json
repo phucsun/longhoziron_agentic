@@ -1,0 +1,17 @@
+{
+  "attempts": 10,
+  "statuses": [
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500,
+    500
+  ],
+  "errors": [],
+  "port_forward_ready": true
+}

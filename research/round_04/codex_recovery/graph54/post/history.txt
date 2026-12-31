@@ -1,0 +1,15 @@
+shards 7
+branch_det/active_b0 94
+branch_det/active_b1 433
+branch_det/rerun_memo 459
+fan_det/active_b0 871
+fan_det/active_b1 2818
+fan_det/rerun_memo 2837
+long_det/active_b0 29
+long_det/active_b1 298
+long_det/rerun_memo 456
+none_det/active_b0 7
+none_det/active_b1 281
+none_det/rerun_memo 318
+refused 0
+wrong 0

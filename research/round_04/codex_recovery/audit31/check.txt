@@ -1,0 +1,11 @@
+tie, A 37 0 [3, 4, 5, 6] picked 6
+tie, A 85 0 [2, 3, 5, 6] picked 6
+independent traces / finite query and stop checks 6912 5726
+ambiguous at b=0 by number of sides with some pure answer {2: 41, 0: 6, 1: 40}
+issued decisions with an alternative monotone target on same transcript
+A [5, 27, 50, 52]
+B [8, 38, 55, 55]
+veto [3, 21, 31, 31]
+Pfirst [5, 26, 51, 52]
+Rfirst [5, 27, 50, 52]
+profile consistency 322

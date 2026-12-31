@@ -1,0 +1,13 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages: [RequestReceived, ResponseStarted]
+omitManagedFields: true
+rules:
+- level: RequestResponse
+  verbs: [patch, update]
+  resources:
+  - group: apps
+    resources: [deployments]
+  - group: ""
+    resources: [services]
+- level: None

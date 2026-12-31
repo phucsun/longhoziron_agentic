@@ -1,0 +1,5 @@
+full 14 []
+exact 14 []
+inputs 14 [56]
+disjoint 14 [56]
+no_training 14 []

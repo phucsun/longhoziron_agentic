@@ -1,0 +1,4 @@
+{"cond": "pool1", "med": {"ve57": 1.72, "prop+sat": 1.55, "prop_only": 1.33, "sat56": 7.48}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "pool3", "med": {"ve57": 1.08, "prop+sat": 1.27, "prop_only": 1.0, "sat56": 6.22}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "pool8", "med": {"ve57": 0.59, "prop+sat": 0.57, "prop_only": 0.82, "sat56": 6.57}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "pool32", "med": {"ve57": 0.82, "prop+sat": 0.89, "prop_only": 0.66, "sat56": 6.34}, "decisions_lost_without_elimination": 0, "disagree": 0}

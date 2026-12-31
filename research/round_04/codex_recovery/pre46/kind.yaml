@@ -1,0 +1,34 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: stratus45-a
+nodes:
+  - role: control-plane
+    image: kindest/node:v1.32.2
+    extraMounts:
+      - hostPath: /tmp/lhai45/a/audit-policy.yaml
+        containerPath: /etc/kubernetes/audit-policy.yaml
+        readOnly: true
+      - hostPath: /tmp/lhai45/a/audit
+        containerPath: /var/log/kubernetes
+        readOnly: false
+kubeadmConfigPatches:
+  - |
+    kind: ClusterConfiguration
+    apiServer:
+      extraArgs:
+        audit-policy-file: /etc/kubernetes/audit-policy.yaml
+        audit-log-path: /var/log/kubernetes/audit-readable.log
+        audit-log-maxage: "1"
+        audit-log-maxbackup: "1"
+        audit-log-maxsize: "100"
+      extraVolumes:
+        - name: audit-policy
+          hostPath: /etc/kubernetes/audit-policy.yaml
+          mountPath: /etc/kubernetes/audit-policy.yaml
+          readOnly: true
+          pathType: File
+        - name: audit-logs
+          hostPath: /var/log/kubernetes
+          mountPath: /var/log/kubernetes
+          readOnly: false
+          pathType: DirectoryOrCreate

@@ -1,0 +1,4 @@
+{'k': 0} {'enum': 1500, 'state': 1500, 'instances': 1500, 'coords': 2115, 'exact committed': 1629, 'local committed': 1614} [] 2s
+{'k': 1, 'arbitrary': 1} {'enum': 1500, 'state': 1500, 'coupled commits': 614, 'RELAX UNSOUND': 0, 'instances': 1500, 'coords': 2060, 'exact committed': 614, 'local committed': 608} [] 4s
+{'k': 2, 'arbitrary': 1} {'enum': 1500, 'state': 1499, 'coupled commits': 607, 'RELAX UNSOUND': 0, 'instances': 1500, 'coords': 2060, 'exact committed': 607, 'local committed': 607, 'state skipped': 1} [] 4s
+{'k': 1, 'extended': 1} {'enum': 1456, 'state': 1500, 'instances': 1500, 'coords': 2060, 'exact committed': 1450, 'local committed': 1417, 'enum skipped': 44} [] 5s

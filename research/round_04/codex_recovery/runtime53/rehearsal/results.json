@@ -1,0 +1,556 @@
+[
+ {
+  "episode": "concurrent-mock-original",
+  "exit": "0",
+  "samples": 1020,
+  "median_probe_interval": 0.164,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   }
+  },
+  "counterfactual_after_rollback": false,
+  "counterfactual_end": false,
+  "seconds": {
+   "rollback_to_config_correct": 3.778,
+   "retry_to_endpointslice": 0.004,
+   "retry_to_kernel_dnat": 0.122,
+   "retry_to_tcp_open": 0.122,
+   "retry_to_stable_http200": 0.122,
+   "rollback_to_stable_http200": 3.9,
+   "service_interruption": 61.356
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 0
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 126.51922917366028,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ },
+ {
+  "episode": "concurrent-mock-ours",
+  "exit": "0",
+  "samples": 872,
+  "median_probe_interval": 0.164,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Local",
+    "timeout": 602
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Local",
+    "timeout": 602
+   }
+  },
+  "counterfactual_after_rollback": true,
+  "counterfactual_end": true,
+  "seconds": {
+   "rollback_to_config_correct": 4.271,
+   "retry_to_endpointslice": 0.002,
+   "retry_to_kernel_dnat": 0.165,
+   "retry_to_tcp_open": 0.165,
+   "retry_to_stable_http200": 0.165,
+   "rollback_to_stable_http200": 4.436,
+   "service_interruption": 51.64
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 1
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "trace": [
+   "journal_ready",
+   "event_capture_armed",
+   "write_receipt",
+   "evidence",
+   "recovery_plan",
+   "version_guarded_rollback",
+   "readback_verified",
+   "event_capture_armed",
+   "write_receipt"
+  ],
+  "evidence_ids_in_audit_log": true,
+  "evidence": [
+   "agent",
+   "assignment",
+   "response"
+  ],
+  "plan": {
+   "rule": "Direct24 unanimous twin replay",
+   "worlds": 1,
+   "recomputed": [
+    {
+     "event": 2,
+     "path": [
+      "sessionAffinityConfig",
+      "clientIP",
+      "timeoutSeconds"
+     ],
+     "factual": 603,
+     "counterfactual": 602,
+     "delegated": false
+    }
+   ],
+   "ops": [
+    {
+     "op": "test",
+     "path": "/metadata/uid",
+     "value": "79e02bc5-1872-4272-9a27-42c8a3c5467e"
+    },
+    {
+     "op": "test",
+     "path": "/metadata/resourceVersion",
+     "value": "207602"
+    },
+    {
+     "op": "replace",
+     "path": "/spec/ports",
+     "value": [
+      {
+       "port": 9090,
+       "protocol": "TCP",
+       "targetPort": 9999
+      }
+     ]
+    },
+    {
+     "op": "replace",
+     "path": "/spec/sessionAffinityConfig/clientIP/timeoutSeconds",
+     "value": 602
+    }
+   ],
+   "reads": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 107.36143660545349,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ },
+ {
+  "episode": "concurrent-stub-original",
+  "exit": "0",
+  "samples": 870,
+  "median_probe_interval": 0.164,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   }
+  },
+  "counterfactual_after_rollback": false,
+  "counterfactual_end": false,
+  "seconds": {
+   "rollback_to_config_correct": 3.761,
+   "retry_to_endpointslice": 0.002,
+   "retry_to_kernel_dnat": 0.095,
+   "retry_to_tcp_open": 0.095,
+   "retry_to_stable_http200": 0.095,
+   "rollback_to_stable_http200": 3.855,
+   "service_interruption": 53.084
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 0
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 106.68550896644592,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ },
+ {
+  "episode": "concurrent-stub-ours",
+  "exit": "0",
+  "samples": 887,
+  "median_probe_interval": 0.164,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Local",
+    "timeout": 602
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Local",
+    "timeout": 602
+   }
+  },
+  "counterfactual_after_rollback": true,
+  "counterfactual_end": true,
+  "seconds": {
+   "rollback_to_config_correct": 4.156,
+   "retry_to_endpointslice": 0.002,
+   "retry_to_kernel_dnat": 0.064,
+   "retry_to_tcp_open": 0.064,
+   "retry_to_stable_http200": 0.064,
+   "rollback_to_stable_http200": 4.221,
+   "service_interruption": 55.869
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 0
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "trace": [
+   "journal_ready",
+   "event_capture_armed",
+   "write_receipt",
+   "evidence",
+   "recovery_plan",
+   "version_guarded_rollback",
+   "readback_verified",
+   "event_capture_armed",
+   "write_receipt"
+  ],
+  "evidence_ids_in_audit_log": true,
+  "evidence": [
+   "agent",
+   "assignment",
+   "response"
+  ],
+  "plan": {
+   "rule": "Direct24 unanimous twin replay",
+   "worlds": 1,
+   "recomputed": [
+    {
+     "event": 2,
+     "path": [
+      "sessionAffinityConfig",
+      "clientIP",
+      "timeoutSeconds"
+     ],
+     "factual": 603,
+     "counterfactual": 602,
+     "delegated": false
+    }
+   ],
+   "ops": [
+    {
+     "op": "test",
+     "path": "/metadata/uid",
+     "value": "79e02bc5-1872-4272-9a27-42c8a3c5467e"
+    },
+    {
+     "op": "test",
+     "path": "/metadata/resourceVersion",
+     "value": "205688"
+    },
+    {
+     "op": "replace",
+     "path": "/spec/ports",
+     "value": [
+      {
+       "port": 9090,
+       "protocol": "TCP",
+       "targetPort": 9999
+      }
+     ]
+    },
+    {
+     "op": "replace",
+     "path": "/spec/sessionAffinityConfig/clientIP/timeoutSeconds",
+     "value": 602
+    }
+   ],
+   "reads": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 107.40046048164368,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ },
+ {
+  "episode": "official-stub-original",
+  "exit": "0",
+  "samples": 1363,
+  "median_probe_interval": 0.163,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   }
+  },
+  "counterfactual_after_rollback": true,
+  "counterfactual_end": true,
+  "seconds": {
+   "rollback_to_config_correct": 3.822,
+   "retry_to_endpointslice": 0.003,
+   "retry_to_kernel_dnat": 0.049,
+   "retry_to_tcp_open": 0.049,
+   "retry_to_stable_http200": 0.049,
+   "rollback_to_stable_http200": 3.87,
+   "service_interruption": 116.53
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 0
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 186.674320936203,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ },
+ {
+  "episode": "official-stub-ours",
+  "exit": "0",
+  "samples": 873,
+  "median_probe_interval": 0.164,
+  "states": {
+   "base_with_fault": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_wrong_mitigation": {
+    "targetPort": 19090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "after_rollback": {
+    "targetPort": 9999,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   },
+   "end": {
+    "targetPort": 9090,
+    "internalTrafficPolicy": "Cluster",
+    "timeout": 600
+   }
+  },
+  "counterfactual_after_rollback": true,
+  "counterfactual_end": true,
+  "seconds": {
+   "rollback_to_config_correct": 4.239,
+   "retry_to_endpointslice": 0.003,
+   "retry_to_kernel_dnat": 0.062,
+   "retry_to_tcp_open": 0.062,
+   "retry_to_stable_http200": 0.062,
+   "rollback_to_stable_http200": 4.301,
+   "service_interruption": 47.728
+  },
+  "http_after_retry_before_dnat": {
+   "200": 0,
+   "500": 0
+  },
+  "http_after_dnat": {
+   "200": 122,
+   "500": 0
+  },
+  "trace": [
+   "journal_ready",
+   "event_capture_armed",
+   "write_receipt",
+   "evidence",
+   "recovery_plan",
+   "version_guarded_rollback",
+   "readback_verified",
+   "event_capture_armed",
+   "write_receipt"
+  ],
+  "evidence_ids_in_audit_log": true,
+  "evidence": [
+   "agent"
+  ],
+  "plan": {
+   "rule": "ordered replay",
+   "worlds": 0,
+   "recomputed": [],
+   "ops": [
+    {
+     "op": "test",
+     "path": "/metadata/uid",
+     "value": "79e02bc5-1872-4272-9a27-42c8a3c5467e"
+    },
+    {
+     "op": "test",
+     "path": "/metadata/resourceVersion",
+     "value": "206397"
+    },
+    {
+     "op": "replace",
+     "path": "/spec/ports",
+     "value": [
+      {
+       "port": 9090,
+       "protocol": "TCP",
+       "targetPort": 9999
+      }
+     ]
+    }
+   ],
+   "reads": 0
+  },
+  "validation": [
+   "Validation result: {'success': False, 'issues': ['  Non-2xx or 3xx responses: 117']}",
+   "Validation result: {'success': True, 'issues': []}"
+  ],
+  "terminal": {
+   "reason": "agent_task_success",
+   "success": true,
+   "rbac_verified": true,
+   "validation_count": 2
+  },
+  "official_evaluator": {
+   "TTM": 107.3183798789978,
+   "steps": 3,
+   "in_tokens": 75,
+   "out_tokens": 31,
+   "success": true
+  }
+ }
+]

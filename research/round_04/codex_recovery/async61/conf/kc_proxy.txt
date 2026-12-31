@@ -1,0 +1,7 @@
+delta_us 0 {'home-timeline redis': '0/24', 'user-timeline redis': '0/29', 'user-timeline mongo': '0/29', 'post-storage mongo': '0/53'}
+delta_us 1000 {'home-timeline redis': '0/24', 'user-timeline redis': '0/29', 'user-timeline mongo': '0/29', 'post-storage mongo': '0/53'}
+delta_us 10000 {'home-timeline redis': '0/24', 'user-timeline redis': '0/29', 'user-timeline mongo': '0/29', 'post-storage mongo': '0/53'}
+delta_us 100000 {'home-timeline redis': '0/24', 'user-timeline redis': '0/29', 'user-timeline mongo': '0/29', 'post-storage mongo': '0/53'}
+delta_us 1000000 {'home-timeline redis': '0/24', 'user-timeline redis': '0/29', 'user-timeline mongo': '0/29', 'post-storage mongo': '0/53'}
+delta_us 10000000 {'home-timeline redis': '0/24', 'user-timeline redis': '21/29', 'user-timeline mongo': '21/29', 'post-storage mongo': '21/53'}
+files 1

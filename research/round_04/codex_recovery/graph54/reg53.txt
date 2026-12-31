@@ -1,0 +1,36 @@
+(('ablation', 'composed'), 'commit') 726
+(('ablation', 'composed'), 'exact==local') 1000
+(('ablation', 'composed'), 'exact==unified') 1000
+(('ablation', 'composed'), 'forest') 1000
+(('ablation', 'composed'), 'n') 1000
+(('ablation', 'composed'), 'unified commit') 726
+(('ablation', 'locked'), 'commit') 6797
+(('ablation', 'locked'), 'exact==local') 8000
+(('ablation', 'locked'), 'exact==unified') 8000
+(('ablation', 'locked'), 'forest') 8000
+(('ablation', 'locked'), 'n') 8000
+(('ablation', 'locked'), 'unified commit') 6797
+(('ablation', 'predicate'), 'commit') 1000
+(('ablation', 'predicate'), 'exact==local') 1000
+(('ablation', 'predicate'), 'exact==unified') 1000
+(('ablation', 'predicate'), 'forest') 1000
+(('ablation', 'predicate'), 'n') 1000
+(('ablation', 'predicate'), 'unified commit') 1000
+(('confirm', 'composed'), 'commit') 17
+(('confirm', 'composed'), 'exact==local') 24
+(('confirm', 'composed'), 'exact==unified') 24
+(('confirm', 'composed'), 'forest') 24
+(('confirm', 'composed'), 'n') 24
+(('confirm', 'composed'), 'unified commit') 17
+(('confirm', 'locked'), 'commit') 410
+(('confirm', 'locked'), 'exact==local') 480
+(('confirm', 'locked'), 'exact==unified') 480
+(('confirm', 'locked'), 'forest') 480
+(('confirm', 'locked'), 'n') 480
+(('confirm', 'locked'), 'unified commit') 410
+(('confirm', 'predicate'), 'commit') 24
+(('confirm', 'predicate'), 'exact==local') 24
+(('confirm', 'predicate'), 'exact==unified') 24
+(('confirm', 'predicate'), 'forest') 24
+(('confirm', 'predicate'), 'n') 24
+(('confirm', 'predicate'), 'unified commit') 24

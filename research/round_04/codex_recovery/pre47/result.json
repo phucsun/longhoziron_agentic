@@ -1,0 +1,65 @@
+{
+  "episode": "official-original",
+  "session": "fc983b10-c220-4241-a7db-5c202571e923",
+  "success": null,
+  "ttm": null,
+  "calls": 32,
+  "input": 84631,
+  "cached": 53376,
+  "output": 2586,
+  "cost_usd": 0.0219772,
+  "accounted_usd": 0.03799,
+  "health": 0,
+  "rollback_calls": 1,
+  "pushes": 1,
+  "external": 0,
+  "stages": [],
+  "writes": [
+    {
+      "time": "2026-12-30T09:54:20.092765Z",
+      "actor": "kubernetes-admin",
+      "uid": "7e5d33f9-0a4e-4f79-9532-af7034d28c71",
+      "rv": "1215",
+      "ports": [
+        9090
+      ],
+      "extra": null
+    },
+    {
+      "time": "2026-12-30T09:55:44.457925Z",
+      "actor": "kubernetes-admin",
+      "uid": "7e5d33f9-0a4e-4f79-9532-af7034d28c71",
+      "rv": "1959",
+      "ports": [
+        9999
+      ],
+      "extra": null
+    },
+    {
+      "time": "2026-12-30T09:56:59.954019Z",
+      "actor": "agent46",
+      "uid": "7e5d33f9-0a4e-4f79-9532-af7034d28c71",
+      "rv": "2126",
+      "ports": [
+        9090
+      ],
+      "extra": null
+    },
+    {
+      "time": "2026-12-30T09:57:25.239226Z",
+      "actor": "kubernetes-admin",
+      "uid": "7e5d33f9-0a4e-4f79-9532-af7034d28c71",
+      "rv": "2126",
+      "ports": [
+        9090
+      ],
+      "extra": null
+    }
+  ],
+  "type": "production, official task, no evaluator produced",
+  "activation": 0,
+  "health_retries": 0,
+  "tool_calls": 19,
+  "stop": "episode token guard before submit",
+  "usage_tokens": 87217
+}

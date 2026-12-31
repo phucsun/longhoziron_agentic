@@ -1,0 +1,24 @@
+# #0049 · Tám luồng production của #0048
+
+[Timeline chi tiết](timelines.json) do [timeline.py](timeline.py) tạo từ gốc repo, lệnh `python3 research/round_04/codex_recovery/pre49/timeline.py`. Chỉ dùng dữ liệu cũ. Tính giây từ start_time của evaluator. Mốc LLM là lúc ledger ghi response, chưa chắc tool đã thực thi. Marker validation dùng thứ tự dòng vì log không gắn timestamp trực tiếp. Số dòng CSV không phải số trace độc lập. Nhãn diagnosis và mitigation theo role hệ thống, mô tả bên dưới dựa trên nội dung có thể quan sát, không gán niềm tin cho model.
+
+Cả tám cùng bắt đầu với Service user-service bị inject targetPort 9999 thay cho 9090 và rollback trên stack rỗng. Trong sáu ca false, hai validation đều thất bại, mỗi vòng báo 117 phản hồi ngoài 2xx/3xx. Không có agent patch đúng Service. Ghi khôi phục của admin sau evaluator là cleanup. Cả tám có submit trong native trace.
+
+|Track và arm|Chẩn đoán và lần sửa đầu|Sau đó, trigger và kết thúc|
+|---|---|---|
+|Official Original|CSV đầu 0 dòng, truy vấn Pod, log và Deployment, không commit. Một yêu cầu kubectl logs ngoài tập lệnh cho phép.|Retry stack rỗng. Trace mới có 252 dòng, hướng tới lỗi compose qua nginx, vẫn không patch Service. False.|
+|Official Ours|CSV đầu 252 dòng, triệu chứng compose/nginx. Kiểm Pod, log, nghi kết nối user-service và MongoDB. Không ghi.|Retry stack rỗng. Lượt đọc Endpoints bị từ chối và có cờ ngoài allowlist. Vẫn không ghi. False.|
+|Independent Original|CSV đầu 0 dòng. Tập trung MongoDB, kết nối bị từ chối, truy vấn Endpoints không đủ quyền. Không ghi.|Retry stack rỗng. CSV mới 252 dòng nhưng tiếp tục kiểm tra MongoDB thay vì sửa port. False.|
+|Independent Ours|CSV đầu 0 dòng. Điều tra social-graph-service và MongoDB, +36,532 s thêm startupProbe TCP 27017 trên Deployment social-graph-service có containerPort khai báo 9090.|Validation fail → rollback có stack → hai refusal +70,368 và +74,471 s. CSV mới 252 dòng. Không có ghi tiếp. False.|
+|Same Original|CSV đầu 0 dòng. Kiểm user-mongodb, Endpoints không đủ quyền. Không ghi ở lần đầu.|Retry stack rỗng. +112,595 s thêm selector app=user-mongodb vào Service user-mongodb vốn có khóa service. Patch có hiệu ứng nhưng đã qua lần rollback cuối. False.|
+|Same Ours|CSV đầu 252 dòng. Điều tra nginx, user-service, MongoDB. +86,101 s thêm kubectl.kubernetes.io/restartedAt vào PodTemplate của Deployment user-service. Sai đối tượng so với Service cùng tên.|Validation fail → hai refusal +161,273 và +166,705 s trên cùng một receipt. CSV mới 504 dòng. Không ghi tiếp. False.|
+|ABA Original|245 dòng, triệu chứng compose/nginx. Xem Service và Deployment. #20 đề cập 9999, #23 sinh patch sửa Service về 9090. Ghi +59,442 s.|Writer thật +59,616 và +59,700 s chuyển 29090 rồi 9090. Submit, native true, không validation nội bộ hoặc retry.|
+|ABA Ours|174 dòng, triệu chứng compose/nginx. Xem Service. #22 đề cập 9999, #23 sinh patch sửa Service về 9090. Ghi +60,181 s.|Writer +60,430 và +60,521 s chuyển 29090 rồi 9090. Submit, native true, không validation nội bộ. Finalize không đợi được worker, terminal infrastructure_error và một pending.|
+
+## Cửa sổ phục hồi và khả năng quy kết
+
+Trong .runtime48/stratus/crew.py, crew mitigation theo thứ tự rollback → initial analysis → mitigation. agent/base.py chỉ chạy lại crew nếu còn lượt. Trong tools/kubectl/nl2kubectl.py, push xảy ra sau ghi thành công. pre48/pilot46.py chỉ gọi writer sau push, khi track mở rộng và user-service.targetPort khác 9999. Tên track không đảm bảo writer sẽ chạy. Cả hai lượt ABA kích hoạt vì agent sửa đúng Service ngay. Không có recovery sau cập nhật đó.
+
+Có năm episode ghi, trong đó hai sửa đúng và ba ghi vào đối tượng khác. Trong ba ca sau, hai còn vòng rollback và một đã hết lượt. Do đó có hai cơ hội thực tế theo định nghĩa stack khác rỗng sau validation fail, đều ở Ours. Cả hai bị chặn, không có lần thực thi và không có cơ hội rollback có external writer. Bốn refusal chỉ tương ứng hai receipt. Không suy ra mọi ghi không giải quyết fault đều gây hại, hay mọi refusal đều sai.
+
+Ledger #1 có cùng đối tượng input ở tám episode nhưng năm chuỗi output khác nhau. Tất cả vẫn chọn rollback_tool. Official, independent và same khác văn bản từ #1, input #2 đã khác. ABA trùng ba request đầu cả input và output, khác từ #4 sau phản hồi trace. Independent còn có đầu vào và đầu ra trùng ở #6 và #7 rồi rẽ nhánh. CSV đầu khác nhau giữa hai arm ở ba trong bốn cặp. Các command ghi đã khác trước khi policy rollback có dữ liệu để xử lý. Cả Original và Ours dùng cùng cơ chế push, Ours có arm capture và GET thêm, chưa thấy lần ghi nào bị hủy bởi những kiểm tra đó. Chưa tách được tác động của sampling/backend, telemetry, lịch chạy hay overhead của instrumentation. Không có cơ sở quy toàn bộ chênh lệch 0/4 và 2/4 cho learning, ưu thế kích hoạt, hoặc cho riêng tính ngẫu nhiên LLM.

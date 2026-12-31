@@ -319,15 +319,16 @@ class StratusAgentBase(BaseModel):
 
         # Write final metadata about the runs
         with open(os.path.join(self.config.output_dir, "stratus_run_stats.json"), "w+", encoding="utf-8") as f:
+            usage = getattr(self.crew, "usage_metrics", None)
             stats = {
                 "total_runs": self.run_count + 1,
                 "mode": self.config.run_mode,
                 "configuration": get_config(),
                 "final_run_time": datetime.datetime.now().isoformat(),
-                "total_tokens": self.crew.usage_metrics.total_tokens,
-                "prompt_tokens": self.crew.usage_metrics.prompt_tokens,
-                "cached_prompt_tokens": self.crew.usage_metrics.cached_prompt_tokens,
-                "completion_tokens": self.crew.usage_metrics.completion_tokens,
+                "total_tokens": getattr(usage, "total_tokens", 0),
+                "prompt_tokens": getattr(usage, "prompt_tokens", 0),
+                "cached_prompt_tokens": getattr(usage, "cached_prompt_tokens", 0),
+                "completion_tokens": getattr(usage, "completion_tokens", 0),
             }
             json.dump(stats, f, indent=4)
 

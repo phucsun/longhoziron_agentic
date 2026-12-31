@@ -1,0 +1,10 @@
+Mon Dec 28 18:13:45 UTC 2026
+fs.inotify.max_user_instances = 128
+fs.inotify.max_user_instances = 1024
+2026-12-29 after reboot 128, sudo -n requires authentication
+Tue Dec 29 01:01:36 UTC 2026
+fs.inotify.max_user_instances = 1024
+Tue Dec 29 08:06:50 UTC 2026
+After all runs 1024. sudo -n sysctl -w fs.inotify.max_user_instances=128 requires interactive authentication. Verified still 1024. User notified.
+Tue Dec 29 08:08:12 UTC 2026
+fs.inotify.max_user_instances = 1024

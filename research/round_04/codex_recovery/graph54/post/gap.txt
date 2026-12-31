@@ -1,0 +1,10 @@
+c54-5 {'tree': 328, 'tree_ev': 12, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-7 case 33 var 5 exact 0 local None truth 0 solve without evidence None enum 0 ev writes [(6, ((0, (4, 6)), (1, (7,))), 1)]
+c54-7 {'tree': 295, 'tree_ev': 8, 'gap': 1, 'gap_with_ev': 1, 'gap_noev': 0}
+c54-4 {'tree': 274, 'tree_ev': 18, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-6 {'tree': 342, 'tree_ev': 39, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-3 {'tree': 340, 'tree_ev': 36, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-0 {'tree': 365, 'tree_ev': 39, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-1 {'tree': 342, 'tree_ev': 65, 'gap': 0, 'gap_with_ev': 0, 'gap_noev': 0}
+c54-2 case 86 var 7 exact 2 local None truth 2 solve without evidence None enum 2 ev writes [(0, ((3, (2, 7)), (1, (2, 3))), 3)]
+c54-2 {'tree': 326, 'tree_ev': 48, 'gap': 1, 'gap_with_ev': 1, 'gap_noev': 0}

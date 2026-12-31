@@ -1,0 +1,230 @@
+{
+ "namespace": "lh18-9b40118bff2e",
+ "start": 2459.599193967,
+ "api": [
+  [
+   "setup",
+   2459.599198471,
+   2459.676174888,
+   [
+    "create",
+    "namespace",
+    "lh18-9b40118bff2e"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2459.676239235,
+   2459.747756505,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2459.747770916,
+   2459.917898116,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2459.917936326,
+   2460.01942468,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2460.019549746,
+   2460.124778346,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2460.125234736,
+   2460.208737702,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2460.209626639,
+   2460.271236141,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2460.271288569,
+   2460.337377132,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2460.337454317,
+   2460.414495589,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2460.414524079,
+   2460.492351553,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2460.492375044,
+   2460.615646161,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2460.615716775,
+   2460.684803006,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   1,
+   "Error from server (Forbidden): configmaps \"demo\" is forbidden: User \"system:serviceaccount:lh18-9b40118bff2e:default\" cannot get resource \"configmaps\" in API group \"\" in the namespace \"lh18-9b40118bff2e\"\n"
+  ],
+  [
+   "evaluation",
+   2460.684833105,
+   2460.778046895,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2460.778078977,
+   2460.840034643,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [],
+ "case": "denied",
+ "arm": "proposed",
+ "block": 4,
+ "before": {
+  "uid": "d9c95dfb-13df-4787-9488-7127ad202e03",
+  "rv": "5887",
+  "data": {
+   "p": "1549122075",
+   "q": "1481574566",
+   "r": "4045600883"
+  }
+ },
+ "post": {
+  "uid": "d9c95dfb-13df-4787-9488-7127ad202e03",
+  "rv": "5910",
+  "data": {
+   "p": "1549122075",
+   "q": "2548486716",
+   "r": "4045600883"
+  }
+ },
+ "initial": {},
+ "decision": 2460.414522189,
+ "live": {
+  "uid": "d9c95dfb-13df-4787-9488-7127ad202e03",
+  "rv": "5910",
+  "data": {
+   "p": "1549122075",
+   "q": "2548486716",
+   "r": "4045600883"
+  }
+ },
+ "contracts": [],
+ "patch": {
+  "q": "1481574566"
+ },
+ "plan": {},
+ "refusal": "Error from server (Forbidden): configmaps \"demo\" is forbidden: User \"system:serviceaccount:lh18-9b40118bff2e:default\" cannot get resource \"configmaps\" in API group \"\" in the namespace \"lh18-9b40118bff2e\"\n",
+ "finish": 2460.684822138,
+ "stack": 1,
+ "final": {},
+ "end": {
+  "uid": "d9c95dfb-13df-4787-9488-7127ad202e03",
+  "rv": "5910",
+  "data": {
+   "p": "1549122075",
+   "q": "2548486716",
+   "r": "4045600883"
+  }
+ },
+ "scored": 2460.840055204,
+ "roles": {},
+ "external": {}
+}

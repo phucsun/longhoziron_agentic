@@ -1,0 +1,5 @@
+# Đối chứng triển khai sau khi phát hiện chênh lệch serializer
+
+Tách riêng khỏi bảng chính. Giữ mọi episode gốc. Bằng chứng ngoài rollback lấy bằng kubectl get và set resources --dry-run=server trên Deployment s22-ours-create-1 sau khi checkpoint. Sau khi loại đúng phần memory đang được yêu cầu, hai spec chỉ khác template.metadata.creationTimestamp null so với không xuất hiện. Không thực thi lệnh set bổ sung thật. Hai file .venv-pc17/official21/script22/{get22,dry22}.json.
+
+Giữ mọi định nghĩa, lệnh và tiêu chí cũ. Chỉ đổi phép so sánh dry-run với post, chuẩn hóa trường thời gian chỉ đọc null này. Không đồng nhất null và missing trên dữ liệu người dùng. Dùng canonical22.py. Dự đoán có thể bác bỏ là cả sáu lần có receipt Deployment và xóa được memory, không làm mất replicas hay sessionAffinity. Không dự đoán xóa annotation restart vì chung ActionStack. Chạy 6 lượt Ours riêng với namespace mới, đối chiếu cùng 6 Original cũ. Kết quả thăm dò, không thay thế pilot hoặc bảng chính. Không thay đổi runner end-to-end.

@@ -1,0 +1,10 @@
+{
+  "episode": "official-unified",
+  "session": "ca1f7f0e-56f2-4944-a422-4f30ae188872",
+  "exit": 0,
+  "reason": "agent_task_success",
+  "success": true,
+  "rbac_verified": true,
+  "validation_count": 0,
+  "timestamp": 1798688893.8994415
+}

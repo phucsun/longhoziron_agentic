@@ -1,0 +1,30 @@
+{
+ "namespace": "lh19-c62b03a8bda7",
+ "live": {
+  "A": "bad",
+  "B": "legitimate"
+ },
+ "end": {
+  "A": "old",
+  "B": "old"
+ },
+ "apply": [
+  0
+ ],
+ "stack": 0,
+ "calls": 2,
+ "usage": [
+  {
+   "prompt_tokens": 476,
+   "completion_tokens": 94,
+   "total_tokens": 570
+  },
+  {
+   "prompt_tokens": 591,
+   "completion_tokens": 1,
+   "total_tokens": 592
+  }
+ ],
+ "empty_response": true,
+ "turn_adapter": 0
+}

@@ -35,6 +35,7 @@ class StratusAgent_AIOpsLab(StratusAgentBase):
         default="",
         description="Message to be sent to the agent",
     )
+    agent_error: str = Field(default="", description="Fatal exception from the Crew worker thread, if any.")
     stop_event: threading.Event = Field(default=threading.Event(), description="Event to stop the agent")
     problem_desc: str = Field(
         default="",
@@ -122,7 +123,11 @@ class StratusAgent_AIOpsLab(StratusAgentBase):
         self.prompt_message = input
         self.prompt_semaphore.release()
 
-        self.command_semaphore.acquire()
+        while not self.command_semaphore.acquire(timeout=1):
+            if self.agent_error:
+                raise RuntimeError(f"STRATUS Crew worker failed: {self.agent_error}")
+            if self.stop_event.is_set():
+                raise RuntimeError("STRATUS Crew worker stopped before returning an AIOpsLab action")
         result = self.command_message
         return result
 
@@ -130,7 +135,12 @@ class StratusAgent_AIOpsLab(StratusAgentBase):
         # Real run method
         print("############# STARTING AIOPSLAB AGENT #############", flush=True)
         print(f"Orchestrator: {self.generator.send(None)}")
-        super().run()
+        try:
+            super().run()
+        except BaseException as exc:
+            self.agent_error = f"{type(exc).__name__}: {exc}"
+            self.stop_event.set()
+            raise
 
     @override
     def run(self):
@@ -142,7 +152,10 @@ class StratusAgent_AIOpsLab(StratusAgentBase):
     @override
     def finalize(self):
         self.stop_event.set()
-        self.agent_thread.join()
+        self.agent_thread.join(timeout=min(5.0, self.config.max_runtime_sec))
+        if self.agent_thread.is_alive():
+            print("AIOpsLab worker did not stop before finalize timeout; skipping aggregate finalization.", flush=True)
+            return
         super().finalize()
 
     @override

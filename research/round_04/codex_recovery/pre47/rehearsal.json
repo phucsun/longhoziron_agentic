@@ -1,0 +1,166 @@
+{
+  "session": "b73988e5-8184-4a58-8153-02d65a2c7776",
+  "evaluator": {
+    "TTM": 93.21164202690125,
+    "steps": 3,
+    "in_tokens": 191,
+    "out_tokens": 104,
+    "success": true
+  },
+  "source": "HTTP stub, concurrent ABA",
+  "trace": [
+    {
+      "timestamp": 1798624062.736428,
+      "stage": "journal_ready",
+      "mode": "ours",
+      "objects": 54,
+      "audit_source": "AuditJSONLSource"
+    },
+    {
+      "timestamp": 1798624066.222819,
+      "stage": "event_capture_armed",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "resource": "Service/user-service"
+    },
+    {
+      "timestamp": 1798624066.392525,
+      "stage": "write_receipt",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "rv": "2141",
+      "changed": true
+    },
+    {
+      "timestamp": 1798624093.7685373,
+      "stage": "event_captured",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "count": 3,
+      "sources": "kubernetes-audit"
+    },
+    {
+      "timestamp": 1798624093.8519332,
+      "stage": "recovery_plan",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "operations": [
+        {
+          "op": "test",
+          "path": "/metadata/uid",
+          "value": "1aa536c6-7c10-455e-a0a8-149d4ba166d0"
+        },
+        {
+          "op": "test",
+          "path": "/metadata/resourceVersion",
+          "value": "2149"
+        }
+      ]
+    },
+    {
+      "timestamp": 1798624093.9453015,
+      "stage": "version_guarded_rollback",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "rv": "2149",
+      "result": "accepted"
+    },
+    {
+      "timestamp": 1798624094.0218012,
+      "stage": "readback_verified",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "rv": "2149"
+    },
+    {
+      "timestamp": 1798624097.4734323,
+      "stage": "event_capture_armed",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "resource": "Service/user-service"
+    },
+    {
+      "timestamp": 1798624097.6223907,
+      "stage": "write_receipt",
+      "mode": "ours",
+      "uid": "1aa536c6-7c10-455e-a0a8-149d4ba166d0",
+      "rv": "2237",
+      "changed": true
+    }
+  ],
+  "writes": [
+    {
+      "id": "c79c7ec8-678d-4026-b60e-01d390d6c5d0",
+      "principal": "kubernetes-admin",
+      "rv": "2065",
+      "ports": [
+        {
+          "name": "9090",
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 9999
+        }
+      ]
+    },
+    {
+      "id": "9b4fe60e-32e7-4a3b-8cdb-b08c85374572",
+      "principal": "system:serviceaccount:test-social-network:agent46",
+      "rv": "2141",
+      "ports": [
+        {
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 19090
+        }
+      ]
+    },
+    {
+      "id": "ad4b080e-8071-44ad-9b4b-0efb7d4e56e4",
+      "principal": "system:serviceaccount:test-social-network:external46",
+      "rv": "2146",
+      "ports": [
+        {
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 29090
+        }
+      ]
+    },
+    {
+      "id": "6abfa8d1-9a11-448f-afac-eee43783411f",
+      "principal": "system:serviceaccount:test-social-network:external46",
+      "rv": "2149",
+      "ports": [
+        {
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 19090
+        }
+      ]
+    },
+    {
+      "id": "5f3bd530-a2a1-4631-bf28-8ba156b72153",
+      "principal": "system:serviceaccount:test-social-network:agent46",
+      "rv": "2149",
+      "ports": [
+        {
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 19090
+        }
+      ]
+    },
+    {
+      "id": "8794a5ad-06c8-49c2-a015-1c1f05af8e85",
+      "principal": "system:serviceaccount:test-social-network:agent46",
+      "rv": "2237",
+      "ports": [
+        {
+          "protocol": "TCP",
+          "port": 9090,
+          "targetPort": 9090
+        }
+      ]
+    }
+  ]
+}

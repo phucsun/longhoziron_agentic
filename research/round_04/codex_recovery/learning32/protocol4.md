@@ -1,0 +1,1 @@
+As #32 DEV. Log-linear smooth prior over unique #34 curves. Features negative total variation, negative absolute second differences (both divided by 4). Primary masked conditional log loss, 100 full gradient steps size 0.5, ridge .01. Controls marginal fitting, single features, fixed unit coefficients. Compare uniform and B. Log parameters.

@@ -1,0 +1,10 @@
+Unable to find environment variable - REASONING_EFFORT_TOOLS. Setting to .
+Unable to find environment variable - API_VERSION_TOOLS. Setting to .
+Unable to find environment variable - THINKING_AGENTS. Setting to .
+Unable to find environment variable - THINKING_TOOLS. Setting to .
+Unable to find environment variable - THINKING_BUDGET_AGENTS. Setting to 16000.
+Unable to find environment variable - THINKING_BUDGET_TOOLS. Setting to 16000.
+agent + tool + timeout + fresh retry + missing usage {'episodes': ['a'], 'by_state_count_nano_usd': [('uncertain', 2, 844614400), ('usage', 3, 26400)], 'remaining_nano_usd': 1155359200}
+reopen + crash + duplicate + concurrent reservations {'episodes': ['a', 'interrupted', 'b'], 'by_state_count_nano_usd': [('pending', 2, 844614400), ('uncertain', 2, 844614400), ('usage', 3, 26400)], 'remaining_nano_usd': 310744800}
+insufficient funds blocked before transport, cap increase rejected
+exact exhaustion + new worker blocked {'episodes': ['a', 'interrupted', 'b', 'reopened'], 'by_state_count_nano_usd': [('pending', 1, 422307200), ('uncertain', 3, 1266921600), ('usage', 4, 310771200)], 'remaining_nano_usd': 0}

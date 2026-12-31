@@ -1,0 +1,4 @@
+Writes that change the measured field only; richest declared input
+dPr writes 10724 inputs 316; on conflicting inputs 1.9%, minority 12 (0.11%); repeated in same object 0.00%; in other families 93.5%, majority right 99.89%, unanimous 92.9% wrong 11
+dSd writes 21091 inputs 375; on conflicting inputs 85.7%, minority 1866 (8.85%); repeated in same object 0.71%; in other families 95.5%, majority right 89.49%, unanimous 16.0% wrong 315
+rSr writes 25897 inputs 590; on conflicting inputs 30.8%, minority 403 (1.56%); repeated in same object 1.10%; in other families 94.1%, majority right 98.59%, unanimous 65.1% wrong 78

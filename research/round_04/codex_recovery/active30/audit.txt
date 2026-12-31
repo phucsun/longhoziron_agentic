@@ -1,0 +1,4 @@
+96 independent targets, version sets, all query masks and B acquisition scores OK
+guard 37 0 uncovered 33 outside 15
+matched copies, primary, controls and twins distinct 33
+native totals {('direct', 'ok'): 6, ('direct', 'cost'): 6, ('A', 'ok'): 6, ('A', 'cost'): 6, ('passive', 'ok'): 1, ('passive', 'cost'): 0, ('full', 'ok'): 6, ('full', 'cost'): 0, ('B', 'ok'): 6, ('B', 'cost'): 5, ('A_full', 'ok'): 3, ('B_full', 'ok'): 6} HTTP 221 {('POST', ''): 14, ('POST', 'serviceaccounts'): 14, ('POST', 'limitranges'): 14, ('POST', 'resourcequotas'): 14, ('GET', 'resourcequotas'): 34, ('GET', 'limitranges'): 16, ('GET', 'pods'): 28, ('POST', 'pods?dryRun=All'): 25, ('POST', 'configmaps'): 12, ('PATCH', 'configmaps'): 24, ('POST', 'pods'): 14, ('GET', 'configmaps'): 12}

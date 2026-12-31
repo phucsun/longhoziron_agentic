@@ -1,0 +1,430 @@
+{
+ "namespace": "lh18-37dd731d4699",
+ "start": 2445.245310017,
+ "api": [
+  [
+   "setup",
+   2445.245314334,
+   2445.33935767,
+   [
+    "create",
+    "namespace",
+    "lh18-37dd731d4699"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.339488761,
+   2445.408611328,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.4086232,
+   2445.520374705,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.520409784,
+   2445.696402874,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.696522874,
+   2445.798216043,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.798617834,
+   2445.899925234,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2445.900805006,
+   2446.002200258,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2446.002244267,
+   2446.097877476,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2446.097917085,
+   2446.202839525,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2446.202879266,
+   2446.28980411,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2446.289809705,
+   2449.216259409,
+   [
+    "rollout",
+    "status",
+    "deployment/w1e79a2a0"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2449.216278659,
+   2449.296847976,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2449.296971251,
+   2449.428779702,
+   [
+    "exec",
+    "w1e79a2a0-859479df8c-56lm5",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2449.519727194,
+   2449.608445605,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2449.608468433,
+   2449.693692399,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2449.694848851,
+   2449.793629898,
+   [
+    "apply"
+   ],
+   0,
+   "Warning: resource configmaps/demo is missing the kubectl.kubernetes.io/last-applied-configuration annotation which is required by kubectl apply. kubectl apply should only be used on resources created declaratively by either kubectl create --save-config or kubectl apply. The missing annotation will be patched automatically.\n"
+  ],
+  [
+   "execute",
+   2449.793690978,
+   2449.879845893,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2449.879877249,
+   2449.997823675,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2449.99793715,
+   2450.132423599,
+   [
+    "exec",
+    "w1e79a2a0-859479df8c-56lm5",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2450.132441799,
+   2450.231039645,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2450.231068841,
+   2450.400613998,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2450.400743216,
+   2450.500908901,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2450.50100704,
+   2450.725568959,
+   [
+    "exec",
+    "w1e79a2a0-859479df8c-56lm5",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2450.725616253,
+   2450.786505729,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "release",
+   2450.787911013,
+   2450.855635421,
+   [
+    "scale",
+    "deployment",
+    "--all"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [
+  [
+   2449.491066749,
+   "ADDED",
+   "w1e79a2a0",
+   "31788aea-d482-4afb-9a48-adb892276879",
+   "true"
+  ]
+ ],
+ "case": "C",
+ "arm": "checked",
+ "block": 3,
+ "before": {
+  "uid": "bf15e20c-9fdb-48e9-9a12-4d496a088071",
+  "rv": "5039",
+  "data": {
+   "p": "1723809358",
+   "q": "1263993444",
+   "r": "3326340031"
+  }
+ },
+ "post": {
+  "uid": "bf15e20c-9fdb-48e9-9a12-4d496a088071",
+  "rv": "5103",
+  "data": {
+   "p": "1806664414",
+   "q": "1263993444",
+   "r": "3326340031"
+  }
+ },
+ "initial": {
+  "w1e79a2a0": {
+   "value": "1806664414",
+   "identity": [
+    "31788aea-d482-4afb-9a48-adb892276879",
+    "containerd://a3d5f182f4deb7868384612400d66707628656402dd0e6910ca4123170663b56"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "e6743957-d709-4b66-b5ea-dd1f556d9b6c",
+   "gen": 1,
+   "observed": 1,
+   "rv": "5283"
+  }
+ },
+ "decision": 2449.519721768,
+ "live": {
+  "uid": "bf15e20c-9fdb-48e9-9a12-4d496a088071",
+  "rv": "5116",
+  "data": {
+   "p": "1806664414",
+   "q": "1263993444",
+   "r": "239983115"
+  }
+ },
+ "contracts": [
+  [
+   "w1e79a2a0",
+   "p",
+   "env",
+   false,
+   [
+    "31788aea-d482-4afb-9a48-adb892276879",
+    "containerd://a3d5f182f4deb7868384612400d66707628656402dd0e6910ca4123170663b56"
+   ]
+  ]
+ ],
+ "patch": {},
+ "plan": {},
+ "reported": true,
+ "after": {
+  "uid": "bf15e20c-9fdb-48e9-9a12-4d496a088071",
+  "rv": "5377",
+  "data": {
+   "p": "1723809358",
+   "q": "1263993444",
+   "r": "3326340031"
+  }
+ },
+ "submitted": 2449.879874721,
+ "verified": {
+  "w1e79a2a0": "1806664414"
+ },
+ "refusal": "consumed value mismatch",
+ "finish": 2450.400716913,
+ "stack": 0,
+ "final": {
+  "w1e79a2a0": {
+   "value": "1806664414",
+   "identity": [
+    "31788aea-d482-4afb-9a48-adb892276879",
+    "containerd://a3d5f182f4deb7868384612400d66707628656402dd0e6910ca4123170663b56"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "e6743957-d709-4b66-b5ea-dd1f556d9b6c",
+   "gen": 1,
+   "observed": 1,
+   "rv": "5283"
+  }
+ },
+ "end": {
+  "uid": "bf15e20c-9fdb-48e9-9a12-4d496a088071",
+  "rv": "5377",
+  "data": {
+   "p": "1723809358",
+   "q": "1263993444",
+   "r": "3326340031"
+  }
+ },
+ "scored": 2450.786530879,
+ "roles": {
+  "w1e79a2a0": "0"
+ },
+ "external": {
+  "r": "239983115"
+ },
+ "watch_interrupted": false,
+ "watch_stderr": "",
+ "released": true
+}

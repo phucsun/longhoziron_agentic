@@ -1,0 +1,8 @@
+Bạn là người kiểm cài đặt độc lập. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc, không sửa file, không gọi tác nhân khác, không mở api-key.md hay .env. Có thể chạy python ngắn (dưới 1 phút) nếu sandbox cho phép. Trả lời trong khoảng 8 phút.
+Thư mục research/round_04/codex_recovery/async57. Thuật toán chính: ve57.py. Bộ vét cạn độc lập (do bạn viết ở #0056, chỉ từ đặc tả): ../async56/oracle_codex.py. Bộ giải SAT #0056: ../async56/solve56.py. Kiểm tra chéo: check57.py; kết quả conf/check.*, conf/decide.*. Đặc tả: ../async56/SPEC_ORACLE.md.
+Nhiệm vụ:
+1. ve57 và oracle_codex có chia sẻ bước tiền xử lý hay giả định sai chung nào không (cách tính lớp, cửa sổ, ngữ nghĩa level, latch chưa chạy, trig)? So từng điểm với đặc tả.
+2. Các trường hợp check57 không bao phủ (ví dụ trig chỉ so với SAT; ca oracle quá lớn bị bỏ) có thể che lỗi nào?
+3. Tìm một instance nhỏ mà ve57 có thể sai (ví dụ hai đối số đọc cùng latch, level đọc bởi nhiều latch, θ dùng chung giữa level và latch). Nếu chạy được, đối chiếu ve57.sets với oracle.
+4. exp57.py: phép đo thời gian có công bằng giữa ve57 và solve56 không (cùng ngôn ngữ, cùng phần mã hóa)?
+Trả lời tiếng Việt, ngắn, có vị trí file:dòng và cách tái hiện.

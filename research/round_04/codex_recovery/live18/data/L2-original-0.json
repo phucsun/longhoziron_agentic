@@ -1,0 +1,299 @@
+{
+ "namespace": "lh18-532fac2ba4ab",
+ "start": 2465.203651694,
+ "api": [
+  [
+   "setup",
+   2465.203656249,
+   2465.27686738,
+   [
+    "create",
+    "namespace",
+    "lh18-532fac2ba4ab"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.276969234,
+   2465.354370287,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.354380949,
+   2465.501277616,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.501320729,
+   2465.600865213,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.600976138,
+   2465.68193174,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.682333476,
+   2465.756649182,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.757561356,
+   2465.832189789,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.83223019,
+   2465.930766086,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2465.930808132,
+   2466.007868524,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2466.007884748,
+   2466.084573959,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2466.084607576,
+   2466.158081124,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2466.158106028,
+   2466.235174109,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2466.236344495,
+   2466.34123272,
+   [
+    "apply"
+   ],
+   0,
+   "Warning: resource configmaps/demo is missing the kubectl.kubernetes.io/last-applied-configuration annotation which is required by kubectl apply. kubectl apply should only be used on resources created declaratively by either kubectl create --save-config or kubectl apply. The missing annotation will be patched automatically.\n"
+  ],
+  [
+   "execute",
+   2466.341289337,
+   2466.422969443,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2466.423003663,
+   2466.495315196,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2466.495339696,
+   2466.56353365,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2466.563564167,
+   2466.644778857,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2466.644821493,
+   2466.746181827,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2466.746211366,
+   2466.822852473,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [],
+ "case": "L2",
+ "arm": "original",
+ "block": 0,
+ "before": {
+  "uid": "4c1e41a5-9618-44b8-af2b-7a285ad29af2",
+  "rv": "6099",
+  "data": {
+   "p": "794196210",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "post": {
+  "uid": "4c1e41a5-9618-44b8-af2b-7a285ad29af2",
+  "rv": "6122",
+  "data": {
+   "p": "1286264199",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "initial": {},
+ "decision": 2466.084605732,
+ "live": {
+  "uid": "4c1e41a5-9618-44b8-af2b-7a285ad29af2",
+  "rv": "6128",
+  "data": {
+   "p": "1286264199",
+   "q": "2588294650",
+   "r": "3306826784"
+  }
+ },
+ "contracts": [],
+ "patch": {},
+ "plan": {},
+ "reported": true,
+ "after": {
+  "uid": "4c1e41a5-9618-44b8-af2b-7a285ad29af2",
+  "rv": "6139",
+  "data": {
+   "p": "794196210",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "submitted": 2466.423000831,
+ "verified": {},
+ "finish": 2466.644810132,
+ "stack": 0,
+ "final": {},
+ "end": {
+  "uid": "4c1e41a5-9618-44b8-af2b-7a285ad29af2",
+  "rv": "6139",
+  "data": {
+   "p": "794196210",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "scored": 2466.822879138,
+ "roles": {},
+ "external": {
+  "q": "2588294650"
+ }
+}

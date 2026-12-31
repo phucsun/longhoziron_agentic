@@ -58,6 +58,13 @@ class StratusAgentConfig(BaseModel):
         default=5,
         description="Seconds to wait before clearing replicaset.",
     )
+    recovery_mode: str = Field(default="original", description="Recovery dispatch: original or ours.")
+    max_runtime_sec: float = Field(default=1800.0, description="Hard wall-clock limit for one episode.")
+    max_tokens: int = Field(default=100000, description="Hard aggregate model-token budget for one episode.")
+    max_usd: float = Field(default=10.0, description="Hard aggregate model-cost budget for one episode.")
+    alert_poll_timeout_sec: float = Field(default=120.0, description="Maximum wait for an initial ITBench alert.")
+    audit_log_path: str = Field(default="", description="Readable JSONL Kubernetes audit stream path for Ours.")
+    audit_actor: str = Field(default="", description="Kubernetes audit username for this STRATUS process.")
 
     def validate(self):
         if self.run_mode not in ["NAIVE", "VALIDATION_RETRY", "BLINDLY_RETRY"]:
@@ -74,6 +81,13 @@ class StratusAgentConfig(BaseModel):
 
         if self.validation_wait_time < 0:
             raise ValueError("validation_wait_time must be non-negative.")
+
+        if self.recovery_mode not in {"original", "ours"}:
+            raise ValueError("recovery_mode must be 'original' or 'ours'.")
+        if self.max_runtime_sec <= 0 or self.max_tokens <= 0 or self.max_usd < 0:
+            raise ValueError("max_runtime_sec and max_tokens must be positive; max_usd must be non-negative.")
+        if self.alert_poll_timeout_sec <= 0:
+            raise ValueError("alert_poll_timeout_sec must be positive.")
 
         if not os.path.exists(self.output_dir):
             os.makedirs(self.output_dir, exist_ok=True)
@@ -146,4 +160,12 @@ def retrieve_config_from_env():
         validation_wait_time=(config["VALIDATION_WAIT_TIME"] if config["RUN_MODE"] == "VALIDATION_RETRY" else 0),
         output_dir=config["OUTPUT_DIRECTORY"],
         naive_reflection=False,
+        namespace=os.environ.get("STRATUS_NAMESPACE", ""),
+        recovery_mode=os.environ.get("STRATUS_RECOVERY_MODE", "original"),
+        max_runtime_sec=float(os.environ.get("STRATUS_MAX_RUNTIME_SEC", "1800")),
+        max_tokens=int(os.environ.get("STRATUS_MAX_TOKENS", "100000")),
+        max_usd=float(os.environ.get("STRATUS_MAX_USD", "10")),
+        alert_poll_timeout_sec=float(os.environ.get("STRATUS_ALERT_POLL_TIMEOUT_SEC", "120")),
+        audit_log_path=os.environ.get("STRATUS_AUDIT_LOG_PATH", ""),
+        audit_actor=os.environ.get("STRATUS_AUDIT_ACTOR", ""),
     )

@@ -1,0 +1,18 @@
+12 ok wrong coverage_count harm macro NLL by-law
+masked 87 33 120 15 0.75 0.513 45 24 18
+joint 83 37 120 15 0.717 0.543 45 20 18
+variation 83 37 120 15 0.717 0.489 45 20 18
+bend 99 21 120 9 0.833 0.322 51 30 18
+fixed 106 14 120 0 0.867 0.303 60 28 18
+36 ok wrong coverage_count harm macro NLL by-law
+masked 91 29 120 15 0.783 0.389 45 28 18
+joint 91 29 120 15 0.783 0.452 45 28 18
+variation 91 29 120 15 0.783 0.394 45 28 18
+bend 103 17 120 9 0.867 0.31 51 34 18
+fixed 106 14 120 0 0.867 0.288 60 28 18
+all ok wrong coverage_count harm macro NLL by-law
+masked 91 29 120 15 0.783 0.408 45 28 18
+joint 91 29 120 15 0.783 0.454 45 28 18
+variation 91 29 120 15 0.783 0.418 45 28 18
+bend 103 17 120 9 0.867 0.306 51 34 18
+fixed 106 14 120 0 0.867 0.288 60 28 18

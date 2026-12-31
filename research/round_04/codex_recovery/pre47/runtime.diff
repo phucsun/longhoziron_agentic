@@ -1,0 +1,49 @@
+--- 
++++ 
+@@ -182,6 +182,7 @@
+                 "usage": {
+                     "prompt_tokens": prompt_tokens,
+                     "completion_tokens": completion_tokens,
++                    "cached_input": ((usage.get("prompt_tokens_details") or {}).get("cached_tokens") if isinstance(usage, dict) else None),
+                     "total_tokens": total_tokens,
+                     "estimated_prompt_upper_bound": reservation["prompt_bound"],
+                     "cost_usd": actual_cost,
+@@ -246,7 +247,8 @@
+     an uncertain transport. Administrative deletion/copying of the DB is unsafe.
+     """
+     model = "gpt-4.1-mini-2025-04-14"
+-    limit = 20_000_000_000
++    batch_limit = 8_000_000_000
++    limit = min(batch_limit - 6_000_000_000, 2_000_000_000)
+     context = 1_047_576
+     output = 2048
+     maximum = context * 400 + output * 1600
+@@ -289,8 +291,8 @@
+         import sqlite3
+         self.ledger = ledger
+         self.episode = os.environ.get("STRATUS_EPISODE_ID", "").strip()
+-        if not self.episode or ledger.max_usd != 20:
+-            raise BudgetExceeded("pilot requires unique episode ID and --max-usd 20")
++        if not self.episode or ledger.max_usd != 2:
++            raise BudgetExceeded("pilot requires unique episode ID and --max-usd 2")
+         with self._db() as db:
+             try:
+                 db.execute("INSERT INTO episodes VALUES (?)", (self.episode,))
+@@ -304,7 +306,7 @@
+             if datetime.now(timezone.utc) >= datetime(2027, 1, 14, tzinfo=timezone.utc):
+                 raise BudgetExceeded("pilot pricing/model window expired")
+             total = db.execute("SELECT coalesce(sum(nano),0) FROM calls").fetchone()[0]
+-            if total + self.maximum > self.limit:
++            if total + self.maximum > self.batch_limit or total + self.maximum > self.limit:
+                 raise BudgetExceeded("insufficient remaining batch budget")
+             try:
+                 db.execute("INSERT INTO calls VALUES (?,?,?,?)", (rid,self.episode,"pending",self.maximum))
+@@ -350,6 +352,8 @@
+                                        json=body)
+                 response.raise_for_status()
+                 data = response.json()
++                if data.get("model", self.model) != self.model:
++                    raise BudgetExceeded("provider model mismatch")
+                 msg = data["choices"][0]["message"]
+                 answer = msg.get("content")
+                 if msg.get("tool_calls"):

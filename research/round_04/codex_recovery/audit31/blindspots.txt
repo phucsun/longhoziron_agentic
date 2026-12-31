@@ -1,0 +1,8 @@
+P Counter({'correct': 50, 'empty': 33, 'ambiguous': 13})
+R Counter({'correct': 63, 'ambiguous': 18, 'empty': 8, 'wrong': 7})
+fully indistinguishable in order class 62
+3 X 6 (6, 6) None
+23 X X (4, 4) None
+63 X 4 (3, 4) ((0, (2, 0, 1), 2), 1, 3, (3, 4, 4, 4, 4, 4, 4))
+71 X 4 (3, 4) ((0, (2, 0, 1), 2), 1, 3, (3, 4, 4, 4, 4, 4, 4))
+79 X 2 (1, 3) ((3, (2, 0, 1), 2), 3, 1, (1, 1, 2, 3, 3, 3, 3))

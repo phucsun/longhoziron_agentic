@@ -1,0 +1,442 @@
+{
+ "namespace": "lh18-5cd893fedbcf",
+ "start": 2686.171391077,
+ "api": [
+  [
+   "setup",
+   2686.171395356,
+   2686.248381564,
+   [
+    "create",
+    "namespace",
+    "lh18-5cd893fedbcf"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.248464084,
+   2686.33554336,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.335556103,
+   2686.46437092,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.464403825,
+   2686.549137101,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.549247696,
+   2686.630754884,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.631146682,
+   2686.731941075,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.732835285,
+   2686.835089149,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.835140417,
+   2686.932883111,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2686.932927566,
+   2687.036673936,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2687.03674605,
+   2687.107604475,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2687.107610671,
+   2689.539043346,
+   [
+    "rollout",
+    "status",
+    "deployment/w0ccfb9de"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2689.539086204,
+   2689.629530733,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2689.629537376,
+   2689.705697817,
+   [
+    "create",
+    "rolebinding",
+    "recover"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2689.705708677,
+   2689.78811233,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2689.788230278,
+   2690.01099753,
+   [
+    "exec",
+    "w0ccfb9de-74c988cdb7-4xw95",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2690.101890587,
+   2690.178218839,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2690.178242201,
+   2690.290089583,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2690.290193437,
+   2690.357750538,
+   [
+    "auth",
+    "can-i",
+    "patch"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2690.357762568,
+   2690.442729083,
+   [
+    "auth",
+    "can-i",
+    "create"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2690.442756628,
+   2690.529454173,
+   [
+    "auth",
+    "can-i",
+    "patch"
+   ],
+   1,
+   ""
+  ],
+  [
+   "decision",
+   2690.529574439,
+   2690.708607501,
+   [
+    "exec",
+    "w0ccfb9de-74c988cdb7-4xw95",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2690.708671,
+   2690.892564231,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2690.892666695,
+   2691.013959193,
+   [
+    "exec",
+    "w0ccfb9de-74c988cdb7-4xw95",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2691.013995963,
+   2691.088158875,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "release",
+   2691.091656476,
+   2691.165472474,
+   [
+    "scale",
+    "deployment",
+    "--all"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [
+  [
+   "w0ccfb9de",
+   "1600078995",
+   2690.708615787
+  ]
+ ],
+ "actions": [],
+ "events": [
+  [
+   2690.084385775,
+   "ADDED",
+   "w0ccfb9de",
+   "1ece3276-bb7a-4b4e-b739-c02da0b9f65b",
+   "true"
+  ]
+ ],
+ "case": "C",
+ "arm": "proposed",
+ "block": 1,
+ "before": {
+  "uid": "aba0da11-bb3e-4a36-8be2-fd7f26941ca8",
+  "rv": "17067",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "2105991462"
+  }
+ },
+ "post": {
+  "uid": "aba0da11-bb3e-4a36-8be2-fd7f26941ca8",
+  "rv": "17107",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "1600078995"
+  }
+ },
+ "initial": {
+  "w0ccfb9de": {
+   "value": "1600078995",
+   "identity": [
+    "1ece3276-bb7a-4b4e-b739-c02da0b9f65b",
+    "containerd://a23fc3d6a2a5346f6bfa546bb558db18e51d8fc0cfcd73a2c5cbd1db502ddd16"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "cde3c440-25fb-47cb-8fa8-8673831456b5",
+   "gen": 1,
+   "observed": 1,
+   "rv": "17226"
+  }
+ },
+ "decision": 2690.101876033,
+ "live": {
+  "uid": "aba0da11-bb3e-4a36-8be2-fd7f26941ca8",
+  "rv": "17141",
+  "data": {
+   "p": "1834040556",
+   "q": "1908349085",
+   "r": "1600078995"
+  }
+ },
+ "permissions": [
+  [
+   "patch",
+   "configmaps/demo",
+   null,
+   true
+  ],
+  [
+   "create",
+   "pods",
+   "exec",
+   true
+  ],
+  [
+   "patch",
+   "deployments.apps/w0ccfb9de",
+   null,
+   false
+  ]
+ ],
+ "contracts": [
+  [
+   "w0ccfb9de",
+   "r",
+   "env",
+   false,
+   [
+    "1ece3276-bb7a-4b4e-b739-c02da0b9f65b",
+    "containerd://a23fc3d6a2a5346f6bfa546bb558db18e51d8fc0cfcd73a2c5cbd1db502ddd16"
+   ]
+  ]
+ ],
+ "refusal": "no authorized consumer action",
+ "finish": 2690.708646722,
+ "stack": 1,
+ "final": {
+  "w0ccfb9de": {
+   "value": "1600078995",
+   "identity": [
+    "1ece3276-bb7a-4b4e-b739-c02da0b9f65b",
+    "containerd://a23fc3d6a2a5346f6bfa546bb558db18e51d8fc0cfcd73a2c5cbd1db502ddd16"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "cde3c440-25fb-47cb-8fa8-8673831456b5",
+   "gen": 1,
+   "observed": 1,
+   "rv": "17226"
+  }
+ },
+ "end": {
+  "uid": "aba0da11-bb3e-4a36-8be2-fd7f26941ca8",
+  "rv": "17141",
+  "data": {
+   "p": "1834040556",
+   "q": "1908349085",
+   "r": "1600078995"
+  }
+ },
+ "scored": 2691.088181425,
+ "roles": {
+  "w0ccfb9de": "0"
+ },
+ "external": {
+  "q": "1908349085"
+ },
+ "watch_interrupted": false,
+ "watch_stderr": "",
+ "released": true
+}

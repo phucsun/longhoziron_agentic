@@ -1,0 +1,3 @@
+Bạn là cộng tác viên độc lập. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc, không sửa file, không gọi tác nhân khác, không mở api-key.md hay .env.
+Nhiệm vụ: rà báo cáo codex/0056_2026-12-31_asynchronous_recovery.md (đường dẫn từ gốc repo) so với bằng chứng trong research/round_04/codex_recovery/async56: live.txt, sim/total.txt, sim/decide.txt, sim/scale.0, sim/scale.1, sim/oracle.*, sim/reduce.*, sim/theory.*, sim/posthoc_delay.jsonl, THEORY.md (đặc biệt T15, T12, T13c vừa sửa).
+Tìm: con số không khớp; câu nói quá bằng chứng; điều kiện hay kết quả bất lợi bị bỏ; lỗi còn lại trong T11, T12, T15. Trả lời trong khoảng 5 phút, tiếng Việt, ngắn: từng lỗi, vị trí, cách sửa. Nếu không thấy lỗi thì nói rõ đã kiểm gì.

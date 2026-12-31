@@ -81,12 +81,16 @@ class StratusAgent_ITBench(StratusAgentBase):
 
     def getAlert(self):
         """Block until we get alerts from Grafana"""
-        alerts = None
-        while True:
+        deadline = time.monotonic() + self.config.alert_poll_timeout_sec
+        while time.monotonic() < deadline:
             alerts = GetAlertsCustomTool()._run()
             if alerts is not None and len(alerts) > 0:
                 break
-            time.sleep(0.02)
+            time.sleep(min(0.2, max(0.0, deadline - time.monotonic())))
+        else:
+            raise TimeoutError(
+                f"No ITBench alert arrived within {self.config.alert_poll_timeout_sec:.1f}s; episode stopped."
+            )
         return alerts
 
     @override

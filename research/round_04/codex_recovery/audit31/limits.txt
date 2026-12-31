@@ -1,0 +1,9 @@
+two probes vs complete menu, all k=3 instances 3780
+nonmonotonic intervention (1, 1, 2, 1) pred 1 truth 2
+alternative witnesses 644
+depth A 1 ok/wrong/cost 44 4 70 greedy 44 4 70 changed traces 0
+depth A 2 ok/wrong/cost 64 8 109 greedy 66 8 105 changed traces 13
+depth A 3 ok/wrong/cost 67 8 111 greedy 67 8 110 changed traces 10
+depth B 1 ok/wrong/cost 49 5 65 greedy 49 5 65 changed traces 0
+depth B 2 ok/wrong/cost 62 6 85 greedy 61 6 84 changed traces 5
+depth B 3 ok/wrong/cost 61 6 88 greedy 61 6 86 changed traces 5

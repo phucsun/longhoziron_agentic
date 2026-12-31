@@ -1,0 +1,62 @@
+{
+  "run": "ourstask2",
+  "events": {
+    "setup": 1,
+    "initialized": 1,
+    "task": 27,
+    "request": 319,
+    "llm": 319,
+    "tool": 153,
+    "rollback": 33,
+    "limit": 5,
+    "thread_failure": 10,
+    "evaluated": 1,
+    "official": 1,
+    "finished": 1
+  },
+  "usage": {
+    "prompt_tokens": 1264965,
+    "completion_tokens": 48409,
+    "total_tokens": 1313374
+  },
+  "nonempty_rollback_calls": 0,
+  "official": [
+    {
+      "TTM": 2039.2966046333313,
+      "steps": 30,
+      "in_tokens": 436766,
+      "out_tokens": 785,
+      "success": false
+    }
+  ],
+  "first": 1798523877.727628,
+  "last": 1798526251.8032427,
+  "sha256": {
+    "events.jsonl": "aa4b79383f253a2f7b9529d67efcd5255528ac9bcf2da3eb84e2bfe22c3be71a",
+    "raw.log": "78211e24e6e323e276239fc2d0278a32be6850382969b77805e66cc26baa1de9"
+  },
+  "task": "k8s_target_port-misconfig-mitigation-2",
+  "complete": true,
+  "evaluator": [
+    {
+      "TTM": 2039.2966046333313,
+      "steps": 30,
+      "in_tokens": 436766,
+      "out_tokens": 785,
+      "success": false
+    }
+  ],
+  "submission": "NO_VALID_SUBMISSION",
+  "limits": {
+    "sre_rollback_agent": 1,
+    "sre_mitigation_agent": 4
+  },
+  "tools": {
+    "rollback_tool": 47,
+    "None": 10,
+    "get_traces": 11,
+    "read_traces": 11,
+    "NL2Kubectl Tool": 66,
+    "get_logs": 8
+  }
+}

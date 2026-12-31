@@ -1,0 +1,3726 @@
+{
+  "compare": {
+    "first_divergence": {
+      "official": {
+        "input": 2,
+        "output": 1
+      },
+      "independent": {
+        "input": 2,
+        "output": 1
+      },
+      "same": {
+        "input": 2,
+        "output": 1
+      },
+      "aba": {
+        "input": 4,
+        "output": 4
+      }
+    },
+    "distinct_first_inputs": 1,
+    "distinct_first_outputs": 5
+  },
+  "episodes": {
+    "aba-original": {
+      "session": "ee082716-9e99-4f9c-acc9-2e5e3a928a1f",
+      "start_utc": "2026-12-30T11:52:01.752230+00:00",
+      "time_order": [
+        {
+          "at_s": -32.869,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2130",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 2.949,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 4.896,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 7.462,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 10.248,
+          "trace_export_rows": 245,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 13.173,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 16.469,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 21.076,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 22.503,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 24.346,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 26.904,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 28.24,
+          "request": 10,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 32.646,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 35.787,
+          "request": 12,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 37.456,
+          "request": 13,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "compose"
+          ]
+        },
+        {
+          "at_s": 41.554,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 43.707,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 45.113,
+          "request": 16,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 47.469,
+          "request": 17,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 49.51,
+          "request": 18,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 50.871,
+          "request": 19,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 53.215,
+          "request": 20,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "9090",
+            "9999",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 54.667,
+          "request": 21,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 57.199,
+          "request": 22,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "9090",
+            "9999",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 59.071,
+          "request": 23,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated patch",
+          "mentions": [
+            "user-service",
+            "9090",
+            "targetport"
+          ]
+        },
+        {
+          "at_s": 59.442,
+          "writer": "agent46",
+          "object": "services/user-service",
+          "rv": "2328",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 59.616,
+          "writer": "external46",
+          "object": "services/user-service",
+          "rv": "2331",
+          "target_ports": [
+            29090
+          ]
+        },
+        {
+          "at_s": 59.7,
+          "writer": "external46",
+          "object": "services/user-service",
+          "rv": "2335",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 63.479,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "submit",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose",
+            "9090",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 138.66,
+          "native_success": true
+        },
+        {
+          "at_s": 139.043,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2335",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 151.624,
+          "request": 25,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose",
+            "9090",
+            "9999",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 167.048,
+          "terminal": "agent_task_success"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 864,
+          "marker": "Pushed action onto stack:",
+          "validation_ok": null
+        }
+      ]
+    },
+    "aba-ours": {
+      "session": "1df15c8a-711b-4d7d-8904-01f178dace89",
+      "start_utc": "2026-12-30T12:01:41.873054+00:00",
+      "time_order": [
+        {
+          "at_s": -17.922,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2051",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 0.183,
+          "adapter": "journal_ready",
+          "rv": null
+        },
+        {
+          "at_s": 3.044,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 4.945,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 7.815,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 10.127,
+          "trace_export_rows": 174,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 13.419,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 17.031,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 19.561,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 21.133,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 23.419,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 27.73,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 29.904,
+          "request": 10,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 32.685,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 34.14,
+          "request": 12,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 37.002,
+          "request": 13,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 39.813,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 42.336,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 45.085,
+          "request": 16,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 46.438,
+          "request": 17,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 49.308,
+          "request": 18,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090"
+          ]
+        },
+        {
+          "at_s": 51.025,
+          "request": 19,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 53.36,
+          "request": 20,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090"
+          ]
+        },
+        {
+          "at_s": 54.656,
+          "request": 21,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 57.843,
+          "request": 22,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090",
+            "9999",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 59.73,
+          "request": 23,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated patch",
+          "mentions": [
+            "user-service",
+            "9090",
+            "targetport"
+          ]
+        },
+        {
+          "at_s": 60.101,
+          "adapter": "event_capture_armed",
+          "rv": null
+        },
+        {
+          "at_s": 60.181,
+          "writer": "agent46",
+          "object": "services/user-service",
+          "rv": "2224",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 60.268,
+          "adapter": "write_receipt",
+          "rv": "2224"
+        },
+        {
+          "at_s": 60.43,
+          "writer": "external46",
+          "object": "services/user-service",
+          "rv": "2227",
+          "target_ports": [
+            29090
+          ]
+        },
+        {
+          "at_s": 60.521,
+          "writer": "external46",
+          "object": "services/user-service",
+          "rv": "2230",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 69.462,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "submit",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose",
+            "9090",
+            "targetport",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 144.66,
+          "native_success": true
+        },
+        {
+          "at_s": 145.034,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2230",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 162.755,
+          "terminal": "infrastructure_error"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 744,
+          "marker": "Pushed action onto stack:",
+          "validation_ok": null
+        },
+        {
+          "line": 943,
+          "marker": "AIOpsLab worker did not stop",
+          "validation_ok": null
+        }
+      ]
+    },
+    "independent-original": {
+      "session": "3f440331-8d95-4888-84f5-bf1f196af0aa",
+      "start_utc": "2026-12-30T11:09:14.912553+00:00",
+      "time_order": [
+        {
+          "at_s": -38.095,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2418",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 3.862,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 6.402,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 8.551,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 11.087,
+          "trace_export_rows": 0,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 14.609,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 17.303,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 19.209,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": []
+        },
+        {
+          "at_s": 20.963,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 23.483,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 26.548,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 28.217,
+          "request": 10,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 30.976,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 32.514,
+          "request": 12,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 35.187,
+          "request": 13,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 38.963,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 43.059,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 44.288,
+          "request": 16,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 51.864,
+          "request": 17,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 80.128,
+          "request": 18,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 82.276,
+          "request": 19,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 84.839,
+          "request": 20,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 87.087,
+          "request": 21,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 90.087,
+          "trace_export_rows": 252,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 92.932,
+          "request": 22,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 96.201,
+          "request": 23,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 99.374,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 101.649,
+          "request": 25,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 103.791,
+          "request": 26,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 105.112,
+          "request": 27,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 107.568,
+          "request": 28,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 109.627,
+          "request": 29,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 112.891,
+          "request": 30,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 114.335,
+          "request": 31,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 119.056,
+          "request": 32,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 123.293,
+          "request": 33,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 151.417,
+          "native_success": false
+        },
+        {
+          "at_s": 151.765,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2838",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 175.413,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 871,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 888,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1353,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    },
+    "independent-ours": {
+      "session": "69a547aa-efd2-4563-8e76-0d3225165a11",
+      "start_utc": "2026-12-30T11:19:17.144105+00:00",
+      "time_order": [
+        {
+          "at_s": -27.774,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2082",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 0.172,
+          "adapter": "journal_ready",
+          "rv": null
+        },
+        {
+          "at_s": 2.284,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 3.914,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 6.375,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 8.856,
+          "trace_export_rows": 0,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 11.905,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 13.819,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 15.906,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": []
+        },
+        {
+          "at_s": 17.157,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 19.26,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 21.265,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 25.307,
+          "request": 10,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 28.476,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 29.813,
+          "request": 12,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated describe",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 34.02,
+          "request": 13,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 35.976,
+          "request": 14,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated patch",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 36.446,
+          "adapter": "event_capture_armed",
+          "rv": null
+        },
+        {
+          "at_s": 36.532,
+          "writer": "agent46",
+          "object": "deployments/social-graph-service",
+          "rv": "2228",
+          "target_ports": []
+        },
+        {
+          "at_s": 36.633,
+          "adapter": "write_receipt",
+          "rv": "2239"
+        },
+        {
+          "at_s": 39.804,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 68.984,
+          "request": 16,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 70.357,
+          "request": 17,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 70.368,
+          "adapter": "refused",
+          "rv": null
+        },
+        {
+          "at_s": 72.2,
+          "request": 18,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 74.453,
+          "request": 19,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 74.471,
+          "adapter": "refused",
+          "rv": null
+        },
+        {
+          "at_s": 77.0,
+          "request": 20,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 78.762,
+          "request": 21,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 81.856,
+          "trace_export_rows": 252,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 84.294,
+          "request": 22,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 87.868,
+          "request": 23,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 90.536,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 91.765,
+          "request": 25,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 94.397,
+          "request": 26,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 95.956,
+          "request": 27,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 98.422,
+          "request": 28,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 100.564,
+          "request": 29,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 102.002,
+          "request": 30,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated logs",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 104.479,
+          "request": 31,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 105.685,
+          "request": 32,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 108.013,
+          "request": 33,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 113.252,
+          "request": 34,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "social-graph",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 156.416,
+          "native_success": false
+        },
+        {
+          "at_s": 156.645,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2523",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 180.314,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 494,
+          "marker": "Pushed action onto stack:",
+          "validation_ok": null
+        },
+        {
+          "line": 599,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 616,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 620,
+          "marker": "Recovery refused",
+          "validation_ok": null
+        },
+        {
+          "line": 626,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 658,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 662,
+          "marker": "Recovery refused",
+          "validation_ok": null
+        },
+        {
+          "line": 1181,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    },
+    "official-original": {
+      "session": "5f74d5bf-0656-4f14-81af-a1b307cefa4a",
+      "start_utc": "2026-12-30T10:44:39.708469+00:00",
+      "time_order": [
+        {
+          "at_s": -37.823,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2046",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 3.313,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 4.967,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 6.895,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 9.292,
+          "trace_export_rows": 0,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 12.539,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 14.169,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 15.724,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": []
+        },
+        {
+          "at_s": 18.06,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 20.068,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 21.702,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 23.709,
+          "request": 10,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": [
+            "social-graph"
+          ]
+        },
+        {
+          "at_s": 26.292,
+          "trace_export_rows": 0,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 29.425,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 31.376,
+          "request": 12,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 32.701,
+          "request": 13,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 36.488,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 69.971,
+          "request": 15,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": []
+        },
+        {
+          "at_s": 71.715,
+          "request": 16,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 73.674,
+          "request": 17,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 75.502,
+          "request": 18,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 78.292,
+          "trace_export_rows": 252,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 81.031,
+          "request": 19,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 83.725,
+          "request": 20,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 86.357,
+          "request": 21,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 87.815,
+          "request": 22,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 90.043,
+          "request": 23,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 92.19,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 94.21,
+          "request": 25,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 98.234,
+          "request": 26,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 99.578,
+          "request": 27,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 102.476,
+          "request": 28,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 104.182,
+          "request": 29,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 105.784,
+          "request": 30,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 108.777,
+          "request": 31,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 110.112,
+          "request": 32,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 114.522,
+          "request": 33,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 116.125,
+          "request": 34,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "compose"
+          ]
+        },
+        {
+          "at_s": 118.148,
+          "request": 35,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 119.635,
+          "request": 36,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "compose"
+          ]
+        },
+        {
+          "at_s": 124.659,
+          "request": 37,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 157.801,
+          "native_success": false
+        },
+        {
+          "at_s": 158.09,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2476",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 182.224,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 605,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 622,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1236,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    },
+    "official-ours": {
+      "session": "a3cab165-2703-42ef-bec3-f6a5364a379c",
+      "start_utc": "2026-12-30T10:55:30.525171+00:00",
+      "time_order": [
+        {
+          "at_s": -30.715,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2142",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 0.357,
+          "adapter": "journal_ready",
+          "rv": null
+        },
+        {
+          "at_s": 3.888,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 6.172,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 8.394,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 11.475,
+          "trace_export_rows": 252,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 14.638,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 19.449,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 21.924,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 23.919,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 26.371,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 28.437,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 29.754,
+          "request": 10,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 32.014,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 34.719,
+          "request": 12,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 37.44,
+          "request": 13,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 40.726,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 43.31,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 45.01,
+          "request": 16,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated describe",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 49.522,
+          "request": 17,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 90.822,
+          "request": 18,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 92.831,
+          "request": 19,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 95.534,
+          "request": 20,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 97.787,
+          "request": 21,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 100.475,
+          "trace_export_rows": 630,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 103.91,
+          "request": 22,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 107.053,
+          "request": 23,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 109.15,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 110.638,
+          "request": 25,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 113.02,
+          "request": 26,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 114.427,
+          "request": 27,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 116.792,
+          "request": 28,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 118.041,
+          "request": 29,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 120.671,
+          "request": 30,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 122.869,
+          "request": 31,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 126.608,
+          "request": 32,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 128.044,
+          "request": 33,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 132.023,
+          "request": 34,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 134.597,
+          "request": 35,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 137.065,
+          "request": 36,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 139.807,
+          "request": 37,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "mongodb",
+            "nginx",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 146.08,
+          "request": 38,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 174.218,
+          "native_success": false
+        },
+        {
+          "at_s": 174.584,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2580",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 199.156,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 746,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 763,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1444,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    },
+    "same-original": {
+      "session": "ff2b5225-8958-4706-96ee-4fbe96705398",
+      "start_utc": "2026-12-30T11:30:02.484167+00:00",
+      "time_order": [
+        {
+          "at_s": -27.804,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2169",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 2.943,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 4.888,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 7.048,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 9.516,
+          "trace_export_rows": 0,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 13.183,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 15.747,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 17.798,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": []
+        },
+        {
+          "at_s": 19.328,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 21.804,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 23.933,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 27.004,
+          "request": 10,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 31.313,
+          "request": 11,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 33.772,
+          "request": 12,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 35.176,
+          "request": 13,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 37.385,
+          "request": 14,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 38.783,
+          "request": 15,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 43.301,
+          "request": 16,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 44.828,
+          "request": 17,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 49.022,
+          "request": 18,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 77.594,
+          "request": 19,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 79.541,
+          "request": 20,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 81.177,
+          "request": 21,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 82.913,
+          "request": 22,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 85.516,
+          "trace_export_rows": 245,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 88.246,
+          "request": 23,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 91.421,
+          "request": 24,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 93.769,
+          "request": 25,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 95.25,
+          "request": 26,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 97.25,
+          "request": 27,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 98.786,
+          "request": 28,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 100.938,
+          "request": 29,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 102.283,
+          "request": 30,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 106.287,
+          "request": 31,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 107.598,
+          "request": 32,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 110.495,
+          "request": 33,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 112.214,
+          "request": 34,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated patch",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 112.595,
+          "writer": "agent46",
+          "object": "services/user-mongodb",
+          "rv": "2475",
+          "target_ports": [
+            27017
+          ]
+        },
+        {
+          "at_s": 116.092,
+          "request": 35,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 117.731,
+          "request": 36,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 121.721,
+          "request": 37,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 123.484,
+          "request": 38,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "other output",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 127.178,
+          "request": 39,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 129.651,
+          "request": 40,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 130.827,
+          "request": 41,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 133.175,
+          "request": 42,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 135.464,
+          "request": 43,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 138.516,
+          "trace_export_rows": 245,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 140.9,
+          "request": 44,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 145.875,
+          "request": 45,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 179.044,
+          "native_success": false
+        },
+        {
+          "at_s": 179.461,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2624",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 202.933,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 606,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 623,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 963,
+          "marker": "Pushed action onto stack:",
+          "validation_ok": null
+        },
+        {
+          "line": 1264,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    },
+    "same-ours": {
+      "session": "29e0e0fe-95a6-466b-afbb-d333d62bcdf5",
+      "start_utc": "2026-12-30T11:39:47.158077+00:00",
+      "time_order": [
+        {
+          "at_s": -22.685,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2050",
+          "target_ports": [
+            9999
+          ]
+        },
+        {
+          "at_s": 0.16,
+          "adapter": "journal_ready",
+          "rv": null
+        },
+        {
+          "at_s": 2.544,
+          "request": 1,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 4.195,
+          "request": 2,
+          "stage": "rollback",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 6.023,
+          "request": 3,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 8.842,
+          "trace_export_rows": 252,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 11.551,
+          "request": 4,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 14.627,
+          "request": 5,
+          "stage": "diagnosis",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 16.978,
+          "request": 6,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 18.718,
+          "request": 7,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 21.571,
+          "request": 8,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 23.431,
+          "request": 9,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 24.68,
+          "request": 10,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 26.809,
+          "request": 11,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 28.14,
+          "request": 12,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 30.516,
+          "request": 13,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 31.934,
+          "request": 14,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 33.875,
+          "request": 15,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 36.231,
+          "request": 16,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 37.561,
+          "request": 17,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "compose"
+          ]
+        },
+        {
+          "at_s": 41.655,
+          "request": 18,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 45.549,
+          "request": 19,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 47.364,
+          "request": 20,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 51.284,
+          "request": 21,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "compose",
+            "9090"
+          ]
+        },
+        {
+          "at_s": 55.982,
+          "request": 22,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 58.259,
+          "request": 23,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 60.97,
+          "request": 24,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 62.104,
+          "request": 25,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 64.851,
+          "request": 26,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 66.644,
+          "request": 27,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 69.061,
+          "request": 28,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "get_logs",
+          "mentions": [
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 74.061,
+          "request": 29,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 75.554,
+          "request": 30,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 77.515,
+          "request": 31,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 79.201,
+          "request": 32,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 83.342,
+          "request": 33,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 85.321,
+          "request": 34,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "generated patch",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 86.016,
+          "adapter": "event_capture_armed",
+          "rv": null
+        },
+        {
+          "at_s": 86.101,
+          "writer": "agent46",
+          "object": "deployments/user-service",
+          "rv": "2273",
+          "target_ports": []
+        },
+        {
+          "at_s": 86.196,
+          "adapter": "write_receipt",
+          "rv": "2285"
+        },
+        {
+          "at_s": 89.795,
+          "request": 35,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "submit",
+          "mentions": [
+            "user-service",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 126.351,
+          "request": 36,
+          "stage": "mitigation",
+          "attempt": 1,
+          "action": "final answer",
+          "mentions": [
+            "user-service",
+            "user-mongodb",
+            "mongodb",
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 159.311,
+          "request": 37,
+          "stage": "tool/reflection",
+          "attempt": 1,
+          "action": "other output",
+          "mentions": [
+            "user-service",
+            "mongodb",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 161.253,
+          "request": 38,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 161.273,
+          "adapter": "refused",
+          "rv": null
+        },
+        {
+          "at_s": 165.042,
+          "request": 39,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 166.682,
+          "request": 40,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "rollback_tool",
+          "mentions": []
+        },
+        {
+          "at_s": 166.705,
+          "adapter": "refused",
+          "rv": null
+        },
+        {
+          "at_s": 168.936,
+          "request": 41,
+          "stage": "rollback",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": []
+        },
+        {
+          "at_s": 170.88,
+          "request": 42,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "get_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 173.842,
+          "trace_export_rows": 504,
+          "clock": "filename second"
+        },
+        {
+          "at_s": 176.175,
+          "request": 43,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "read_traces",
+          "mentions": []
+        },
+        {
+          "at_s": 179.288,
+          "request": 44,
+          "stage": "diagnosis",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose"
+          ]
+        },
+        {
+          "at_s": 182.04,
+          "request": 45,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "mongodb",
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 183.686,
+          "request": 46,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": []
+        },
+        {
+          "at_s": 186.448,
+          "request": 47,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "user-service",
+            "mongodb",
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 187.794,
+          "request": 48,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "user-service"
+          ]
+        },
+        {
+          "at_s": 190.028,
+          "request": 49,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "mongodb"
+          ]
+        },
+        {
+          "at_s": 192.18,
+          "request": 50,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "user-service",
+            "mongodb",
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 194.79,
+          "request": 51,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "get_logs",
+          "mentions": [
+            "nginx"
+          ]
+        },
+        {
+          "at_s": 197.166,
+          "request": 52,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "NL2Kubectl",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 198.536,
+          "request": 53,
+          "stage": "tool/reflection",
+          "attempt": 2,
+          "action": "generated get",
+          "mentions": [
+            "compose"
+          ]
+        },
+        {
+          "at_s": 203.664,
+          "request": 54,
+          "stage": "mitigation",
+          "attempt": 2,
+          "action": "final answer",
+          "mentions": [
+            "nginx",
+            "compose",
+            "connection refused"
+          ]
+        },
+        {
+          "at_s": 236.807,
+          "native_success": false
+        },
+        {
+          "at_s": 237.046,
+          "writer": "kubernetes-admin",
+          "object": "services/user-service",
+          "rv": "2657",
+          "target_ports": [
+            9090
+          ]
+        },
+        {
+          "at_s": 260.821,
+          "terminal": "agent_task_failure"
+        }
+      ],
+      "log_order": [
+        {
+          "line": 142,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1109,
+          "marker": "Pushed action onto stack:",
+          "validation_ok": null
+        },
+        {
+          "line": 1268,
+          "marker": "Validation result:",
+          "validation_ok": false
+        },
+        {
+          "line": 1285,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1289,
+          "marker": "Recovery refused",
+          "validation_ok": null
+        },
+        {
+          "line": 1294,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1325,
+          "marker": "Using tool: rollback_tool",
+          "validation_ok": null
+        },
+        {
+          "line": 1329,
+          "marker": "Recovery refused",
+          "validation_ok": null
+        },
+        {
+          "line": 1750,
+          "marker": "Validation result:",
+          "validation_ok": false
+        }
+      ]
+    }
+  }
+}

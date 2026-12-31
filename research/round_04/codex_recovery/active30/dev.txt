@@ -1,0 +1,7 @@
+A Counter({'ok': 10, 'abstain': 6, 'missing': 4})
+B Counter({'ok': 14, 'abstain': 4, 'missing': 2})
+no_history Counter({'ok': 10, 'abstain': 8, 'missing': 2})
+no_prior_meters Counter({'ok': 14, 'abstain': 3, 'missing': 3})
+no_current_meter Counter({'ok': 11, 'abstain': 9})
+fixed_parameter Counter({'abstain': 12, 'wrong': 4, 'ok': 4})
+paired Counter({(True, True): 10, (False, False): 6, (False, True): 4})

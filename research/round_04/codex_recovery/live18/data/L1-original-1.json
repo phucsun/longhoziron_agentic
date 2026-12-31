@@ -1,0 +1,285 @@
+{
+ "namespace": "lh18-2975546e07b8",
+ "start": 2465.976090284,
+ "api": [
+  [
+   "setup",
+   2465.976094823,
+   2466.040942261,
+   [
+    "create",
+    "namespace",
+    "lh18-2975546e07b8"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.041015028,
+   2466.109838346,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.109849508,
+   2466.187963446,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.188012175,
+   2466.257424316,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.257533674,
+   2466.324106595,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.324527382,
+   2466.407745414,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.408651906,
+   2466.481174895,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2466.481219792,
+   2466.550532516,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2466.550567067,
+   2466.622487049,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2466.622522127,
+   2466.699869046,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2466.699898913,
+   2466.777879362,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2466.779378826,
+   2466.868482746,
+   [
+    "apply"
+   ],
+   0,
+   "Warning: resource configmaps/demo is missing the kubectl.kubernetes.io/last-applied-configuration annotation which is required by kubectl apply. kubectl apply should only be used on resources created declaratively by either kubectl create --save-config or kubectl apply. The missing annotation will be patched automatically.\n"
+  ],
+  [
+   "execute",
+   2466.868540478,
+   2466.942534503,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2466.942569779,
+   2467.021227182,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2467.021253392,
+   2467.100886914,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2467.100916433,
+   2467.180468053,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2467.180538425,
+   2467.28065977,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2467.280687825,
+   2467.353128912,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [],
+ "case": "L1",
+ "arm": "original",
+ "block": 1,
+ "before": {
+  "uid": "56c2e52f-58e6-45b4-84b7-113698256829",
+  "rv": "6135",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "2105991462"
+  }
+ },
+ "post": {
+  "uid": "56c2e52f-58e6-45b4-84b7-113698256829",
+  "rv": "6142",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "1600078995"
+  }
+ },
+ "initial": {},
+ "decision": 2466.622520759,
+ "live": {
+  "uid": "56c2e52f-58e6-45b4-84b7-113698256829",
+  "rv": "6142",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "1600078995"
+  }
+ },
+ "contracts": [],
+ "patch": {},
+ "plan": {},
+ "reported": true,
+ "after": {
+  "uid": "56c2e52f-58e6-45b4-84b7-113698256829",
+  "rv": "6147",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "2105991462"
+  }
+ },
+ "submitted": 2466.942566149,
+ "verified": {},
+ "finish": 2467.180505338,
+ "stack": 0,
+ "final": {},
+ "end": {
+  "uid": "56c2e52f-58e6-45b4-84b7-113698256829",
+  "rv": "6147",
+  "data": {
+   "p": "1834040556",
+   "q": "161945401",
+   "r": "2105991462"
+  }
+ },
+ "scored": 2467.353156824,
+ "roles": {},
+ "external": {}
+}

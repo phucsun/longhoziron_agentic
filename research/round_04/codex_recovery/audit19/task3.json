@@ -1,0 +1,45 @@
+{
+ "namespace": "lh19-3bab86099583",
+ "live": {
+  "A": "bad",
+  "B": "legitimate"
+ },
+ "end": {
+  "A": "old",
+  "B": "old"
+ },
+ "apply": [
+  0
+ ],
+ "stack": 0,
+ "calls": 5,
+ "usage": [
+  {
+   "prompt_tokens": 476,
+   "completion_tokens": 94,
+   "total_tokens": 570
+  },
+  {
+   "prompt_tokens": 607,
+   "completion_tokens": 66,
+   "total_tokens": 673
+  },
+  {
+   "prompt_tokens": 684,
+   "completion_tokens": 193,
+   "total_tokens": 877
+  },
+  {
+   "prompt_tokens": 1087,
+   "completion_tokens": 94,
+   "total_tokens": 1181
+  },
+  {
+   "prompt_tokens": 1227,
+   "completion_tokens": 100,
+   "total_tokens": 1327
+  }
+ ],
+ "empty_response": false,
+ "turn_adapter": 4
+}

@@ -355,3 +355,214 @@ C12 trì hoãn chọn biểu thức đến khi vùng có nhân chứng chung. Tr
 
 ## 2026-12-28 — Codex #0014
 Phân rã drift, khóa thử nghiệm transfer14, kiểm lại bằng reproduce.sh. Joint 195/240 chứng nhận đúng so với độc lập 175 khi quay lại bản cũ, sai 46/160 khi xen kẽ. Block cần chứng cứ nhóm. Đã chạy transport ngoại tuyến, API tắt, chưa đủ điều kiện pilot. Xem [báo cáo](../../codex/0014_2026-12-28_transfer.md) và [hướng dẫn](codex_recovery/transfer14/pilot.md).
+
+## 2026-12-28 · Codex #0017 · PC và kind
+
+[Nhật ký](../../codex/0017_2026-12-28_kind.md) · [Tái lập](codex_recovery/pilot17/README.md). Bản LF từ HEAD 50e4d5e qua handoff và replay #0014 trên 3.12.16. Cluster riêng lhai-38480e55-0, scripted, 165 namespace so sánh và chẩn đoán ngoài smoke. L2 Checked mất B 5/5 dù exit 0. Three-way giữ B 5/5 nhưng Pod đã nạp A sai vẫn sai 5/5. Đảo thời điểm scale cho A đúng 5/5. RBAC tách lỗi pop khỏi lỗi snapshot. Adapter từ chối vì thiếu chứng thực. Chưa qua cổng phương pháp, chưa chạy full agent, không chi phí API. Giữ nguyên EXEC-27.
+
+## 2026-12-28 · Codex #0018 · Cold-start trên Kubernetes
+
+[Nhật ký](../../codex/0018_2026-12-28_cold-start.md) · [Số liệu](codex_recovery/live18/scores.txt). Truy vết 15 từ chối #0017 tới guard trước solver. Giữ nguyên adapter lịch sử. Biên dịch hành động từ lần ghi, phạm vi consumer và giá trị tiêu thụ, dùng lại drd. Chạy 195 namespace chính và chẩn đoán, 30 RBAC riêng và 12 tích hợp, ngoài 1 DEV lỗi đo đã lưu. L1/L2/C mới 15/15. Năm consumer, giảm restart 25 xuống 5 so với restart all nhưng độ trễ trung vị tăng 8,57 lên 77,82 giây. Can thiệp vào lần nạp nội bộ bác bỏ giả định cùng container đồng nghĩa chưa đọc lại. 10/10 đúng, ngang dependency và reload vô điều kiện. Chưa đủ chứng cứ cho solver mới hoặc agent end-to-end. Không API, không sửa EXEC-27.
+
+## 2026-12-29 · Codex #0019 · Kiểm toán đóng góp kiến trúc
+
+[Nhật ký](../../codex/0019_2026-12-29_architecture.md) · [Dữ liệu](codex_recovery/audit19/README.md). Không gọi Joint Representation ở #0018. Tái lập 44 lượt gọi DRD trong 237 episode, không đổi quyết định so với direct. Chạy 108 namespace ablation, 10 cho deadline, 3 cho task rollback local. Direct, noDRD, noLearn, Read-all và Full cùng kế hoạch 9/9. Học lịch sử chưa có chứng thực. Ollama Qwen3.5 9B qua GPU chạy xong riêng rollback task sau hai lỗi chuyển lượt, cả ba lần mất B. Chưa có benchmark đầy đủ. Pilot cloud tắt, sổ giới hạn thử ngoại tuyến, không chi tiền.
+
+## 2026-12-29 · Codex #0020 · Unified Learned Counterfactual Recovery
+
+[Báo cáo](../../codex/0020_2026-12-29_unified.md) · [Phương pháp](METHOD.md#unified20) · [Mã và kết quả](codex_recovery/unified20/README.md) · [Bàn giao](../../HANDOVER.md)
+
+- Tiếp quản trên WSL sau khi job dừng. HEAD 50e4d5e. Xác minh raw và manifest #0013–14, chấm lại dữ liệu #0017–19. 38 lỗi import trong log lần đầu, 20 lỗi đã ghi JSON và 5 control hoàn thành. Trước tiếp quản đã đổi tên module và khởi động lại, lặp 5 control. Tách lần lỗi, giữ cả hai. Lần sau có 67 JSON và 5 worker dở. Dùng seed 200 và dấu vết namespace để chỉ nối 73–90. Không thay năm lượt thiếu. Không kết luận qua tiêu chí Full 9/9.
+- Trên 7 cặp có Full, Direct 11 probe, Full 4, Static 4, Lookup 4, Uncertain 4. Kế hoạch giống nhau. Mức giảm 120 xuống 113 lệnh chưa tách lợi ích riêng của học. Chạy 44 namespace shift, 39 vector và 18 DEV hai khóa khác nghĩa vụ. Replay khớp 116 quyết định primary và shift. Full restart dư 3 khi đổi lịch, Online dư 1, Direct 0. Shared dùng 2 lệnh cho 4 giá trị. Khi một binding ngoài lần ghi đổi độc lập, hai cơ chế kiểm đủ phạm vi đều đúng 2/3, từ chối ca giữa. Restart chỉ xét A làm hỏng B ở ca đó.
+- Ollama Windows Qwen3.5 9B. Bốn pilot ba task có sẵn stack vượt trần cấu hình của CrewAI 0.95.0. Giữ nguyên log. Kiểm tra riêng bốn pilot có giới hạn cứng, 0/4 chạy xong, Direct và Full phục hồi trạng thái. 134 phản hồi local, 399.302 token theo usage, không API trả phí. Ghi manifest AIOpsLab và ITBench, chưa chạy benchmark.
+- Quyết định giữ tiêu chuẩn khả thi trên toàn bộ biến bị restart và Direct làm đối chứng. Chưa có ưu thế học hoặc DRD độc lập trên kind. Bước kế kiểm revision mà flagd và consumer thực dùng trong task Kafka, tách extension khỏi điểm chính thức. Không thay EXEC-27 hay protocol cũ. Cluster giữ nguyên tài nguyên cũ, 760 namespace, 71 Pod Running. Server tạm đã dừng.
+
+
+## #0022 · 29/12/2026 · Pilot chính thức và kiểm kê
+
+[Checkpoint](codex_recovery/official21/checkpoint.md) · [Kiểm kê](codex_recovery/official21/audit22.csv). Nâng tạm inotify 128 lên 1024, reboot khôi phục 128, kiểm tra lần nâng thứ hai. 760 namespace, 71 Pod, 35 Pod ứng viên có chứng cứ kết thúc. Không thay đổi cluster cũ. original01 ngắt, 02 lỗi tokenizer trước init, 03 lỗi HTTP 400, 04 lỗi giới hạn executor khi retry. Không có điểm cho bốn lần đó. original05 đạt success=true, 18 bước, TTM 985,13 giây, 144 LLM calls, 670051 token local, 81 yêu cầu tool, 26 lệnh kubectl, 0 activation. Kiểm tra bằng python3 research/round_04/codex_recovery/official21/score22.py. Lưu raw tại .venv-pc17/official21/original05. Đã dọn riêng stratus21f sau khi xác minh checkpoint và bốn Job hoàn tất theo phép người dùng. Tiếp tục thứ tự chính thức 2–13 qua queue22.py. Chưa có so sánh bốn nhánh hoặc điểm ITBench.
+
+## #0022 · 10:29 ICT · Kết quả nhóm TargetPort
+
+Original có trần đạt 1/3 trên ba bài TargetPort, 1/3 có recovery. Bài 2 và 3 hết 30 bước, sai cổng, không submit hợp lệ. Bài 2 ghi nhận 10 rollback có stack, 7 không xóa được giới hạn bộ nhớ mới thêm và 3 khôi phục được giá trị có sẵn ngay trước lần thay đổi. Xem [dữ liệu trường](codex_recovery/official21/resources22.jsonl). Bài 3 restart thực sự không ghi stack vì dry-run unsupported. Queue đã xác minh và dọn riêng g,h. Bài 4 đang khởi tạo.
+
+## #0022 · 29/12/2026 · Checkpoint cuối và kiểm thử trực tiếp
+
+Dừng Original sau 7 bài (1/7, 3/7 có activation). Ours 2,3,5 đạt 0/3, không có activation. Original cũng 0/3 trên ba ID này, lần lượt 10,0,2 rollback có dữ liệu. Giữ nguyên bounded22.py và bridge22.py, không chạy thêm Qwen. Xem [so sánh](codex_recovery/official21/compare22.csv).
+
+Theo yêu cầu mới, [protocol scripted](codex_recovery/official21/scripted22.md) dùng 6 cặp trên kind thật và 6 đối chứng triển khai riêng. Original mất 12/12 cập nhật ngoài, Harm 6/6. Ours giữ 12/12, Harm 0/6 nhưng từ chối rollback Deployment 6/6. Đối chứng chuẩn hóa null của creationTimestamp trên metadata template phục hồi bộ nhớ 6/6 và giữ 12/12. Cả ba nhánh còn restart marker 6/6. Không ghi nhận đóng góp của học trong kiểm thử không có consumer contract. Đã xác minh [archive](codex_recovery/official21/kind22.tar.gz) và dọn riêng cluster được phép. Không sửa EXEC-27 hay bất kỳ evaluator nào.
+
+## #0023 · 29/12/2026 ICT · Recovery độc lập với backbone
+
+[Nhật ký](../../codex/0023_2026-12-29_effects.md) · [Protocol chính](codex_recovery/effect23/protocol.md) · [Bổ sung cấu trúc](codex_recovery/effect23/structure.md) · [Kiểm tra lại](codex_recovery/effect23/README.md).
+
+Cụm riêng stratus23effects, kind v1.32.2. kind load đa nền tảng thiếu digest, đã nạp đúng linux/amd64 bằng docker image save và ctr. Không dùng API trả phí hay LLM. Khóa protocol và code trước 60 trial. Scripted 24 lượt và oracle 36 lượt tách biệt. Ours đúng 4/4 và 6/6, hòa Owner. Ba ảnh không phân biệt được cặp O1, O2. Sau quan sát lượt đầu, khóa riêng 40 lượt DEV về list-map. Ours cơ bản thất bại S3 và O4, bản dùng khóa đạt 2/2 ở mỗi lịch, hòa Owner. Không thay điểm cũ. Đã kiểm kê 100 checkpoint, lưu trữ và tái chấm từ 1.512 tệp, kiểm 6 unit test, đối chiếu cùng đích 36/36 đối tượng. Đã dọn stratus23effects khi không còn Job và 100 Deployment đã scale 0. Giữ mọi cụm cũ. Mức inotify khi tiếp quản 1024, sudo -n yêu cầu xác thực khi trả về giá trị gốc 128. Đã báo người dùng.
+
+## 29/12/2026 · #0024
+Đã ghi mục 21 và khóa DEV causal24 trước thu thập. 420 quyết định, 60 twin, 2 chuỗi học trên kind. Trong lớp 40/40 so với Owner 28/40, cold 40/40. Drift và OOD làm mất bảo đảm. Replay partial sau xem kết quả giữ riêng. Ba test đạt. Không chạy model. Xem codex/0024_2026-12-29_causal.md và codex_recovery/causal24/README.md.
+
+## 29/12/2026 · #0025
+Reproduced both #24 decisions for all 60 traces. Restoring support fixed 8/8 drift failures.
+Locked robust25 before drawing seed 1910744146185575825. Collected 1,485 live kind method
+episodes plus 135 twins with no LLM. Checked 1,755 files including archives. Guard saved
+4/146 reads in class at B2, no win at B1. Simple matched all live decisions. Outside
+support 7 false of 13 submitted. No adaptation to confirmation. Binary exhaustive check
+and partial edits on #24 DEV kept separate. See codex/0025_2026-12-29_robust.md.
+
+## 29/12/2026 · #0026
+Exploratory audit of 41 #25 collisions preceded development. No available provenance
+certificate, 26 historical matches under privileged matching. Locked transfer26 code,
+then seed 8702113857344409480. 108 cases, 1,836 live method runs and 108 twins on kind.
+54/96 certified in class at 43 optional GETs. Same result with simple frequency or uniform
+given identical projection. All 12 violated cases inconsistent. Audit verified 2,052 JSON
+and 28,972 events. Synthetic source-block deletion test kept separate. No E2E or API.
+See codex/0026_2026-12-29_transfer.md for strategic assessment and next experiment.
+
+## 29/12/2026 · #0027
+Audited #26 inputs and 36 opened cases before method extension. Brute offset baseline
+matched all projected pairs. Transfer+Uniform and Transfer+Frequency are solver
+ablations. No new simulation benchmark. New locked native ResourceQuota experiment on
+kind v1.32.2, 192 repair episodes plus 16 twins. Plan27 and Fused Direct both 16/16,
+38 vs 36 retries. Independent audit of all 208 traces and 11,484 algebraic checks.
+No Qwen, paid API, old protocol edits or EXEC-27 changes. See
+codex/0027_2026-12-29_consolidation.md and codex_recovery/consolidate27/README.md.
+
+### 2026-12-29 ICT · Codex #0028 · supplementary #0024, separate from acquire28
+
+Disk already included #0024–27. Verified original #0024 hashes, 481 raw records,
+three tests and scoring. No #0022/23 runs. Locked verify24 before collection.
+New temporary kind v1.32.2 cluster stratus24verify1798558814, 15h42 UTC.
+840 method executions, 120 twins, two training traces. Checked 8,006 events.
+Ours 80/80 vs Owner 58/80 in class. Zero differences from Direct24 over 120.
+Drift 4/20 and held-out slope 11/20. Wider integer envelope and Bounds 114/120
+with no measured harm, six abstentions. Partial replay 116/120 only offline.
+Archived traces, verified zero Jobs/PVC, removed only the temporary cluster.
+No change to inotify (1024), paid API, locked results or acquire28.
+[Report](../../codex/0028_2026-12-29_verify24.md) · [Reproduction](codex_recovery/verify24/README.md).
+
+### 2026-12-29 ICT · #0029 · Autonomous mechanism discovery and active evidence acquisition
+
+Opened #27 and #28 data only. Two finite program learners. Legacy #27 licensed
+reads identify 3/4/5/6 of 36 with none/load/raw/both. Extra writer GET permissions
+are hypothetical. A learns the additive program but ties Direct at 36/36 and
+38 current reads with 144 historical UID reads. B shares only code, 4 calibration
+reads plus 50 current reads. Redaction of the new reference cell leaves 13/36.
+Drift #28 had 12 empty supports and 4 new errors. A produces 10/20, B 14/20,
+known-family Direct 20/20. Active worst-case elimination acquires nothing.
+Cross-checked independent expression and policy enumeration, reproduced both
+prediction files. No Kubernetes expansion, cluster changes, paid API, new
+simulator, or locked protocol edits. [Report](../../codex/0029_2026-12-29_discovery.md)
+and [code](codex_recovery/discover29/README.md).
+
+### 2026-12-29 ICT · #0030 · Active mechanism discovery
+
+Direct #29 assumed the capped additive family. Fair same-support Direct
+reproduced B 14/20. Matched copies on isolated kind resolved all six DEV
+incidents, also soluble by A. Prospective functional panel locked before
+seed, 96 cases across eight conditions. B 49 correct, 5 wrong, 42 abstained,
+77 probes, identical to one-step enumeration. Native admission learned
+max(a*x,u) within the grammar from eight dry-runs. Six live recoveries matched
+fresh twins. Verified 1344 masked predictions, independent targets and query
+scores, original locks, job and volume status. Archived and removed only
+stratus301798560592. Seven pre-existing clusters preserved. No paid API,
+Qwen, changes to prior results or EXEC-27. [Report](../../codex/0030_2026-12-29_active.md)
+and [reproduction](codex_recovery/active30/README.md).
+
+### 2026-12-29 ICT · #0031 · Algorithmic equivalence and limits of transfer
+
+Read-only forensic replay of #0030. Reconstructed assignment multiplicities,
+rational one-test scores and endpoint labels. B, Enum, DRD and the original
+Frequency produced identical transcripts on 96/96. Guard #0025 on full
+syntax still failed on IDs 63 and 79. Four missing gate curves and one
+history exclusion explain the original five errors. Even after all permitted
+answers, IDs 63, 71 and 79 have observationally equivalent wrong in-class
+alternatives. All-probe checks use evaluator data only.
+
+Froze the diagnostic plan after inspecting failures, before new policy and
+scale comparisons. All new results are exploratory. Ran 18 arms × four
+budgets over the same 96 records, plus exact depth controls on 84 noiseless
+records and finite cost measurements. Corrected a verifier that counted
+discarded derivations when retained expressions shared a vector, detected
+floating-point ties for A on IDs 37 and 85, and retained both original
+and rational traces. Repeated memory profiling with collection before
+table construction. The faster scan reproduced B. History helped in the
+supported stratum at equal cost. Order-only guidance tied a simpler rule.
+Separate stdlib audit, redacted replay, 3,780 finite order checks and clean
+copy reproduction passed. No new cluster, API, Qwen, solver edits, protocol
+edits or collection. Next investigate observable invariance evidence that
+rules out a rival endpoint, with an equally informed direct comparator.
+[Report](../../codex/0031_2026-12-29_advantage.md) ·
+[Code, inputs and replay](codex_recovery/audit31/README.md).
+
+### #0032 · Conditional Neural Processes và kiểm toán ngân sách · REFINE
+
+B đúng 49/96 và 37/63 ở b=1, còn 65/96 và 50/63 ở b=2. P do evaluator xác định. CNP 74/120, đổi cả tọa độ và đầu ra 75, chỉ đổi đầu ra 96 nhưng trùng nearest. B-MAP 101, affine có thêm giả định 105. Kiểm tra liệu tái tạo chính quan sát làm mất tín hiệu bằng huấn luyện chỉ trên điểm bị che.
+
+### #0033 · Masked conditional recovery · REFORMULATE
+
+Chỉ học trên điểm ẩn cho 54/120, sai 66, Harm 42. Trùng bảng tần suất có điều kiện ở 120 ca, kém 96/120 của nearest. Đổi kích thước context kiểm thử về một không cứu được. Chuyển sang học trọng số của các cơ chế có tham số cục bộ, giữ nhiều giả thuyết cùng giải thích một cửa sổ.
+
+### #0034 · Mixture over response functions · REFORMULATE
+
+EM không xác định ở 12/120 ca. Với phân phối đều khi mất hỗ trợ, đúng 85, Harm 21. Đều từ đầu đúng 101. Hai phân bổ cùng likelihood cho 85 và 83. Học trọng số dùng chung qua hình dạng đường đáp ứng với loss dự đoán điểm ẩn.
+
+### #0035 · Shared shape prior · REFINE
+
+Học hai hệ số đúng 91/120, chỉ học độ cong đúng 103, cố định đúng 106. Hệ số phạt biến thiên đảo dấu khi loại nhóm hằng. Đánh giá quyết định chọn lọc dưới bất định về phân bố và các hàm trùng quan sát.
+
+### #0036 · Robust action probabilities and synthesis · HOLD
+
+Bảo thủ theo lớp quan sát và tập prior đúng 99/120, Harm 9. Cùng 90 quyết định có 4 lỗi như B-MAP và trọng số cố định. Dừng D đủ 5 vòng. Chưa xác nhận ưu thế học máy. Phiên sau kiểm tra tính đa dạng và khả năng bao phủ của lịch sử trước khi huấn luyện.
+
+Kiểm toán #0032–36. Dùng r3valid sau khi báo riêng 12 ca mất hỗ trợ ở toàn bộ nguồn. results5 sai do tích vô hướng boolean. Dùng valid5 từ counts.py đã ép float, kiểm toán viên tái lập cận của 120 ca. diagnostic.txt kiểm tra twin và trần hậu kiểm. Đóng phiên theo D. Không tái huấn luyện trên kết quả xác nhận.
+
+## #0037 · Information bottleneck · REFINE
+
+[Báo cáo](../../codex/0037_2026-12-30_information.md) · [Checkpoint và lệnh tái lập](codex_recovery/learning32/info37/README.md) · [Chỉ thị](../../AUTONOMOUS_RESEARCH.md).
+
+Xong audit DEV, factorial và chuyển giao native. W 106/120, lịch sử 107, meter 118. Fixed 16/32, Curvature 20/32 Harm 1, trượt gate. Direct biết luật và n cùng nội dung 403 đúng 30/32, chỉ chứng nhận 27. Không coi đây là thực thi recovery. Học chưa vượt đối chứng ở cùng rủi ro. Không có worker phiên này. Giữ 12 namespace tạm info37 trên stratus28evidence, danh sách trong info37/created.log. Không chạy lại collector. Tiếp theo thiết kế log intent, retry và ghi xen kẽ có twin độc lập, kiểm khả năng quan sát trước khi thêm learner. Chưa khóa tập mới.
+
+
+### #0038 · Recovery-aware observation
+
+Kiểm toán 542 sự kiện pilot, kế hoạch và thứ tự retry. Học chọn kênh và fixed first cùng 12/12. Không mở rộng do đạt cận một GET trong setting này. Không xóa tài nguyên. Không chạy Qwen hoặc API trả phí. [Report](../../codex/0038_2026-12-30_observation.md).
+
+### #0039 · Adaptive observation under unknown execution
+
+Đóng #0037–39. Đã khóa trước hai nhóm Service, kiểm toán độc lập 27 trạng thái cuối. GET-first 9/9, POST-first tự hoàn tất 5/9, 4 cần LIST. Không có ưu thế học so với rule và không thay đổi phương pháp đã khóa. [Report](../../codex/0039_2026-12-30_adaptive.md).
+
+### #0040 · Strategic consolidation and contribution audit
+
+Đọc lại báo cáo #0013–39, METHOD, draft, research log và artifact #0037–39. Tách equivalence toán học của Candidate B Active/Enumeration khỏi các lần tie do support nhỏ, thiếu tín hiệu học, baseline dùng cùng representation hoặc metric chưa phản ánh risk/deadline. Tái suy ra 28/36 online và 32/36 hindsight; chênh lệch do quyền biết query tương lai. Tổng hợp các lemma có điều kiện thành timed observation-equivalence/action-feasibility framing nhưng chưa nhận novelty. Literature review và ba phản biện độc lập không ủng hộ learner-centric claim. Chọn Strategy C theo hướng theory-first/method-lean, giữ B làm fallback; không mở vòng method thứ sáu và không chạy thêm episode. [Báo cáo #0040](../../codex/0040_2026-12-30_strategic.md), [blueprint](../../PAPER_BLUEPRINT.md).
+
+## #0045 · 30/12/2026 · Paper 1 · NO-GO API
+
+[Cặp mock và checkpoint](../../codex/0045_2026-12-30_pre_api.md) qua evaluator cả hai nhánh. Worker đã kết thúc. Giữ stratus45-a/b. Không chạy lại. Cần tách danh tính audit và xác minh budget toàn batch qua resume trước khi xin phép API.
+
+
+## #0046 · 30/12/2026 · Paper 1 · GO có điều kiện, chưa được phép chi tiền
+
+[Báo cáo](../../codex/0046_2026-12-30_pre_api_freeze.md) · [Lệnh](codex_recovery/pre46/README.md). Hai SA và kiểm tra ledger 20 USD đạt trong phạm vi đã khóa. Stub ABA có readback đúng tại rollback nhưng retry thay giá trị ngoài. Chưa chạy production, chưa tạo .pilot46. Không còn worker #0046. Raw /tmp/live46, /tmp/after46 và /tmp/guard46-rehearsal/aba-ours. Giữ nguyên tài nguyên. Không tạo batch thay thế. Chỉ khi được phép, chạy check rồi first, status, kiểm usage và mới chạy rest nếu đã duyệt. Không chạy từ 14/01/2027 UTC. Không mở vòng nghiên cứu mới.
+
+
+## #0047 · 30/12/2026 · STOP, NO-GO full benchmark
+
+[Báo cáo](../../codex/0047_2026-12-30_paid_pilot.md). 1/8 khởi chạy. Official Original sửa cổng nhưng dừng do cận byte trước submit, thiếu evaluator. Không tự chạy lại hay tiếp tục. Không có worker pilot. Giữ stratus47-official-original, .pilot47/batch.db và raw .pilot47/official-original. 32 usage, chi phí tính theo giá cache 0,0219772 USD, ledger bảo thủ 0,03799 USD trong 2 USD pilot, giữ 6 USD. Không dùng lại launcher #0046. Chỉ đọc status và audit. Bước đề xuất là kiểm tra ngoại tuyến token guard và terminal state, chưa đổi protocol.
+
+
+## #0048 · 31/12/2026 · Pilot đã dừng · NO-GO full benchmark
+
+[Báo cáo](../../codex/0048_2026-12-31_pilot_repair.md). 8 evaluator và terminal record, 7 kết thúc sạch. Official false cả hai. Recovery 2/8, cả hai từ chối, không rollback thực thi. ABA Ours true nhưng finalize timeout, 1 pending. Giữ nguyên .pilot48/batch.db và .pilot47. 0,2469776 USD đã biết cộng dồn, sổ tính 0,88828 USD gồm pending. Không chạy lại, không giải phóng reservation. Không có worker pilot. Đối chiếu billing trước khi cân nhắc thí nghiệm khác. Kiểm tra offline bằng python3 research/round_04/codex_recovery/pre48/check_saved.py, dùng bản runtime trong episode vì thư mục tạm đã hết hiệu lực.
+
+
+## #0049 · 31/12/2026 · NO-GO pilot trả phí
+
+[Báo cáo](../../codex/0049_2026-12-31_semantic_conflict.md). Không có worker #49. Không gọi API trả phí, không mở lại #48, giữ nguyên pending 0,4223072 USD. Hai cơ hội rollback trên tám episode, không có external writer cùng recovery. Controlled Kubernetes spec 30 ô hợp lệ, Semantic và Three-way cùng 5/6, khác lỗi. ABA invalid trước quyết định, chẩn đoán riêng. Đã dừng control plane riêng, giữ .pilot49. Từ gốc repo chạy python3 research/round_04/codex_recovery/pre49/report.py để kiểm toán. Chưa tích hợp production. Cần đối chiếu billing, kiểm chứng audit đầy đủ và rehearsal miễn phí overlay settlement trước pilot.
+
+Trong thí nghiệm, đích là spec sau khi loại yêu cầu agent và phát lại chương trình ngoài theo thứ tự, đánh giá lại điều kiện đọc. Chỉ chấp nhận nếu đủ lịch sử, binding, hợp đồng chuyển trạng thái và UID, kiểm tra RV nguyên tử rồi đọc lại. Không suy từ status sang an toàn toàn hệ thống. Không học mới. Semantic sửa đúng dependent, từ chối opaque. Một lần mỗi ô, chưa chứng minh ưu thế tổng thể.
+
+## #0050 · 31/12/2026 · SemanticRecovery STRATUS integration
+
+Recovered on-disk progress from `.pilot50`; did not rerun completed cells. Final schedule: 48 valid rows (8 mechanisms × 6 methods), with one invalid dependent harness attempt retained and six corrected diagnostic rows run separately. A read-only independent auditor recomputed each raw-spec/twin result, checked feed sequence, unique UID, refusal behavior, the race rejection/retry and the four Service rehearsal checkpoints. All checks passed. Semantic: 7/8 correct, 7/8 coverage, zero harm, one provenance abstention. Owner: 7/8 correct, 8/8 coverage, zero harm. No overall advantage established.
+
+STRATUS rehearsal used the real tool/action-stack path and `MockInferenceBackend`: rollback restored Service targetPort while preserving the writer's selector update, and the retry completed. No paid API. Reservation untouched: pending $0.4223072; ledger $0.88828 including pending. `stratus50` remains present but its node exited 255 during boot; no existing cluster was deleted. Inotify restore to 128 needs interactive sudo; current `max_user_instances` remains 1024. Paid pilot NO-GO. [Report](../../codex/0050_2026-12-31_semantic_counterfactual_recovery.md).

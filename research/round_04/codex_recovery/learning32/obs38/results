@@ -1,0 +1,29 @@
+entropy, discovered [(1.0, None), (1.0, ('status', 'hard', 'configmaps'))]
+train utility {(): 8, (0,): 12, (1,): 8, (0, 1): 12} chosen (0,)
+test () (8, 4, 0, 2)
+test (0,) (12, 0, 0, 6)
+test (1,) (8, 4, 0, 2)
+test (0, 1) (12, 0, 0, 6)
+without reply (8, 4, 0, 4)
+compact () [8, 5, 0, 2.599, 1.233]
+compact (0,) [10.5, 5, 1.14, 2.651, 1.161]
+compact (1,) [8, 5, 1.18, 1.607, 1.019]
+compact (0, 1) [10.5, 5, 2.321, 1.567, 1.038]
+comparable first
+first 12 0 0 6 120.5 50 1 1.14 4.24 1.1 2.09
+comparable dep
+dep 8 4 0 6 118 50 1 1.18 3.74 1.11 2.09
+comparable passive
+passive 8 4 0 6 118 50 0 0 3.96 1.06 2.09
+comparable schema
+schema 12 0 0 6 120.5 50 2 2.32 3.95 1.06 2.09
+comparable all
+all 12 0 0 6 7121.5 2236.5 4 5.23 31.22 21.69 2.09
+comparable responses
+responses 8 4 0 6 3421 1032.5 0 0 15.0 9.72 2.09
+comparable history
+history 8 4 0 6 4378 1321.5 0 0 20.97 13.2 2.09
+comparable stack
+stack 12 0 0 6 1368.5 459.5 2 2.32 9.5 5.25 2.09
+comparable snapshot
+snapshot 12 0 0 6 1234.5 421.5 2 2.32 8.19 4.6 2.09

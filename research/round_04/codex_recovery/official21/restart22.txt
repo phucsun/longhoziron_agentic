@@ -1,0 +1,3 @@
+2026-12-29 02:57:35,025 - stratus.tools.kubectl.nl2kubectl - INFO - Dry-run result: DryRunStatus.NOEFFECT, description: Dry-run not supported. Possibly it's a safe command.
+2026-12-29 02:57:35,025 - stratus.tools.kubectl.nl2kubectl - INFO - Executing command: kubectl rollout restart deployment/post-storage-service -n test-social-network
+2026-12-29 02:57:35,100 - stratus.tools.kubectl.nl2kubectl - INFO - NL2Kubectl Tool command execution: deployment.apps/post-storage-service restarted

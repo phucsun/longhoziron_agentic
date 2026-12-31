@@ -1,0 +1,17 @@
+crew import ok
+local qwen3.5:9b {'prompt_tokens': 32, 'completion_tokens': 3, 'total_tokens': 35}
+local qwen3.5:9b {'prompt_tokens': 41, 'completion_tokens': 3, 'total_tokens': 44}
+pair 0 'v0' [92m17:09:23 - LiteLLM:INFO[0m: cost_calculator.py:591 - selected model name for cost calculation: openai/qwen3.5:9b
+local qwen3.5:9b {'prompt_tokens': 32, 'completion_tokens': 3, 'total_tokens': 35}
+local qwen3.5:9b {'prompt_tokens': 41, 'completion_tokens': 3, 'total_tokens': 44}
+pair 1 'v1' 'v1'
+local qwen3.5:9b {'prompt_tokens': 32, 'completion_tokens': 3, 'total_tokens': 35}
+local qwen3.5:9b {'prompt_tokens': 41, 'completion_tokens': 3, 'total_tokens': 44}
+pair 2 'v2' 'v2'
+local qwen3.5:9b {'prompt_tokens': 32, 'completion_tokens': 3, 'total_tokens': 35}
+local qwen3.5:9b {'prompt_tokens': 41, 'completion_tokens': 3, 'total_tokens': 44}
+pair 3 'v3' 'v3'
+local qwen3.5:9b {'prompt_tokens': 32, 'completion_tokens': 3, 'total_tokens': 35}
+local qwen3.5:9b {'prompt_tokens': 41, 'completion_tokens': 3, 'total_tokens': 44}
+pair 4 'v4' 'v4'
+blocked socket/DNS events 0

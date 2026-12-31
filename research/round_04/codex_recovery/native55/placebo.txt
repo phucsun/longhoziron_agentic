@@ -1,0 +1,21 @@
+status changing writes 12622
+   now 7113 (56.35%)
+   lag<=2 12622 (100.00%)
+   no version matches at all 0 (0.00%)
+   same number of outputs from other writes 8601 (68.14%)
+   now or next 2 versions (future) 7363 (58.33%)
+   now or versions 3-4 back 7114 (56.36%)
+   lag pinned to one value 12615 (99.94%)
+   ('min lag', 0) 7113 (56.35%)
+   ('min lag', 1) 5495 (43.54%)
+   ('min lag', 2) 14 (0.11%)
+   aba                  n  1404 now 64.9% lag<=1 100.00%
+   agent-only           n  1322 now 27.5% lag<=1 99.47%
+   composed             n   626 now 54.2% lag<=1 99.84%
+   controller           n  1193 now 85.2% lag<=1 100.00%
+   endogenous           n  1207 now 85.1% lag<=1 100.00%
+   independent          n  2012 now 51.4% lag<=1 99.95%
+   missing-provenance   n  1179 now 83.3% lag<=1 100.00%
+   predicate            n   558 now 85.3% lag<=1 100.00%
+   race                 n  1359 now 32.2% lag<=1 99.93%
+   same-field           n  1762 now 29.9% lag<=1 99.77%

@@ -1,0 +1,61 @@
+case,observed,target,factual24,restore_support,forced_sensor,expand_only,reveal_model,failures_all
+drift-0-1,0,0,abstain,ok,abstain,ok,ok,ours always snapshot passive
+drift-0-2,0,0,abstain,ok,abstain,ok,ok,ours always snapshot passive
+drift-1-1,1,1,abstain,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-1-2,1,1,abstain,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-2-1,2,2,harm,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-2-2,2,2,abstain,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-3-1,3,3,harm,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-3-2,3,3,abstain,ok,abstain,ok,ok,ours always subtract snapshot passive
+drift-4-1,4,4,ok,ok,ok,ok,ok,subtract snapshot passive
+drift-4-2,4,4,ok,ok,ok,ok,ok,subtract snapshot passive
+manual-0-1,0,0,ok,ok,ok,ok,ok,snapshot
+manual-0-2,0,0,ok,ok,ok,ok,ok,snapshot
+manual-1-1,1,1,ok,ok,ok,ok,ok,snapshot
+manual-1-2,1,1,ok,ok,ok,ok,ok,snapshot
+manual-2-1,2,2,ok,ok,ok,ok,ok,snapshot
+manual-2-2,2,2,ok,ok,ok,ok,ok,snapshot
+manual-3-1,3,3,ok,ok,ok,ok,ok,snapshot
+manual-3-2,3,3,ok,ok,ok,ok,ok,snapshot
+manual-4-1,4,4,ok,ok,ok,ok,ok,snapshot
+manual-4-2,4,4,ok,ok,ok,ok,ok,snapshot
+new0-0-1,0,0,ok,ok,ok,ok,ok,snapshot
+new0-0-2,0,0,ok,ok,ok,ok,ok,snapshot
+new0-1-1,1,1,ok,ok,ok,ok,ok,snapshot
+new0-1-2,1,1,ok,ok,ok,ok,ok,snapshot
+new0-2-1,2,2,ok,ok,ok,ok,ok,snapshot passive
+new0-2-2,2,2,ok,ok,ok,ok,ok,snapshot
+new0-3-1,3,3,ok,ok,ok,ok,ok,snapshot passive
+new0-3-2,3,3,ok,ok,ok,ok,ok,snapshot
+new0-4-1,4,4,ok,ok,ok,ok,ok,snapshot passive
+new0-4-2,4,4,ok,ok,ok,ok,ok,snapshot passive
+new1-0-1,2,1,ok,ok,ok,ok,ok,owner subtract snapshot passive
+new1-0-2,3,1,ok,ok,ok,ok,ok,owner subtract snapshot
+new1-1-1,3,2,ok,ok,ok,ok,ok,owner subtract snapshot passive
+new1-1-2,4,2,ok,ok,ok,ok,ok,owner subtract snapshot
+new1-2-1,4,3,ok,ok,ok,abstain,ok,owner subtract snapshot passive
+new1-2-2,4,3,ok,ok,ok,abstain,ok,owner subtract snapshot passive
+new1-3-1,4,4,ok,ok,ok,ok,ok,snapshot passive
+new1-3-2,4,4,ok,ok,ok,ok,ok,snapshot passive
+new1-4-1,4,4,ok,ok,ok,ok,ok,snapshot passive
+new1-4-2,4,4,ok,ok,ok,ok,ok,snapshot passive
+ood-0-1,4,2,abstain,abstain,abstain,ok,ok,owner ours cold always subtract snapshot passive
+ood-0-2,4,2,abstain,abstain,abstain,ok,ok,owner ours cold always subtract snapshot passive
+ood-1-1,4,3,abstain,abstain,abstain,ok,ok,owner ours cold always subtract snapshot passive
+ood-1-2,4,3,abstain,abstain,abstain,ok,ok,owner ours cold always subtract snapshot passive
+ood-2-1,4,4,harm,harm,harm,abstain,ok,ours cold always snapshot passive
+ood-2-2,4,4,harm,harm,harm,abstain,ok,ours cold always snapshot passive
+ood-3-1,4,4,ok,ok,ok,ok,ok,snapshot passive
+ood-3-2,4,4,ok,ok,ok,ok,ok,snapshot passive
+ood-4-1,4,4,ok,ok,ok,ok,ok,snapshot passive
+ood-4-2,4,4,ok,ok,ok,ok,ok,snapshot passive
+react-0-1,2,1,ok,ok,ok,ok,ok,owner snapshot
+react-0-2,3,1,ok,ok,ok,ok,ok,owner snapshot
+react-1-1,3,2,ok,ok,ok,ok,ok,owner snapshot
+react-1-2,4,2,ok,ok,ok,ok,ok,owner snapshot
+react-2-1,4,3,ok,ok,ok,abstain,ok,owner snapshot passive
+react-2-2,4,3,ok,ok,ok,abstain,ok,owner subtract snapshot passive
+react-3-1,4,4,ok,ok,ok,ok,ok,subtract snapshot passive
+react-3-2,4,4,ok,ok,ok,ok,ok,subtract snapshot passive
+react-4-1,4,4,ok,ok,ok,ok,ok,subtract snapshot passive
+react-4-2,4,4,ok,ok,ok,ok,ok,subtract snapshot passive

@@ -40,6 +40,7 @@ from stratus.tools.grafana.nl2traces import GetFilteredTracesTool, NL2TracesCust
 from stratus.tools.kubectl.nl2kubectl import NL2KubectlCustomTool
 from stratus.tools.mitigation.mitigation import MitigationCustomTool
 from stratus.tools.mitigation.rollback_tool import RollbackTool
+from stratus.tools.mitigation.write_history_recovery import WriteHistoryRecovery
 from stratus.tools.mitigation.wait import WaitCustomTool
 from stratus.tools.report_generation.diagnosis_json_report import DiagnosisJSONReportCustomTool
 from stratus.tools.report_generation.mitigation_json_report import MitigationJSONReportCustomTool
@@ -81,6 +82,7 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
         config: StratusAgentConfig = None,
         callback_agent=None,
         callback_task=None,
+        recovery_controller=None,
     ):
         """
         Args:
@@ -99,6 +101,9 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
             self.action_stack = ActionStack()
         else:
             self.action_stack = None
+        self.recovery_controller = recovery_controller
+        if self.recovery_controller is None and self.config and self.config.recovery_mode == "ours":
+            self.recovery_controller = WriteHistoryRecovery(self.config)
 
         try:
             if callback_agent is not None:
@@ -107,6 +112,14 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
                 self.callback_task = callback_task
         except KeyError as e:
             print("No handlers (or one of the handlers) spotted at this time:", e)
+
+    def _kubectl_tool(self):
+        tool = NL2KubectlCustomTool(
+            llm_backend=get_llm_backend_for_tools(), config=self.config, action_stack=self.action_stack
+        )
+        if self.recovery_controller is not None:
+            self.recovery_controller.attach_tool(tool)
+        return tool
 
     @agent
     def sre_diagnosis_agent(self) -> Agent:
@@ -162,11 +175,7 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
                 ReadTracesTool(self.generator),
                 GetLogsTool(self.generator),
                 get_submission_tool(self.task_type, self.generator),
-                NL2KubectlCustomTool(
-                    llm_backend=get_llm_backend_for_tools(),
-                    config=self.config,
-                    action_stack=self.action_stack,
-                ),
+                self._kubectl_tool(),
             ]
         else:
             tools = [
@@ -175,11 +184,7 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
                 NL2TracesCustomTool(llm_backend=get_llm_backend_for_tools()),
                 NL2LogsCustomTool(llm_backend=get_llm_backend_for_tools()),
                 # GetTopologyNodesTool(),
-                NL2KubectlCustomTool(
-                    llm_backend=get_llm_backend_for_tools(),
-                    config=self.config,
-                    action_stack=self.action_stack,
-                ),
+                self._kubectl_tool(),
             ]
             callback = DiagnosisJSONReportCustomTool(llm_backend=get_llm_backend_for_tools(), config=self.config)._run
 
@@ -205,11 +210,7 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
                 ReadTracesTool(self.generator),
                 GetLogsTool(self.generator),
                 get_submission_tool(self.task_type, self.generator),
-                NL2KubectlCustomTool(
-                    llm_backend=get_llm_backend_for_tools(),
-                    config=self.config,
-                    action_stack=self.action_stack,
-                ),
+                self._kubectl_tool(),
                 # MitigationCustomTool(llm_backend=get_llm_backend_for_tools()),
             ]
         else:
@@ -218,11 +219,7 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
                 NL2MetricsCustomTool(llm_backend=get_llm_backend_for_tools()),
                 NL2TracesCustomTool(llm_backend=get_llm_backend_for_tools()),
                 NL2LogsCustomTool(llm_backend=get_llm_backend_for_tools()),
-                NL2KubectlCustomTool(
-                    llm_backend=get_llm_backend_for_tools(),
-                    config=self.config,
-                    action_stack=self.action_stack,
-                ),
+                self._kubectl_tool(),
                 MitigationCustomTool(llm_backend=get_llm_backend_for_tools()),
                 # GetTopologyNodesTool(),
                 WaitCustomTool(),
@@ -247,6 +244,8 @@ class StratusCrew(metaclass=StratusPreprocessConfig):
         tools = [
             RollbackTool(self.action_stack, config=self.config),
         ]
+        if self.recovery_controller is not None:
+            self.recovery_controller.attach_rollback(tools[0])
 
         return Task(
             config=self.tasks_config["sre_rollback_task"],

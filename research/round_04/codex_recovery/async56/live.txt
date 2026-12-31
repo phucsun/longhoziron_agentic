@@ -1,0 +1,43 @@
+errors 0 []
+A {'bursts': 96, 'timeouts': 0, 'rs writes with a new tag': 336, 'copied an older version': 61, 'settled: status = formula on current state': 96, 'settled: newest ReplicaSet carries newest tag': 96, 'settled: replicas ready = desired': 96}
+  version lag of copied tag {0: 275, 1: 30, 2: 17, 3: 7, 4: 7} seconds since superseded, when older: median 0.11 p95 0.27 max 0.3
+  settle seconds median 2.63 p95 7.25
+  status writes 593 equal to formula on current state 515
+B agent {'trials': 60, 'timeout': 0, 'pods': 240, 'bad': 61, 'read inside window': 240, 'value = version at Running': 177, 'value = version at binding': 227, 'ambiguous': 76, 'trials with a bad pod': 16}
+    restore_and_wait   bad pods left   61  needless restarts    0  pod reads    0
+    immediate_read     bad pods left   26  needless restarts   37  pod reads    0
+    read_at_binding    bad pods left   13  needless restarts    0  pod reads    0
+    fixed_delay        bad pods left   19  needless restarts   13  pod reads    0
+    restart_all        bad pods left    0  needless restarts  179  pod reads    0
+    read_every_pod     bad pods left    0  needless restarts    0  pod reads  240
+    window_restart     bad pods left    0  needless restarts   40  pod reads    0
+    window_then_look   bad pods left    0  needless restarts    0  pod reads   76
+B external {'trials': 60, 'timeout': 0, 'pods': 240, 'bad': 70, 'read inside window': 240, 'value = version at Running': 141, 'value = version at binding': 218, 'ambiguous': 94, 'trials with a bad pod': 19}
+    restore_and_wait   bad pods left   70  needless restarts    0  pod reads    0
+    immediate_read     bad pods left   36  needless restarts   38  pod reads    0
+    read_at_binding    bad pods left   17  needless restarts    1  pod reads    0
+    fixed_delay        bad pods left   27  needless restarts    7  pod reads    0
+    restart_all        bad pods left    0  needless restarts  170  pod reads    0
+    read_every_pod     bad pods left    0  needless restarts    0  pod reads  240
+    window_restart     bad pods left    0  needless restarts   45  pod reads    0
+    window_then_look   bad pods left    0  needless restarts    0  pod reads   94
+B cold {'trials': 60, 'timeout': 0, 'pods': 240, 'bad': 0, 'read inside window': 240, 'value = version at Running': 240, 'value = version at binding': 240, 'ambiguous': 0, 'trials with a bad pod': 0}
+    restore_and_wait   bad pods left    0  needless restarts    0  pod reads    0
+    immediate_read     bad pods left    0  needless restarts    0  pod reads    0
+    read_at_binding    bad pods left    0  needless restarts    0  pod reads    0
+    fixed_delay        bad pods left    0  needless restarts    0  pod reads    0
+    restart_all        bad pods left    0  needless restarts  240  pod reads    0
+    read_every_pod     bad pods left    0  needless restarts    0  pod reads  240
+    window_restart     bad pods left    0  needless restarts    0  pod reads    0
+    window_then_look   bad pods left    0  needless restarts    0  pod reads    0
+B ALL {'trials': 180, 'timeout': 0, 'pods': 720, 'bad': 131, 'read inside window': 720, 'value = version at Running': 558, 'value = version at binding': 685, 'ambiguous': 170, 'trials with a bad pod': 35}
+    restore_and_wait   bad pods left  131  needless restarts    0  pod reads    0
+    immediate_read     bad pods left   62  needless restarts   75  pod reads    0
+    read_at_binding    bad pods left   30  needless restarts    1  pod reads    0
+    fixed_delay        bad pods left   46  needless restarts   20  pod reads    0
+    restart_all        bad pods left    0  needless restarts  589  pod reads    0
+    read_every_pod     bad pods left    0  needless restarts    0  pod reads  720
+    window_restart     bad pods left    0  needless restarts   85  pod reads    0
+    window_then_look   bad pods left    0  needless restarts    0  pod reads  170
+executed online: {'trials': 180, 'looked': 170, 'killed': 131, 'pods after': 720, 'bad after': 0, 'unreadable': 0} settle after restart median 1.29
+best fixed delay on this data 1.0 errors 58 ; at 0: 137

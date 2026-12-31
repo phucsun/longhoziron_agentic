@@ -1,0 +1,972 @@
+{
+ "namespace": "lh18-895102b9dee7",
+ "start": 2588.45170099,
+ "api": [
+  [
+   "setup",
+   2588.451705399,
+   2588.514617003,
+   [
+    "create",
+    "namespace",
+    "lh18-895102b9dee7"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2588.514706064,
+   2588.580100071,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2588.580155168,
+   2588.660991133,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2588.66099665,
+   2590.939863076,
+   [
+    "rollout",
+    "status",
+    "deployment/wbbe84081"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2590.939870132,
+   2591.095833818,
+   [
+    "rollout",
+    "status",
+    "deployment/w930341eb"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.095848517,
+   2591.177480958,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.177767504,
+   2591.320587417,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.320695038,
+   2591.423200897,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.423637181,
+   2591.521488048,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.522404375,
+   2591.624884863,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.624931113,
+   2591.722798234,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.722836695,
+   2591.826897257,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2591.826906778,
+   2592.002977285,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2592.003130803,
+   2592.069964901,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2592.069987267,
+   2592.167329947,
+   [
+    "exec",
+    "wbbe84081-d9c79cf4d-j5t87",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2592.167369649,
+   2592.247281356,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2592.247287195,
+   2592.495430419,
+   [
+    "rollout",
+    "status",
+    "deployment/w12fabb0e"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2592.495446166,
+   2592.585400201,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2592.585703046,
+   2592.694759155,
+   [
+    "exec",
+    "w12fabb0e-556b9755b-vvklx",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2592.694789612,
+   2592.794836499,
+   [
+    "exec",
+    "w930341eb-7f785458df-zqssh",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2592.794893702,
+   2592.896327721,
+   [
+    "exec",
+    "wbbe84081-d9c79cf4d-j5t87",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2593.017548872,
+   2593.091400516,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2593.091425237,
+   2593.190988882,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2593.1912604,
+   2593.260169046,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2593.260175899,
+   2593.334898732,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2593.334966048,
+   2593.417928694,
+   [
+    "patch",
+    "deployment",
+    "w12fabb0e"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2593.418008449,
+   2593.481218921,
+   [
+    "patch",
+    "deployment",
+    "w930341eb"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2593.48126614,
+   2593.552616861,
+   [
+    "patch",
+    "deployment",
+    "wbbe84081"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2593.552633355,
+   2596.287357039,
+   [
+    "rollout",
+    "status",
+    "deployment/w12fabb0e"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2596.287364036,
+   2596.396446259,
+   [
+    "rollout",
+    "status",
+    "deployment/w930341eb"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2596.396453558,
+   2596.740696533,
+   [
+    "rollout",
+    "status",
+    "deployment/wbbe84081"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2596.740707134,
+   2596.839259933,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2596.839745881,
+   2597.063027901,
+   [
+    "exec",
+    "w12fabb0e-6fd8f79878-zhbb4",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2597.063065078,
+   2597.254565274,
+   [
+    "exec",
+    "w930341eb-6c76db95f5-8tn97",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2597.254598312,
+   2597.455832215,
+   [
+    "exec",
+    "wbbe84081-5dc5fdd54b-8xlcp",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2597.455862691,
+   2597.5284654,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2597.528487401,
+   2597.741715692,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2597.74201199,
+   2597.841935347,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2597.84217696,
+   2597.961553371,
+   [
+    "exec",
+    "w12fabb0e-6fd8f79878-zhbb4",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2597.961581103,
+   2598.061415275,
+   [
+    "exec",
+    "w930341eb-6c76db95f5-8tn97",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2598.06144378,
+   2598.160932585,
+   [
+    "exec",
+    "wbbe84081-5dc5fdd54b-8xlcp",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2598.160989371,
+   2598.230136995,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "release",
+   2598.231693255,
+   2598.31254889,
+   [
+    "scale",
+    "deployment",
+    "--all"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [
+  [
+   "w12fabb0e",
+   "recreate",
+   2593.33492905,
+   2593.417935844
+  ],
+  [
+   "w930341eb",
+   "recreate",
+   2593.417937074,
+   2593.481225866
+  ],
+  [
+   "wbbe84081",
+   "recreate",
+   2593.481226952,
+   2593.552628007
+  ]
+ ],
+ "events": [
+  [
+   2592.988034576,
+   "ADDED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "true"
+  ],
+  [
+   2592.988093694,
+   "ADDED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "true"
+  ],
+  [
+   2592.988268727,
+   "ADDED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "true"
+  ],
+  [
+   2593.496355076,
+   "MODIFIED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "deleting"
+  ],
+  [
+   2593.499276858,
+   "MODIFIED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "deleting"
+  ],
+  [
+   2593.594665177,
+   "MODIFIED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "deleting"
+  ],
+  [
+   2593.600564098,
+   "MODIFIED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "deleting"
+  ],
+  [
+   2593.693731995,
+   "MODIFIED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "deleting"
+  ],
+  [
+   2593.698928887,
+   "MODIFIED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "deleting"
+  ],
+  [
+   2595.70873083,
+   "MODIFIED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "deleting"
+  ],
+  [
+   2595.716592819,
+   "ADDED",
+   "w930341eb",
+   "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2"
+  ],
+  [
+   2595.72098686,
+   "MODIFIED",
+   "w930341eb",
+   "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2"
+  ],
+  [
+   2595.724618521,
+   "MODIFIED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "deleting"
+  ],
+  [
+   2595.738944139,
+   "ADDED",
+   "w12fabb0e",
+   "0a994ee6-2cd9-4c60-a05b-da872ed18ba2"
+  ],
+  [
+   2595.742486845,
+   "MODIFIED",
+   "w12fabb0e",
+   "0a994ee6-2cd9-4c60-a05b-da872ed18ba2"
+  ],
+  [
+   2595.756487456,
+   "MODIFIED",
+   "w12fabb0e",
+   "0a994ee6-2cd9-4c60-a05b-da872ed18ba2",
+   "false"
+  ],
+  [
+   2595.762661694,
+   "MODIFIED",
+   "w930341eb",
+   "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2",
+   "false"
+  ],
+  [
+   2595.83673152,
+   "MODIFIED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "deleting"
+  ],
+  [
+   2595.936486758,
+   "MODIFIED",
+   "w930341eb",
+   "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2",
+   "false"
+  ],
+  [
+   2596.038426337,
+   "MODIFIED",
+   "w12fabb0e",
+   "0a994ee6-2cd9-4c60-a05b-da872ed18ba2",
+   "true"
+  ],
+  [
+   2596.04197217,
+   "ADDED",
+   "wbbe84081",
+   "8b2af61e-4c61-4681-817d-9827ef5966f5"
+  ],
+  [
+   2596.046191184,
+   "MODIFIED",
+   "wbbe84081",
+   "8b2af61e-4c61-4681-817d-9827ef5966f5"
+  ],
+  [
+   2596.046250646,
+   "MODIFIED",
+   "w930341eb",
+   "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2",
+   "true"
+  ],
+  [
+   2596.138305751,
+   "MODIFIED",
+   "wbbe84081",
+   "8b2af61e-4c61-4681-817d-9827ef5966f5",
+   "false"
+  ],
+  [
+   2596.245001231,
+   "MODIFIED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "deleting"
+  ],
+  [
+   2596.247321918,
+   "DELETED",
+   "w12fabb0e",
+   "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+   "deleting"
+  ],
+  [
+   2596.263175129,
+   "MODIFIED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "deleting"
+  ],
+  [
+   2596.264266105,
+   "DELETED",
+   "wbbe84081",
+   "400dbb22-d577-4574-996f-3fd8d5a378f2",
+   "deleting"
+  ],
+  [
+   2596.270099149,
+   "MODIFIED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "deleting"
+  ],
+  [
+   2596.272549444,
+   "DELETED",
+   "w930341eb",
+   "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+   "deleting"
+  ],
+  [
+   2596.472270302,
+   "MODIFIED",
+   "wbbe84081",
+   "8b2af61e-4c61-4681-817d-9827ef5966f5",
+   "false"
+  ],
+  [
+   2596.639868967,
+   "MODIFIED",
+   "wbbe84081",
+   "8b2af61e-4c61-4681-817d-9827ef5966f5",
+   "true"
+  ]
+ ],
+ "case": "hot",
+ "arm": "all",
+ "block": 2,
+ "before": {
+  "uid": "499fcee8-507c-4caf-87d4-a5bb0c6c4856",
+  "rv": "10168",
+  "data": {
+   "p": "2369882766",
+   "q": "3289014061",
+   "r": "59850883"
+  }
+ },
+ "post": {
+  "uid": "499fcee8-507c-4caf-87d4-a5bb0c6c4856",
+  "rv": "10389",
+  "data": {
+   "p": "2369882766",
+   "q": "3289014061",
+   "r": "896491896"
+  }
+ },
+ "initial": {
+  "w12fabb0e": {
+   "value": "896491896",
+   "identity": [
+    "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+    "containerd://9eccadbd70288406614db5d4e25257a7c0eb7fcc6c077080c087c5e0f15d7d6d"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "c4e9d50f-c46d-44b1-acf5-5383880472db",
+   "gen": 1,
+   "observed": 1,
+   "rv": "10443"
+  },
+  "w930341eb": {
+   "value": "3289014061",
+   "identity": [
+    "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+    "containerd://8e0b68a89fa79acfdedce1f19952efa11e481d62203367afc3999e130eb117f1"
+   ],
+   "source": [
+    "q",
+    "env"
+   ],
+   "deployment": "8f360975-d178-4043-b771-8efae1a607cf",
+   "gen": 1,
+   "observed": 1,
+   "rv": "10266"
+  },
+  "wbbe84081": {
+   "value": "896491896",
+   "identity": [
+    "400dbb22-d577-4574-996f-3fd8d5a378f2",
+    "containerd://0aacf335d2de8676e9abbbf4d025319f584b3ab7ab47bda8e52c83f4aee95e18"
+   ],
+   "source": [
+    "r",
+    "cache"
+   ],
+   "deployment": "e263f0cd-d813-401d-8f60-3261a914d516",
+   "gen": 1,
+   "observed": 1,
+   "rv": "10291"
+  }
+ },
+ "decision": 2593.017544612,
+ "live": {
+  "uid": "499fcee8-507c-4caf-87d4-a5bb0c6c4856",
+  "rv": "10411",
+  "data": {
+   "p": "2369882766",
+   "q": "3161046186",
+   "r": "896491896"
+  }
+ },
+ "contracts": [
+  [
+   "w12fabb0e",
+   "r",
+   "env",
+   false,
+   [
+    "e6b22ec6-48ad-4482-a41e-d45d2e5ee968",
+    "containerd://9eccadbd70288406614db5d4e25257a7c0eb7fcc6c077080c087c5e0f15d7d6d"
+   ]
+  ],
+  [
+   "w930341eb",
+   "q",
+   "env",
+   true,
+   [
+    "3bd02b73-55bf-44d1-b6a5-9a72d9565171",
+    "containerd://8e0b68a89fa79acfdedce1f19952efa11e481d62203367afc3999e130eb117f1"
+   ]
+  ],
+  [
+   "wbbe84081",
+   "r",
+   "cache",
+   true,
+   [
+    "400dbb22-d577-4574-996f-3fd8d5a378f2",
+    "containerd://0aacf335d2de8676e9abbbf4d025319f584b3ab7ab47bda8e52c83f4aee95e18"
+   ]
+  ]
+ ],
+ "patch": {
+  "r": "59850883"
+ },
+ "plan": {
+  "w12fabb0e": "recreate",
+  "w930341eb": "recreate",
+  "wbbe84081": "recreate"
+ },
+ "after": {
+  "uid": "499fcee8-507c-4caf-87d4-a5bb0c6c4856",
+  "rv": "10470",
+  "data": {
+   "p": "2369882766",
+   "q": "3161046186",
+   "r": "59850883"
+  }
+ },
+ "submitted": 2596.740703068,
+ "verified": {
+  "w12fabb0e": "59850883",
+  "w930341eb": "3161046186",
+  "wbbe84081": "59850883"
+ },
+ "obligations": {
+  "w12fabb0e": "59850883",
+  "w930341eb": "3289014061",
+  "wbbe84081": "59850883"
+ },
+ "refusal": "consumed value mismatch",
+ "finish": 2597.741923015,
+ "stack": 1,
+ "final": {
+  "w12fabb0e": {
+   "value": "59850883",
+   "identity": [
+    "0a994ee6-2cd9-4c60-a05b-da872ed18ba2",
+    "containerd://cf6d989e6e35c94e973c00e993273581559fb588d15568f76b4a0af2adf0395e"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "c4e9d50f-c46d-44b1-acf5-5383880472db",
+   "gen": 2,
+   "observed": 2,
+   "rv": "10643"
+  },
+  "w930341eb": {
+   "value": "3161046186",
+   "identity": [
+    "50ce4d86-5dd6-47bd-9eec-a6e2d2eeffa2",
+    "containerd://86074517e4bf0044c66e8b6f705261d932fd9c430b4904d2cc33bed1749eb16a"
+   ],
+   "source": [
+    "q",
+    "env"
+   ],
+   "deployment": "8f360975-d178-4043-b771-8efae1a607cf",
+   "gen": 2,
+   "observed": 2,
+   "rv": "10649"
+  },
+  "wbbe84081": {
+   "value": "59850883",
+   "identity": [
+    "8b2af61e-4c61-4681-817d-9827ef5966f5",
+    "containerd://09a3409fcb2210fad28cbcb9ec43b6878ca1ec7df879f7c889a01cf51c50bf8a"
+   ],
+   "source": [
+    "r",
+    "cache"
+   ],
+   "deployment": "e263f0cd-d813-401d-8f60-3261a914d516",
+   "gen": 2,
+   "observed": 2,
+   "rv": "10690"
+  }
+ },
+ "end": {
+  "uid": "499fcee8-507c-4caf-87d4-a5bb0c6c4856",
+  "rv": "10470",
+  "data": {
+   "p": "2369882766",
+   "q": "3161046186",
+   "r": "59850883"
+  }
+ },
+ "scored": 2598.230160414,
+ "roles": {
+  "wbbe84081": "0",
+  "w930341eb": "1",
+  "w12fabb0e": "2"
+ },
+ "external": {
+  "q": "3161046186"
+ },
+ "watch_interrupted": false,
+ "watch_stderr": "",
+ "released": true
+}

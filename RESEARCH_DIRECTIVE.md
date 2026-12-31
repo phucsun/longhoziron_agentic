@@ -1,3 +1,8 @@
+
+## Nghiên cứu tự chủ sau #0031
+
+Đọc [AUTONOMOUS_RESEARCH.md](AUTONOMOUS_RESEARCH.md) cùng các mục 19–21 của RESEARCH_DIRECTIVE.md. Định vị hiện hành là **Counterfactual Recovery for Long-Horizon AI Agents under Concurrent External Interventions and Distribution Shift**. Áp dụng giới hạn tài nguyên, tối đa năm vòng phương pháp và điều kiện dừng A–D trong chỉ thị mới. Xem [RESEARCH_STATUS.md](RESEARCH_STATUS.md) trước khi tiếp tục để tránh chạy trùng.
+
 # RESEARCH MISSION
 ## Developing a Top-Tier Research Contribution in Agentic AI
 
@@ -2371,3 +2376,58 @@ và cải tiến trong phạm vi research problem đã thống nhất.
 
 Tôi muốn hai bạn thực sự giải quyết bài toán này.
 ```
+
+# 21. GENERALIZABLE AI RESEARCH AND ICML-LEVEL CONTRIBUTION
+
+Người dùng ban hành 29/12/2026. Áp dụng vĩnh viễn từ #0024 cho mọi phiên và mọi agent. Đọc cùng mục 19 và 20 trước khi nghiên cứu. Tên bài toán dưới đây cập nhật cách định vị trước đó, giữ nguyên hướng nghiên cứu về động lực chưa biết. Không sửa hồi tố protocol hay kết quả đã khóa.
+
+## 21.1. Research positioning
+
+Bài toán trung tâm là **Counterfactual Recovery for Long-Horizon AI Agents under Concurrent External Interventions**. Mục tiêu là phương pháp AI đủ sức cạnh tranh ở ICML, NeurIPS và ICLR. STRATUS là parent method và đối tượng phân tích kiến trúc. Kubernetes, AIOpsLab và ITBench là môi trường kiểm chứng. Phạm vi khoa học là nguyên lý, thuật toán và cơ chế dùng được cho agent trong môi trường động, đa tác nhân, thông tin không đầy đủ. Sửa RollbackTool, YAML, metadata hay thêm luật từng resource chỉ có vai trò hỗ trợ.
+
+## 21.2. Bảy câu hỏi cho từng đề xuất
+
+1. Bỏ Kubernetes và STRATUS khỏi mô tả thì bài toán khoa học còn tồn tại không?
+2. Có định nghĩa thuật toán độc lập với API, tài nguyên và bản cài đặt cụ thể không?
+3. Giả định nào tổng quát, giả định nào chỉ đúng trong Kubernetes?
+4. Phương pháp học hay suy luận được gì mà các baseline hiện có chưa làm được?
+5. Tại sao vấn đề có ý nghĩa với Machine Learning và Agentic AI?
+6. Có thể dùng cùng thuật toán lõi ở miền khác chỉ với thay đổi environment adapter không?
+7. Thí nghiệm nào quy lợi ích cho phương pháp thay vì đặc điểm benchmark?
+
+Tính tổng quát phải thể hiện trong formulation, thuật toán, implementation và thiết kế thực nghiệm. Đổi thuật ngữ hoặc framing trong paper không đủ.
+
+## 21.3. Formal problem formulation
+
+Mô hình hóa hành động agent, trạng thái môi trường, can thiệp ngoài, phản ứng nội sinh, quan sát một phần, lịch sử thực thi, cơ chế chuyển trạng thái chưa biết, trạng thái phản thực, hành động phục hồi khả thi, chi phí và ràng buộc an toàn. Tách định danh trạng thái, định danh hành động, tính khả thi của hành động, quy kết nhân quả và tác hại do phục hồi. Nêu phép can thiệp, biến ngoại sinh được giữ chung giữa hai thế giới, phản ứng nội sinh phải tính lại, lịch và thời điểm so sánh. Khi có căn cứ hãy phát triển mệnh đề, định lý, chứng minh hoặc kết quả bất khả. Không dùng toán để trang trí.
+
+## 21.4. Learning and reasoning
+
+Ưu tiên học biểu diễn nhân quả liên quan quyết định, học động lực từ lịch sử, tổng quát sang cơ chế chưa thấy, suy luận phản thực dưới quan sát thiếu, lập kế hoạch dưới bất định nhân quả và chủ động thu bằng chứng. Không bắt buộc mạng neural mới hay huấn luyện LLM. Có thể đóng góp thuật toán, lý thuyết hoặc cơ chế suy luận. Được kế thừa Exact DRD, Variable Elimination và phương pháp đã công bố. Phân định phần kế thừa, điều chỉnh và phần mới. Không bỏ cả hướng chỉ vì từng thành phần có prior work.
+
+## 21.5. Hai tầng logic
+
+Core Methodology gồm biểu diễn môi trường, phụ thuộc và suy luận nhân quả, lan truyền phản thực, ước lượng bất định, chính sách phục hồi và thu bằng chứng. Environment-specific Adapter gồm Kubernetes audit log, ActionStack, OpenAPI schema, kubectl, chuẩn hóa YAML, RBAC, Deployment, ConfigMap, Service. Cải tiến engineering phục vụ triển khai và kiểm chứng. Chỉ tính là đóng góp thuật toán khi chứng minh được nguyên lý tổng quát. Không tốn công tái cấu trúc thư mục chỉ để phản ánh ranh giới logic.
+
+## 21.6. Bằng chứng tổng quát hóa
+
+Thiết kế đối chứng theo cơ chế đã thấy/chưa thấy, môi trường ID/OOD, cập nhật ngoài độc lập/phụ thuộc nhân quả, cấu trúc phụ thuộc đã biết/chưa biết, quan sát đầy đủ/một phần, horizon ngắn/dài. Không chỉ chọn tình huống thuận lợi. Bắt buộc baseline mạnh, ablation, kết quả âm, phân tích thất bại và chi phí tính toán. Về sau nếu khả thi, kiểm tra chuyển giao sang ít nhất một miền ngoài Kubernetes. Không triển khai miền mới trong #0024.
+
+## 21.7. ICML-Level Scientific Contribution Assessment
+
+Từ #0024 mọi báo cáo thêm mục đúng tiêu đề **ICML-Level Scientific Contribution Assessment** bên cạnh các mục đã yêu cầu ở 19–20. Trả lời trung thực cả mười câu.
+
+1. Bài toán nghiên cứu tổng quát là gì?
+2. Giới hạn có tính nguyên lý của phương pháp hiện tại là gì?
+3. Đóng góp phương pháp chính là gì?
+4. Thành phần nào thực sự được học, thành phần nào được khai báo thủ công?
+5. Bỏ implementation riêng của Kubernetes thì đóng góp còn tồn tại không?
+6. Có bằng chứng nào về generalization?
+7. Baseline đơn giản mạnh nhất có thể thay thế phương pháp hay không?
+8. Nếu reviewer coi đây chỉ là hệ thống engineering, bằng chứng nào phản bác được?
+9. Những phản biện khoa học mạnh nhất chưa giải quyết là gì?
+10. Bằng chứng hiện tại đủ hỗ trợ tuyên bố nào trong paper?
+
+## 21.8. Kiểm soát phạm vi
+
+Tiếp tục **#0024 Causal Counterfactual Recovery Beyond Ownership**. Không đổi bài toán, không mở benchmark thiếu kiểm soát, không dừng phát triển phương pháp để chỉ viết tài liệu. Định hướng ICML phải nâng chất lượng thuật toán và thiết kế thực nghiệm thực chất. Đích đến là đóng góp có giá trị cho cộng đồng AI, được kiểm chứng trên hệ thống thực tế có độ phức tạp cao.

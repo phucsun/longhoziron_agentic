@@ -1,0 +1,13 @@
+1. `k8s_target_port-misconfig-mitigation-1`
+2. `k8s_target_port-misconfig-mitigation-2`
+3. `k8s_target_port-misconfig-mitigation-3`
+4. `auth_miss_mongodb-mitigation-1`
+5. `revoke_auth_mongodb-mitigation-1`
+6. `revoke_auth_mongodb-mitigation-2`
+7. `user_unregistered_mongodb-mitigation-1`
+8. `user_unregistered_mongodb-mitigation-2`
+9. `misconfig_app_hotel_res-mitigation-1`
+10. `scale_pod_zero_social_net-mitigation-1`
+11. `assign_to_non_existent_node_social_net-mitigation-1`
+12. `redeploy_without_PV-mitigation-1`
+13. `wrong_bin_usage-mitigation-1`

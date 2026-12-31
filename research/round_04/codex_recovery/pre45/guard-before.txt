@@ -1,0 +1,4 @@
+40 observer cycles OK
+in-process accounting and guard OK, charged 15 0.21
+resume 0 0.0
+FAIL resume allows overrun

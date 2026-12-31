@@ -1,0 +1,7 @@
+plain 9090 None 0 Recovered Service/integration using write history, UID/resourceVersion guard and readback.
+independent 9090 keep 0 Recovered Service/integration using write history, UID/resourceVersion guard and readback.
+same 29090 None 0 Recovered Service/integration using write history, UID/resourceVersion guard and readback.
+stale 19090 None 1 Recovery refused: RuntimeError: version-guarded patch rejected: The request is invalid: the server rejected our request due to an error in our request
+denied 19090 None 1 Recovery refused: RuntimeError: version-guarded patch rejected: Error from server (Forbidden): services "integration" is forbidden: User "system:serviceaccount:case45-d19
+shared-independent 9090 None 0 Recovered Service/integration using write history, UID/resourceVersion guard and readback.
+shared-same 9090 None 0 Recovered Service/integration using write history, UID/resourceVersion guard and readback.

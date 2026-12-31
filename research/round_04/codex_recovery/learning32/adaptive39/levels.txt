@@ -1,0 +1,3 @@
+dev {'L1': 28, 'L2': 28, 'L3': 28, 'dependency': 28, 'IG': 28, 'cover': 28, 'firstPatch': 28, 'count': 8}
+write {'L1': 28, 'L2': 28, 'L3': 28, 'dependency': 28, 'IG': 28, 'cover': 28, 'firstPatch': 28, 'count': 8}
+read {'L1': 36, 'L2': 36, 'L3': 36, 'dependency': 36, 'IG': 36, 'cover': 36, 'firstPatch': 36, 'count': 0}

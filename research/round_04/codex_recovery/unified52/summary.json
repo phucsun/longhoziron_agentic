@@ -1,0 +1,82 @@
+{
+  "checked": {
+    "abstain": 80,
+    "coverage": 0,
+    "exact": 20,
+    "guarded_patch_fields": 0,
+    "harm": 0,
+    "median_cpu_us": 0.182,
+    "reads": 0,
+    "runtime_ops": 0
+  },
+  "direct24": {
+    "abstain": 12,
+    "coverage": 68,
+    "exact": 42,
+    "guarded_patch_fields": 74,
+    "harm": 16,
+    "median_cpu_us": 0.9505,
+    "reads": 15,
+    "runtime_ops": 270
+  },
+  "original": {
+    "abstain": 0,
+    "coverage": 80,
+    "exact": 28,
+    "guarded_patch_fields": 133,
+    "harm": 37,
+    "median_cpu_us": 0.623,
+    "reads": 0,
+    "runtime_ops": 365
+  },
+  "owner": {
+    "abstain": 0,
+    "coverage": 80,
+    "exact": 37,
+    "guarded_patch_fields": 76,
+    "harm": 16,
+    "median_cpu_us": 0.225,
+    "reads": 0,
+    "runtime_ops": 308
+  },
+  "owner_dependency": {
+    "abstain": 0,
+    "coverage": 80,
+    "exact": 38,
+    "guarded_patch_fields": 123,
+    "harm": 27,
+    "median_cpu_us": 0.6125,
+    "reads": 0,
+    "runtime_ops": 355
+  },
+  "semantic51": {
+    "abstain": 10,
+    "coverage": 70,
+    "exact": 59,
+    "guarded_patch_fields": 60,
+    "harm": 0,
+    "median_cpu_us": 0.9925,
+    "reads": 0,
+    "runtime_ops": 230
+  },
+  "three_way": {
+    "abstain": 0,
+    "coverage": 80,
+    "exact": 43,
+    "guarded_patch_fields": 70,
+    "harm": 10,
+    "median_cpu_us": 0.932,
+    "reads": 0,
+    "runtime_ops": 290
+  },
+  "unified": {
+    "abstain": 9,
+    "coverage": 71,
+    "exact": 71,
+    "guarded_patch_fields": 71,
+    "harm": 0,
+    "median_cpu_us": 19.6745,
+    "reads": 24,
+    "runtime_ops": 244
+  }
+}

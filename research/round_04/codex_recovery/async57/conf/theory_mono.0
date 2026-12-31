@@ -1,0 +1,1 @@
+mono y57-0 {'mono cases': 48560, 'mono latches': 485071, 'mono: bounds decide uniqueness wrongly': 0, 'mono: min/max not attained': 0, 'mono: set propagation inexact': 0, 'nonmono cases': 20862, 'nonmono latches': 209629, 'nonmono: bounds decide uniqueness wrongly': 1615, 'nonmono: min/max not attained': 5284, 'nonmono: set propagation inexact': 64}

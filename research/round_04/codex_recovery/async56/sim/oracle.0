@@ -1,0 +1,1 @@
+t56-0 oracle {'cases': 4577, 'collapse changes result': 0, 'latches': 13225, 'certify differs from sets': 0, 'truth outside set': 0, 'certified': 12564, 'too big': 13, 'no world': 10}

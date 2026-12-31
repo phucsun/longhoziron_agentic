@@ -1,0 +1,1 @@
+Sau 15 ô, ABA lỗi NameError trước quyết định, giữ invalid và không thay mẫu. resume.py chỉ sửa dòng 55 cho đúng chương trình writer 3→2. dependent race opaque chưa mở, giữ tất cả quy tắc, 15 ô tiếp theo. aba là batch chẩn đoán riêng 5 ô.

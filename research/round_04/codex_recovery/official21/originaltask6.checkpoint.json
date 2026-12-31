@@ -1,0 +1,62 @@
+{
+  "run": "originaltask6",
+  "events": {
+    "setup": 1,
+    "initialized": 1,
+    "task": 30,
+    "request": 328,
+    "llm": 328,
+    "tool": 166,
+    "rollback": 36,
+    "limit": 7,
+    "thread_failure": 8,
+    "evaluated": 1,
+    "official": 1,
+    "finished": 1
+  },
+  "usage": {
+    "prompt_tokens": 1165050,
+    "completion_tokens": 53131,
+    "total_tokens": 1218181
+  },
+  "nonempty_rollback_calls": 0,
+  "official": [
+    {
+      "TTM": 2384.8049635887146,
+      "steps": 29,
+      "in_tokens": 1855556,
+      "out_tokens": 797,
+      "success": false
+    }
+  ],
+  "first": 1798518106.39069,
+  "last": 1798520816.1347392,
+  "sha256": {
+    "events.jsonl": "79163b89532cd6f8ee437b0615ce1e2c63448b603b9a41fe78d7fb0dacb58341",
+    "raw.log": "d1878e4c2374c44fedb329c64fa757ab8973e0de908a3acb5913c617c06b3d19"
+  },
+  "task": "revoke_auth_mongodb-mitigation-2",
+  "complete": true,
+  "evaluator": [
+    {
+      "TTM": 2384.8049635887146,
+      "steps": 29,
+      "in_tokens": 1855556,
+      "out_tokens": 797,
+      "success": false
+    }
+  ],
+  "submission": "SubmissionStatus.VALID_SUBMISSION",
+  "limits": {
+    "sre_rollback_agent": 1,
+    "sre_mitigation_agent": 6
+  },
+  "tools": {
+    "rollback_tool": 50,
+    "None": 11,
+    "get_traces": 12,
+    "read_traces": 12,
+    "NL2Kubectl Tool": 77,
+    "get_logs": 4
+  }
+}

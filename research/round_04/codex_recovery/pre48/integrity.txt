@@ -1,0 +1,9 @@
+r48-aba-original 1457 hashes OK agent_task_success True
+r48-aba-ours 1457 hashes OK infrastructure_error True
+r48-independent-original 1457 hashes OK agent_task_failure False
+r48-independent-ours 1457 hashes OK agent_task_failure False
+r48-official-original 1457 hashes OK agent_task_failure False
+r48-official-ours 1457 hashes OK agent_task_failure False
+r48-same-original 1457 hashes OK agent_task_failure False
+r48-same-ours 1457 hashes OK agent_task_failure False
+[('pending', 1, 422307200), ('usage', 322, 465972800)]

@@ -14,6 +14,7 @@
 
 import json
 import logging
+import os
 from typing import Dict, Optional
 
 import litellm
@@ -42,6 +43,7 @@ class LiteLLMBackend:
         thinking_budget_tools: int,
         max_tokens: int,
         extra_headers: Optional[Dict[str, str]] = None,
+        request_ledger=None,
     ):
         self.provider = provider
         self.model_name = model_name
@@ -56,6 +58,7 @@ class LiteLLMBackend:
         self.thinking_budget_tools = thinking_budget_tools
         self.max_tokens = max_tokens
         self.extra_headers = extra_headers
+        self.request_ledger = request_ledger
         litellm.drop_params = True
 
     def inference(self, system_prompt: str, input: str, tools: Optional[list[any]] = None) -> str:
@@ -83,6 +86,8 @@ class LiteLLMBackend:
             "max_tokens": self.max_tokens,
             "messages": messages,
             "extra_headers": self.extra_headers,
+            "timeout": float(os.getenv("STRATUS_REQUEST_TIMEOUT_SECONDS", "120")),
+            "num_retries": 0,
         }
 
         if tools:
@@ -92,7 +97,19 @@ class LiteLLMBackend:
             kwargs["thinking"] = {"type": "enabled", "budget_tokens": self.thinking_budget_tools}
             kwargs.pop("top_p")
 
-        completion = litellm.completion(**kwargs)
+        reservation = None
+        if self.request_ledger is not None:
+            reservation = self.request_ledger.begin(
+                kwargs["model"], messages, self.max_tokens, extra_input={"tools": tools} if tools else None
+            )
+            kwargs["max_tokens"] = reservation["max_output_tokens"]
+
+        try:
+            completion = litellm.completion(**kwargs)
+        except Exception as exc:
+            if reservation is not None:
+                self.request_ledger.finish(reservation, None, None, error=f"{type(exc).__name__}: {exc}")
+            raise
 
         finish_reason = completion.choices[0].finish_reason
         if finish_reason == "tool_calls":
@@ -101,6 +118,9 @@ class LiteLLMBackend:
 
             logger.info(f"function arguments identified are: {function_name} {function_arguments}")
             print(f"function arguments identified are: {function_name} {function_arguments}")
-            return function_name, function_arguments
+            answer = (function_name, function_arguments)
         else:
-            return completion.choices[0].message.content
+            answer = completion.choices[0].message.content
+        if reservation is not None:
+            self.request_ledger.finish(reservation, answer, getattr(completion, "usage", None))
+        return answer

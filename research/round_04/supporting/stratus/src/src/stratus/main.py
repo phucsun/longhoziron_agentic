@@ -41,21 +41,149 @@ Example usage:
 """
 
 import asyncio
+import argparse
+import json
 import os
+import signal
 import sys
+import time
 
 from dotenv import load_dotenv
 
-from stratus.crew import StratusCrew
-
 load_dotenv()
+_HARD_TIMEOUT_OCCURRED = False
+
+
+def _arguments(argv=None):
+    parser = argparse.ArgumentParser(description="Run STRATUS with bounded episode budgets.")
+    parser.add_argument("--recovery-mode", choices=("original", "ours"), default="original")
+    parser.add_argument("--mock-llm", action="store_true", help="Run the selected benchmark task with scripted, no-network LLM responses.")
+    parser.add_argument("--mock-recovery-fixture", action="store_true", help="Run the standalone recovery fixture instead of a benchmark task.")
+    parser.add_argument("--mock-command", default="", help="kubectl command returned by the mock tool backend.")
+    parser.add_argument("--mock-command-file", default="", help="File containing the exact kubectl command returned by the mock tool backend.")
+    parser.add_argument("--max-runtime-sec", type=float, default=900.0)
+    parser.add_argument("--max-retries", type=int, default=3)
+    parser.add_argument("--max-tokens", type=int, default=100000)
+    parser.add_argument("--max-usd", type=float, default=10.0)
+    parser.add_argument("--namespace", default="", help="Pinned namespace for mock smoke or ITBench tools.")
+    parser.add_argument("--output-dir", default="./stratus_output")
+    args = parser.parse_args(argv)
+    if args.max_runtime_sec <= 0 or args.max_retries < 1 or args.max_tokens < 1 or args.max_usd < 0:
+        parser.error("runtime/tokens must be positive, retries at least one, and USD non-negative")
+    return args
 
 
 def run():
     """
     Run the crew with configurable validation and retry logic.
     """
+    global _HARD_TIMEOUT_OCCURRED
+    _HARD_TIMEOUT_OCCURRED = False
+    args = _arguments()
+    os.environ["STRATUS_RECOVERY_MODE"] = args.recovery_mode
+    os.environ["STRATUS_MAX_RUNTIME_SEC"] = str(args.max_runtime_sec)
+    os.environ["STRATUS_MAX_TOKENS"] = str(args.max_tokens)
+    os.environ["STRATUS_MAX_USD"] = str(args.max_usd)
+    os.environ["MAX_RETRY_ATTEMPTS"] = str(args.max_retries)
+    os.environ["STRATUS_ALERT_POLL_TIMEOUT_SEC"] = str(min(args.max_runtime_sec, 120.0))
+    os.environ["STRATUS_REQUEST_TIMEOUT_SECONDS"] = str(min(args.max_runtime_sec, 120.0))
+    # Use the installed price table; never fetch model metadata during an
+    # episode or smoke. Calls to configured providers are separate and budgeted.
+    os.environ["LITELLM_LOCAL_MODEL_COST_MAP"] = "True"
+    if args.mock_llm:
+        os.environ["OTEL_SDK_DISABLED"] = "true"
+        # The mock path may use Kubernetes subprocesses, but no Python network.
+        def deny_socket_connect(event, _args):
+            if event == "socket.connect":
+                address = _args[1] if len(_args) > 1 else None
+                host = address[0] if isinstance(address, tuple) and address else address
+                if host not in {"127.0.0.1", "::1", "localhost"}:
+                    raise PermissionError(f"outbound network disabled in --mock-llm mode: {host}")
+
+        sys.addaudithook(deny_socket_connect)
+    if args.namespace:
+        os.environ["STRATUS_NAMESPACE"] = args.namespace
+
+    def deadline_handler(_signum, _frame):
+        global _HARD_TIMEOUT_OCCURRED
+        _HARD_TIMEOUT_OCCURRED = True
+        raise TimeoutError(f"STRATUS hard runtime limit ({args.max_runtime_sec}s) exceeded")
+
+    previous_handler = signal.signal(signal.SIGALRM, deadline_handler)
+    signal.setitimer(signal.ITIMER_REAL, args.max_runtime_sec)
+    try:
+        return _run_configured(args)
+    finally:
+        signal.setitimer(signal.ITIMER_REAL, 0)
+        signal.signal(signal.SIGALRM, previous_handler)
+
+
+def _run_configured(args):
+    from stratus.agent.config import retrieve_config_from_env
+    from stratus.runtime_guardrails import RequestLedger
+
+    config = retrieve_config_from_env()
+    config.max_runtime_sec = args.max_runtime_sec
+    config.max_tokens = args.max_tokens
+    config.max_usd = args.max_usd
+    config.recovery_mode = args.recovery_mode
+    config.max_retry_attempts = min(config.max_retry_attempts, args.max_retries)
+    config.output_dir = args.output_dir
+    config.alert_poll_timeout_sec = min(config.alert_poll_timeout_sec, args.max_runtime_sec)
+    config.validate()
+    ledger = RequestLedger(os.path.join(config.output_dir, "llm_requests.jsonl"), args.max_tokens, args.max_usd)
+
+    if args.mock_llm:
+        for name, value in {
+            "PROVIDER_AGENTS": "mock",
+            "PROVIDER_TOOLS": "mock",
+            "MODEL_AGENTS": "no-network",
+            "MODEL_TOOLS": "no-network",
+            "URL_AGENTS": "",
+            "URL_TOOLS": "",
+            "API_KEY_AGENTS": "mock",
+            "API_KEY_TOOLS": "mock",
+        }.items():
+            os.environ.setdefault(name, value)
+        from stratus.runtime_guardrails import install_offline_mock_tokenizer
+
+        install_offline_mock_tokenizer()
+
+    from stratus.llm_backends.init_backend import configure_runtime
+
+    if args.mock_llm:
+        mock_command = args.mock_command
+        if args.mock_command_file:
+            from pathlib import Path
+
+            mock_command = Path(args.mock_command_file).read_text(encoding="utf-8").strip()
+        configure_runtime(ledger=ledger, mock_llm=True, mock_command=mock_command)
+        if args.mock_recovery_fixture:
+            from stratus.mock_recovery_smoke import run_mock_recovery_smoke
+
+            results = run_mock_recovery_smoke(config, args.recovery_mode, ledger)
+            print(json.dumps({"mock": True, "paid_api_called": False, "results": results}, indent=2))
+            return
+    else:
+        configure_runtime(ledger=ledger, mock_llm=False)
     if os.getenv("BENCHMARK", "ITBench") == "AIOpsLab":
+        if args.mock_llm:
+            # AIOpsLab's observer package has a checked-in ~/.kube/config path
+            # and ignores KUBECONFIG. Pin only that legacy lookup to the
+            # explicitly selected benchmark kubeconfig for this process.
+            from kubernetes.config import kube_config
+
+            selected_kubeconfig = os.environ.get("KUBECONFIG")
+            if not selected_kubeconfig:
+                raise RuntimeError("AIOpsLab mock smoke requires KUBECONFIG to point to the isolated benchmark cluster")
+            original_loader = kube_config.load_kube_config
+
+            def pinned_loader(config_file=None, *loader_args, **loader_kwargs):
+                if config_file and os.path.expanduser(config_file) == os.path.expanduser("~/.kube/config"):
+                    config_file = selected_kubeconfig
+                return original_loader(config_file=config_file, *loader_args, **loader_kwargs)
+
+            kube_config.load_kube_config = pinned_loader
         from aiopslab.orchestrator import Orchestrator
 
         from stratus.agent.aiopslab import StratusAgent_AIOpsLab
@@ -70,6 +198,9 @@ def run():
         orchestrator.agent_name = "StratusAgent_AIOpsLab"  # For init_problem
         problem_desc, _instructs, _apis = orchestrator.init_problem(problem_id)
 
+        if os.getenv("PILOT_SCENARIO"):
+            import pilot46
+            pilot46.setup()
         wrk_oracle = []
         if "astronomy_shop" not in problem_id.lower():
             if task_type == "detection" or task_type == "mitigation":
@@ -80,19 +211,21 @@ def run():
         else:
             print("Skipping WorkloadOracle because this is an Astronomy Shop problem.", flush=True)
 
-        agent = StratusAgent_AIOpsLab(problem_desc=problem_desc, task_type=task_type, extra_oracles=wrk_oracle)
+        agent = StratusAgent_AIOpsLab(problem_desc=problem_desc, task_type=task_type, config=config, extra_oracles=wrk_oracle)
 
         orchestrator.register_agent(agent, name=orchestrator.agent_name)
 
-        agent.run()
-        asyncio.run(orchestrator.start_problem(max_steps=30))
-
-        agent.finalize()
+        try:
+            agent.run()
+            asyncio.run(orchestrator.start_problem(max_steps=30))
+        finally:
+            if _HARD_TIMEOUT_OCCURRED:
+                agent.stop_event.set()
+            else:
+                agent.finalize()
     else:
-        from stratus.agent.config import retrieve_config_from_env
         from stratus.agent.itbench import StratusAgent_ITBench
 
-        config = retrieve_config_from_env()
         structured_unstructured_output_path = os.getenv("STRUCTURED_UNSTRUCTURED_OUTPUT_DIRECTORY_PATH", None)
         if "STRUCTURED_UNSTRUCTURED_OUTPUT_DIRECTORY_PATH" in os.environ and structured_unstructured_output_path:
             config.output_dir = os.getenv("STRUCTURED_UNSTRUCTURED_OUTPUT_DIRECTORY_PATH")
@@ -119,6 +252,8 @@ def train():
     """
     inputs = {"topic": "Problem diagnosis and remediation for an IT environment."}
     try:
+        from stratus.crew import StratusCrew
+
         StratusCrew().crew().train(n_iterations=int(sys.argv[1]), filename=sys.argv[2], inputs=inputs)
 
     except Exception as e:
@@ -130,6 +265,8 @@ def replay():
     Replay the crew execution from a specific task.
     """
     try:
+        from stratus.crew import StratusCrew
+
         StratusCrew().crew().replay(task_id=sys.argv[1])
 
     except Exception as e:
@@ -142,6 +279,8 @@ def test():
     """
     inputs = {"topic": "Problem diagnosis and remediation for an IT environment."}
     try:
+        from stratus.crew import StratusCrew
+
         results = (
             StratusCrew()
             .crew()
@@ -158,3 +297,7 @@ def test():
 
     except Exception as e:
         raise Exception(f"An error occurred while testing the crew: {e}")
+
+
+if __name__ == "__main__":
+    run()

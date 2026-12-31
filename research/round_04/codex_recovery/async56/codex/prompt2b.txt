@@ -1,0 +1,9 @@
+Bạn là cộng tác viên độc lập, cùng phát triển phương pháp. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc, không sửa file, không gọi tác nhân khác, không mở api-key.md, .env.
+Yêu cầu người dùng: #0056 đào sâu phục hồi phản thực khi controller đọc trễ; phân biệt bất định cơ chế/thời gian/nguồn gốc/ngoại sinh; định lý có giả định và phản ví dụ; thí nghiệm thật và mô phỏng khóa trước; không phóng đại; không tạo workload chỉ để baseline thua.
+Chỉ làm phần THÍ NGHIỆM; đọc PROTOCOL_*.md, live56.py, analyze_live.py, live.txt, exp56.py, asim.py, sim/decide.txt là đủ.
+Thư mục: research/round_04/codex_recovery/async56. Đọc THEORY.md, SPEC_ORACLE.md, asim.py, solve56.py, exp56.py, theory56.py, PROTOCOL_SIM.md, sim/decide.txt, sim/scale.*, PROTOCOL_LIVE.md, live56.py, analyze_live.py, live.txt. Dữ liệu thô ở .pilot56/ tại gốc repo (dùng ls -a).
+Nhiệm vụ: phản biện.
+3. Thí nghiệm: rò rỉ thông tin thật vào phương pháp, baseline bị làm yếu, chỉ số sai, kết luận live vượt dữ liệu. Tự tính lại ít nhất một con số từ .pilot56 (python đọc được).
+5. Nếu bác một điểm, kèm cách sửa.
+Trả lời ngắn bằng tiếng Việt. Xếp lỗi theo mức ảnh hưởng, có vị trí file:dòng và cách tái hiện; nói rõ điều chưa kiểm.
+Giới hạn: đọc các file cần thiết rồi trả lời trong khoảng 6 phút; không chạy mô phỏng dài.

@@ -1,0 +1,3 @@
+1 incomplete audit suffix writes 0
+3 outside merge contract writes 0
+3 Recovered writes 1

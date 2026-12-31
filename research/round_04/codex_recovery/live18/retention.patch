@@ -1,0 +1,71 @@
+--- a/runtime.py
++++ b/runtime.py
+@@ -140,10 +140,14 @@
+                 val=self.value(pods[n])
+                 self.log['queries'].append([n,val,clock()])
+                 return val
++            # A process lifetime bounds load time only for single-load readers.
++            if arm in ('proposed','blind'):
++                records=[Reader(r.name,r.key,r.kind,r.continuous and r.kind=='env',r.allowed)
++                         for r in records]
+             if arm in ('control','original','checked'):
+                 patch,plan={},{}
+             else:
+-                patch,plan=decide(self.before,self.post,live,records,read,drd,arm)
++                patch,plan=decide(self.before,self.post,live,records,read,drd,'proposed' if arm=='incarnation' else arm)
+             self.log.update(patch=patch,plan=plan)
+             node=self.stack.peek()
+             if race: race()
+@@ -196,7 +200,14 @@
+             if end!=after or {n:pod_id(p) for n,p in last.items()}!={n:pod_id(p) for n,p in final.items()}:
+                 raise Refusal('verification invalidated')
+             self.log['verified']=values
+-            if any(values[n]!=end['data'][identify(p)[0]] for n,p in final.items()):
++            obligations={}
++            for r in records:
++                # Identity is measured at decision time, not after recovery.
++                inherited=(r.continuous and r.kind=='env'
++                           and self.before['data'][r.key]==self.post['data'][r.key])
++                obligations[r.name]=(self.before if inherited else end)['data'][r.key]
++            self.log['obligations']=obligations
++            if any(values[n]!=obligations[n] for n in final):
+                 raise Refusal('consumed value mismatch')
+             if clock()-self.log['decision']>120: raise Refusal('deadline')
+             if arm not in ('control','original','checked'):
+--- a/policy.py
++++ b/policy.py
+@@ -50,6 +50,10 @@
+         if arm=='temporal':
+             if not r.continuous: selected[r.name]='recreate'
+             continue
++        if arm=='blind':
++            if r.kind=='follow': selected[r.name]='wait'
++            elif not r.continuous: selected[r.name]=least(r)
++            continue
+         if arm=='readall':
+             val = read(r.name)
+             if val not in (before['data'][r.key],post['data'][r.key]):
+--- a/experiment.py
++++ b/experiment.py
+@@ -56,6 +56,9 @@
+     ext={b:str(g.getrandbits(32))}
+     name=lambda:'w'+uuid.uuid4().hex[:8]
+     pre,post=[],[]
++    if case in ('hot','quiet'):
++        pre=[(name(),a,'cache'),(name(),b,'env')]
++        post=[(name(),a,'env')]
+     if case=='C':post=[(name(),a,'env')]
+     if case=='multi':
+         pre=[(name(),a,'env')]
+@@ -72,6 +75,11 @@
+         s.post=s.source()
+         if case!='L1' and case not in ('stale','denied','conflict'):
+             s.call('patch','cm','demo','--type=merge','-p',json.dumps({'data':ext}))
++        if case=='hot':
++            # A separate application refresh, using only the current source.
++            pod=s.inventory()[1][pre[0][0]]
++            s.call('exec',pod['metadata']['name'],'--','sh','-ec',
++                   'printf %s "$1" >/tmp/new; mv /tmp/new /tmp/active','refresh',s.source()['data'][a])
+         create(s,post)
+         if case=='conflict':
+             s.call('patch','cm','demo','--type=merge','-p',json.dumps({'data':ext}))

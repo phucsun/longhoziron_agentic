@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+if [[ $1 == dependency && $2 == update ]];then
+  diff -qr "$3/charts" "/tmp/lhai-stratus44/aiopslab-run/${3#"$HOME/lab/"}/charts" || exit 1
+  echo "Using verified cached chart dependencies"
+  exit 0
+fi
+exec "$HELM45" "$@"

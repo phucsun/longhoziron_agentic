@@ -1,0 +1,4 @@
+Bạn là lập trình viên oracle độc lập. Chỉ đọc. Không sửa file, không gọi tác nhân khác, không mạng, không đọc api-key.md, .env hay kubeconfig.
+Chỉ được đọc research/round_04/codex_recovery/async56/SPEC_ORACLE.md và phần FAM, QUIET, clip, D trong research/round_04/codex_recovery/graph54/model.py. KHÔNG đọc asim.py hay solve56.py.
+Viết một tệp Python duy nhất, chỉ dùng thư viện chuẩn, có hàm oracle(I, robust=True, cap=2_000_000) trả về dict {latch var: sorted list giá trị phản thực khả dĩ}, hoặc None nếu không thế giới nào khớp log, và raise OverflowError nếu quá cap. Vét cạn trực tiếp theo đặc tả, ưu tiên đúng và dễ đọc hơn nhanh. Được phép: với mỗi vector theta, duyệt latch theo slot và giữ TẬP các vector (giá trị phản thực của mọi latch đã qua), vì vị trí đọc độc lập giữa các write khi biết theta. Không dùng tập riêng từng latch, vì sẽ mất tương quan.
+In ra DUY NHẤT mã Python trong một khối ```python, không giải thích.

@@ -1,0 +1,100 @@
+L2-proposed-1.json None 0
+stale-proposed-2.json The request is invalid: the server rejected our request due to an error in our request
+ 0
+conflict-proposed-2.json superseded source may not regenerate consumed value 1
+C-original-4.json consumed value mismatch 1
+C-checked-0.json consumed value mismatch 1
+L1-control-3.json None 0
+L1-control-0.json None 0
+C-checked-3.json consumed value mismatch 1
+C-three-1.json consumed value mismatch 1
+C-three-3.json consumed value mismatch 1
+L2-three-3.json None 0
+L1-three-3.json None 0
+L2-checked-2.json None 0
+conflict-proposed-3.json superseded source may not regenerate consumed value 1
+C-proposed-0.json None 11
+L2-proposed-2.json None 0
+C-original-0.json consumed value mismatch 1
+L1-control-2.json None 0
+stale-proposed-0.json The request is invalid: the server rejected our request due to an error in our request
+ 0
+denied-proposed-0.json Error from server (Forbidden): configmaps "demo" is forbidden: User "system:serviceaccount:lh18-69fb9a182a55:default" cannot get resource "configmaps" in API group "" in the namespace "lh18-69fb9a182a55"
+ 0
+L2-proposed-4.json None 0
+stale-proposed-1.json The request is invalid: the server rejected our request due to an error in our request
+ 0
+L2-checked-1.json None 0
+L2-control-3.json None 0
+L1-three-0.json None 0
+denied-proposed-4.json Error from server (Forbidden): configmaps "demo" is forbidden: User "system:serviceaccount:lh18-9b40118bff2e:default" cannot get resource "configmaps" in API group "" in the namespace "lh18-9b40118bff2e"
+ 0
+C-control-4.json None 1
+L1-checked-4.json None 0
+C-control-1.json None 1
+L1-checked-2.json None 0
+C-original-3.json consumed value mismatch 1
+denied-proposed-2.json Error from server (Forbidden): configmaps "demo" is forbidden: User "system:serviceaccount:lh18-480051aac0dd:default" cannot get resource "configmaps" in API group "" in the namespace "lh18-480051aac0dd"
+ 0
+L1-control-1.json None 0
+C-checked-4.json consumed value mismatch 1
+C-original-1.json consumed value mismatch 1
+L2-control-4.json None 0
+L2-original-0.json None 0
+L2-control-0.json None 0
+L2-checked-4.json None 0
+L1-original-1.json None 0
+L2-control-2.json None 0
+denied-proposed-3.json Error from server (Forbidden): configmaps "demo" is forbidden: User "system:serviceaccount:lh18-a633f7cd5bc7:default" cannot get resource "configmaps" in API group "" in the namespace "lh18-a633f7cd5bc7"
+ 0
+L2-checked-3.json None 0
+C-control-0.json None 1
+L1-original-4.json None 0
+L2-checked-0.json None 0
+L2-proposed-3.json None 0
+L1-three-2.json None 0
+C-three-4.json consumed value mismatch 1
+L1-proposed-3.json None 0
+C-proposed-3.json None 11
+L2-three-1.json None 0
+L1-three-4.json None 0
+C-proposed-2.json None 11
+L1-proposed-2.json None 0
+L1-three-1.json None 0
+L1-checked-3.json None 0
+L1-proposed-0.json None 0
+L2-three-2.json None 0
+denied-proposed-1.json Error from server (Forbidden): configmaps "demo" is forbidden: User "system:serviceaccount:lh18-943a98d5bb37:default" cannot get resource "configmaps" in API group "" in the namespace "lh18-943a98d5bb37"
+ 0
+L2-original-3.json None 0
+L1-control-4.json None 0
+stale-proposed-3.json The request is invalid: the server rejected our request due to an error in our request
+ 0
+L2-original-1.json None 0
+L1-proposed-4.json None 0
+L2-proposed-0.json None 0
+C-original-2.json consumed value mismatch 1
+C-three-0.json consumed value mismatch 1
+L1-proposed-1.json None 0
+conflict-proposed-1.json superseded source may not regenerate consumed value 1
+L2-three-0.json None 0
+L1-original-3.json None 0
+L2-control-1.json None 0
+conflict-proposed-0.json superseded source may not regenerate consumed value 1
+L2-original-4.json None 0
+conflict-proposed-4.json superseded source may not regenerate consumed value 1
+C-proposed-1.json None 11
+L1-checked-1.json None 0
+L1-checked-0.json None 0
+C-control-3.json None 1
+C-checked-1.json consumed value mismatch 1
+L2-three-4.json None 0
+stale-proposed-4.json The request is invalid: the server rejected our request due to an error in our request
+ 0
+C-proposed-4.json None 11
+C-control-2.json None 1
+C-three-2.json consumed value mismatch 1
+C-checked-2.json consumed value mismatch 1
+L1-original-2.json None 0
+L1-original-0.json None 0
+L2-original-2.json None 0

@@ -1,0 +1,28 @@
+cells 5280 missing 0 integrity failures 0 []
+LOCKED8           exact harm wrong cover exec-ok reads replans ms
+original          159 297 321 480 159 0 0 211 kept [99, 420] | sec 24 24
+checked           64 0 0 64 64 0 0 257 kept [375, 420] | sec 0 0
+three_way         391 60 89 480 391 0 60 414 kept [331, 420] | sec 16 32
+owner             451 0 29 480 451 0 59 415 kept [391, 420] | sec 20 28
+owner_dependency  360 96 120 480 360 0 60 417 kept [300, 420] | sec 26 22
+direct24          294 121 121 415 294 78 58 421 kept [289, 420] | sec 10 37
+semantic51        399 0 21 420 399 0 62 413 kept [391, 420] | sec 44 4
+unified           465 0 0 465 465 70 56 422 kept [410, 420] | sec 47 0
+owner_legacy52    330 121 150 480 330 0 62 411 kept [270, 420] | sec 8 40
+direct24_owner    415 0 0 415 415 43 56 412 kept [410, 420] | sec 23 24
+unified vs three_way {'win': 79, 'loss': 5, 'n': 480, 'diff': 0.1542, 'ci95': [0.1354, 0.1729], 'p_exact': 3.40181873302281e-18, 'by': {'aba': [60, 0], 'endogenous': [15, 2], 'missing_provenance': [0, 2], 'race': [4, 1]}, 'p_holm4': 1.360727493209124e-17}
+unified vs semantic51 {'win': 69, 'loss': 3, 'n': 480, 'diff': 0.1375, 'ci95': [0.1167, 0.1604], 'p_exact': 2.6371947296289014e-17, 'by': {'endogenous': [15, 2], 'missing_provenance': [50, 0], 'race': [4, 1]}, 'p_holm4': 7.911584188886704e-17}
+unified vs direct24_owner {'win': 50, 'loss': 0, 'n': 480, 'diff': 0.1042, 'ci95': [0.0917, 0.1167], 'p_exact': 1.7763568394002505e-15, 'by': {'missing_provenance': [50, 0]}, 'p_holm4': 3.552713678800501e-15}
+unified vs owner {'win': 19, 'loss': 5, 'n': 480, 'diff': 0.0292, 'ci95': [0.0104, 0.0479], 'p_exact': 0.006610751152038574, 'by': {'endogenous': [15, 2], 'missing_provenance': [0, 2], 'race': [4, 1]}, 'p_holm4': 0.006610751152038574}
+exact by stratum
+                     original    checked  three_way      owner  owner_dep   direct24  semantic5    unified  owner_leg  direct24_
+agent_only                 60         60         60         60         60         60         60         60         60         60
+independent                 0          0         60         60         60         60         60         60         60         60
+same_field                 15          0         60         60         60         15         60         60         15         60
+aba                         0          0          0         60         60          0         60         60          0         60
+endogenous                  8          0         45         45          8         58         45         58         45         58
+controller                 60          3         60         60         60         60         60         60         60         60
+missing_provenance         11          0         52         52         11          0          0         50         52          0
+race                        5          1         54         54         41         41         54         57         38         57
+predicate                  24          0          0          0         24          0         24         24          0          0
+composed                    0          0         16         20          2         10         20         23          8         23

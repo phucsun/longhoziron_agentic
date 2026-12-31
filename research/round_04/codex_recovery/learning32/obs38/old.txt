@@ -1,0 +1,5 @@
+[0.79311378 1.01874395] Bmap 20 1
+bend 20 1
+fixed 16 0
+robust 20 1
+bend+count 21 0

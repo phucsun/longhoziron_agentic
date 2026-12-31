@@ -1,0 +1,40 @@
+{
+  "revisions": {
+    "lab": "576c3f080c7ae2459a972afd4a2f8d5f01828430",
+    "itbench": "2f3b6cd9c52cf0a489d5f18915f38daff1b57320"
+  },
+  "sha256": {
+    "aiopslab/orchestrator/problems/registry.py": "98b26d8ec372fb60f4be4ca0e1ee05df635a1b528cea379c011ab3ac7ee1856f",
+    "aiopslab/orchestrator/problems/kafka_queue_problems/kafka_queue_problems.py": "3097fd622257f48b230b4645b7343a2fb5e6bfd9c96bd01c6042cf27de10a4b9",
+    "aiopslab/generators/fault/inject_otel.py": "f1e4f1c91323be19eb26c98a5add13fb26e6a28a3c216266077be8e0f4b96023",
+    "aiopslab/orchestrator/tasks/mitigation.py": "c260ba48d1bdbcdf48813d87ae2a8afac0bc0f9f6c3ae8994f618cdb47331a14",
+    "aiopslab/service/metadata/astronomy-shop.json": "b8eaaf91acc95a91c0b6576d3f84f0ade4be9915645061d16b86311cd87e0b2e",
+    "library/scenarios/58/scenario.yaml": "6a8f8ced0692e4adabd5b068c5494c9ea82f827f03a9267be20e700361fd5b7d",
+    "library/scenarios/63/scenario.yaml": "1eba678dadfa61d7c5c8decf66be8a1925a11712edeada0d919b27917e727a6e"
+  },
+  "aiopslab": [
+    "astronomy_shop_kafka_queue_problems-mitigation-1",
+    "scale_pod_zero_social_net-mitigation-1",
+    "misconfig_app_hotel_res-mitigation-1",
+    "k8s_target_port-misconfig-mitigation-1"
+  ],
+  "itbench": {
+    "58": [
+      "scaled-to-zero-kubernetes-workload",
+      "Deployment",
+      "accounting"
+    ],
+    "63": [
+      "corrupted-kubernetes-secret-credentials",
+      "Secret",
+      "email-service-secret"
+    ]
+  },
+  "chart": {
+    "release_name": "astronomy-shop",
+    "chart_path": "open-telemetry/opentelemetry-demo",
+    "namespace": "astronomy-shop",
+    "remote_chart": true
+  },
+  "stage": "source check only, no deployed workload or scores"
+}

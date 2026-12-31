@@ -1,0 +1,12 @@
+intent changing writes 10724
+   read up to 0 versions late: explains 10712/10724 (99.89%), mean possible outputs 1.00; placebo window 99.90%
+   read up to 1 versions late: explains 10724/10724 (100.00%), mean possible outputs 1.93; placebo window 99.92%
+   read up to 2 versions late: explains 10724/10724 (100.00%), mean possible outputs 2.07; placebo window 99.93%
+   read up to 3 versions late: explains 10724/10724 (100.00%), mean possible outputs 2.08; placebo window 99.92%
+   read up to 5 versions late: explains 10724/10724 (100.00%), mean possible outputs 2.09; placebo window 99.93%
+status changing writes 12622
+   read up to 0 versions late: explains 7113/12622 (56.35%), mean possible outputs 1.00; placebo window 56.38%
+   read up to 1 versions late: explains 12608/12622 (99.89%), mean possible outputs 2.00; placebo window 56.92%
+   read up to 2 versions late: explains 12622/12622 (100.00%), mean possible outputs 2.85; placebo window 57.68%
+   read up to 3 versions late: explains 12622/12622 (100.00%), mean possible outputs 3.39; placebo window 58.35%
+   read up to 5 versions late: explains 12622/12622 (100.00%), mean possible outputs 3.83; placebo window 60.23%

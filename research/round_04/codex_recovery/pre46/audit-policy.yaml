@@ -1,0 +1,13 @@
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages:
+  - RequestReceived
+rules:
+  - level: RequestResponse
+    verbs: ["create", "update", "patch"]
+    resources:
+      - group: ""
+        resources: ["services"]
+      - group: "apps"
+        resources: ["deployments", "replicasets", "statefulsets", "daemonsets"]
+  - level: Metadata

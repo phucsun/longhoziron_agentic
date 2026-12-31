@@ -1,0 +1,4 @@
+{"cond": "d1", "med": {"ve57": 0.39, "prop+sat": 0.4, "prop_only": 0.34, "sat56": 2.51}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "d4", "med": {"ve57": 0.68, "prop+sat": 0.72, "prop_only": 0.56, "sat56": 3.01}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "d16", "med": {"ve57": 2.37, "prop+sat": 2.63, "prop_only": 2.02, "sat56": 6.48}, "decisions_lost_without_elimination": 1, "disagree": 0}
+{"cond": "d64", "med": {"ve57": 21.62, "prop+sat": 22.45, "prop_only": 19.35, "sat56": 29.5}, "decisions_lost_without_elimination": 0, "disagree": 0}

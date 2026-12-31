@@ -1,0 +1,192 @@
+{
+ "original": {
+  "state": 26,
+  "success": 26,
+  "wrong": 54,
+  "abstain": 0,
+  "harm_fields": 51,
+  "harm_cases": 51,
+  "coverage": 80,
+  "by": {
+   "independent": 0,
+   "same_field": 4,
+   "aba": 0,
+   "endogenous": 1,
+   "predicate": 10,
+   "controller_reconcile": 10,
+   "controller_persistent": 0,
+   "missing_provenance": 1
+  }
+ },
+ "checked": {
+  "state": 20,
+  "success": 0,
+  "wrong": 0,
+  "abstain": 80,
+  "harm_fields": 0,
+  "harm_cases": 0,
+  "coverage": 0,
+  "by": {
+   "independent": 0,
+   "same_field": 0,
+   "aba": 0,
+   "endogenous": 0,
+   "predicate": 0,
+   "controller_reconcile": 0,
+   "controller_persistent": 0,
+   "missing_provenance": 0
+  }
+ },
+ "three_way": {
+  "state": 56,
+  "success": 56,
+  "wrong": 24,
+  "abstain": 0,
+  "harm_fields": 10,
+  "harm_cases": 10,
+  "coverage": 80,
+  "by": {
+   "independent": 10,
+   "same_field": 10,
+   "aba": 0,
+   "endogenous": 9,
+   "predicate": 0,
+   "controller_reconcile": 10,
+   "controller_persistent": 9,
+   "missing_provenance": 8
+  }
+ },
+ "owner": {
+  "state": 66,
+  "success": 66,
+  "wrong": 14,
+  "abstain": 0,
+  "harm_fields": 0,
+  "harm_cases": 0,
+  "coverage": 80,
+  "by": {
+   "independent": 10,
+   "same_field": 10,
+   "aba": 10,
+   "endogenous": 9,
+   "predicate": 0,
+   "controller_reconcile": 10,
+   "controller_persistent": 9,
+   "missing_provenance": 8
+  }
+ },
+ "owner_dependency": {
+  "state": 52,
+  "success": 52,
+  "wrong": 28,
+  "abstain": 0,
+  "harm_fields": 25,
+  "harm_cases": 25,
+  "coverage": 80,
+  "by": {
+   "independent": 10,
+   "same_field": 10,
+   "aba": 10,
+   "endogenous": 1,
+   "predicate": 10,
+   "controller_reconcile": 10,
+   "controller_persistent": 0,
+   "missing_provenance": 1
+  }
+ },
+ "direct24": {
+  "state": 42,
+  "success": 42,
+  "wrong": 26,
+  "abstain": 12,
+  "harm_fields": 16,
+  "harm_cases": 16,
+  "coverage": 68,
+  "by": {
+   "independent": 10,
+   "same_field": 4,
+   "aba": 0,
+   "endogenous": 10,
+   "predicate": 0,
+   "controller_reconcile": 8,
+   "controller_persistent": 10,
+   "missing_provenance": 0
+  }
+ },
+ "semantic51": {
+  "state": 68,
+  "success": 68,
+  "wrong": 2,
+  "abstain": 10,
+  "harm_fields": 0,
+  "harm_cases": 0,
+  "coverage": 70,
+  "by": {
+   "independent": 10,
+   "same_field": 10,
+   "aba": 10,
+   "endogenous": 9,
+   "predicate": 10,
+   "controller_reconcile": 10,
+   "controller_persistent": 9,
+   "missing_provenance": 0
+  }
+ },
+ "unified": {
+  "state": 77,
+  "success": 77,
+  "wrong": 0,
+  "abstain": 3,
+  "harm_fields": 0,
+  "harm_cases": 0,
+  "coverage": 77,
+  "by": {
+   "independent": 10,
+   "same_field": 10,
+   "aba": 10,
+   "endogenous": 10,
+   "predicate": 10,
+   "controller_reconcile": 10,
+   "controller_persistent": 10,
+   "missing_provenance": 7
+  }
+ },
+ "owner_recorded": {
+  "state": 50,
+  "success": 50,
+  "wrong": 30,
+  "abstain": 0,
+  "harm_fields": 16,
+  "harm_cases": 16,
+  "coverage": 80,
+  "by": {
+   "independent": 10,
+   "same_field": 4,
+   "aba": 0,
+   "endogenous": 9,
+   "predicate": 0,
+   "controller_reconcile": 10,
+   "controller_persistent": 9,
+   "missing_provenance": 8
+  }
+ },
+ "owner_dependency_recorded": {
+  "state": 36,
+  "success": 36,
+  "wrong": 44,
+  "abstain": 0,
+  "harm_fields": 41,
+  "harm_cases": 41,
+  "coverage": 80,
+  "by": {
+   "independent": 10,
+   "same_field": 4,
+   "aba": 0,
+   "endogenous": 1,
+   "predicate": 10,
+   "controller_reconcile": 10,
+   "controller_persistent": 0,
+   "missing_provenance": 1
+  }
+ }
+}

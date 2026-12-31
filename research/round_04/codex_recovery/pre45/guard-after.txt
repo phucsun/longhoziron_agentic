@@ -1,0 +1,7 @@
+40 observer cycles OK
+in-process accounting and guard OK, charged 15 0.21
+resume 15 0.21
+resume blocked
+pending reservation blocks duplicate spend
+timeout full reservation charged
+duplicate finish blocked

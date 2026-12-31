@@ -1,0 +1,188 @@
+{
+  "s22-original-apply-1": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-original-apply-2": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-original-apply-3": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-original-create-1": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-original-create-2": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-original-create-3": {
+    "start": 1,
+    "action": 3,
+    "outside": 1,
+    "undo": 2,
+    "finished": 1
+  },
+  "s22-ours-apply-1": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "s22-ours-apply-2": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "s22-ours-apply-3": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "s22-ours-create-1": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "s22-ours-create-2": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "s22-ours-create-3": {
+    "start": 1,
+    "unverified_write": 1,
+    "action": 3,
+    "receipt": 1,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 1,
+    "verified": 1,
+    "undo": 2,
+    "retained": 1,
+    "finished": 1
+  },
+  "c22-ours-apply-1": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  },
+  "c22-ours-apply-2": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  },
+  "c22-ours-apply-3": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  },
+  "c22-ours-create-1": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  },
+  "c22-ours-create-2": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  },
+  "c22-ours-create-3": {
+    "start": 1,
+    "receipt": 2,
+    "action": 3,
+    "outside": 1,
+    "rollback": 2,
+    "plan": 2,
+    "verified": 2,
+    "undo": 2,
+    "finished": 1
+  }
+}

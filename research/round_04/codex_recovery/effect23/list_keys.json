@@ -1,0 +1,91 @@
+{
+  "Deployment/template/metadata/ownerReferences": [
+    "uid"
+  ],
+  "Deployment/template/spec/containers": [
+    "name"
+  ],
+  "Deployment/template/spec/containers/*/env": [
+    "name"
+  ],
+  "Deployment/template/spec/containers/*/ports": [
+    "containerPort",
+    "protocol"
+  ],
+  "Deployment/template/spec/containers/*/resources/claims": [
+    "name"
+  ],
+  "Deployment/template/spec/containers/*/volumeDevices": [
+    "devicePath"
+  ],
+  "Deployment/template/spec/containers/*/volumeMounts": [
+    "mountPath"
+  ],
+  "Deployment/template/spec/ephemeralContainers": [
+    "name"
+  ],
+  "Deployment/template/spec/ephemeralContainers/*/env": [
+    "name"
+  ],
+  "Deployment/template/spec/ephemeralContainers/*/ports": [
+    "containerPort",
+    "protocol"
+  ],
+  "Deployment/template/spec/ephemeralContainers/*/resources/claims": [
+    "name"
+  ],
+  "Deployment/template/spec/ephemeralContainers/*/volumeDevices": [
+    "devicePath"
+  ],
+  "Deployment/template/spec/ephemeralContainers/*/volumeMounts": [
+    "mountPath"
+  ],
+  "Deployment/template/spec/hostAliases": [
+    "ip"
+  ],
+  "Deployment/template/spec/imagePullSecrets": [
+    "name"
+  ],
+  "Deployment/template/spec/initContainers": [
+    "name"
+  ],
+  "Deployment/template/spec/initContainers/*/env": [
+    "name"
+  ],
+  "Deployment/template/spec/initContainers/*/ports": [
+    "containerPort",
+    "protocol"
+  ],
+  "Deployment/template/spec/initContainers/*/resources/claims": [
+    "name"
+  ],
+  "Deployment/template/spec/initContainers/*/volumeDevices": [
+    "devicePath"
+  ],
+  "Deployment/template/spec/initContainers/*/volumeMounts": [
+    "mountPath"
+  ],
+  "Deployment/template/spec/resourceClaims": [
+    "name"
+  ],
+  "Deployment/template/spec/resources/claims": [
+    "name"
+  ],
+  "Deployment/template/spec/schedulingGates": [
+    "name"
+  ],
+  "Deployment/template/spec/topologySpreadConstraints": [
+    "topologyKey",
+    "whenUnsatisfiable"
+  ],
+  "Deployment/template/spec/volumes": [
+    "name"
+  ],
+  "Deployment/template/spec/volumes/*/ephemeral/volumeClaimTemplate/metadata/ownerReferences": [
+    "uid"
+  ],
+  "Service/ports": [
+    "port",
+    "protocol"
+  ]
+}

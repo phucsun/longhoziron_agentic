@@ -1,0 +1,69 @@
+--- a/runtime.py
++++ b/runtime.py
+@@ -121,6 +121,11 @@
+         _,kind=identify(p)
+         cmd=['printenv','ACTIVE'] if kind=='env' else ['cat','/tmp/active']
+         return self.call('exec',p['metadata']['name'],'--',*cmd).strip()
++    def permitted(self,verb,resource,sub=None):
++        result=self.call('auth','can-i',verb,resource,*(['--subresource='+sub] if sub else []),check=False)
++        allowed=result.returncode==0 and result.stdout.strip()=='yes'
++        self.log.setdefault('permissions',[]).append([verb,resource,sub,allowed])
++        return allowed
+     def repair(self,arm,race=None):
+         self.phase='decision'
+         self.log['decision']=clock()
+@@ -128,10 +133,14 @@
+             live=self.source()
+             self.log['live']=live
+             deps,pods=self.inventory()
++            if arm!='control' and not self.permitted('patch','configmaps/demo'):
++                raise Refusal('no authorized source patch')
++            if pods and not self.permitted('create','pods',sub='exec'):
++                raise Refusal('cannot inspect consumed value')
+             records=[]
+             for name,p in sorted(pods.items()):
+                 key,kind=identify(p)
+-                allowed={'recreate'}
++                allowed={'recreate'} if self.permitted('patch','deployments.apps/'+name) else set()
+                 if kind=='cache':allowed.add('reload')
+                 if kind=='follow':allowed.add('wait')
+                 records.append(Reader(name,key,kind,self.previous.get(name)==pod_id(p),frozenset(allowed)))
+--- a/experiment.py
++++ b/experiment.py
+@@ -59,6 +59,7 @@
+     if case in ('hot','quiet'):
+         pre=[(name(),a,'cache'),(name(),b,'env')]
+         post=[(name(),a,'env')]
++    if case=='cache':post=[(name(),a,'cache')]
+     if case=='C':post=[(name(),a,'env')]
+     if case=='multi':
+         pre=[(name(),a,'env')]
+@@ -84,13 +85,27 @@
+         if case=='conflict':
+             s.call('patch','cm','demo','--type=merge','-p',json.dumps({'data':ext}))
+         s.log.update(before=s.before,post=s.post)
++        # Apply only to this newly created namespace and its default subject.
++        role=dict(apiVersion='rbac.authorization.k8s.io/v1',kind='Role',metadata=dict(name='recover'),
++            rules=[dict(apiGroups=[''],resources=['configmaps'],resourceNames=['demo'],verbs=['get','patch']),
++                   dict(apiGroups=[''],resources=['pods'],verbs=['list','get']),
++                   dict(apiGroups=['apps'],resources=['deployments','replicasets'],verbs=['list','get']),
++                   dict(apiGroups=[''],resources=['pods/exec'],verbs=['create','get'])])
++        s.call('create','-f','-',stdin=json.dumps(role))
++        subject='system:serviceaccount:'+s.space+':default'
++        s.call('create','rolebinding','recover','--role=recover','--serviceaccount='+s.space+':default')
+         s.phase='evaluation'
+         s.log['initial']=capture(s)
+         start_watch(s)
+         def race():
+             s.call('patch','cm','demo','--type=merge','-p',json.dumps({'data':ext}))
+         s.deny=case=='denied'
+-        s.repair(arm,race if case=='stale' else None)
++        admin=s.k
++        s.k=admin+['--as='+subject,'--as-group=system:authenticated']
++        try:
++            s.repair(arm,race if case=='stale' else None)
++        finally:
++            s.k=admin
+         s.phase='evaluation'
+         s.log.update(final=capture(s),end=s.source(),scored=clock())
+         s.log['roles']={n:str(j) for j,(n,k,mode) in enumerate(pre+post)}

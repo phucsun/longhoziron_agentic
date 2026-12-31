@@ -1,0 +1,8 @@
+304 wait ok 1 harm 0 restarts 1 down 2.31 latency 67.07 queries 2 commands 54 success@30/115 0 1
+304 restart ok 1 harm 0 restarts 2 down 4.98 latency 5.13 queries 2 commands 26 success@30/115 1 1
+304 D30 ok 1 harm 0 restarts 2 down 5.22 latency 5.01 queries 2 commands 26 success@30/115 1 1
+304 D115 ok 1 harm 0 restarts 1 down 2.5 latency 90.22 queries 2 commands 65 success@30/115 0 1
+305 wait ok 1 harm 0 restarts 1 down 2.52 latency 76.01 queries 2 commands 58 success@30/115 0 1
+305 restart ok 1 harm 0 restarts 2 down 5.25 latency 4.85 queries 2 commands 26 success@30/115 1 1
+305 D30 ok 1 harm 0 restarts 2 down 4.99 latency 5.07 queries 2 commands 26 success@30/115 1 1
+305 D115 ok 1 harm 0 restarts 1 down 2.42 latency 69.45 queries 2 commands 55 success@30/115 0 1

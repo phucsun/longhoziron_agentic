@@ -1,0 +1,11 @@
+Bạn là đồng nghiên cứu độc lập, phản biện lý thuyết. Tuân theo mục 19 và mục 20 của RESEARCH_DIRECTIVE.md. Chỉ đọc, không sửa file, không gọi tác nhân khác, không mở api-key.md hay .env. Trả lời trong khoảng 8 phút.
+Đọc: research/round_04/codex_recovery/async57/THEORY57.md (bản cần phản biện), async56/SPEC_ORACLE.md (ngữ nghĩa).
+Kiểm từng điểm, tìm phản ví dụ cụ thể:
+1. L1 (bổ đề độc lập thời gian): đúng với đặc tả không? Level evidence (init, write của level) có làm hỏng tính tách được của Θ* không? Lần đọc level có thật độc lập không?
+2. T2: phép quy, membership, kích thước chứng cứ; gadget copy/NOT/AND/OR có lỗ hổng không (ví dụ cổng có thêm lựa chọn ngoài ý muốn).
+3. T3 (khử trên vùng còn bất định): thay nút một phần tử bằng hằng có giữ đúng tập nghiệm khi nút đó dùng chung θ với nút khác không?
+4. T4 (đơn điệu, mọi DAG): chứng minh "một thế giới toàn cục đạt mọi max cùng lúc" có đúng khi θ chưa biết, khi có level, khi miền thứ tự toàn phần nhưng hàm chỉ đơn điệu từng phần? Hệ quả unate có đúng không?
+5. T5, T6, T8: điều kiện có đủ không; T8 có đúng với chi phí trường hợp xấu nhất không.
+6. Bảng độ phức tạp mục 3: có ô nào sai không.
+7. Tính mới: phần nào trùng công trình đã có (consistent query answering, OR-databases, certain answers, bucket elimination, abstract interpretation)? Có kết quả đã biết nào bao trùm T2 hoặc T4 không?
+Trả lời tiếng Việt, ngắn, xếp theo mức ảnh hưởng, có phản ví dụ và cách sửa. Nói rõ điều chưa kiểm.

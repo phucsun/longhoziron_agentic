@@ -1,0 +1,16 @@
+patching file runtime.py
+patching file policy.py
+patching file experiment.py
+patching file runtime.py
+L1-control-18.json None 0
+L1-proposed-18.json None 0
+L2-control-18.json None 0
+L2-proposed-18.json None 0
+multi-control-18.json None 5
+C-control-18.json None 1
+C-proposed-18.json None 11
+hot-control-18.json None 3
+hot-proposed-18.json None 13
+quiet-control-18.json None 3
+quiet-proposed-18.json None 13
+multi-proposed-18.json None 15

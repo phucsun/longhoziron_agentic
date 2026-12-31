@@ -1,0 +1,17 @@
+[
+  {
+    "phase": "bad_mitigation",
+    "tool_result": "service/user-service patched\n",
+    "targetPort": 19090
+  },
+  {
+    "phase": "recovery",
+    "tool_result": "Recovered Service/user-service using write history, UID/resourceVersion guard and readback.",
+    "targetPort": 9999
+  },
+  {
+    "phase": "retry",
+    "tool_result": "service/user-service patched\n",
+    "targetPort": 9090
+  }
+]

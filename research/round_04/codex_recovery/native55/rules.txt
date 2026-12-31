@@ -1,0 +1,16 @@
+minority intent writes: {'equals an EARLIER desired replica count': 10, 'other': 2} | formula y = desired replicas: right 10712/10724
+ReplicaSet.spec.replicas changing writes 10724 first conflict at write 1095
+   strict_mechanism     usable 731 (6.8%), wrong 1 (0.14%)
+   unanimous_input      usable 8965 (83.6%), wrong 8 (0.09%)
+   unanimous_5          usable 8502 (79.3%), wrong 3 (0.04%)
+   majority_95pct_n20   usable 7267 (67.8%), wrong 0 (0.00%)
+Deployment.status changing writes 21091 first conflict at write 17
+   strict_mechanism     usable 7 (0.0%), wrong 1 (14.29%)
+   unanimous_input      usable 3798 (18.0%), wrong 490 (12.90%)
+   unanimous_5          usable 3025 (14.3%), wrong 285 (9.42%)
+   majority_95pct_n20   usable 6655 (31.6%), wrong 194 (2.92%)
+ReplicaSet.status changing writes 25897 first conflict at write 758
+   strict_mechanism     usable 537 (2.1%), wrong 1 (0.19%)
+   unanimous_input      usable 18132 (70.0%), wrong 135 (0.74%)
+   unanimous_5          usable 17153 (66.2%), wrong 105 (0.61%)
+   majority_95pct_n20   usable 17339 (67.0%), wrong 88 (0.51%)

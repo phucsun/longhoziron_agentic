@@ -1,0 +1,42 @@
+case arm n ok harm ext restarts reload queries down_s median_s drd linear direct learn
+C all 3 3 0 3 3 0 0 8.14 4.98 0 0 0 0
+C checked 3 0 3 0 0 0 0 0 1.06 0 0 0 0
+C control 3 3 0 3 0 0 0 0 1.04 0 0 0 0
+C dependency 3 3 0 3 3 0 0 7.95 4.56 0 0 0 0
+C direct 3 3 0 3 3 0 3 8.31 4.98 0 0 3 0
+C noDRD 3 3 0 3 3 0 3 7.04 3.91 0 3 0 0
+C noLearn 3 3 0 3 3 0 3 7.65 5.06 3 0 0 0
+C original 3 0 3 0 0 0 0 0 1.09 0 0 0 0
+C proposed 3 3 0 3 3 0 3 7.68 4.39 3 0 0 0
+C readall 3 3 0 3 3 0 3 8.13 4.47 0 0 0 0
+C temporal 3 3 0 3 3 0 0 7.71 4.62 0 0 0 0
+C three 3 0 0 3 0 0 0 0 1.1 0 0 0 0
+hot all 3 0 3 3 9 0 0 27.71 6.45 0 0 0 0
+hot checked 3 0 3 0 0 0 0 0 1.5 0 0 0 0
+hot control 3 3 0 3 0 0 0 0 1.55 0 0 0 0
+hot dependency 3 3 0 3 6 0 0 16.71 5.21 0 0 0 0
+hot direct 3 3 0 3 3 3 6 8.08 4.74 0 0 3 0
+hot noDRD 3 3 0 3 3 3 6 7.45 4.77 0 3 0 0
+hot noLearn 3 3 0 3 3 3 6 7.81 4.94 3 0 0 0
+hot original 3 0 3 0 0 0 0 0 1.46 0 0 0 0
+hot proposed 3 3 0 3 3 3 6 7.58 4.47 3 0 0 0
+hot readall 3 3 0 3 3 3 6 8.03 5.38 0 0 0 0
+hot temporal 3 0 0 3 3 0 0 7.69 5.15 0 0 0 0
+hot three 3 0 0 3 0 0 0 0 1.5 0 0 0 0
+quiet all 3 0 3 3 9 0 0 26.66 5.52 0 0 0 0
+quiet checked 3 0 3 0 0 0 0 0 1.58 0 0 0 0
+quiet control 3 3 0 3 0 0 0 0 1.28 0 0 0 0
+quiet dependency 3 3 0 3 6 0 0 16.4 4.94 0 0 0 0
+quiet direct 3 3 0 3 3 0 6 7.94 4.99 0 0 3 0
+quiet noDRD 3 3 0 3 3 0 6 7.59 5.1 0 3 0 0
+quiet noLearn 3 3 0 3 3 0 6 8.13 5.81 3 0 0 0
+quiet original 3 0 3 0 0 0 0 0 1.51 0 0 0 0
+quiet proposed 3 3 0 3 3 0 6 7.85 4.66 3 0 0 0
+quiet readall 3 3 0 3 3 0 6 8.04 5.05 0 0 0 0
+quiet temporal 3 3 0 3 3 0 0 7.45 4.16 0 0 0 0
+quiet three 3 0 0 3 0 0 0 0 1.52 0 0 0 0
+plan differences direct 0
+plan differences noDRD 0
+plan differences noLearn 0
+plan differences readall 0
+solver excluding queries, ms [0.134, 0.167, 0.087, 0.174, 0.139, 0.091, 0.091, 0.135, 0.133]

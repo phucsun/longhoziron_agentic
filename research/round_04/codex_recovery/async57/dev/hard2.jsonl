@@ -1,0 +1,5 @@
+{"grid": "hard", "cond": "vars4", "seed": "dev2", "n": 2, "ms": {"ve57": [54.43, 49.53], "ve_only": [52.48, 56.32], "sat56_merged": [3.22, 5.08]}, "width": [[10, 0], [10, 0]]}
+{"grid": "hard", "cond": "vars6", "seed": "dev2", "n": 2, "ms": {"ve57": [213.94, 323.08], "ve_only": [213.78, 320.95], "sat56_merged": [5.54, 5.1]}, "width": [[13, 0], [14, 0]]}
+{"grid": "hard", "cond": "vars8", "seed": "dev2", "n": 2, "ms": {"ve57": [371.75, 299.82], "ve_only": [2262.13, 1361.85], "sat56_merged": [17.22, 12.7]}, "width": [[15, 13], [16, 13]]}
+{"grid": "hard", "cond": "vars10", "seed": "dev2", "n": 2, "ms": {"ve57": [495.32, 495.35], "ve_only": [null, null], "sat56_merged": [12.13, 11.65]}, "width": [[15, 24], [15, 23]]}
+{"grid": "hard", "cond": "vars12", "seed": "dev2", "n": 2, "ms": {"ve57": [785.81, 799.12], "ve_only": [null, null], "sat56_merged": [25.82, 16.65]}, "width": [[16, 34], [16, 34]]}

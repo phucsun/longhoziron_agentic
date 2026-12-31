@@ -1,0 +1,117 @@
+{
+  "revisions": {
+    "source": "4fc9a5b66bebbc5ddf2154c06e97f05db9385183",
+    "lab": "0693e14b43955a3537ca53fc3ed182280a700592",
+    "lab/aiopslab-applications": "5221ef962879546bb3c977c8a256ce117697b9f2",
+    "ibm": "3cdaa5df94983a8a9ca2ee0d5572189c3806c98b"
+  },
+  "aiopslab": [
+    {
+      "id": "k8s_target_port-misconfig-mitigation-1",
+      "table9": 1,
+      "factory": "lambda: K8STargetPortMisconfigMitigation(faulty_service='user-service')",
+      "eval_file": "k8s_target_port_misconfig/target_port.py",
+      "line": 169,
+      "eval_sha256_lf": "a502597ff90dc225ae71ab8f8e3c0f9ddbe0bc3132eeb17c00df9ac631f1f89d"
+    },
+    {
+      "id": "k8s_target_port-misconfig-mitigation-2",
+      "table9": 2,
+      "factory": "lambda: K8STargetPortMisconfigMitigation(faulty_service='text-service')",
+      "eval_file": "k8s_target_port_misconfig/target_port.py",
+      "line": 169,
+      "eval_sha256_lf": "a502597ff90dc225ae71ab8f8e3c0f9ddbe0bc3132eeb17c00df9ac631f1f89d"
+    },
+    {
+      "id": "k8s_target_port-misconfig-mitigation-3",
+      "table9": 3,
+      "factory": "lambda: K8STargetPortMisconfigMitigation(faulty_service='post-storage-service')",
+      "eval_file": "k8s_target_port_misconfig/target_port.py",
+      "line": 169,
+      "eval_sha256_lf": "a502597ff90dc225ae71ab8f8e3c0f9ddbe0bc3132eeb17c00df9ac631f1f89d"
+    },
+    {
+      "id": "auth_miss_mongodb-mitigation-1",
+      "table9": 10,
+      "factory": "MongoDBAuthMissingMitigation",
+      "eval_file": "auth_miss_mongodb/auth_miss_mongodb.py",
+      "line": 175,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "revoke_auth_mongodb-mitigation-1",
+      "table9": 8,
+      "factory": "lambda: MongoDBRevokeAuthMitigation(faulty_service='mongodb-geo')",
+      "eval_file": "revoke_auth/revoke_auth.py",
+      "line": 164,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "revoke_auth_mongodb-mitigation-2",
+      "table9": 9,
+      "factory": "lambda: MongoDBRevokeAuthMitigation(faulty_service='mongodb-rate')",
+      "eval_file": "revoke_auth/revoke_auth.py",
+      "line": 164,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "user_unregistered_mongodb-mitigation-1",
+      "table9": 6,
+      "factory": "lambda: MongoDBUserUnregisteredMitigation(faulty_service='mongodb-geo')",
+      "eval_file": "storage_user_unregistered/storage_user_unregistered.py",
+      "line": 172,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "user_unregistered_mongodb-mitigation-2",
+      "table9": 7,
+      "factory": "lambda: MongoDBUserUnregisteredMitigation(faulty_service='mongodb-rate')",
+      "eval_file": "storage_user_unregistered/storage_user_unregistered.py",
+      "line": 172,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "misconfig_app_hotel_res-mitigation-1",
+      "table9": 11,
+      "factory": "MisconfigAppHotelResMitigation",
+      "eval_file": "misconfig_app/misconfig_app_hotel_res.py",
+      "line": 165,
+      "eval_sha256_lf": "0831eee0a85dcf89b3f4c0332d55306eb038345d3301c3f861c30bfa4d7b0188"
+    },
+    {
+      "id": "scale_pod_zero_social_net-mitigation-1",
+      "table9": 5,
+      "factory": "ScalePodSocialNetMitigation",
+      "eval_file": "scale_pod/scale_pod_social_net.py",
+      "line": 176,
+      "eval_sha256_lf": "10e508c84b5f8f0021923f8b54f8d6237550ce1b7770ca386d88c9c4b273f740"
+    },
+    {
+      "id": "assign_to_non_existent_node_social_net-mitigation-1",
+      "table9": 4,
+      "factory": "AssignNonExistentNodeSocialNetMitigation",
+      "eval_file": "assign_non_existent_node/assign_non_existent_node_social_net.py",
+      "line": 181,
+      "eval_sha256_lf": "41c80addedcc335c308afc6d5c3c2571db089426ca8ba4974244fe2b856d2e76"
+    },
+    {
+      "id": "redeploy_without_PV-mitigation-1",
+      "table9": 12,
+      "factory": "RedeployWithoutPVMitigation",
+      "eval_file": "redeploy_without_pv/redeploy_without_pv.py",
+      "line": 163,
+      "eval_sha256_lf": "278254c71ba546b2cf0072576655d01bb729a21c1fa405a16d3549bb177f14ac"
+    },
+    {
+      "id": "wrong_bin_usage-mitigation-1",
+      "table9": 13,
+      "factory": "WrongBinUsageMitigation",
+      "eval_file": "wrong_bin_usage/wrong_bin_usage.py",
+      "line": 162,
+      "eval_sha256_lf": "4425b5a66cbfd73e315b8b3e1065b6fdeedba91aa27d1156aa927f4126f92216"
+    }
+  ],
+  "itbench_paper_ids": null,
+  "episodes": [],
+  "status": "cluster bootstrap blocked"
+}

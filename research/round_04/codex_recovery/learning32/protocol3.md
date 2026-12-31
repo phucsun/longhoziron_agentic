@@ -1,0 +1,1 @@
+DEV #34 same folds and metrics as #32. Candidate two. Compare uniform distinct curves, EM 30 steps on all factual windows starting at uniform or syntax counts, no smoothing, report NLL and top-1. Hold out 2. Compare Bmap. Reassign each observable class mass to either extreme as a likelihood intervention. No probes.

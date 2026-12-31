@@ -1,0 +1,13 @@
+--- a/production.py
++++ b/production.py
+@@ -44,6 +44,9 @@
+             return 'Only a trace exported in this episode is available.'
+         return original(self,str(path))
+     ReadTracesTool._run=local_trace
+-    run()
++    from guard49 import protect
++    from stratus.agent.aiopslab import StratusAgent_AIOpsLab
++    with protect(PilotBatch, StratusAgent_AIOpsLab):
++        run()
+ if __name__=='__main__':
+     launch()

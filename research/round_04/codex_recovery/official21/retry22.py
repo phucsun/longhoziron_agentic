@@ -1,0 +1,94 @@
+"""Run upstream agent and orchestrator with local inference and an isolated kubeconfig."""
+import os,sys,threading,subprocess,json,time,shlex,asyncio,traceback
+from pathlib import Path
+here=Path(__file__).resolve().parent
+base=here.parents[3]/'.venv-pc17/official21'
+out=Path.cwd()
+assert out.parent==base and os.environ['KUBECONFIG']==str(base/'d.kube')
+assert subprocess.check_output(['kubectl','config','current-context'],text=True).strip()=='kind-stratus21d'
+sys.path[:0]=[str(base/'source/src'),str(base/'lab'),str(here.parent/'audit19')]
+import local_bridge as bridge
+task=json.loads((here/'inventory.json').read_text())['aiopslab'][0]['id']
+os.environ.update(BENCHMARK='AIOpsLab',TASK_NAME=task,OUTPUT_DIRECTORY=str(out/'output'),
+ OTEL_SDK_DISABLED='true',WANDB_MODE='disabled',USE_WANDB='false',PYTHON_DOTENV_DISABLED='1',
+ LITELLM_LOCAL_MODEL_COST_MAP='True',HF_HUB_OFFLINE='1',NO_PROXY='*',DO_NOT_TRACK='1')
+for role in ('TOOLS','AGENTS'):
+    for k,v in dict(PROVIDER='openai',URL='http://127.0.0.1:11460/v1',MODEL=bridge.MODEL,
+                    API_KEY='local-placeholder',MAX_TOKENS='256',SEED='10',TEMPERATURE='0',
+                    TOP_P='1',REASONING_EFFORT='',THINKING='',API_VERSION='').items():
+        os.environ[k+'_'+role]=v
+def guard(ev,args):
+    if ev=='socket.connect' and isinstance(args[1],tuple) and args[1][0] not in ('127.0.0.1','::1'):
+        raise PermissionError('local inference only')
+sys.addaudithook(guard)
+def event(kind,**kw):
+    with open('events.jsonl','a') as f:
+        print(json.dumps(dict(time=time.time(),kind=kind,**kw),default=str),file=f,flush=True)
+def usage(*args,**kw):
+    if args[0]=='local':event('llm',**args[2])
+bridge.print=usage
+from aiopslab.orchestrator import Orchestrator
+from stratus.agent.aiopslab import StratusAgent_AIOpsLab
+from stratus.tools.oracle.workload import WorkloadOracle
+from stratus.tools.kubectl.nl2kubectl import NL2KubectlCustomTool
+from stratus.tools.mitigation.rollback_tool import RollbackTool
+from crewai.agents.crew_agent_executor import CrewAgentExecutor
+from crewai.llm import LLM
+orig=NL2KubectlCustomTool._generate_kubectl_command
+def generate(self,*args,**kw):
+    cmd=orig(self,*args,**kw)
+    v=shlex.split(cmd)
+    ns=self.config.namespace
+    if len(v)<3 or v[0]!='kubectl' or v[1] not in ('get','describe','logs','patch','scale','rollout','set','top') or not ns:
+        return 'Rejected'
+    if any(t in cmd for t in ('\n','`','$',';','|','&','>','<','--kubeconfig','--context','--server','--raw','--as','--token','--all-namespaces','--file','--patch-file','--output-directory','--template','-A','secret','-f ')):
+        return 'Rejected'
+    if not ('-n '+ns in cmd or '--namespace='+ns in cmd or '--namespace '+ns in cmd):
+        return 'Rejected'
+    return shlex.join(v)
+NL2KubectlCustomTool._generate_kubectl_command=generate
+rollback=RollbackTool._run
+def undo(self,*a,**kw):
+    event('rollback',depth=len(self.action_stack.stack))
+    return rollback(self,*a,**kw)
+RollbackTool._run=undo
+local=threading.local()
+invoke=CrewAgentExecutor.invoke
+send=LLM.call
+def run_executor(self,*a,**kw):
+    local.executor=self
+    event('task',role=self.agent.role,limit=self.max_iter)
+    try:return invoke(self,*a,**kw)
+    finally:local.executor=None
+def limited(self,*a,**kw):
+    e=getattr(local,'executor',None)
+    if e and e.iterations>=e.max_iter:raise RuntimeError('hard iteration cap')
+    return send(self,*a,**kw)
+CrewAgentExecutor.invoke=run_executor
+LLM.call=limited
+tool=CrewAgentExecutor._execute_tool_and_check_finality
+def instrument(self,action):
+    event('tool',name=action.tool)
+    return tool(self,action)
+CrewAgentExecutor._execute_tool_and_check_finality=instrument
+def fail(args):
+    traceback.print_exception(args.exc_value)
+    event('thread_failure',error=str(args.exc_value))
+    if args.thread is not getattr(globals().get('agent'),'agent_thread',None):return
+    import _thread
+    _thread.interrupt_main()
+threading.excepthook=fail
+with bridge.server() as srv:
+    threading.Thread(target=srv.serve_forever,daemon=True).start()
+    event('setup',task=task,method='Original')
+    o=Orchestrator()
+    o.agent_name='StratusAgent_AIOpsLab'
+    desc,_,_=o.init_problem(task)
+    event('initialized')
+    agent=StratusAgent_AIOpsLab(problem_desc=desc,task_type='mitigation',extra_oracles=[WorkloadOracle(o.session.problem.app)])
+    o.register_agent(agent,name=o.agent_name)
+    agent.run()
+    result=asyncio.run(o.start_problem(max_steps=30))
+    event('official',results=result['results'],state=str(result['final_state']))
+    agent.finalize()
+    event('finished')

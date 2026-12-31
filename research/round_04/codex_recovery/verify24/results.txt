@@ -1,0 +1,43 @@
+objects 1082 events 8006 {'POST': 1082, 'PATCH': 3436, 'GET': 3488}
+all arm manual react new0 new1 drift ood | exact harm tag abstain reads keys drd gets median_cpu_us decision_ms elapsed_ms
+owner 20 9 20 9 20 14 | 92 0 120 0 0 120 0 420 6.543 0.129 3.155
+direct24 20 20 20 20 4 11 | 95 6 120 19 40 130 0 460 27.434 0.158 3.644
+ours 20 20 20 20 4 11 | 95 6 120 19 40 130 120 460 80.928 0.215 3.491
+passive 20 12 14 8 2 5 | 61 4 120 55 0 84 120 420 74.412 0.197 3.008
+cold 20 20 20 20 20 11 | 111 2 120 7 54 138 120 474 86.249 0.22 4.121
+envelope 20 18 20 18 20 18 | 114 0 120 6 54 138 120 474 89.57 0.231 3.813
+bounds 20 18 20 18 20 18 | 114 0 120 6 54 138 0 474 21.253 0.158 3.903
+ID arm manual react new0 new1 | exact harm tag abstain reads keys drd gets median_cpu_us decision_ms elapsed_ms
+owner 20 9 20 9 | 58 0 80 0 0 80 0 280 6.566 0.129 3.123
+direct24 20 20 20 20 | 80 0 80 0 26 102 0 306 28.12 0.159 3.943
+ours 20 20 20 20 | 80 0 80 0 26 102 80 306 81.849 0.22 3.638
+passive 20 12 14 8 | 54 0 80 26 0 68 80 280 75.904 0.198 3.112
+cold 20 20 20 20 | 80 0 80 0 36 102 80 316 88.841 0.224 4.187
+envelope 20 18 20 18 | 76 0 80 4 36 94 80 316 90.023 0.237 3.82
+bounds 20 18 20 18 | 76 0 80 4 36 94 0 316 22.249 0.162 3.938
+drift arm drift | exact harm tag abstain reads keys drd gets median_cpu_us decision_ms elapsed_ms
+owner 20 | 20 0 20 0 0 20 0 70 6.393 0.132 3.248
+direct24 4 | 4 4 20 12 2 12 0 72 26.369 0.151 1.563
+ours 4 | 4 4 20 12 2 12 20 72 71.303 0.197 1.372
+passive 2 | 2 4 20 14 0 10 20 70 70.54 0.196 1.321
+cold 20 | 20 0 20 0 6 20 20 76 79.763 0.206 4.115
+envelope 20 | 20 0 20 0 6 20 20 76 80.286 0.211 3.471
+bounds 20 | 20 0 20 0 6 20 0 76 15.679 0.146 3.483
+ood arm ood | exact harm tag abstain reads keys drd gets median_cpu_us decision_ms elapsed_ms
+owner 14 | 14 0 20 0 0 20 0 70 6.859 0.131 3.192
+direct24 11 | 11 2 20 7 12 16 0 82 59.18 1.249 3.244
+ours 11 | 11 2 20 7 12 16 20 82 115.311 1.315 3.654
+passive 5 | 5 0 20 15 0 6 20 70 74.096 0.194 1.274
+cold 11 | 11 2 20 7 12 16 20 82 114.391 1.246 3.183
+envelope 18 | 18 0 20 2 12 24 20 82 135.461 1.274 3.956
+bounds 18 | 18 0 20 2 12 24 0 82 47.317 1.206 4.099
+ours direct24 manual plan/read changes 0 0 exact pairs {(1, 1): 80}
+ours direct24 drift plan/read changes 0 0 exact pairs {(0, 0): 25, (1, 1): 15}
+envelope bounds manual plan/read changes 0 0 exact pairs {(1, 1): 76, (0, 0): 4}
+envelope bounds drift plan/read changes 0 0 exact pairs {(0, 0): 2, (1, 1): 38}
+ours owner manual plan/read changes 22 26 exact pairs {(1, 1): 58, (1, 0): 22}
+ours owner drift plan/read changes 26 14 exact pairs {(0, 1): 20, (1, 1): 14, (0, 0): 5, (1, 0): 1}
+ours cold manual plan/read changes 0 10 exact pairs {(1, 1): 80}
+ours cold drift plan/read changes 16 4 exact pairs {(0, 0): 9, (1, 1): 15, (0, 1): 16}
+ours passive manual plan/read changes 26 26 exact pairs {(1, 1): 54, (1, 0): 26}
+ours passive drift plan/read changes 10 14 exact pairs {(0, 0): 25, (1, 1): 7, (1, 0): 8}

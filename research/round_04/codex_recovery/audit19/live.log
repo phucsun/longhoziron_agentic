@@ -1,0 +1,112 @@
+patching file runtime.py
+patching file policy.py
+patching file experiment.py
+patching file runtime.py
+C-checked-201.json consumed value mismatch 1
+hot-original-203.json consumed value mismatch 3
+quiet-all-203.json consumed value mismatch 33
+hot-temporal-202.json consumed value mismatch 12
+hot-readall-203.json None 13
+hot-proposed-202.json None 13
+hot-readall-202.json None 13
+quiet-original-203.json consumed value mismatch 3
+hot-temporal-201.json consumed value mismatch 13
+quiet-proposed-201.json None 13
+C-proposed-201.json None 11
+hot-proposed-201.json None 13
+quiet-all-202.json consumed value mismatch 33
+C-original-202.json consumed value mismatch 1
+C-proposed-202.json None 11
+quiet-proposed-202.json None 13
+C-original-201.json consumed value mismatch 1
+quiet-three-201.json consumed value mismatch 3
+hot-original-201.json consumed value mismatch 3
+C-proposed-202.json None 11
+C-dependency-201.json None 11
+quiet-readall-201.json None 13
+quiet-proposed-201.json None 13
+quiet-dependency-202.json None 23
+C-dependency-202.json None 11
+quiet-readall-203.json None 13
+hot-three-202.json consumed value mismatch 3
+C-proposed-203.json None 11
+hot-proposed-202.json None 13
+quiet-proposed-201.json None 13
+quiet-checked-203.json consumed value mismatch 3
+C-checked-202.json consumed value mismatch 1
+quiet-control-201.json None 3
+quiet-dependency-203.json None 23
+C-all-202.json None 11
+C-checked-203.json consumed value mismatch 1
+hot-dependency-203.json None 22
+hot-dependency-202.json None 22
+hot-proposed-201.json None 13
+hot-checked-201.json consumed value mismatch 3
+C-proposed-203.json None 11
+quiet-proposed-201.json None 12
+C-three-201.json consumed value mismatch 1
+hot-three-203.json consumed value mismatch 3
+hot-proposed-203.json None 13
+quiet-dependency-201.json None 23
+C-all-201.json None 11
+hot-all-203.json consumed value mismatch 33
+hot-proposed-201.json None 13
+hot-control-201.json None 3
+hot-all-202.json consumed value mismatch 32
+hot-all-201.json consumed value mismatch 33
+C-temporal-203.json None 11
+quiet-proposed-203.json None 13
+quiet-proposed-202.json None 13
+C-readall-203.json None 11
+C-dependency-203.json None 11
+quiet-three-202.json consumed value mismatch 3
+quiet-proposed-203.json None 13
+hot-proposed-202.json None 13
+C-proposed-203.json None 11
+quiet-temporal-201.json None 13
+C-all-203.json None 11
+quiet-checked-202.json consumed value mismatch 3
+hot-checked-203.json consumed value mismatch 3
+hot-proposed-203.json None 12
+quiet-original-201.json consumed value mismatch 3
+C-control-201.json None 1
+hot-control-202.json None 3
+hot-control-203.json None 3
+hot-three-201.json consumed value mismatch 3
+quiet-proposed-203.json None 13
+hot-dependency-201.json None 23
+C-control-203.json None 1
+hot-proposed-203.json None 13
+C-control-202.json None 1
+quiet-proposed-202.json None 13
+C-original-203.json consumed value mismatch 1
+quiet-original-202.json consumed value mismatch 3
+hot-proposed-202.json None 13
+hot-original-202.json consumed value mismatch 3
+C-readall-202.json None 11
+quiet-temporal-203.json None 13
+hot-proposed-203.json None 13
+C-proposed-203.json None 11
+C-temporal-201.json None 11
+C-three-202.json consumed value mismatch 1
+quiet-three-203.json consumed value mismatch 3
+C-proposed-202.json None 11
+C-three-203.json consumed value mismatch 1
+C-proposed-201.json None 11
+quiet-temporal-202.json None 13
+quiet-proposed-202.json None 13
+C-readall-201.json None 11
+C-proposed-201.json None 11
+hot-temporal-203.json consumed value mismatch 13
+quiet-readall-202.json None 13
+hot-readall-201.json None 13
+quiet-proposed-203.json None 13
+quiet-control-202.json None 3
+hot-checked-202.json consumed value mismatch 3
+quiet-all-201.json consumed value mismatch 32
+quiet-checked-201.json consumed value mismatch 3
+C-proposed-202.json None 11
+quiet-control-203.json None 3
+C-temporal-202.json None 11
+C-proposed-201.json None 9
+hot-proposed-201.json None 13

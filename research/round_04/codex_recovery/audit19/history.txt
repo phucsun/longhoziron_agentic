@@ -1,0 +1,10 @@
+history Counter({(('env', False, True), 1): 20, (('cache', False, True), 1): 5, (('cache', True, True), 0): 5, (('cache', True, True), 1): 5}) new Counter({(('env', False, True), 1): 9, (('cache', True, True), 0): 3, (('cache', True, True), 1): 3})
+prefix 0 keys [] conflict set() matched 0 wrong 0
+prefix 5 keys [()] conflict set() matched 9 wrong 0
+prefix 10 keys [()] conflict set() matched 9 wrong 0
+prefix 20 keys [()] conflict {('cache', True, True)} matched 9 wrong 0
+prefix 35 keys [()] conflict {('cache', True, True)} matched 9 wrong 0
+all-history deterministic keys None
+naive first response errors 3
+trusted live 15 unresolved, 0 excluded responses
+hypothetical shadow only 6 unresolved, 0 excluded responses

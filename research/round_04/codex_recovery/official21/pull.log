@@ -1,0 +1,13 @@
+latest: Pulling from jacksonarthurclark/aiopslab-kind-x86
+05dbfe9aa38f: Pulling fs layer
+918e9cfdc86c: Pulling fs layer
+1f38ffa669ec: Pulling fs layer
+918e9cfdc86c: Download complete
+05dbfe9aa38f: Download complete
+05dbfe9aa38f: Pull complete
+1f38ffa669ec: Download complete
+1f38ffa669ec: Pull complete
+918e9cfdc86c: Pull complete
+Digest: sha256:d631857278d3f8ce5c36364c75ec25695ceb22e311ec6621a4ebf5506b86774d
+Status: Downloaded newer image for jacksonarthurclark/aiopslab-kind-x86:latest
+docker.io/jacksonarthurclark/aiopslab-kind-x86:latest

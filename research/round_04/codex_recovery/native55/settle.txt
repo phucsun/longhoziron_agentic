@@ -1,0 +1,18 @@
+segments 22996 families 10 with >=1 controller write 21098 Counter({'external': 16738, 'delete': 6258})
+quiet-time quantiles (s) [0.11, 0.14, 0.21, 0.3, 0.48, 10.95]
+intent  quiet>  -1: segments 21098 families 10 root inputs 8, conflicting 8, minority 50 (0.24%); precedent from other families: covers 100.0%, right 99.76%
+intent  quiet> 0.1: segments 19412 families 10 root inputs 7, conflicting 5, minority 22 (0.11%); precedent from other families: covers 100.0%, right 99.89%
+intent  quiet> 0.3: segments  5454 families 10 root inputs 5, conflicting 4, minority 12 (0.22%); precedent from other families: covers 100.0%, right 99.78%
+intent  quiet>   1: segments    10 families 5 root inputs 4, conflicting 0, minority 0 (0.00%); precedent from other families: covers 80.0%, right 100.00%
+intent  quiet>   2: segments     5 families 5 root inputs 3, conflicting 0, minority 0 (0.00%); precedent from other families: covers 60.0%, right 100.00%
+status  quiet>  -1: segments 21098 families 10 root inputs 8, conflicting 8, minority 12985 (61.55%); precedent from other families: covers 100.0%, right 37.09%
+status  quiet> 0.1: segments 19412 families 10 root inputs 7, conflicting 6, minority 11389 (58.67%); precedent from other families: covers 100.0%, right 39.52%
+status  quiet> 0.3: segments  5454 families 10 root inputs 5, conflicting 5, minority 2973 (54.51%); precedent from other families: covers 100.0%, right 45.49%
+status  quiet>   1: segments    10 families 5 root inputs 4, conflicting 0, minority 0 (0.00%); precedent from other families: covers 80.0%, right 100.00%
+status  quiet>   2: segments     5 families 5 root inputs 3, conflicting 0, minority 0 (0.00%); precedent from other families: covers 60.0%, right 100.00%
+ready   quiet>  -1: segments 21098 families 10 root inputs 8, conflicting 0, minority 0 (0.00%); precedent from other families: covers 100.0%, right 100.00%
+ready   quiet> 0.1: segments 19412 families 10 root inputs 7, conflicting 0, minority 0 (0.00%); precedent from other families: covers 100.0%, right 100.00%
+ready   quiet> 0.3: segments  5454 families 10 root inputs 5, conflicting 0, minority 0 (0.00%); precedent from other families: covers 100.0%, right 100.00%
+ready   quiet>   1: segments    10 families 5 root inputs 4, conflicting 0, minority 0 (0.00%); precedent from other families: covers 80.0%, right 100.00%
+ready   quiet>   2: segments     5 families 5 root inputs 3, conflicting 0, minority 0 (0.00%); precedent from other families: covers 60.0%, right 100.00%
+{'[0, "RollingUpdate", "25%", "25%", false]': {(0, 0): 482, (3, 0): 2, (2, 0): 1}, '[2, "RollingUpdate", "25%", "25%", false]': {(2, 0): 1626, (3, 0): 1, (1, 0): 2}, '[3, "RollingUpdate", "25%", "25%", false]': {(3, 0): 1461, (1, 0): 1, (4, 0): 1, (2, 0): 2}, '[4, "RollingUpdate", "25%", "25%", false]': {(4, 0): 745, (2, 0): 1, (3, 0): 1}}

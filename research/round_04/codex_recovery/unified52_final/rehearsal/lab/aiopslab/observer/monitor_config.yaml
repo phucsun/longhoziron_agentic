@@ -1,0 +1,10 @@
+api: <api_path>
+username: elastic
+password: <update with elastic password>
+prometheusApi: http://localhost:32000
+namespace: socialnetwork
+trace_index: .ds-traces-apm-default-*
+logstash_index: logstash-*
+kubernetes_path: '/home/tasdus_117/projects/longhoziron_agentic/.pilot51/kubeconfig'
+es_use_cert: 'False'
+es_cert_path: <update the path to the cert>

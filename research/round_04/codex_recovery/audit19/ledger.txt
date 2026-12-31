@@ -1,0 +1,2 @@
+cap test 9.78 USD synthetic, next request blocked
+dispatch disabled, timeout, mismatched usage, restart, replay and episode limits OK

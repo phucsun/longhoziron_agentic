@@ -1,0 +1,82 @@
+{"time": 1798481842.1336374, "kind": "setup", "task": "k8s_target_port-misconfig-mitigation-1", "method": "Original"}
+{"time": 1798482121.939929, "kind": "initialized"}
+{"time": 1798482121.9543736, "kind": "task", "role": "sre_rollback_agent", "limit": 25}
+{"time": 1798482134.7948663, "kind": "llm", "prompt_tokens": 476, "completion_tokens": 94, "total_tokens": 570}
+{"time": 1798482134.8066401, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482134.8070939, "kind": "rollback", "depth": 0}
+{"time": 1798482136.18946, "kind": "llm", "prompt_tokens": 588, "completion_tokens": 80, "total_tokens": 668}
+{"time": 1798482136.1920102, "kind": "tool", "name": "None"}
+{"time": 1798482137.8128214, "kind": "llm", "prompt_tokens": 897, "completion_tokens": 97, "total_tokens": 994}
+{"time": 1798482137.8143096, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482137.8146853, "kind": "rollback", "depth": 0}
+{"time": 1798482139.5743008, "kind": "llm", "prompt_tokens": 1005, "completion_tokens": 105, "total_tokens": 1110}
+{"time": 1798482139.5761752, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482139.5770383, "kind": "rollback", "depth": 0}
+{"time": 1798482141.4964232, "kind": "llm", "prompt_tokens": 1320, "completion_tokens": 110, "total_tokens": 1430}
+{"time": 1798482141.498553, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482141.4992769, "kind": "rollback", "depth": 0}
+{"time": 1798482143.693322, "kind": "llm", "prompt_tokens": 1441, "completion_tokens": 125, "total_tokens": 1566}
+{"time": 1798482143.6949713, "kind": "tool", "name": "None"}
+{"time": 1798482145.7974696, "kind": "llm", "prompt_tokens": 1795, "completion_tokens": 112, "total_tokens": 1907}
+{"time": 1798482145.79895, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482145.7994063, "kind": "rollback", "depth": 0}
+{"time": 1798482147.8297276, "kind": "llm", "prompt_tokens": 1918, "completion_tokens": 111, "total_tokens": 2029}
+{"time": 1798482147.8316526, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482147.8320215, "kind": "rollback", "depth": 0}
+{"time": 1798482149.8968291, "kind": "llm", "prompt_tokens": 2239, "completion_tokens": 109, "total_tokens": 2348}
+{"time": 1798482149.8984592, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482149.898823, "kind": "rollback", "depth": 0}
+{"time": 1798482151.924328, "kind": "llm", "prompt_tokens": 2359, "completion_tokens": 110, "total_tokens": 2469}
+{"time": 1798482151.9259439, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482151.9262788, "kind": "rollback", "depth": 0}
+{"time": 1798482153.9608438, "kind": "llm", "prompt_tokens": 2480, "completion_tokens": 111, "total_tokens": 2591}
+{"time": 1798482153.962925, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482153.9632595, "kind": "rollback", "depth": 0}
+{"time": 1798482156.0641005, "kind": "llm", "prompt_tokens": 2801, "completion_tokens": 111, "total_tokens": 2912}
+{"time": 1798482156.0663466, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482158.1304326, "kind": "llm", "prompt_tokens": 2940, "completion_tokens": 111, "total_tokens": 3051}
+{"time": 1798482158.131854, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482160.1986918, "kind": "llm", "prompt_tokens": 3079, "completion_tokens": 111, "total_tokens": 3190}
+{"time": 1798482160.200132, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482162.3274167, "kind": "llm", "prompt_tokens": 3417, "completion_tokens": 111, "total_tokens": 3528}
+{"time": 1798482162.3299327, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482164.4114368, "kind": "llm", "prompt_tokens": 3556, "completion_tokens": 111, "total_tokens": 3667}
+{"time": 1798482164.4130325, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482166.4890354, "kind": "llm", "prompt_tokens": 3695, "completion_tokens": 111, "total_tokens": 3806}
+{"time": 1798482166.490432, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482168.6249735, "kind": "llm", "prompt_tokens": 4033, "completion_tokens": 111, "total_tokens": 4144}
+{"time": 1798482168.6266484, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482170.707474, "kind": "llm", "prompt_tokens": 4172, "completion_tokens": 111, "total_tokens": 4283}
+{"time": 1798482170.7095847, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482172.7897744, "kind": "llm", "prompt_tokens": 4311, "completion_tokens": 111, "total_tokens": 4422}
+{"time": 1798482172.7914128, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482174.9316156, "kind": "llm", "prompt_tokens": 4649, "completion_tokens": 111, "total_tokens": 4760}
+{"time": 1798482174.9331076, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482177.0237072, "kind": "llm", "prompt_tokens": 4788, "completion_tokens": 111, "total_tokens": 4899}
+{"time": 1798482177.025198, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482179.118866, "kind": "llm", "prompt_tokens": 4927, "completion_tokens": 111, "total_tokens": 5038}
+{"time": 1798482179.1205423, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482181.2713933, "kind": "llm", "prompt_tokens": 5265, "completion_tokens": 111, "total_tokens": 5376}
+{"time": 1798482181.2727962, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482183.3740792, "kind": "llm", "prompt_tokens": 5404, "completion_tokens": 111, "total_tokens": 5515}
+{"time": 1798482183.3761299, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482183.3770916, "kind": "task", "role": "sre_rollback_agent", "limit": 25}
+{"time": 1798482184.8726115, "kind": "llm", "prompt_tokens": 476, "completion_tokens": 94, "total_tokens": 570}
+{"time": 1798482184.874568, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482184.8749664, "kind": "rollback", "depth": 0}
+{"time": 1798482186.9296072, "kind": "llm", "prompt_tokens": 787, "completion_tokens": 129, "total_tokens": 916}
+{"time": 1798482186.9314756, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482186.9318004, "kind": "rollback", "depth": 0}
+{"time": 1798482188.6979926, "kind": "llm", "prompt_tokens": 927, "completion_tokens": 106, "total_tokens": 1033}
+{"time": 1798482188.6998072, "kind": "tool", "name": "None"}
+{"time": 1798482190.4571252, "kind": "llm", "prompt_tokens": 1262, "completion_tokens": 98, "total_tokens": 1360}
+{"time": 1798482190.4594297, "kind": "tool", "name": "rollback_tool"}
+{"time": 1798482190.459782, "kind": "rollback", "depth": 0}
+{"time": 1798482192.285716, "kind": "llm", "prompt_tokens": 1371, "completion_tokens": 103, "total_tokens": 1474}
+{"time": 1798482192.2915983, "kind": "task", "role": "sre_diagnosis_agent", "limit": 20}
+{"time": 1798482193.9824612, "kind": "llm", "prompt_tokens": 1330, "completion_tokens": 83, "total_tokens": 1413}
+{"time": 1798482193.9839594, "kind": "tool", "name": "get_traces"}
+{"time": 1798482197.1840591, "kind": "thread_failure", "error": "'NoneType' object has no attribute 'poll'"}
+{"time": 1798482198.8687134, "kind": "llm", "prompt_tokens": 1487, "completion_tokens": 110, "total_tokens": 1597}
+{"time": 1798482198.8702528, "kind": "tool", "name": "read_traces"}
+{"time": 1798482202.808887, "kind": "llm", "prompt_tokens": 1694, "completion_tokens": 256, "total_tokens": 1950}

@@ -1,0 +1,640 @@
+{"abstain": false, "case": "C000", "cpu_ns": 2774, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "z": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C000", "cpu_ns": 853, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C000", "cpu_ns": 3184, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C000", "cpu_ns": 749, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C000", "cpu_ns": 1738, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C000", "cpu_ns": 1813, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C000", "cpu_ns": 2619, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C000", "cpu_ns": 38710, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 1095, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C001", "cpu_ns": 267, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C001", "cpu_ns": 1768, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 405, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 1033, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 1342, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 1490, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C001", "cpu_ns": 22942, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 849, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C002", "cpu_ns": 239, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C002", "cpu_ns": 1506, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 376, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 795, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 1155, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 1414, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C002", "cpu_ns": 24958, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 774, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C003", "cpu_ns": 226, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C003", "cpu_ns": 1274, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 295, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 655, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 984, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 984, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C003", "cpu_ns": 25372, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 766, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "z": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C004", "cpu_ns": 198, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C004", "cpu_ns": 1165, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 237, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 589, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 989, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 990, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C004", "cpu_ns": 22160, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 702, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C005", "cpu_ns": 206, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C005", "cpu_ns": 1224, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 241, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 530, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 912, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 981, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C005", "cpu_ns": 18189, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 660, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "z": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C006", "cpu_ns": 174, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C006", "cpu_ns": 1077, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 249, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 646, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 858, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 858, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C006", "cpu_ns": 18775, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 873, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C007", "cpu_ns": 237, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C007", "cpu_ns": 1265, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 250, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 826, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 1051, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 2302, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C007", "cpu_ns": 21771, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 653, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "z": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C008", "cpu_ns": 175, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C008", "cpu_ns": 993, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 227, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 514, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 853, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 896, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C008", "cpu_ns": 19167, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 609, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "z": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C009", "cpu_ns": 172, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C009", "cpu_ns": 1028, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 213, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 583, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 821, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 794, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C009", "cpu_ns": 18661, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C010", "cpu_ns": 558, "guarded_patch_fields": 0, "method": "original", "patch": {}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 1}
+{"abstain": true, "case": "C010", "cpu_ns": 151, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C010", "cpu_ns": 920, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C010", "cpu_ns": 228, "guarded_patch_fields": 0, "method": "owner", "patch": {}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 1}
+{"abstain": false, "case": "C010", "cpu_ns": 1385, "guarded_patch_fields": 0, "method": "owner_dependency", "patch": {}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 1}
+{"abstain": false, "case": "C010", "cpu_ns": 727, "guarded_patch_fields": 0, "method": "direct24", "patch": {}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 1}
+{"abstain": false, "case": "C010", "cpu_ns": 890, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C010", "cpu_ns": 17320, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C011", "cpu_ns": 584, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C011", "cpu_ns": 140, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C011", "cpu_ns": 1018, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C011", "cpu_ns": 216, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C011", "cpu_ns": 556, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C011", "cpu_ns": 855, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C011", "cpu_ns": 895, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C011", "cpu_ns": 18173, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 498, "guarded_patch_fields": 0, "method": "original", "patch": {}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 1}
+{"abstain": true, "case": "C012", "cpu_ns": 155, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C012", "cpu_ns": 915, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 196, "guarded_patch_fields": 0, "method": "owner", "patch": {}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 504, "guarded_patch_fields": 0, "method": "owner_dependency", "patch": {}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 778, "guarded_patch_fields": 0, "method": "direct24", "patch": {}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 759, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C012", "cpu_ns": 17892, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C013", "cpu_ns": 548, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C013", "cpu_ns": 156, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C013", "cpu_ns": 927, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C013", "cpu_ns": 225, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C013", "cpu_ns": 564, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C013", "cpu_ns": 786, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C013", "cpu_ns": 840, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C013", "cpu_ns": 16386, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 486, "guarded_patch_fields": 0, "method": "original", "patch": {}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 1}
+{"abstain": true, "case": "C014", "cpu_ns": 148, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C014", "cpu_ns": 825, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 182, "guarded_patch_fields": 0, "method": "owner", "patch": {}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 572, "guarded_patch_fields": 0, "method": "owner_dependency", "patch": {}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 839, "guarded_patch_fields": 0, "method": "direct24", "patch": {}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 821, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C014", "cpu_ns": 21980, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C015", "cpu_ns": 574, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C015", "cpu_ns": 151, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C015", "cpu_ns": 814, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C015", "cpu_ns": 230, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C015", "cpu_ns": 587, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C015", "cpu_ns": 823, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C015", "cpu_ns": 834, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C015", "cpu_ns": 16601, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 516, "guarded_patch_fields": 0, "method": "original", "patch": {}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 1}
+{"abstain": true, "case": "C016", "cpu_ns": 179, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C016", "cpu_ns": 966, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 237, "guarded_patch_fields": 0, "method": "owner", "patch": {}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 551, "guarded_patch_fields": 0, "method": "owner_dependency", "patch": {}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 815, "guarded_patch_fields": 0, "method": "direct24", "patch": {}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 785, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C016", "cpu_ns": 17939, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C017", "cpu_ns": 612, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C017", "cpu_ns": 144, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C017", "cpu_ns": 842, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C017", "cpu_ns": 209, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C017", "cpu_ns": 530, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C017", "cpu_ns": 948, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C017", "cpu_ns": 759, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C017", "cpu_ns": 16930, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C018", "cpu_ns": 543, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C018", "cpu_ns": 150, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C018", "cpu_ns": 808, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C018", "cpu_ns": 231, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C018", "cpu_ns": 516, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C018", "cpu_ns": 800, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C018", "cpu_ns": 882, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C018", "cpu_ns": 18402, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C019", "cpu_ns": 600, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C019", "cpu_ns": 153, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C019", "cpu_ns": 811, "guarded_patch_fields": 0, "method": "three_way", "patch": {}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 1}
+{"abstain": false, "case": "C019", "cpu_ns": 205, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C019", "cpu_ns": 501, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C019", "cpu_ns": 727, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C019", "cpu_ns": 773, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C019", "cpu_ns": 18284, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C020", "cpu_ns": 491, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C020", "cpu_ns": 192, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C020", "cpu_ns": 1069, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C020", "cpu_ns": 227, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C020", "cpu_ns": 638, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C020", "cpu_ns": 958, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C020", "cpu_ns": 948, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C020", "cpu_ns": 18850, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C021", "cpu_ns": 539, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C021", "cpu_ns": 173, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C021", "cpu_ns": 853, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C021", "cpu_ns": 212, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C021", "cpu_ns": 482, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C021", "cpu_ns": 1851, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C021", "cpu_ns": 840, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C021", "cpu_ns": 18098, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C022", "cpu_ns": 595, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C022", "cpu_ns": 185, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C022", "cpu_ns": 837, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C022", "cpu_ns": 240, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C022", "cpu_ns": 562, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C022", "cpu_ns": 882, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C022", "cpu_ns": 951, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C022", "cpu_ns": 24501, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C023", "cpu_ns": 655, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C023", "cpu_ns": 182, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C023", "cpu_ns": 920, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C023", "cpu_ns": 207, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C023", "cpu_ns": 789, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C023", "cpu_ns": 865, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C023", "cpu_ns": 935, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C023", "cpu_ns": 20804, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C024", "cpu_ns": 619, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C024", "cpu_ns": 186, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C024", "cpu_ns": 880, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C024", "cpu_ns": 194, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C024", "cpu_ns": 1504, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C024", "cpu_ns": 882, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C024", "cpu_ns": 1066, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C024", "cpu_ns": 18499, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C025", "cpu_ns": 600, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C025", "cpu_ns": 199, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C025", "cpu_ns": 940, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C025", "cpu_ns": 225, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C025", "cpu_ns": 649, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C025", "cpu_ns": 953, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C025", "cpu_ns": 857, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C025", "cpu_ns": 21959, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C026", "cpu_ns": 541, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C026", "cpu_ns": 185, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C026", "cpu_ns": 991, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C026", "cpu_ns": 206, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C026", "cpu_ns": 517, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C026", "cpu_ns": 846, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C026", "cpu_ns": 949, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C026", "cpu_ns": 17730, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C027", "cpu_ns": 634, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C027", "cpu_ns": 171, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C027", "cpu_ns": 859, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C027", "cpu_ns": 237, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C027", "cpu_ns": 625, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C027", "cpu_ns": 811, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C027", "cpu_ns": 951, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C027", "cpu_ns": 17562, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C028", "cpu_ns": 530, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C028", "cpu_ns": 185, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C028", "cpu_ns": 930, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C028", "cpu_ns": 222, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C028", "cpu_ns": 492, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C028", "cpu_ns": 785, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C028", "cpu_ns": 878, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C028", "cpu_ns": 15888, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C029", "cpu_ns": 485, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C029", "cpu_ns": 180, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C029", "cpu_ns": 827, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C029", "cpu_ns": 213, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C029", "cpu_ns": 630, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C029", "cpu_ns": 809, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C029", "cpu_ns": 864, "guarded_patch_fields": 0, "method": "semantic51", "patch": {}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 1}
+{"abstain": false, "case": "C029", "cpu_ns": 21432, "guarded_patch_fields": 0, "method": "unified", "patch": {}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 1}
+{"abstain": false, "case": "C030", "cpu_ns": 599, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C030", "cpu_ns": 143, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C030", "cpu_ns": 951, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C030", "cpu_ns": 229, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C030", "cpu_ns": 829, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C030", "cpu_ns": 34390, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 1, "reason": "direct24_abstain", "runtime_ops": 0}
+{"abstain": false, "case": "C030", "cpu_ns": 1605, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": true, "case": "C030", "cpu_ns": 25570, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C031", "cpu_ns": 780, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C031", "cpu_ns": 196, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C031", "cpu_ns": 1031, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C031", "cpu_ns": 207, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C031", "cpu_ns": 769, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C031", "cpu_ns": 30223, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C031", "cpu_ns": 1393, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C031", "cpu_ns": 23955, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C032", "cpu_ns": 660, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C032", "cpu_ns": 186, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C032", "cpu_ns": 951, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C032", "cpu_ns": 222, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C032", "cpu_ns": 742, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C032", "cpu_ns": 32237, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 1, "y": 3}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C032", "cpu_ns": 2471, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C032", "cpu_ns": 22935, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 3}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C033", "cpu_ns": 682, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C033", "cpu_ns": 173, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C033", "cpu_ns": 979, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C033", "cpu_ns": 190, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C033", "cpu_ns": 600, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C033", "cpu_ns": 29283, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C033", "cpu_ns": 1326, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C033", "cpu_ns": 22497, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C034", "cpu_ns": 664, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C034", "cpu_ns": 200, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C034", "cpu_ns": 923, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C034", "cpu_ns": 219, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C034", "cpu_ns": 541, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C034", "cpu_ns": 21455, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C034", "cpu_ns": 1167, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C034", "cpu_ns": 15919, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C035", "cpu_ns": 554, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C035", "cpu_ns": 158, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C035", "cpu_ns": 897, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C035", "cpu_ns": 231, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C035", "cpu_ns": 616, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C035", "cpu_ns": 24584, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C035", "cpu_ns": 1140, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C035", "cpu_ns": 15133, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C036", "cpu_ns": 630, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C036", "cpu_ns": 177, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C036", "cpu_ns": 856, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C036", "cpu_ns": 189, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C036", "cpu_ns": 608, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C036", "cpu_ns": 21949, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C036", "cpu_ns": 1180, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C036", "cpu_ns": 38712, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C037", "cpu_ns": 680, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C037", "cpu_ns": 201, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C037", "cpu_ns": 950, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C037", "cpu_ns": 238, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C037", "cpu_ns": 656, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C037", "cpu_ns": 19591, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C037", "cpu_ns": 1089, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C037", "cpu_ns": 14421, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C038", "cpu_ns": 592, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C038", "cpu_ns": 211, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C038", "cpu_ns": 947, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C038", "cpu_ns": 265, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C038", "cpu_ns": 650, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C038", "cpu_ns": 25359, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C038", "cpu_ns": 1125, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C038", "cpu_ns": 20667, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C039", "cpu_ns": 635, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C039", "cpu_ns": 184, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C039", "cpu_ns": 1025, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C039", "cpu_ns": 216, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C039", "cpu_ns": 610, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C039", "cpu_ns": 21697, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 1, "y": 2}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C039", "cpu_ns": 1201, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C039", "cpu_ns": 20174, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 2}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C040", "cpu_ns": 553, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C040", "cpu_ns": 198, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C040", "cpu_ns": 883, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C040", "cpu_ns": 255, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C040", "cpu_ns": 626, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C040", "cpu_ns": 868, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C040", "cpu_ns": 1265, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C040", "cpu_ns": 18876, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C041", "cpu_ns": 602, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C041", "cpu_ns": 195, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C041", "cpu_ns": 868, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C041", "cpu_ns": 242, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C041", "cpu_ns": 564, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C041", "cpu_ns": 772, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C041", "cpu_ns": 1148, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C041", "cpu_ns": 21672, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C042", "cpu_ns": 623, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C042", "cpu_ns": 154, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C042", "cpu_ns": 925, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C042", "cpu_ns": 221, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C042", "cpu_ns": 660, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C042", "cpu_ns": 861, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C042", "cpu_ns": 1003, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C042", "cpu_ns": 18221, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C043", "cpu_ns": 539, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C043", "cpu_ns": 150, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C043", "cpu_ns": 864, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C043", "cpu_ns": 216, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C043", "cpu_ns": 567, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C043", "cpu_ns": 866, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C043", "cpu_ns": 986, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C043", "cpu_ns": 19644, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C044", "cpu_ns": 662, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C044", "cpu_ns": 139, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C044", "cpu_ns": 861, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C044", "cpu_ns": 209, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C044", "cpu_ns": 575, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C044", "cpu_ns": 870, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C044", "cpu_ns": 945, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C044", "cpu_ns": 16855, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C045", "cpu_ns": 574, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C045", "cpu_ns": 173, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C045", "cpu_ns": 857, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C045", "cpu_ns": 208, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C045", "cpu_ns": 579, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C045", "cpu_ns": 783, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C045", "cpu_ns": 877, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C045", "cpu_ns": 23610, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C046", "cpu_ns": 544, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C046", "cpu_ns": 213, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C046", "cpu_ns": 849, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C046", "cpu_ns": 203, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C046", "cpu_ns": 549, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C046", "cpu_ns": 848, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C046", "cpu_ns": 2070, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C046", "cpu_ns": 18499, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C047", "cpu_ns": 510, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C047", "cpu_ns": 172, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C047", "cpu_ns": 901, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C047", "cpu_ns": 193, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C047", "cpu_ns": 596, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C047", "cpu_ns": 867, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C047", "cpu_ns": 907, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C047", "cpu_ns": 19700, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C048", "cpu_ns": 526, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C048", "cpu_ns": 176, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C048", "cpu_ns": 866, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C048", "cpu_ns": 201, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C048", "cpu_ns": 565, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C048", "cpu_ns": 812, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C048", "cpu_ns": 862, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C048", "cpu_ns": 17263, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C049", "cpu_ns": 623, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C049", "cpu_ns": 160, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C049", "cpu_ns": 883, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C049", "cpu_ns": 203, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C049", "cpu_ns": 1358, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C049", "cpu_ns": 805, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C049", "cpu_ns": 930, "guarded_patch_fields": 2, "method": "semantic51", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 5}
+{"abstain": false, "case": "C049", "cpu_ns": 23651, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C050", "cpu_ns": 589, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C050", "cpu_ns": 175, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C050", "cpu_ns": 892, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C050", "cpu_ns": 231, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C050", "cpu_ns": 539, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C050", "cpu_ns": 26318, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C050", "cpu_ns": 1110, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C050", "cpu_ns": 29464, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C051", "cpu_ns": 787, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C051", "cpu_ns": 193, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C051", "cpu_ns": 995, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C051", "cpu_ns": 220, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C051", "cpu_ns": 679, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C051", "cpu_ns": 22985, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C051", "cpu_ns": 1416, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C051", "cpu_ns": 19649, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C052", "cpu_ns": 687, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C052", "cpu_ns": 182, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C052", "cpu_ns": 904, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C052", "cpu_ns": 225, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C052", "cpu_ns": 536, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C052", "cpu_ns": 18728, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C052", "cpu_ns": 1111, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C052", "cpu_ns": 13929, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C053", "cpu_ns": 620, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C053", "cpu_ns": 178, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C053", "cpu_ns": 888, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C053", "cpu_ns": 229, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C053", "cpu_ns": 544, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C053", "cpu_ns": 26779, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C053", "cpu_ns": 1000, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C053", "cpu_ns": 16604, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C054", "cpu_ns": 549, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C054", "cpu_ns": 172, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C054", "cpu_ns": 799, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C054", "cpu_ns": 215, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C054", "cpu_ns": 657, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C054", "cpu_ns": 26224, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 1, "reason": "direct24_abstain", "runtime_ops": 0}
+{"abstain": false, "case": "C054", "cpu_ns": 1281, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": true, "case": "C054", "cpu_ns": 22352, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C055", "cpu_ns": 694, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C055", "cpu_ns": 162, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C055", "cpu_ns": 948, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C055", "cpu_ns": 215, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C055", "cpu_ns": 666, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C055", "cpu_ns": 28065, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C055", "cpu_ns": 1541, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C055", "cpu_ns": 15310, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C056", "cpu_ns": 640, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C056", "cpu_ns": 181, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C056", "cpu_ns": 956, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C056", "cpu_ns": 230, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C056", "cpu_ns": 615, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C056", "cpu_ns": 29184, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C056", "cpu_ns": 1221, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C056", "cpu_ns": 24663, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C057", "cpu_ns": 629, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C057", "cpu_ns": 177, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C057", "cpu_ns": 1023, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C057", "cpu_ns": 213, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C057", "cpu_ns": 567, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C057", "cpu_ns": 22051, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C057", "cpu_ns": 1138, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C057", "cpu_ns": 19229, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C058", "cpu_ns": 568, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C058", "cpu_ns": 204, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C058", "cpu_ns": 939, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C058", "cpu_ns": 192, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C058", "cpu_ns": 585, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C058", "cpu_ns": 19835, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C058", "cpu_ns": 1009, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C058", "cpu_ns": 14699, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C059", "cpu_ns": 512, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C059", "cpu_ns": 171, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C059", "cpu_ns": 911, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C059", "cpu_ns": 190, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C059", "cpu_ns": 573, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C059", "cpu_ns": 19057, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C059", "cpu_ns": 1001, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C059", "cpu_ns": 15027, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C060", "cpu_ns": 621, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C060", "cpu_ns": 187, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C060", "cpu_ns": 914, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C060", "cpu_ns": 254, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C060", "cpu_ns": 577, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C060", "cpu_ns": 21769, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C060", "cpu_ns": 1088, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C060", "cpu_ns": 15557, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 692, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 1}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C061", "cpu_ns": 219, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C061", "cpu_ns": 934, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 247, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 643, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 1}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 20073, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 1}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 1076, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C061", "cpu_ns": 14682, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C062", "cpu_ns": 597, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C062", "cpu_ns": 182, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C062", "cpu_ns": 884, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C062", "cpu_ns": 225, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C062", "cpu_ns": 554, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C062", "cpu_ns": 24600, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C062", "cpu_ns": 1123, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C062", "cpu_ns": 20520, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C063", "cpu_ns": 693, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C063", "cpu_ns": 159, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C063", "cpu_ns": 884, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C063", "cpu_ns": 224, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C063", "cpu_ns": 1959, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C063", "cpu_ns": 19550, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C063", "cpu_ns": 1203, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C063", "cpu_ns": 14593, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C064", "cpu_ns": 588, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C064", "cpu_ns": 148, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C064", "cpu_ns": 862, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C064", "cpu_ns": 217, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C064", "cpu_ns": 601, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C064", "cpu_ns": 26072, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C064", "cpu_ns": 1081, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C064", "cpu_ns": 21277, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 3}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C065", "cpu_ns": 836, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C065", "cpu_ns": 226, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C065", "cpu_ns": 896, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C065", "cpu_ns": 199, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C065", "cpu_ns": 581, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 2, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C065", "cpu_ns": 19464, "guarded_patch_fields": 1, "method": "direct24", "patch": {"x": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 4}
+{"abstain": false, "case": "C065", "cpu_ns": 995, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 2}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C065", "cpu_ns": 15638, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C066", "cpu_ns": 523, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C066", "cpu_ns": 152, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C066", "cpu_ns": 840, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C066", "cpu_ns": 240, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C066", "cpu_ns": 622, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C066", "cpu_ns": 20613, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 2}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C066", "cpu_ns": 1118, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C066", "cpu_ns": 15790, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 2}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C067", "cpu_ns": 542, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C067", "cpu_ns": 176, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C067", "cpu_ns": 866, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C067", "cpu_ns": 192, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C067", "cpu_ns": 578, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C067", "cpu_ns": 335686, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C067", "cpu_ns": 3252, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 0}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C067", "cpu_ns": 22174, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C068", "cpu_ns": 1193, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C068", "cpu_ns": 338, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C068", "cpu_ns": 2394, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C068", "cpu_ns": 405, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C068", "cpu_ns": 1025, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C068", "cpu_ns": 29600, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 1, "y": 3}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C068", "cpu_ns": 1926, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C068", "cpu_ns": 24221, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 3}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C069", "cpu_ns": 1074, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C069", "cpu_ns": 281, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C069", "cpu_ns": 1687, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C069", "cpu_ns": 345, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C069", "cpu_ns": 839, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": false, "case": "C069", "cpu_ns": 24250, "guarded_patch_fields": 2, "method": "direct24", "patch": {"x": 1, "y": 2}, "reads": 1, "reason": "direct24_single_step", "runtime_ops": 5}
+{"abstain": false, "case": "C069", "cpu_ns": 1457, "guarded_patch_fields": 1, "method": "semantic51", "patch": {"x": 1}, "reads": 0, "reason": "literal_guard_replay", "runtime_ops": 4}
+{"abstain": false, "case": "C069", "cpu_ns": 19766, "guarded_patch_fields": 2, "method": "unified", "patch": {"x": 1, "y": 2}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 5}
+{"abstain": false, "case": "C070", "cpu_ns": 747, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C070", "cpu_ns": 261, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C070", "cpu_ns": 1537, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C070", "cpu_ns": 313, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C070", "cpu_ns": 738, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C070", "cpu_ns": 769, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C070", "cpu_ns": 333, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": false, "case": "C070", "cpu_ns": 29080, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 1}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C071", "cpu_ns": 827, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C071", "cpu_ns": 257, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C071", "cpu_ns": 1451, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C071", "cpu_ns": 315, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C071", "cpu_ns": 718, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C071", "cpu_ns": 674, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C071", "cpu_ns": 3018, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C071", "cpu_ns": 30851, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C072", "cpu_ns": 790, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C072", "cpu_ns": 216, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C072", "cpu_ns": 1230, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C072", "cpu_ns": 268, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C072", "cpu_ns": 623, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C072", "cpu_ns": 601, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C072", "cpu_ns": 321, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C072", "cpu_ns": 31130, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C073", "cpu_ns": 757, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C073", "cpu_ns": 214, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C073", "cpu_ns": 1102, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C073", "cpu_ns": 231, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C073", "cpu_ns": 619, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C073", "cpu_ns": 615, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C073", "cpu_ns": 300, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C073", "cpu_ns": 22827, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C074", "cpu_ns": 794, "guarded_patch_fields": 1, "method": "original", "patch": {"x": 2}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 4}
+{"abstain": true, "case": "C074", "cpu_ns": 194, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C074", "cpu_ns": 1179, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 2}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C074", "cpu_ns": 228, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 2}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C074", "cpu_ns": 701, "guarded_patch_fields": 1, "method": "owner_dependency", "patch": {"x": 2}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 4}
+{"abstain": true, "case": "C074", "cpu_ns": 2097, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C074", "cpu_ns": 360, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": false, "case": "C074", "cpu_ns": 25490, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 2}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C075", "cpu_ns": 734, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C075", "cpu_ns": 231, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C075", "cpu_ns": 1144, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C075", "cpu_ns": 236, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C075", "cpu_ns": 649, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C075", "cpu_ns": 584, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C075", "cpu_ns": 346, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C075", "cpu_ns": 37686, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 0, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C076", "cpu_ns": 774, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C076", "cpu_ns": 189, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C076", "cpu_ns": 1075, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C076", "cpu_ns": 232, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C076", "cpu_ns": 649, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C076", "cpu_ns": 597, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C076", "cpu_ns": 335, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C076", "cpu_ns": 35905, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C077", "cpu_ns": 744, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C077", "cpu_ns": 155, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C077", "cpu_ns": 1012, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C077", "cpu_ns": 202, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C077", "cpu_ns": 778, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C077", "cpu_ns": 517, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C077", "cpu_ns": 289, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C077", "cpu_ns": 22641, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}
+{"abstain": false, "case": "C078", "cpu_ns": 750, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C078", "cpu_ns": 186, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C078", "cpu_ns": 1036, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 0}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C078", "cpu_ns": 256, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 0}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C078", "cpu_ns": 697, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 0, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C078", "cpu_ns": 623, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C078", "cpu_ns": 361, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": false, "case": "C078", "cpu_ns": 25165, "guarded_patch_fields": 1, "method": "unified", "patch": {"x": 0}, "reads": 1, "reason": "unanimous_counterfactual_target", "runtime_ops": 4}
+{"abstain": false, "case": "C079", "cpu_ns": 685, "guarded_patch_fields": 2, "method": "original", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "snapshot_restore", "runtime_ops": 5}
+{"abstain": true, "case": "C079", "cpu_ns": 221, "guarded_patch_fields": 0, "method": "checked", "patch": null, "reads": 0, "reason": "external_revision_check", "runtime_ops": 0}
+{"abstain": false, "case": "C079", "cpu_ns": 1147, "guarded_patch_fields": 1, "method": "three_way", "patch": {"x": 1}, "reads": 0, "reason": "three_way_value_conflict", "runtime_ops": 4}
+{"abstain": false, "case": "C079", "cpu_ns": 273, "guarded_patch_fields": 1, "method": "owner", "patch": {"x": 1}, "reads": 0, "reason": "owned_field_restore", "runtime_ops": 4}
+{"abstain": false, "case": "C079", "cpu_ns": 563, "guarded_patch_fields": 2, "method": "owner_dependency", "patch": {"x": 1, "y": 0}, "reads": 0, "reason": "owner_plus_dependency_preservation", "runtime_ops": 5}
+{"abstain": true, "case": "C079", "cpu_ns": 450, "guarded_patch_fields": 0, "method": "direct24", "patch": null, "reads": 0, "reason": "unsupported_provenance", "runtime_ops": 0}
+{"abstain": true, "case": "C079", "cpu_ns": 269, "guarded_patch_fields": 0, "method": "semantic51", "patch": null, "reads": 0, "reason": "unknown_dependency", "runtime_ops": 0}
+{"abstain": true, "case": "C079", "cpu_ns": 21453, "guarded_patch_fields": 0, "method": "unified", "patch": null, "reads": 1, "reason": "non_identifiable_target", "runtime_ops": 0}

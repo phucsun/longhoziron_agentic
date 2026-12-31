@@ -1,0 +1,244 @@
+{
+ "namespace": "lh18-0bf6383450e9",
+ "start": 2442.726354729,
+ "api": [
+  [
+   "setup",
+   2442.726359015,
+   2442.793068747,
+   [
+    "create",
+    "namespace",
+    "lh18-0bf6383450e9"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2442.793138788,
+   2442.858670644,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2442.858683503,
+   2443.010615227,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2443.010646222,
+   2443.084495022,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2443.084609282,
+   2443.18727621,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2443.187688127,
+   2443.28592835,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2443.286862381,
+   2443.388489176,
+   [
+    "patch",
+    "configmap",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2443.388534617,
+   2443.486206246,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2443.486239316,
+   2443.612425881,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2443.612463501,
+   2443.686009581,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2443.686034691,
+   2443.814096525,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2443.814186888,
+   2443.889559973,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2443.889591704,
+   2443.990499764,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   1,
+   "The request is invalid: the server rejected our request due to an error in our request\n"
+  ],
+  [
+   "evaluation",
+   2443.990531342,
+   2444.214964561,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2444.215007715,
+   2444.294598606,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [],
+ "case": "stale",
+ "arm": "proposed",
+ "block": 2,
+ "before": {
+  "uid": "d9dc0745-f46c-4515-aeaf-88f31aecd61b",
+  "rv": "4825",
+  "data": {
+   "p": "2369882766",
+   "q": "3289014061",
+   "r": "59850883"
+  }
+ },
+ "post": {
+  "uid": "d9dc0745-f46c-4515-aeaf-88f31aecd61b",
+  "rv": "4869",
+  "data": {
+   "p": "2369882766",
+   "q": "3289014061",
+   "r": "896491896"
+  }
+ },
+ "initial": {},
+ "decision": 2443.612461743,
+ "live": {
+  "uid": "d9dc0745-f46c-4515-aeaf-88f31aecd61b",
+  "rv": "4869",
+  "data": {
+   "p": "2369882766",
+   "q": "3289014061",
+   "r": "896491896"
+  }
+ },
+ "contracts": [],
+ "patch": {
+  "r": "59850883"
+ },
+ "plan": {},
+ "refusal": "The request is invalid: the server rejected our request due to an error in our request\n",
+ "finish": 2443.990519851,
+ "stack": 1,
+ "final": {},
+ "end": {
+  "uid": "d9dc0745-f46c-4515-aeaf-88f31aecd61b",
+  "rv": "4909",
+  "data": {
+   "p": "2369882766",
+   "q": "3161046186",
+   "r": "896491896"
+  }
+ },
+ "scored": 2444.294621679,
+ "roles": {},
+ "external": {
+  "q": "3161046186"
+ }
+}

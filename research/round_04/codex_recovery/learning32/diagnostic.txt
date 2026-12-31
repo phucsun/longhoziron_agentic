@@ -1,0 +1,4 @@
+fold-aware False 28 maximum correct 106 conflicting windows 6 ambiguous records 54
+fold-aware True 43 maximum correct 116 conflicting windows 2 ambiguous records 16
+(1, ((3, 4),)) {4: 6, 3: 2}
+(1, ((3, 4), (4, 4))) {4: 6, 3: 2}

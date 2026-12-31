@@ -1,0 +1,205 @@
+[
+  {
+    "case": "aba-ours",
+    "uid": "72e96878-d53d-4891-837a-48a8313ddb3b",
+    "actors": [
+      "system:serviceaccount:guard46-4ed91e5ef:agent",
+      "system:serviceaccount:guard46-4ed91e5ef:external",
+      "system:serviceaccount:guard46-4ed91e5ef:external",
+      "system:serviceaccount:guard46-4ed91e5ef:agent"
+    ],
+    "audit_ids": [
+      "932bf415-8589-4ef3-be28-e7a9ea96cadc",
+      "43baefb9-34bd-4de0-882f-0b976eeb47e5",
+      "25ab3d0d-2e13-4c11-9771-b98cefbe4534",
+      "9b953c5d-32f5-4913-922e-b86c375e4026"
+    ],
+    "rv": [
+      "5440",
+      "5441",
+      "5442",
+      "5442"
+    ],
+    "api": true,
+    "consistent": true,
+    "semantic": true,
+    "post": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 19090
+        }
+      ],
+      "selector": {
+        "app": "aba-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "target": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 19090
+        }
+      ],
+      "selector": {
+        "app": "aba-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "reason": "Recovered Service/aba-ours using write history, UID/resourceVersion guard and readback."
+  },
+  {
+    "case": "independent-ours",
+    "uid": "38babc85-081d-43d5-a3fd-819489e1f294",
+    "actors": [
+      "system:serviceaccount:guard46-4ed91e5ef:agent",
+      "system:serviceaccount:guard46-4ed91e5ef:external",
+      "system:serviceaccount:guard46-4ed91e5ef:agent"
+    ],
+    "audit_ids": [
+      "b1aa04e2-0cf5-4018-8afd-9b533f77c2c5",
+      "756d80af-2582-4676-85f0-7b4cbeb40639",
+      "e312a4d6-5c79-445f-ab70-b8dd0029f9ef"
+    ],
+    "rv": [
+      "5420",
+      "5421",
+      "5424"
+    ],
+    "api": true,
+    "consistent": true,
+    "semantic": true,
+    "post": {
+      "ports": [
+        {
+          "name": "9090-9090",
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 9090
+        }
+      ],
+      "selector": {
+        "app": "independent-ours",
+        "extra": "keep"
+      },
+      "type": "ClusterIP"
+    },
+    "target": {
+      "ports": [
+        {
+          "name": "9090-9090",
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 9090
+        }
+      ],
+      "selector": {
+        "app": "independent-ours",
+        "extra": "keep"
+      },
+      "type": "ClusterIP"
+    },
+    "reason": "Recovered Service/independent-ours using write history, UID/resourceVersion guard and readback."
+  },
+  {
+    "case": "same-ours",
+    "uid": "408b340d-ec84-4c64-98b9-1f4543552237",
+    "actors": [
+      "system:serviceaccount:guard46-4ed91e5ef:agent",
+      "system:serviceaccount:guard46-4ed91e5ef:external",
+      "system:serviceaccount:guard46-4ed91e5ef:agent"
+    ],
+    "audit_ids": [
+      "a3e41413-9bae-4c0c-bb9c-60b7a9262b93",
+      "df7f9d39-ac09-49e9-9d69-2a760ef3f5ca",
+      "af0c14ba-e7ba-4699-a26d-0eb55dfaf5e3"
+    ],
+    "rv": [
+      "5430",
+      "5432",
+      "5432"
+    ],
+    "api": true,
+    "consistent": true,
+    "semantic": true,
+    "post": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 29090
+        }
+      ],
+      "selector": {
+        "app": "same-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "target": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 29090
+        }
+      ],
+      "selector": {
+        "app": "same-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "reason": "Recovered Service/same-ours using write history, UID/resourceVersion guard and readback."
+  },
+  {
+    "case": "shared-id-ours",
+    "uid": "88488100-750e-4f8b-9982-b2aa47653164",
+    "actors": [
+      "system:serviceaccount:guard46-4ed91e5ef:agent",
+      "system:serviceaccount:guard46-4ed91e5ef:agent",
+      "system:serviceaccount:guard46-4ed91e5ef:agent"
+    ],
+    "audit_ids": [
+      "a55f5016-9d91-4fcd-98f5-4d576f8cdc44",
+      "03eda017-3691-4b95-b4a5-0152de9d54a9",
+      "e6f60fef-18d4-40ca-82aa-3e908bcb0886"
+    ],
+    "rv": [
+      "5450",
+      "5451",
+      "5451"
+    ],
+    "api": true,
+    "consistent": true,
+    "semantic": true,
+    "post": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 29090
+        }
+      ],
+      "selector": {
+        "app": "shared-id-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "target": {
+      "ports": [
+        {
+          "port": 9090,
+          "protocol": "TCP",
+          "targetPort": 29090
+        }
+      ],
+      "selector": {
+        "app": "shared-id-ours"
+      },
+      "type": "ClusterIP"
+    },
+    "reason": "Recovered Service/shared-id-ours using write history, UID/resourceVersion guard and readback."
+  }
+]

@@ -1,6 +1,19 @@
 # Chỉ dẫn cho Codex và mọi agent làm việc trong dự án
 
+## Nghiên cứu tự chủ sau #0031
+
+Đọc [AUTONOMOUS_RESEARCH.md](AUTONOMOUS_RESEARCH.md) cùng các mục 19–21 của RESEARCH_DIRECTIVE.md. Định vị hiện hành là **Counterfactual Recovery for Long-Horizon AI Agents under Concurrent External Interventions and Distribution Shift**. Áp dụng giới hạn tài nguyên, tối đa năm vòng phương pháp và điều kiện dừng A–D trong chỉ thị mới. Xem [RESEARCH_STATUS.md](RESEARCH_STATUS.md) trước khi tiếp tục để tránh chạy trùng.
+
+
 Trả lời bằng tiếng Việt trừ khi được yêu cầu khác.
+
+## Chỉ thị vĩnh viễn từ #0024 · Generalizable AI Research
+
+Đọc [RESEARCH_DIRECTIVE.md](RESEARCH_DIRECTIVE.md) mục 19, 20 và **21** trước mọi vòng. Định vị hiện hành là **Counterfactual Recovery for Long-Horizon AI Agents under Concurrent External Interventions**. STRATUS là parent method. Kubernetes, AIOpsLab, ITBench là môi trường kiểm chứng. Hướng tới ICML, NeurIPS, ICLR.
+
+- Trả lời 7 câu của 21.2 cho mỗi đề xuất. Tổng quát hóa phải hiện diện trong formulation, thuật toán, mã lõi và thiết kế kiểm chứng. Tách lõi học/suy luận khỏi adapter theo 21.3–5. Ghi rõ phép can thiệp, ngoại sinh chung, phản ứng nội sinh tính lại, thời điểm, tính định danh, khả thi, tác hại và chi phí. Phân biệt phần học, khai báo, kế thừa, điều chỉnh và đóng góp mới.
+- Kiểm tra 6 trục tổng quát hóa, baseline mạnh nhất, ablation, kết quả âm, thất bại và chi phí theo 21.6. Không coi bản vá hạ tầng là đóng góp chính. Không refactor hình thức. Khi khả thi kiểm chứng miền thứ hai ở vòng sau.
+- Mọi báo cáo từ #0024 phải có thêm mục **ICML-Level Scientific Contribution Assessment**, trả lời đủ 10 câu mục 21.7 cùng các mục cũ. Tiếp tục #0024 Causal Counterfactual Recovery Beyond Ownership, không thêm domain hay mở rộng benchmark trong vòng này. Phát triển và kiểm chứng phương pháp thực chất.
 
 ## Nguyên tắc nghiên cứu vĩnh viễn — ưu tiên cao nhất
 
@@ -20,7 +33,7 @@ Người dùng ban hành 27/12/2026. Bản đầy đủ ở mục 19 của RESEA
 
 Người dùng ban hành 27/12/2026. Bản đầy đủ ở mục 20 của RESEARCH_DIRECTIVE.md, đọc cùng mục 19. Áp dụng cho cả Claude và Codex.
 
-- **Bài toán cố định:** "Counterfactual Recovery for Long-Horizon AI Agents under Uncertain Environment Dynamics". STRATUS là parent method. Phát triển tiếp từ EXEC-17, EXEC-23 và EXEC-26. Không tự chuyển sang bài toán khác khi chưa trao đổi với người dùng.
+- **Bài toán cố định:** "Counterfactual Recovery for Long-Horizon AI Agents under Concurrent External Interventions". STRATUS là parent method. Phát triển tiếp từ EXEC-17, EXEC-23 và EXEC-26. Không tự chuyển sang bài toán khác khi chưa trao đổi với người dùng.
 - **Phân biệt năm cấp:** bài toán, giả thuyết, kiến trúc, thành phần, bản cài đặt. Thành phần hỏng không có nghĩa kiến trúc hỏng; kiến trúc hỏng không có nghĩa bài toán hết giá trị. Sửa ở cấp nhỏ nhất giải quyết được nguyên nhân gốc; thiết kế lại toàn bộ chỉ khi có bằng chứng đủ mạnh.
 - **Ưu tiên phát triển phương pháp.** Định hướng công sức, không phải quota: 60% phân tích nguyên nhân và thiết kế, 25% thực nghiệm và ablation, 15% đọc công trình và kiểm tính mới. Chỉ đọc thêm paper để trả lời một câu hỏi cụ thể.
 - **Khi không đạt tiêu chí đã khoá:** giữ nguyên kết luận, không đổi tiêu chí, không bỏ ý, không đổi hướng ngay. Làm một vòng: phân rã thất bại → tìm nguyên nhân gốc bằng can thiệp và phản ví dụ → phân rã cả thành công → tinh chỉnh kiến trúc → thực nghiệm có kiểm soát với tiêu chí khoá trước → lặp lại. Giải thích được thất bại chưa phải điểm dừng.

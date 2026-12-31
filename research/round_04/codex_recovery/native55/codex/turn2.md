@@ -1,0 +1,15 @@
+## Kết luận kiểm toán
+
+Đã tái chạy `extract.py`, `rules.py`, `stale.py` và `placebo.py`; stdout khớp các tệp kết quả. Không sửa hay ghi tệp.
+
+1. **Thứ tự log không phải thứ tự commit toàn cục.** Trong 127.771 sự kiện `ResponseComplete`, có 1.576 lần `resourceVersion` giảm giữa hai dòng liền nhau; riêng luồng controller có 13 lần ở Deployment.status và 29 ở ReplicaSet.status. Tuy vậy, xếp lại theo `resourceVersion` vẫn cho công thức khớp 12.622/12.622 write; số khớp trạng thái mới nhất đổi nhẹ từ 7.113 lên 7.115. Kết quả bền với phép sắp lại này, nhưng chuỗi trạng thái tổng hợp vẫn chưa chứng minh là snapshot mà controller thật đọc.
+
+2. **Hai mẫu số đo khác nhau.** `rules.py` tính vector gồm sáu bộ đếm cộng `generation − observedGeneration`; `stale.py` chỉ so năm bộ đếm và bỏ `fullyLabeledReplicas`. Có đúng 8.469 write mà năm bộ đếm không đổi nhưng thành phần `generation − observedGeneration` đổi. Vì thế “khớp 100%” chỉ áp dụng cho năm đầu ra đã chọn. Ngoài ra, `stale.py` dùng `observedGeneration` của chính output để chọn phiên bản Deployment đầu vào; công thức không dự đoán trường đó. Đây là phép kiểm có điều kiện theo output, chưa phải kiểm tra dự đoán hoàn toàn độc lập. “Trễ tối đa hai phiên bản” nghĩa là khớp một trong ba trạng thái tổng hợp gần nhất trong log, chưa xác nhận snapshot cache thật.
+
+3. **Bằng chứng phân biệt placebo còn yếu.** ReplicaSet.spec.replicas khớp desired count hiện tại ở 10.712/10.724 write đổi giá trị; 10 ngoại lệ bằng desired count cũ hơn, hai ngoại lệ khác. Đây là tương quan mạnh trên log, chưa chứng minh hàm nhân quả. Với status, placebo hiện tại khớp 56,38%, cửa sổ tương lai 58,33%, còn placebo lấy output từ write khác khớp 68,14%—thấp hơn 100% nhưng lấy mẫu không ghép theo deployment, trajectory hay thời điểm. Placebo của intent đạt 99,90%, nên không hỗ trợ giải thích độ trễ cho các ngoại lệ intent. `settle.txt` chỉ còn 10 segment ở ngưỡng yên lặng trên một giây, quá ít để xác lập đối chứng “đã ổn định”.
+
+4. **Luật từ chối toàn cục:** 731/10.724 write (6,8%) còn dùng được theo đúng phép thử nghiêm ngặt này. Nên giới hạn kết luận vào luật, biểu diễn đầu vào và log này; chưa thể gọi tiền lệ #0054 nói chung là vô dụng.
+
+5. **Giữ `u_j` cố định cần định nghĩa lại.** Phản ví dụ nhỏ nhất: ban đầu `x=0, v1`; agent ghi `x=1, v2`; controller đọc `v2` và ghi `y=1`. Bỏ write của agent thì `v2` không tồn tại—giữ nguyên “phiên bản được đọc” là bất khả thi hoặc ép dùng trạng thái sai. Có thể giữ nhiễu của lịch/scheduler, nhưng phải tính lại phiên bản mà thế giới phản thực phơi ra; việc này chưa được nhận dạng từ các log hiện tại. Đây là ứng viên mô hình, chưa phải đóng góp đã kiểm chứng.
+
+**Câu cần thu hẹp:** (1) “trên log này, 99,89% write đổi giá trị khớp desired count hiện tại”; (2) “cửa sổ ba trạng thái log giải thích năm bộ đếm của 12.622 write”, không kết luận hàm đúng và chỉ giả định đọc trễ; (3) “luật nghiêm ngặt chỉ bao phủ 6,8% trong phép thử này”; (4) “`u_j` là giả thuyết cần kiểm tra phản thực”. METHOD #0054 tự ghi tiêu chí đồng thuận đã có tiền lệ arXiv 2612.48887; kiểm toán offline này không xác minh trích dẫn hay mức trùng. Giữ yêu cầu chỉ đọc nên không tạo nhật ký Codex.

@@ -1,0 +1,7 @@
+trace_id,span_id,parent_span,service_name,operation_name,start_time,duration,has_error,response
+02608e5ced677862,a3893b3549704a80,02608e5ced677862,nginx-web-server,/wrk2-api/post/compose,1798595622480842,2204,True,500
+02608e5ced677862,02608e5ced677862,ROOT,nginx-web-server,/wrk2-api/post/compose,1798595622480000,3046,True,500
+02608e5ced677862,c3f1cf4930b9e0e8,e05b542b9ee496e4,media-service,compose_media_server,1798595622481655,5,False,Unknown
+02608e5ced677862,a3893b3549704a80,02608e5ced677862,nginx-web-server,/wrk2-api/post/compose,1798595622480842,2204,True,500
+02608e5ced677862,02608e5ced677862,ROOT,nginx-web-server,/wrk2-api/post/compose,1798595622480000,3046,True,500
+02608e5ced677862,c3f1cf4930b9e0e8,e05b542b9ee496e4,media-service,compose_media_server,1798595622481655,5,False,Unknown

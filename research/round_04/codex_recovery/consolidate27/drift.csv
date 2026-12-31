@@ -1,0 +1,37 @@
+id,group,x,profile_rows,budget_rows,ref_rows,y_options,no_history,full_gets,linked_pair,current_ref,finding
+24,structural,3,0,4,0,"[2, 3, 4, 5]",4,4,1,1,missing linked response contrast
+25,structural,3,0,5,0,"[2, 3, 4, 5]",4,4,1,1,missing linked response contrast
+26,structural,4,0,6,0,"[3, 4, 5]",3,3,1,1,missing linked response contrast
+27,structural,4,0,6,0,"[1, 2, 3, 4, 5]",5,5,1,1,missing linked response contrast
+28,structural,2,0,7,0,"[2, 3, 4, 5]",4,4,1,1,missing linked response contrast
+29,structural,3,0,7,0,"[4, 5]",2,2,1,1,missing linked response contrast
+30,structural,2,0,3,0,"[3, 4, 5]",3,3,1,1,missing linked response contrast
+31,structural,2,0,7,0,"[1, 2, 3, 4, 5]",5,5,1,1,missing linked response contrast
+32,structural,2,0,6,0,"[4, 5]",3,2,1,1,missing linked response contrast
+33,structural,3,0,7,0,"[0, 1, 2, 3, 4]",6,5,1,1,missing linked response contrast
+34,structural,2,0,9,0,"[2, 3, 4, 5]",5,4,1,1,missing linked response contrast
+35,structural,4,0,6,0,"[4, 5]",2,2,1,1,missing linked response contrast
+36,parameter,4,5,0,0,"[3, 4, 5]",3,3,1,1,missing linked response contrast
+37,parameter,2,6,0,5,[3],6,1,1,1,identified
+38,parameter,3,3,0,0,"[1, 2, 3, 4, 5]",6,5,1,1,missing linked response contrast
+39,parameter,4,6,0,1,[3],4,1,1,1,identified
+40,parameter,3,5,0,1,[4],4,1,1,1,identified
+41,parameter,3,8,0,1,[1],6,1,1,1,identified
+42,parameter,2,5,0,0,"[1, 2, 3, 4, 5]",6,5,1,1,missing linked response contrast
+43,parameter,2,4,0,1,"[3, 4, 5]",4,3,1,1,missing linked response contrast
+44,parameter,2,7,0,0,"[2, 3, 4, 5]",6,4,1,1,missing linked response contrast
+45,parameter,4,6,0,1,"[0, 1, 2, 3]",6,4,1,1,missing linked response contrast
+46,parameter,4,6,0,3,"[1, 2, 3]",6,3,1,1,missing linked response contrast
+47,parameter,3,7,0,1,[1],6,1,1,1,identified
+48,unseen,4,0,7,0,"[2, 3, 4, 5]",4,4,1,1,missing linked response contrast
+49,unseen,2,0,6,0,"[3, 4, 5]",5,3,1,1,missing linked response contrast
+50,unseen,2,0,6,0,"[1, 2, 3, 4, 5]",6,5,1,1,missing linked response contrast
+51,unseen,3,0,5,0,"[2, 3, 4, 5]",5,4,1,1,missing linked response contrast
+52,unseen,2,0,7,0,"[2, 3, 4, 5]",5,4,1,1,missing linked response contrast
+53,unseen,3,0,11,0,"[3, 4, 5]",4,3,1,1,missing linked response contrast
+54,unseen,3,0,7,0,"[0, 1, 2, 3, 4]",6,5,1,1,missing linked response contrast
+55,unseen,2,0,4,0,"[4, 5]",4,2,1,1,missing linked response contrast
+56,unseen,4,0,5,0,"[3, 4, 5]",3,3,1,1,missing linked response contrast
+57,unseen,2,0,4,0,"[3, 4, 5]",3,3,1,1,missing linked response contrast
+58,unseen,4,0,8,0,"[2, 3, 4, 5]",4,4,1,1,missing linked response contrast
+59,unseen,2,0,10,0,[5],3,1,1,1,identified

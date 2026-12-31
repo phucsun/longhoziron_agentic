@@ -1,0 +1,21 @@
+Mon Dec 28 18:10:49 UTC 2026
+128
+1048576
+stratus21b-control-plane Exited (255) About a minute ago
+stratus21b-worker Exited (255) About a minute ago
+stratus21-worker Exited (255) 2 minutes ago
+stratus21-control-plane Exited (255) 2 minutes ago
+lhai-38480e55-0-control-plane Up 2 hours
+Welcome to [1mDebian GNU/Linux 12 (bookworm)[0m!
+
+[0;1;31mFailed to create control group inotify object: Too many open files[0m
+[0;1;31mFailed to allocate manager object: Too many open files[0m
+[[0;1;31m!!!!!![0m] Failed to allocate manager object.
+[0;1;31mExiting PID 1...[0m
+Welcome to [1mDebian GNU/Linux 12 (bookworm)[0m!
+
+[0;1;31mFailed to create control group inotify object: Too many open files[0m
+[0;1;31mFailed to allocate manager object: Too many open files[0m
+[[0;1;31m!!!!!![0m] Failed to allocate manager object.
+[0;1;31mExiting PID 1...[0m
+118

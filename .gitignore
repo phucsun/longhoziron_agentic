@@ -7,3 +7,24 @@ __pycache__/
 !research/round_04/supporting/stratus/src/.env.tmpl
 !research/round_04/codex_recovery/validation16/replay/supporting/stratus/src/.env.tmpl
 /research/round_04/codex_recovery/ident12/live.*/
+
+# Private Paper 1 run data and short-lived credentials
+/.pilot46/
+
+/api-key.md
+
+/.pilot47/
+/.runtime47/
+
+/.runtime48/
+
+/.pilot48/
+
+/.pilot49/
+/.pilot50/
+
+/.pilot51/
+/.pilot53/
+/.pilot54/
+/.pilot55/
+/.pilot56/

@@ -1,0 +1,782 @@
+{
+ "namespace": "lh18-f6c75af16a2a",
+ "start": 2431.6833019,
+ "api": [
+  [
+   "setup",
+   2431.683305245,
+   2431.761099093,
+   [
+    "create",
+    "namespace",
+    "lh18-f6c75af16a2a"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2431.761207552,
+   2431.837073172,
+   [
+    "create",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2431.837134179,
+   2431.942972654,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2431.942979917,
+   2432.611029473,
+   [
+    "rollout",
+    "status",
+    "deployment/wacdd3016"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2432.611041973,
+   2432.7072272,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2432.707325984,
+   2432.771586632,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2432.771612706,
+   2432.87168767,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2432.871729039,
+   2432.97275257,
+   [
+    "patch",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2432.973364534,
+   2433.098327686,
+   [
+    "create",
+    "-f",
+    "-"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2433.098335487,
+   2434.712425231,
+   [
+    "rollout",
+    "status",
+    "deployment/wb6ff674b"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2434.712431545,
+   2434.795002186,
+   [
+    "rollout",
+    "status",
+    "deployment/wf385e1d7"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2434.795008084,
+   2435.013436028,
+   [
+    "rollout",
+    "status",
+    "deployment/w251e3fa9"
+   ],
+   0,
+   ""
+  ],
+  [
+   "setup",
+   2435.013463803,
+   2438.014008568,
+   [
+    "rollout",
+    "status",
+    "deployment/wd5448056"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.014033272,
+   2438.182930257,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.183186862,
+   2438.302278959,
+   [
+    "exec",
+    "w251e3fa9-6b469b798d-89vwg",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.302313259,
+   2438.400188981,
+   [
+    "exec",
+    "wacdd3016-6bc976c947-2vx9k",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.400224111,
+   2438.513978226,
+   [
+    "exec",
+    "wb6ff674b-85db694db6-l4q7b",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.514008429,
+   2438.6170295,
+   [
+    "exec",
+    "wd5448056-587694645b-ccwfz",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2438.617061363,
+   2438.811237646,
+   [
+    "exec",
+    "wf385e1d7-5d89f97474-4l62v",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2438.901981208,
+   2438.984204794,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "decision",
+   2438.984229152,
+   2439.0962047,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "execute",
+   2439.096507526,
+   2439.175087355,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.17511835,
+   2439.297257882,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.297598473,
+   2439.444079529,
+   [
+    "exec",
+    "w251e3fa9-6b469b798d-89vwg",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.444110239,
+   2439.636575199,
+   [
+    "exec",
+    "wacdd3016-6bc976c947-2vx9k",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.636607139,
+   2439.843139667,
+   [
+    "exec",
+    "wb6ff674b-85db694db6-l4q7b",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.843171005,
+   2439.983040459,
+   [
+    "exec",
+    "wd5448056-587694645b-ccwfz",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2439.983070158,
+   2440.135462824,
+   [
+    "exec",
+    "wf385e1d7-5d89f97474-4l62v",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2440.135497676,
+   2440.261488617,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "verify",
+   2440.261545615,
+   2440.489675744,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2440.490026501,
+   2440.705762997,
+   [
+    "get",
+    "deploy,rs,pods",
+    "-o"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2440.706091173,
+   2441.0268237,
+   [
+    "exec",
+    "w251e3fa9-6b469b798d-89vwg",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2441.026856667,
+   2441.23169615,
+   [
+    "exec",
+    "wacdd3016-6bc976c947-2vx9k",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2441.231727831,
+   2441.440131449,
+   [
+    "exec",
+    "wb6ff674b-85db694db6-l4q7b",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2441.440160448,
+   2441.638640565,
+   [
+    "exec",
+    "wd5448056-587694645b-ccwfz",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2441.638669934,
+   2441.832997748,
+   [
+    "exec",
+    "wf385e1d7-5d89f97474-4l62v",
+    "--"
+   ],
+   0,
+   ""
+  ],
+  [
+   "evaluation",
+   2441.833052469,
+   2442.006713491,
+   [
+    "get",
+    "cm",
+    "demo"
+   ],
+   0,
+   ""
+  ],
+  [
+   "release",
+   2442.010502659,
+   2442.093413551,
+   [
+    "scale",
+    "deployment",
+    "--all"
+   ],
+   0,
+   ""
+  ]
+ ],
+ "queries": [],
+ "actions": [],
+ "events": [
+  [
+   2438.890378714,
+   "ADDED",
+   "w251e3fa9",
+   "d9f06a1b-b606-4ba6-b9d3-089cddacf36a",
+   "true"
+  ],
+  [
+   2438.890422871,
+   "ADDED",
+   "wacdd3016",
+   "7ce004c4-e570-40c4-a012-c31118ea95cd",
+   "true"
+  ],
+  [
+   2438.890504721,
+   "ADDED",
+   "wb6ff674b",
+   "7cda02db-16e9-4272-aeea-5389410dc7a0",
+   "true"
+  ],
+  [
+   2438.890582965,
+   "ADDED",
+   "wd5448056",
+   "52036a6e-f545-47e9-ba0f-055f977a47a5",
+   "true"
+  ],
+  [
+   2438.89064432,
+   "ADDED",
+   "wf385e1d7",
+   "7af01b99-bdb0-4939-ba51-082e56752509",
+   "true"
+  ]
+ ],
+ "case": "multi",
+ "arm": "control",
+ "block": 0,
+ "before": {
+  "uid": "aef0bd25-4c6a-4ade-822b-c9b8e62839cd",
+  "rv": "3926",
+  "data": {
+   "p": "794196210",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "post": {
+  "uid": "aef0bd25-4c6a-4ade-822b-c9b8e62839cd",
+  "rv": "3926",
+  "data": {
+   "p": "794196210",
+   "q": "1035893664",
+   "r": "3306826784"
+  }
+ },
+ "initial": {
+  "w251e3fa9": {
+   "value": "794196210",
+   "identity": [
+    "d9f06a1b-b606-4ba6-b9d3-089cddacf36a",
+    "containerd://85e727c1dad8cb3244ad946d6e71ddb5d832253b5949e668d22f2a73f37819aa"
+   ],
+   "source": [
+    "p",
+    "cache"
+   ],
+   "deployment": "cbfe28d2-a003-4474-9215-8f95958fbf3f",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4164"
+  },
+  "wacdd3016": {
+   "value": "794196210",
+   "identity": [
+    "7ce004c4-e570-40c4-a012-c31118ea95cd",
+    "containerd://0601114b5fac53dec6e56347986bb4165974ce8bc52d8ca3435fce393ec18e1f"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "f9766103-7ef7-4b2a-88be-331f3bf10197",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4051"
+  },
+  "wb6ff674b": {
+   "value": "794196210",
+   "identity": [
+    "7cda02db-16e9-4272-aeea-5389410dc7a0",
+    "containerd://7fd06e359ccd1eede7a213b8177d69f175a09a0652ecd177e0c8f2e814f149dd"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "742dac7a-02ea-4106-adef-299d59b47c2e",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4122"
+  },
+  "wd5448056": {
+   "value": "794196210",
+   "identity": [
+    "52036a6e-f545-47e9-ba0f-055f977a47a5",
+    "containerd://8337d081d9132a35b02fea81d560847a4bbfc328f7696a481e04e6a683cf7e54"
+   ],
+   "source": [
+    "p",
+    "follow"
+   ],
+   "deployment": "ec12af77-ec61-42c0-8f50-525e515bc291",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4214"
+  },
+  "wf385e1d7": {
+   "value": "3306826784",
+   "identity": [
+    "7af01b99-bdb0-4939-ba51-082e56752509",
+    "containerd://9894f4dfa20678a4f477c1787fb98c575bc9e44fffc689a6e5e42fd243d077b4"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "c8a816b2-a732-45b8-849a-808ac1614cf6",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4130"
+  }
+ },
+ "decision": 2438.901976053,
+ "live": {
+  "uid": "aef0bd25-4c6a-4ade-822b-c9b8e62839cd",
+  "rv": "4072",
+  "data": {
+   "p": "794196210",
+   "q": "2588294650",
+   "r": "3306826784"
+  }
+ },
+ "contracts": [
+  [
+   "w251e3fa9",
+   "p",
+   "cache",
+   false,
+   [
+    "d9f06a1b-b606-4ba6-b9d3-089cddacf36a",
+    "containerd://85e727c1dad8cb3244ad946d6e71ddb5d832253b5949e668d22f2a73f37819aa"
+   ]
+  ],
+  [
+   "wacdd3016",
+   "p",
+   "env",
+   true,
+   [
+    "7ce004c4-e570-40c4-a012-c31118ea95cd",
+    "containerd://0601114b5fac53dec6e56347986bb4165974ce8bc52d8ca3435fce393ec18e1f"
+   ]
+  ],
+  [
+   "wb6ff674b",
+   "p",
+   "env",
+   false,
+   [
+    "7cda02db-16e9-4272-aeea-5389410dc7a0",
+    "containerd://7fd06e359ccd1eede7a213b8177d69f175a09a0652ecd177e0c8f2e814f149dd"
+   ]
+  ],
+  [
+   "wd5448056",
+   "p",
+   "follow",
+   false,
+   [
+    "52036a6e-f545-47e9-ba0f-055f977a47a5",
+    "containerd://8337d081d9132a35b02fea81d560847a4bbfc328f7696a481e04e6a683cf7e54"
+   ]
+  ],
+  [
+   "wf385e1d7",
+   "r",
+   "env",
+   false,
+   [
+    "7af01b99-bdb0-4939-ba51-082e56752509",
+    "containerd://9894f4dfa20678a4f477c1787fb98c575bc9e44fffc689a6e5e42fd243d077b4"
+   ]
+  ]
+ ],
+ "patch": {},
+ "plan": {},
+ "after": {
+  "uid": "aef0bd25-4c6a-4ade-822b-c9b8e62839cd",
+  "rv": "4072",
+  "data": {
+   "p": "794196210",
+   "q": "2588294650",
+   "r": "3306826784"
+  }
+ },
+ "submitted": 2439.175115721,
+ "verified": {
+  "w251e3fa9": "794196210",
+  "wacdd3016": "794196210",
+  "wb6ff674b": "794196210",
+  "wd5448056": "794196210",
+  "wf385e1d7": "3306826784"
+ },
+ "finish": 2440.489944583,
+ "stack": 0,
+ "final": {
+  "w251e3fa9": {
+   "value": "794196210",
+   "identity": [
+    "d9f06a1b-b606-4ba6-b9d3-089cddacf36a",
+    "containerd://85e727c1dad8cb3244ad946d6e71ddb5d832253b5949e668d22f2a73f37819aa"
+   ],
+   "source": [
+    "p",
+    "cache"
+   ],
+   "deployment": "cbfe28d2-a003-4474-9215-8f95958fbf3f",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4164"
+  },
+  "wacdd3016": {
+   "value": "794196210",
+   "identity": [
+    "7ce004c4-e570-40c4-a012-c31118ea95cd",
+    "containerd://0601114b5fac53dec6e56347986bb4165974ce8bc52d8ca3435fce393ec18e1f"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "f9766103-7ef7-4b2a-88be-331f3bf10197",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4051"
+  },
+  "wb6ff674b": {
+   "value": "794196210",
+   "identity": [
+    "7cda02db-16e9-4272-aeea-5389410dc7a0",
+    "containerd://7fd06e359ccd1eede7a213b8177d69f175a09a0652ecd177e0c8f2e814f149dd"
+   ],
+   "source": [
+    "p",
+    "env"
+   ],
+   "deployment": "742dac7a-02ea-4106-adef-299d59b47c2e",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4122"
+  },
+  "wd5448056": {
+   "value": "794196210",
+   "identity": [
+    "52036a6e-f545-47e9-ba0f-055f977a47a5",
+    "containerd://8337d081d9132a35b02fea81d560847a4bbfc328f7696a481e04e6a683cf7e54"
+   ],
+   "source": [
+    "p",
+    "follow"
+   ],
+   "deployment": "ec12af77-ec61-42c0-8f50-525e515bc291",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4214"
+  },
+  "wf385e1d7": {
+   "value": "3306826784",
+   "identity": [
+    "7af01b99-bdb0-4939-ba51-082e56752509",
+    "containerd://9894f4dfa20678a4f477c1787fb98c575bc9e44fffc689a6e5e42fd243d077b4"
+   ],
+   "source": [
+    "r",
+    "env"
+   ],
+   "deployment": "c8a816b2-a732-45b8-849a-808ac1614cf6",
+   "gen": 1,
+   "observed": 1,
+   "rv": "4130"
+  }
+ },
+ "end": {
+  "uid": "aef0bd25-4c6a-4ade-822b-c9b8e62839cd",
+  "rv": "4072",
+  "data": {
+   "p": "794196210",
+   "q": "2588294650",
+   "r": "3306826784"
+  }
+ },
+ "scored": 2442.006733653,
+ "roles": {
+  "wacdd3016": "0",
+  "wb6ff674b": "1",
+  "wf385e1d7": "2",
+  "w251e3fa9": "3",
+  "wd5448056": "4"
+ },
+ "external": {
+  "q": "2588294650"
+ },
+ "watch_interrupted": false,
+ "watch_stderr": "",
+ "released": true
+}

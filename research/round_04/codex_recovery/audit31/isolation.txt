@@ -1,0 +1,6 @@
+redacted replays 6912 Rfirst equals rational unweighted R 384
+base 16 {'fixed': (2, 16), 'uniform': (0, 16), 'cold': (0, 16), 'guided': (1, 16)}
+variables3 16 {'fixed': (2, 16), 'uniform': (0, 16), 'cold': (0, 16), 'guided': (2, 16)}
+variables4 16 {'fixed': (2, 16), 'uniform': (0, 16), 'cold': (0, 16), 'guided': (2, 16)}
+budget2 16 {'fixed': (2, 30), 'uniform': (2, 32), 'cold': (2, 32), 'guided': (2, 31)}
+archive 96 {'fixed': (26, 81), 'uniform': (26, 81), 'cold': (25, 81), 'guided': (26, 81)}

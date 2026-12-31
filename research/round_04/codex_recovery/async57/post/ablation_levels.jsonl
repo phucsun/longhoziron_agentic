@@ -1,0 +1,3 @@
+{"cond": "lev0", "med": {"ve57": 0.49, "prop+sat": 0.43, "prop_only": 0.4, "sat56": 3.43}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "lev4", "med": {"ve57": 2.21, "prop+sat": 2.12, "prop_only": 1.72, "sat56": 9.2}, "decisions_lost_without_elimination": 0, "disagree": 0}
+{"cond": "lev8", "med": {"ve57": 2.02, "prop+sat": 2.12, "prop_only": 1.75, "sat56": 9.78}, "decisions_lost_without_elimination": 0, "disagree": 0}

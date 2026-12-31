@@ -182,6 +182,9 @@ class NL2KubectlCustomTool(BaseTool):
 
                 if self.config.use_rollback_stack:
                     self.action_stack.push(rollback_command)
+                    if __import__("os").getenv("PILOT_SCENARIO"):
+                        from pilot46 import intervene
+                        intervene()
             else:
                 raise ValueError(f"Unknown dry run status: {dry_run_result.status}")
             return parse_text(result)

@@ -1,0 +1,716 @@
+{
+ "unified": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 783,
+   "wrong": 0,
+   "abstain": 217,
+   "coverage": 783,
+   "harm": 0,
+   "state_incl_abstain": 783,
+   "reads": 465
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ },
+ "direct24_owner": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 0,
+   "abstain": 1000,
+   "coverage": 0,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ },
+ "owner": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 683,
+   "wrong": 317,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 683,
+   "reads": 0
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 837,
+   "wrong": 163,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 837,
+   "reads": 0
+  },
+  "race": {
+   "n": 1000,
+   "success": 882,
+   "wrong": 118,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 882,
+   "reads": 0
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 850,
+   "wrong": 150,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 850,
+   "reads": 0
+  }
+ },
+ "post_literal_guess": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 837,
+   "wrong": 163,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 837,
+   "reads": 0
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ },
+ "post_response_guess": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 704,
+   "wrong": 77,
+   "abstain": 219,
+   "coverage": 781,
+   "harm": 77,
+   "state_incl_abstain": 704,
+   "reads": 381
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ },
+ "post_agreement": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 557,
+   "wrong": 0,
+   "abstain": 443,
+   "coverage": 557,
+   "harm": 0,
+   "state_incl_abstain": 557,
+   "reads": 381
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ },
+ "post_test_reading": {
+  "agent_only": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "independent": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "same_field": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "aba": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "endogenous": {
+   "n": 1000,
+   "success": 942,
+   "wrong": 0,
+   "abstain": 58,
+   "coverage": 942,
+   "harm": 0,
+   "state_incl_abstain": 942,
+   "reads": 555
+  },
+  "controller": {
+   "n": 1000,
+   "success": 1000,
+   "wrong": 0,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 1000,
+   "reads": 0
+  },
+  "missing_provenance": {
+   "n": 1000,
+   "success": 783,
+   "wrong": 0,
+   "abstain": 217,
+   "coverage": 783,
+   "harm": 0,
+   "state_incl_abstain": 783,
+   "reads": 465
+  },
+  "race": {
+   "n": 1000,
+   "success": 984,
+   "wrong": 0,
+   "abstain": 16,
+   "coverage": 984,
+   "harm": 0,
+   "state_incl_abstain": 984,
+   "reads": 183
+  },
+  "predicate": {
+   "n": 1000,
+   "success": 0,
+   "wrong": 1000,
+   "abstain": 0,
+   "coverage": 1000,
+   "harm": 0,
+   "state_incl_abstain": 0,
+   "reads": 0
+  },
+  "composed": {
+   "n": 1000,
+   "success": 977,
+   "wrong": 0,
+   "abstain": 23,
+   "coverage": 977,
+   "harm": 0,
+   "state_incl_abstain": 983,
+   "reads": 274
+  }
+ }
+}
